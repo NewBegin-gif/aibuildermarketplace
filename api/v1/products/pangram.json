@@ -15,41 +15,10 @@
   "entry_price": "$20",
   "entry_price_terms": "per month ($15 billed yearly)",
   "from_price_usd_month": 20.0,
-  "plans": [
-   {
-    "name": "Free",
-    "price": "$0",
-    "includes": "up to 2,000 words a day, 3 image scans a day"
-   },
-   {
-    "name": "Individual",
-    "price": "$20/mo or $15/mo billed annually ($180 a year)",
-    "includes": "up to 300,000 words a month, 100 image scans a month"
-   },
-   {
-    "name": "Professional",
-    "price": "$65/mo or $45/mo annually ($540 a year)",
-    "includes": "up to 1,500,000 words a month, 500 image scans, $200 of API usage included"
-   },
-   {
-    "name": "Team",
-    "price": "$20 per seat/mo or $15 annually",
-    "includes": "from 2 seats, 300,000 words per seat"
-   },
-   {
-    "name": "Educational Institution",
-    "price": "no published price",
-    "includes": ""
-   },
-   {
-    "name": "Enterprise",
-    "price": "no published price",
-    "includes": "progressive discounting beyond the developer tier"
-   }
-  ],
-  "plans_source": "summarised from pricing.notes; every plan name and amount appears verbatim in those notes",
-  "notes": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day. Individual $20/mo or $15/mo billed annually ($180 a year) for up to 300,000 words a month and 100 image scans a month. Professional $65/mo or $45/mo annually ($540 a year) for up to 1,500,000 words a month, 500 image scans and $200 of API usage included. Team $20 per seat/mo or $15 annually, from 2 seats, 300,000 words per seat. Educational Institution and Enterprise are both quote-only; the Enterprise card offers progressive discounting beyond the developer tier. The Developer API is prepaid pay-as-you-go: llms.txt says funds from $5 to $2,000, while the page's own top-up buttons start at $25 ($25/$50/$100/$250/$500/$1,000, with auto-refill). Realtime checks on Pangram 4 cost $0.05 per 100 words where Pangram 3 charged $0.05 per 1,000, and bulk document scans are 20% cheaper than realtime. A 7-day free trial is offered on Individual and on Team, but not on Professional, whose button read 'Start with Professional' on 6 September and reads 'Upgrade to Professional', with '$65 billed now', on 1 October 2026.",
-  "verified_at": "2026-09-30",
+  "plans": null,
+  "plans_source": null,
+  "notes": "(re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowances) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day. Individual $20/mo or $15/mo billed annually ($180 a year) for up to 300,000 words a month and 100 image scans a month. Professional $65/mo or $45/mo annually ($540 a year) for up to 1,500,000 words a month, 500 image scans and $200 of API usage included. Team $20 per seat/mo or $15 annually, from 2 seats, 300,000 words per seat. Educational Institution and Enterprise are both quote-only; the Enterprise card offers progressive discounting beyond the developer tier. The Developer API is prepaid pay-as-you-go: llms.txt says funds from $5 to $2,000, while the page's own top-up buttons start at $25 ($25/$50/$100/$250/$500/$1,000, with auto-refill). Realtime checks on Pangram 4 cost $0.05 per 100 words where Pangram 3 charged $0.05 per 1,000, and bulk document scans are 20% cheaper than realtime. A 7-day free trial is offered on Individual and on Team, but not on Professional, whose button read 'Start with Professional' on 6 September and reads 'Upgrade to Professional', with '$65 billed now', on 1 October 2026. On 28 November 2026 the four plan amounts were unchanged ($20 with $60 saved a year, $65 with $240 saved), but the served pricing page described the allowances differently from llms.txt: Individual now scans 'up to 300,000 words, 600 images, or 50 min of video per month' and includes $10 of API credits a month ('not included for trials'); Professional has '5x more text, image, or video scans' and $200 of API credits. llms.txt still says 100 and 500 image scans a month and mentions no video or Individual API credit. The served page now shows only Individual and Professional; the Free, Team and Enterprise figures above come from llms.txt. API rates on the page: text (Pangram 4.1) $0.05 per 100 words, Image 1.0 $0.25 per image, Image Flash 1.0 $0.05 per image, video $0.05 per second, bulk text 20% off.",
+  "verified_at": "2026-11-28",
   "source_url": null,
   "schema_offer": null,
   "source_quotes": null,
@@ -57,20 +26,20 @@
   "price_history": null
  },
  "free_plan": true,
- "free_plan_evidence": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day.",
+ "free_plan_evidence": "Pair it with human judgment and the credit meter with your actual volume: the free tier's 2,000 words a day are 20 credits rounded up per check, which in our test meant ten checks of 150 words rather than twenty.",
  "cost_traps": [
   {
    "id": "per_seat",
    "label": "Per-seat pricing",
    "evidence": "Team $20 per seat/mo or $15 annually, from 2 seats, 300,000 words per seat.",
-   "verified_at": "2026-09-30",
+   "verified_at": "2026-11-28",
    "source_url": null
   },
   {
    "id": "usage_metered",
    "label": "Usage-metered",
-   "evidence": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day.",
-   "verified_at": "2026-09-30",
+   "evidence": "(re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowances) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day.",
+   "verified_at": "2026-11-28",
    "source_url": null
   }
  ],
@@ -134,7 +103,8 @@
    ],
    "notes": [
     "Plans are capped by words checked (300,000 a month on Individual and per Team seat), not only by seats.",
-    "Live pricing source: https://www.pangram.com/pricing (read 2026-09-30)."
+    "On 2026-11-28 the pricing page and llms.txt disagreed on image allowances (600 against 100 a month on Individual); the Team plan appears only in llms.txt.",
+    "Live pricing source: https://www.pangram.com/pricing (read 2026-11-28)."
    ],
    "not_computable": [
     {
@@ -142,11 +112,11 @@
      "affects_cost": true
     },
     {
-     "text": "Developer API usage is prepaid pay-as-you-go per 100 words and is not modelled.",
+     "text": "Developer API usage is prepaid pay-as-you-go per 100 words (and per image or second of video) and is not modelled.",
      "affects_cost": true
     }
    ],
-   "rules_verified_at": "2026-11-24"
+   "rules_verified_at": "2026-11-28"
   },
   "growth": {
    "annual": {
@@ -330,7 +300,7 @@
     "conflicts": [],
     "unknowns": [
      "Professional ($65/mo or $45/mo annually, 1,500,000 words) is left out: the notes do not say how many users it covers.",
-     "Developer API usage is prepaid pay-as-you-go per 100 words and is not modelled."
+     "Developer API usage is prepaid pay-as-you-go per 100 words (and per image or second of video) and is not modelled."
     ]
    },
    "monthly": {
@@ -514,12 +484,13 @@
     "conflicts": [],
     "unknowns": [
      "Professional ($65/mo or $45/mo annually, 1,500,000 words) is left out: the notes do not say how many users it covers.",
-     "Developer API usage is prepaid pay-as-you-go per 100 words and is not modelled."
+     "Developer API usage is prepaid pay-as-you-go per 100 words (and per image or second of video) and is not modelled."
     ]
    }
   }
  },
  "unknowns": [
+  "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
@@ -589,7 +560,7 @@
   {
    "question_id": "pangram:pricing_gap_2",
    "key": "pricing_gap_2",
-   "question": "Our price check could not put a number on this part of the cost: Developer API usage is prepaid pay-as-you-go per 100 words and is not modelled. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Developer API usage is prepaid pay-as-you-go per 100 words (and per image or second of video) and is not modelled. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

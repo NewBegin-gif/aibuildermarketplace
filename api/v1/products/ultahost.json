@@ -13,34 +13,13 @@
  "pricing": {
   "status": "public",
   "entry_price": "$3.44",
-  "entry_price_terms": "per month (list $6.89) on the 2-year term, 1 domain, ~10,000 visits/mo",
-  "from_price_usd_month": 3.44,
-  "plans": [
-   {
-    "name": "Starter",
-    "price": "$3.44/mo (list $6.89)",
-    "includes": "1 domain, ~10,000 visits/mo, 30 GB NVMe"
-   },
-   {
-    "name": "Basic",
-    "price": "$5.18 (list $9.19)",
-    "includes": "4 domains, ~15,000 visits/mo, 60 GB"
-   },
-   {
-    "name": "Business",
-    "price": "$10.35 (list $17.02)",
-    "includes": "unlimited domains, ~25,000 visits/mo, 80 GB"
-   },
-   {
-    "name": "Pro",
-    "price": "$13.23 (list $21.62)",
-    "includes": "~49,000 visits/mo, 110 GB"
-   }
-  ],
-  "plans_source": "summarised from pricing.notes; every plan name and amount appears verbatim in those notes",
-  "notes": "(re-verified 2026-10-01 on ultahost.com/shared-hosting, all four term tabs rendered) The term ladder is Monthly, Yearly -30%, 2 Years -40% and 3 Years -50%, and the page opens on the two-year term. At that term the shared plans are Starter $3.44/mo (list $6.89) for 1 domain, ~10,000 visits a month and 30 GB NVMe; Basic $5.18 (list $9.19) for 4 domains, ~15,000 visits and 60 GB; Business $10.35 (list $17.02) for unlimited domains, ~25,000 visits and 80 GB; and Pro $13.23 (list $21.62) for ~49,000 visits and 110 GB. Monthly billing is $4.39, $6.39, $12.29 and $16.29 (badged 'Save 25%'); one year $4.03, $6.33, $12.08 and $14.94; three years $2.88, $4.37, $8.63 and $10.93. Every card states it renews at its own rate for the same term ('Renews at $3.44/mo for 2 years. Cancel anytime.'). The banner now reads 'Starting at $3.44/mo', matching the card; on 9 September it read $4.13. 30-day money-back guarantee, free SSL, free backups, cPanel.",
-  "verified_at": "2026-10-01",
-  "source_url": null,
+  "entry_price_terms": "per month on the 2-year term",
+  "from_price_usd_month": null,
+  "plans": null,
+  "plans_source": null,
+  "notes": "(re-verified 2026-10-01 and 2026-11-28 on ultahost.com/shared-hosting; on 28 November the four term tabs were read from the page's own price endpoint) The term ladder is Monthly, Yearly, 2 Years and 3 Years. The renewal rates have not moved since 1 October 2026: Starter $4.39, Basic $6.39, Business $12.29 and Pro $16.29 a month on monthly billing; on one year Starter $4.03, Business $12.08 and Pro $14.94; on two years $3.44, $5.18, $10.35 and $13.23; on three years $2.88, $4.37, $8.63 and $10.93. On 28 November 2026 a Black Friday banner ('Up to 70% off hosting. Lock in your price for 3 years', 'EXTRA 30% off 3-year plans') lowered the first term on the longer plans, and the cards then said so: two-year Starter $2.74 a month, '$65.99 billed every 2 years', 'Renews at $3.44 /mo for 2 years'; Basic $4.14, Business $8.27 and Pro $10.58 on two years; three-year Starter $2.01 ('$72.49 billed every 3 years', renews at $2.88), Basic $3.05, Business $6.03 and Pro $7.64. One-year Basic read $5.79 with renewal at the same rate, against $6.33 on 1 October. Starter covers 1 domain, ~10,000 visits a month and 30 GB NVMe; Basic 4 domains, ~15,000 visits and 60 GB; Business unlimited domains, ~25,000 visits and 80 GB; Pro ~49,000 visits and 110 GB. 30-day money-back guarantee, free SSL, free backups, cPanel.",
+  "verified_at": "2026-11-28",
+  "source_url": "https://ultahost.com/shared-hosting",
   "schema_offer": null,
   "source_quotes": null,
   "recent_change": null,
@@ -48,7 +27,15 @@
  },
  "free_plan": false,
  "free_plan_evidence": null,
- "cost_traps": [],
+ "cost_traps": [
+  {
+   "id": "renewal_jump",
+   "label": "Renewal price jump",
+   "evidence": "The renewal rates have not moved since 1 October 2026: Starter $4.39, Basic $6.39, Business $12.29 and Pro $16.29 a month on monthly billing; on one year Starter $4.03, Business $12.08 and Pro $14.94; on two years $3.44, $5.18, $10.35 and $13.23; on three years $2.88, $4.37, $8.63 and $10.93.",
+   "verified_at": "2026-11-28",
+   "source_url": "https://ultahost.com/shared-hosting"
+  }
+ ],
  "compare_with": {
   "name": "Hostinger or SiteGround",
   "why": "the comparable budget-to-mid hosts: Hostinger is the better-known value pick, SiteGround leans premium-managed; judge on the renewal rate and the support you'll actually need, not the intro price"
@@ -80,6 +67,7 @@
   "growth": null
  },
  "unknowns": [
+  "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
   "No computable price rules yet: cost at a given team size cannot be calculated for this product.",

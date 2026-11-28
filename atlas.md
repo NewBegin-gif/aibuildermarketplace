@@ -1997,7 +1997,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/instapage-review.html
 
 ## Intelis (intelis.ai)
-- **Verified pricing:** (re-verified 8 September 2026 on apps.shopify.com/ecoprice-analytics, intelis.ai/pricing and the Intelis homepage; listing and pricing page re-read 1 October 2026, unchanged) Four tiers on …
+- **Verified pricing:** (re-verified 8 September 2026 on apps.shopify.com/ecoprice-analytics, intelis.ai/pricing and the Intelis homepage; listing and pricing page re-read 1 October and 28 November 2026, unchanged…
 - **Honest take:** The ladder counts variants, not products, and that is where stores get caught.
 - **Best for:** Shopify stores with hundreds to a few thousand variants that compete on price on Google Shopping and want competitor monitoring and repricing handled automatically
 - **Flags:** Usage-metered
@@ -2834,7 +2834,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/pagepulse-review.html
 
 ## Pangram (pangram.com)
-- **Verified pricing:** (re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 w…
+- **Verified pricing:** (re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the…
 - **Honest take:** The unavoidable honest limit of every AI detector, including accurate ones: it is never infallible.
 - **Best for:** educators, publishers and platforms that need a low-false-positive signal on whether text is AI-generated, at web-app or API scale
 - **Flags:** Per-seat pricing, Usage-metered, Free tier
@@ -3093,7 +3093,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/pricefy-review/
 
 ## Printify (printify.com)
-- **Verified pricing:** (re-verified 2026-09-07 and again 2026-10-01) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month…
+- **Verified pricing:** (re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a…
 - **Honest take:** Printify makes nothing until you sell: the Premium fee only pays off past a break-even order volume, and because it's a middleman marketplace, print quality and shipping vary by the provider you pick.
 - **Best for:** creators and stores testing print-on-demand with no upfront cost, upgrading to Premium once volume justifies it
 - **Flags:** Usage-metered, Free tier
@@ -3865,7 +3865,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/socialdesk-review.html
 
 ## Softr (softr.io)
-- **Verified pricing:** (re-verified 2026-09-07 and again 2026-10-01) A free plan with unlimited apps, up to 3 builders, 5 app users, 5,000 database records, 500 workflow actions and 5 AI credits a month.
+- **Verified pricing:** (re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan with unlimited apps, up to 3 builders, 5 app users, 5,000 database records, 500 workflow actions and 5 AI credits a month.
 - **Honest take:** Builder seats are billed on top of the plan, and pricing counts builders and app users separately, so a public-facing app with a lot of end users gets expensive fast.
 - **Best for:** teams building internal tools, client portals or member apps on Softr's own built-in database, Airtable or Google Sheets without code
 - **Flags:** Usage-metered, Add-ons extra, Free tier
@@ -4364,9 +4364,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/ueni-review.html
 
 ## UltaHost (ultahost.com)
-- **Verified pricing:** (re-verified 2026-10-01 on ultahost.com/shared-hosting, all four term tabs rendered) The term ladder is Monthly, Yearly -30%, 2 Years -40% and 3 Years -50%, and the page opens on the two-ye…
+- **Verified pricing:** (re-verified 2026-10-01 and 2026-11-28 on ultahost.com/shared-hosting; on 28 November the four term tabs were read from the page's own price endpoint) The term ladder is Monthly, Yearly, 2 …
 - **Honest take:** The sticker price is a term commitment: the page opens on the 2-year prices, and the 30/40/50% badges are measured from a crossed-out list price rather than from what monthly billing actually costs.
 - **Best for:** budget-conscious owners, developers and small businesses that want cheap, fast NVMe hosting (shared or VPS) with free migration and DDoS protection, and will prepay a multi-year term
+- **Flags:** Renewal jump
 - **Full review:** https://officesoftwaremarketplace.com/ultahost-review.html
 
 ## Unbounce (unbounce.com)

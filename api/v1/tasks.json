@@ -24864,7 +24864,7 @@
    "product_id": "tidio",
    "run_date": "2026-10-21",
    "session_type": "hands_on",
-   "what": "Tested by our team on 21 October 2026 on the 7-day trial that starts with a new account, without a card: we created the account and our AI assistant ran the test in our browser. We gave the Lyro AI agent five questions and answers about a made-up shop, asked it ten questions in the Playground, two it could not know, and changed one answer to see how fast it followed. The chat widget was not installed.",
+   "what": "Tested by our team on 21 October 2026 on the 7-day trial that starts with a new account, without a card: we created the account and our AI assistant ran the test in our browser. We gave the Lyro AI agent five questions and answers about a made-up shop, asked it ten questions in the Playground, two it could not know, and changed one answer to see how fast it followed. The chat widget was not installed. On 28 November 2026 we added one test: the chat widget on a test page on our own computer, and one visitor conversation that Lyro could not answer, followed to a human in the inbox.",
    "findings": [
     "Sign-up requires a website URL ('Can't be empty!'). Within minutes Tidio read 71 pages of the site we entered into Lyro's knowledge on its own. The source list can delete or set an audience in bulk, but excluding a source without deleting it is one source at a time. Before testing our five Q&As we deleted all 71 website sources Tidio had imported automatically, so the answers were checked against our test knowledge alone.",
     "Usage and plan showed 'AI conversations 0/50' marked 'Lifetime quota' for Lyro. After 13 Playground questions it still read 0 / 50: Playground questions do not count.",
@@ -24872,13 +24872,16 @@
     "Lyro answered nine of the ten fact and paraphrase questions fully. For the warranty question it repeated the correct 37-day term but did not determine whether one month fell within it. Each answer was marked 'AI response based on your data sources'.",
     "Asked whether a fault after one month was covered by a 37-day warranty, Lyro gave the 37 days but said 'I'm not able to determine whether one month falls within that period'.",
     "For the two questions our data did not answer (Sunday opening, return costs) it said it had no information and offered 'Talk to a person'; it made nothing up.",
-    "After we changed the warranty from 37 to 41 days, the next question was answered with 41 days."
+    "After we changed the warranty from 37 to 41 days, the next question was answered with 41 days.",
+    "28 Nov 2026, on the free plan: we put the chat widget on a test page on our own computer. A visitor question our knowledge did not cover ('How much does it cost to return the Lila-17?') got 'I don't have information about the return cost for the Lila-17' and a 'Talk to a person' button. One click gave 'I'm transferring you to a human right away.', the chat appeared in the agent inbox under Unassigned with the line 'Lyro redirected this conversation to operator', and our reply from the inbox showed up in the widget, all within the same minute.",
+    "28 Nov 2026: before the first message the widget asked the visitor for an email address (the pre-chat form is on by default). In the inbox, Lyro's answer carried the flag 'Information is missing for this topic' with a Review button.",
+    "28 Nov 2026: after that one conversation the meters read 'Billable conversations 1/50' and 'Visitors reached 2/100' for Flows, while Lyro still read 'AI conversations 0/50' (lifetime quota), also after a reload two minutes later."
    ],
    "not_tested": [
-    "Real visitor conversations through an installed chat widget, and so the use of the 50 Lyro conversations",
-    "Handing over to a person, Flows, and the email and social channels",
+    "Live chat on a public website with real visitors, and how the 50 lifetime Lyro conversations are used up there",
+    "A visitor asking for a human in their own words instead of the button, and handover when no agent is online",
+    "Flows, and the email and social channels",
     "Lyro Actions, Procedures and Guidance",
-    "What happens when the 7-day trial ends and the account moves to the free plan",
     "Languages other than English"
    ],
    "report": null,

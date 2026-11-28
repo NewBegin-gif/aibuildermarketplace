@@ -58,16 +58,415 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "email account",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "snack",
+     "name": "Snack",
+     "model": "flat",
+     "max_units": 1,
+     "annual_month": 5.42,
+     "annual_year": 65,
+     "monthly": 9.49,
+     "evidence": "Snack $5.42/mo billed $65 a year, or $9.49 month to month: 1 email account and 2 of the Sane features"
+    },
+    {
+     "id": "lunch",
+     "name": "Lunch",
+     "model": "flat",
+     "max_units": 2,
+     "annual_month": 9.08,
+     "annual_year": 109,
+     "monthly": 15.99,
+     "evidence": "Lunch $9.08/mo ($109 a year) or $15.99: 2 accounts and 6 features"
+    },
+    {
+     "id": "dinner",
+     "name": "Dinner",
+     "model": "flat",
+     "max_units": 4,
+     "annual_month": 26.58,
+     "annual_year": 319,
+     "monthly": 42.99,
+     "evidence": "Dinner $26.58/mo ($319 a year) or $42.99: 4 accounts, every listed feature"
+    }
+   ],
+   "notes": [
+    "The axis here is email accounts connected to one SaneBox subscription, not team seats: Snack covers 1, Lunch 2 and Dinner 4. The plans also differ in which Sane features they include (2, 6, all), so the cheapest plan for an account count may still lack a feature you need."
+   ],
+   "not_computable": [
+    "More than 4 email accounts: the notes give no price above Dinner"
+   ],
+   "rules_verified_at": "2026-11-28"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "sanebox",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "email account",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "snack",
+      "cheapest_plan_name": "Snack",
+      "total_month": 5.42,
+      "billed": {
+       "amount": 65.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "snack": 5.42,
+       "lunch": 9.08,
+       "dinner": 26.58
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "lunch",
+      "cheapest_plan_name": "Lunch",
+      "total_month": 9.08,
+      "billed": {
+       "amount": 109.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": 9.08,
+       "dinner": 26.58
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "dinner",
+      "cheapest_plan_name": "Dinner",
+      "total_month": 26.58,
+      "billed": {
+       "amount": 319.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": 26.58
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "snack",
+      "to_plan": "lunch",
+      "from_plan_name": "Snack",
+      "to_plan_name": "Lunch"
+     },
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "lunch",
+      "to_plan": "dinner",
+      "from_plan_name": "Lunch",
+      "to_plan_name": "Dinner"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "dinner",
+      "to_plan": null,
+      "from_plan_name": "Dinner",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "More than 4 email accounts: the notes give no price above Dinner"
+    ]
+   },
+   "monthly": {
+    "product_id": "sanebox",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "email account",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "snack",
+      "cheapest_plan_name": "Snack",
+      "total_month": 9.49,
+      "billed": {
+       "amount": 9.49,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "snack": 9.49,
+       "lunch": 15.99,
+       "dinner": 42.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "lunch",
+      "cheapest_plan_name": "Lunch",
+      "total_month": 15.99,
+      "billed": {
+       "amount": 15.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": 15.99,
+       "dinner": 42.99
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "dinner",
+      "cheapest_plan_name": "Dinner",
+      "total_month": 42.99,
+      "billed": {
+       "amount": 42.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": 42.99
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "snack": "not_eligible",
+       "lunch": "not_eligible",
+       "dinner": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "snack",
+      "to_plan": "lunch",
+      "from_plan_name": "Snack",
+      "to_plan_name": "Lunch"
+     },
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "lunch",
+      "to_plan": "dinner",
+      "from_plan_name": "Lunch",
+      "to_plan_name": "Dinner"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "dinner",
+      "to_plan": null,
+      "from_plan_name": "Dinner",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "More than 4 email accounts: the notes give no price above Dinner"
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -97,9 +496,9 @@
    "status": "open"
   },
   {
-   "question_id": "sanebox:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "sanebox:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: More than 4 email accounts: the notes give no price above Dinner. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

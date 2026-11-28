@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2026-11-28T18:14:33Z",
+ "built_at": "2026-11-28T22:37:23Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -190,6 +190,66 @@
    ],
    "version": "6b1d0b60c0",
    "time_status_at_build": "no_deadline_known"
+  },
+  {
+   "offer_id": "calilio-reader-offer",
+   "product_id": "calilio",
+   "product": "Calilio",
+   "offer_type": "extra_credits",
+   "type_label": "Extra credits",
+   "benefit": "50% cashback on every new phone number, credited to the Calilio wallet",
+   "duration": "17 to 30 November 2026",
+   "code": null,
+   "claim_mechanism": "vendor_promotion",
+   "claim_steps": "Buy the number on Calilio; the cashback lands in your Calilio wallet. There is no code.",
+   "limits": [
+    "New phone numbers only",
+    "Paid as wallet credit, not a lower price",
+    "Until 30 November 2026"
+   ],
+   "eligibility": {
+    "customer": null,
+    "plans": "all plans",
+    "billing": null,
+    "regions": null
+   },
+   "structure": {
+    "kind": "credits",
+    "note": "50% of a new number's price back as Calilio wallet credit; spent on calls and texts, not a price cut"
+   },
+   "starts_at": null,
+   "expires_at": "2026-12-01T11:59:59Z",
+   "expires_as_stated": "30 Nov 2026 (the vendor gave no time or time zone)",
+   "evidence": {
+    "kind": "vendor_public_page",
+    "by": "Calilio",
+    "via": "calilio.com/calilio-pricing read 28 Nov 2026",
+    "summary": "Stated on Calilio's own offer page and confirmed in writing, 28 Nov 2026"
+   },
+   "confirmed_at": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "verification_status": "vendor_confirmed",
+   "checkout_tested_at": null,
+   "stacking": "unknown",
+   "exclusive_to_our_readers": false,
+   "published_by_vendor": true,
+   "post_offer_price": null,
+   "terms": "Black Friday on Calilio's own pricing page: 50% cashback on every new phone number you buy, for new and existing users. The cashback is credited to your Calilio wallet, so it pays for later calls and texts rather than lowering the price you pay today. Your first US, Canada or UK local number is still free. The page says the offer runs 17 to 30 November 2026 (read 28 November 2026).",
+   "handoff_url": "https://zerotouchsupport.com/calilio-review.html",
+   "affiliate": true,
+   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
+   "test_before_you_pay": "Check after the purchase that half the number price shows as wallet credit.",
+   "trial_kit": null,
+   "site_membership": [
+    "aibm",
+    "zts"
+   ],
+   "shown_on": [
+    "https://aibuildermarketplace.com/deals/#q=calilio",
+    "https://zerotouchsupport.com/deals.html#q=calilio"
+   ],
+   "version": "5078e62091",
+   "time_status_at_build": "active"
   },
   {
    "offer_id": "chatwith-reader-offer",
@@ -997,18 +1057,18 @@
    "product": "KrispCall",
    "offer_type": "price_discount",
    "type_label": "Price discount",
-   "benefit": "15% off all plans",
+   "benefit": "15% off all plans for new customers",
    "duration": "20 November to 3 December 2026",
    "code": "KRISPBLK15OTD",
    "claim_mechanism": "code",
    "claim_steps": "Enter the code KRISPBLK15OTD at checkout.",
    "limits": [
+    "New KrispCall customers only (KrispCall's Black Friday page)",
     "Valid 20 November to 3 December 2026",
-    "The mail names no further conditions",
     "We have not run the code through the checkout ourselves"
    ],
    "eligibility": {
-    "customer": null,
+    "customer": "new",
     "plans": "all plans",
     "billing": null,
     "regions": null
@@ -1028,14 +1088,14 @@
     "summary": "Supplied by KrispCall via PartnerStack, 20 Nov 2026"
    },
    "confirmed_at": "2026-11-20",
-   "checked_at": "2026-11-20",
+   "checked_at": "2026-11-28",
    "verification_status": "vendor_confirmed",
    "checkout_tested_at": null,
    "stacking": "unknown",
    "exclusive_to_our_readers": false,
-   "published_by_vendor": false,
+   "published_by_vendor": true,
    "post_offer_price": null,
-   "terms": "15% off all KrispCall plans with the code KRISPBLK15OTD, valid 20 November to 3 December 2026. KrispCall affiliate manager Sujan Sharma sent the code to its partners through PartnerStack on 20 November 2026; the mail names no further conditions, such as new customers only or first payment only. We have not run the code through the checkout ourselves, so check that the discount shows before you pay.",
+   "terms": "15% off all KrispCall plans for new KrispCall customers with the code KRISPBLK15OTD, valid 20 November to 3 December 2026. KrispCall's own Black Friday page, read on 28 November 2026, says the offer is designed for new customers and sends existing customers to its support team for upgrade options. We have not run the code through the checkout ourselves, so check that the discount shows before you pay.",
    "handoff_url": "https://zerotouchsupport.com/krispcall-review.html",
    "affiliate": true,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
@@ -1049,7 +1109,7 @@
     "https://aibuildermarketplace.com/deals/#q=krispcall",
     "https://zerotouchsupport.com/deals.html#q=krispcall"
    ],
-   "version": "bd3c175f21",
+   "version": "c8edd57662",
    "time_status_at_build": "active"
   },
   {
@@ -1896,8 +1956,8 @@
    "published_by_vendor": false,
    "post_offer_price": "Normal plan price",
    "terms": "25% off any Pixasocial plan with the code 4D7JPCY6YR52. Maya Vargas of Pixasocial's channel partnerships team sent the code for our readers by email on 10 November 2026: it is good for the first 100 customers, so it may already be used up, and she gave no end date. It is redeemed at checkout through Dodo Payments, so it applies only when you buy there. We have not run it through the checkout ourselves.",
-   "handoff_url": "https://marketingandsalessoftware.com/pixasocial-review.html",
-   "affiliate": true,
+   "handoff_url": "https://pixasocial.com",
+   "affiliate": false,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
    "test_before_you_pay": "Does the 25% show in the Dodo Payments checkout for the plan and billing period you pick, before you enter card details?",
    "trial_kit": null,
@@ -2467,18 +2527,19 @@
    "product": "Sender",
    "offer_type": "price_discount",
    "type_label": "Price discount",
-   "benefit": "Black Friday: 60% off 24 months of Professional, 40% off 24 months of Standard, or 30% off 12 months",
-   "duration": "Until 28 November 2026, on the prepaid term you choose",
+   "benefit": "Black Friday: 30% off 12 months for all users; 60% off 24 months of Professional or 40% off 24 months of Standard for first-time users",
+   "duration": "Until 1 December 2026, on the prepaid term you choose",
    "code": null,
    "claim_mechanism": "vendor_promotion",
    "claim_steps": "Pick the 24-month (or annual) option on sender.net/pricing; the discount is in the price shown, there is no code. Our link only decides who is credited for the sign-up.",
    "limits": [
-    "First-time Sender customers only",
+    "12 months at 30%: all users",
+    "24 months at 40% or 60%: first-time Sender customers only",
     "Prepaid term: 24 or 12 months paid up front",
     "Normal rate applies at renewal"
    ],
    "eligibility": {
-    "customer": "new",
+    "customer": null,
     "plans": [
      "Standard",
      "Professional"
@@ -2495,23 +2556,23 @@
     "note": "60% is Professional on 24 months; Standard on 24 months is 40%, either on 12 months 30%"
    },
    "starts_at": null,
-   "expires_at": "2026-11-29T11:59:59Z",
-   "expires_as_stated": "28 Nov 2026 (the vendor gave no time or time zone)",
+   "expires_at": "2026-12-01T23:59:59Z",
+   "expires_as_stated": "1 Dec 2026, 23:59 UTC (23:59 UTC, 00:59 Amsterdam)",
    "evidence": {
     "kind": "vendor_public_page",
     "by": "Sender",
-    "via": "sender.net/pricing read 30 Oct 2026; end date from Sender's partner email the same day",
+    "via": "sender.net/pricing read 28 Nov 2026; end date from Sender's partner email of 17 Nov 2026",
     "summary": "Stated on Sender's own offer page and confirmed in writing, 30 Oct 2026"
    },
    "confirmed_at": "2026-10-30",
-   "checked_at": "2026-10-30",
+   "checked_at": "2026-11-28",
    "verification_status": "vendor_confirmed",
    "checkout_tested_at": null,
    "stacking": "unknown",
    "exclusive_to_our_readers": false,
    "published_by_vendor": true,
    "post_offer_price": null,
-   "terms": "Black Friday pricing for new customers, applied on Sender's own pricing page with no code to type: 60% off 24 months of Professional, 40% off 24 months of Standard, or 30% off 12 months of either. We read it on sender.net/pricing on 30 October 2026, which shows it as a 24-month toggle for first-time users, and Sender told its partners the same day that it ends on 28 November; its partner mail of 17 November 2026 moved the end to 1 December 2026 at 23:59 UTC. Read the shape of it before you count on it: the deep discount is a two-year prepayment, so you pay the whole term up front, and the normal rate applies when it renews. Existing Sender customers are not eligible.",
+   "terms": "Black Friday pricing on Sender's own pricing page, with no code to type. 30% off 12 months of Standard or Professional is for all users. 60% off 24 months of Professional, or 40% off 24 months of Standard, is for first-time users only. We read both conditions on sender.net/pricing on 28 November 2026; Sender's partner mail of 17 November 2026 gives 1 December 2026 at 23:59 UTC as the end. Read the shape of it before you count on it: the deep discount is a two-year prepayment, so you pay the whole term up front, and the normal rate applies when it renews.",
    "handoff_url": "https://marketingandsalessoftware.com/sender-review.html",
    "affiliate": true,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
@@ -2525,7 +2586,7 @@
     "https://aibuildermarketplace.com/deals/#q=sender",
     "https://marketingandsalessoftware.com/deals.html#q=sender"
    ],
-   "version": "62aedba9b2",
+   "version": "917435369b",
    "time_status_at_build": "active"
   },
   {

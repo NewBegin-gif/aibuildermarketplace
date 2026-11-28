@@ -4395,7 +4395,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (prices read 2026-08-17 and re-read on 2026-10-04 on unleashedsoftware.com/pricing) Two bundles, in USD and excluding tax.
 - **Honest take:** The 100 sales orders a month included on both bundles is the number that decides your bill, not the $399.
 - **Best for:** manufacturers and wholesalers who have outgrown spreadsheets and need real-time stock across multiple warehouses, with batch and serial tracking, landed costs and purchase-to-sale visibility in one system
-- **Flags:** Add-ons extra
+- **Flags:** Add-ons extra, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/unleashed-software-review.html
 
 ## UPDF (updf.com)

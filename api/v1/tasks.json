@@ -16425,6 +16425,78 @@
   },
   {
    "source": "session",
+   "product_name": "OutSends",
+   "product_id": "outsends",
+   "run_date": "28 November 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant signed back in on 28 November 2026 to an existing OutSends account, with the interface in English. We tried to create a follow-up sequence on the plan the account was on, then opened the 14-day trial and its checkout. We paid nothing and started no trial.",
+   "findings": [
+    "Plan: the billing page said 'Current Plan: Free'. That Free plan is not on the public pricing page.",
+    "Sequences: Create New Sequence stopped at 'Sequence limit reached. You have 0 sequences. Upgrade your plan to create more.'.",
+    "Trial: the in-app dialog said '0$ charged today, cancel anytime in 1 click' for a 14-day trial on Starter $19, Pro $49, Growth $99 or Team / Agency $199 a month.",
+    "Checkout: Start 14-day free trial on Starter opened a Lemon Squeezy checkout asking for a card or PayPal, with $19 a month charged after 14 days.",
+    "Display: the trial dialog first showed annual prices under a selected Monthly label; the monthly prices appeared after clicking Monthly.",
+    "Lifetime deal: an 'LTD Offer' tab inside the app, marked limited, sold one-time plans from $79 (Starter LTD) to $499 (Team Agency LTD). The pricing page does not show it."
+   ],
+   "not_tested": [
+    "sending campaigns and follow-ups",
+    "warm-up and inbox placement",
+    "the paid plans and the lifetime deal",
+    "starting and cancelling the trial",
+    "a support reply"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "14-day free trial on any monthly plan",
+     "claim_source": "https://outsends.com/pricing",
+     "claim_read_on": "2026-11-28",
+     "observed": "The in-app trial opens a Lemon Squeezy checkout for Starter: card or PayPal, $0 today, 'after your trial ends in 14 days' $19 a month.",
+     "observed_on": "2026-11-28",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://marketingandsalessoftware.com/outsends-review.html#claim-vs-measured"
+     },
+     "plan": "Starter, monthly",
+     "comparability": "Same day, same session.",
+     "status": "confirmed",
+     "buying_consequence": "Have a card or PayPal ready to try sequences; set a reminder to cancel before day 14.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-11-28",
+    "what": "We signed in to an existing OutSends account on 28 November 2026. It is still on the Free plan. Creating a follow-up sequence, the core job for cold email, stops at 'Sequence limit reached. You have 0 sequences.' The 14-day trial opens a checkout that asks for a card or PayPal; we stopped there.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The Free plan a new account lands on is not on the pricing page and cannot create sequences. The trial dialog opened with annual prices under a Monthly label until we clicked Monthly. A lifetime deal ('LTD Offer', $79 to $499 one time) appears only inside the app.",
+    "friction": {
+     "export_route": "Not tested.",
+     "format": "No file was exported.",
+     "reimport": "Not tested.",
+     "cancellation": "No trial started."
+    },
+    "not_tested": [
+     "Sending campaigns and follow-ups",
+     "Warm-up and inbox placement",
+     "The paid plans and the lifetime deal",
+     "Cancelling a trial"
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "CarouselBot",
    "product_id": "carouselbot",
    "run_date": "2026-11-18",
@@ -24864,7 +24936,7 @@
    "product_id": "tidio",
    "run_date": "2026-10-21",
    "session_type": "hands_on",
-   "what": "Tested by our team on 21 October 2026 on the 7-day trial that starts with a new account, without a card: we created the account and our AI assistant ran the test in our browser. We gave the Lyro AI agent five questions and answers about a made-up shop, asked it ten questions in the Playground, two it could not know, and changed one answer to see how fast it followed. The chat widget was not installed. On 28 November 2026 we added one test: the chat widget on a test page on our own computer, and one visitor conversation that Lyro could not answer, followed to a human in the inbox.",
+   "what": "Tested by our team on 21 October 2026 on the 7-day trial that starts with a new account, without a card: we created the account and our AI assistant ran the test in our browser. We gave the Lyro AI agent five questions and answers about a made-up shop, asked it ten questions in the Playground, two it could not know, and changed one answer to see how fast it followed. In that first test the chat widget was not installed on a page. On 28 November 2026 we added one test: the chat widget on a test page on our own computer, and one visitor conversation that Lyro could not answer, followed to a human in the inbox.",
    "findings": [
     "Sign-up requires a website URL ('Can't be empty!'). Within minutes Tidio read 71 pages of the site we entered into Lyro's knowledge on its own. The source list can delete or set an audience in bulk, but excluding a source without deleting it is one source at a time. Before testing our five Q&As we deleted all 71 website sources Tidio had imported automatically, so the answers were checked against our test knowledge alone.",
     "Usage and plan showed 'AI conversations 0/50' marked 'Lifetime quota' for Lyro. After 13 Playground questions it still read 0 / 50: Playground questions do not count.",

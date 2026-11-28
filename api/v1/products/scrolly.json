@@ -55,16 +55,333 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free Plan",
+     "model": "free",
+     "evidence": "The listing carries a Free Plan"
+    },
+    {
+     "id": "unlimited",
+     "name": "Unlimited Plan",
+     "model": "per_unit",
+     "monthly": 4.99,
+     "annual_year": 29.94,
+     "evidence": "the Unlimited Plan at $4.99 a month, or $29.94 a year with a 50% saving"
+    }
+   ],
+   "notes": [
+    "Billed per Shopify store through the App Store. The 50% yearly saving shows next to a Black Friday banner inside the app, so the yearly price may not last; on 19 September 2026 the plan was $2.99 a month or $25.11 a year."
+   ],
+   "not_computable": [],
+   "rules_verified_at": "2026-11-28"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "scrolly",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 2.5
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 4.99
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 7.49
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 12.48
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 24.95
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Free plan available. Free trial available.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing text says Free plan available and Free trial available. The Free Plan was chosen with Choose Plan and no payment screen followed; the paid plan showed a 7-day free trial on the Shopify approval screen, which was not approved.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/scrolly-review.html#claim-vs-measured"
+      },
+      "plan": "Monthly Unlimited approval screen, not approved, development store",
+      "comparability": "The listing wording against the plan choice in the app and the approval screen; no paid plan was started.",
+      "status": "confirmed",
+      "buying_consequence": "The free plan can be used without a card, and the paid plan has a 7-day trial.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/scrolly-review.html"
+     },
+     {
+      "claim": "Show the Scroll To Top button in specific pages",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "On the Free Plan the Scroll To Top button was switched on with the app embed in an unsaved preview of the Home page; after scrolling a round arrow appeared at the bottom right and one click took the page back to the top, about 12 steps and about 2 minutes after the install. A collection page, a phone and the page choices were not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/scrolly-review.html#claim-vs-measured"
+      },
+      "plan": "Monthly Unlimited approval screen, not approved, development store",
+      "comparability": "The plan card text against one click on the Home page of an unsaved preview; no collection page was opened.",
+      "status": "confirmed",
+      "buying_consequence": "The back to top button works on the free plan with no code, but this test does not show how it helps on long collection pages.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/scrolly-review.html"
+     },
+     {
+      "claim": "Infinite Scroll: Auto loads more products in collection pages",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The plan screen lists Infinite Scroll only on the Unlimited Plan, and the dashboard said Infinite Scroll app embed Off, Upgrade required. The Shopify approval screen for Unlimited asked for a payment method, so the plan was not approved and Infinite Scroll was not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/scrolly-review.html#claim-vs-measured"
+      },
+      "plan": "Monthly Unlimited approval screen, not approved, development store",
+      "comparability": "A paid feature that was not enabled because the approval screen needed a payment method.",
+      "status": "not_testable",
+      "buying_consequence": "The feature that gives the app its name is on the paid plan, and whether it loads more products on a collection page was not seen.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/scrolly-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "scrolly",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 4.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 9.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 14.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 24.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Plan",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "unlimited": 49.9
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Free plan available. Free trial available.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing text says Free plan available and Free trial available. The Free Plan was chosen with Choose Plan and no payment screen followed; the paid plan showed a 7-day free trial on the Shopify approval screen, which was not approved.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/scrolly-review.html#claim-vs-measured"
+      },
+      "plan": "Monthly Unlimited approval screen, not approved, development store",
+      "comparability": "The listing wording against the plan choice in the app and the approval screen; no paid plan was started.",
+      "status": "confirmed",
+      "buying_consequence": "The free plan can be used without a card, and the paid plan has a 7-day trial.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/scrolly-review.html"
+     },
+     {
+      "claim": "Show the Scroll To Top button in specific pages",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "On the Free Plan the Scroll To Top button was switched on with the app embed in an unsaved preview of the Home page; after scrolling a round arrow appeared at the bottom right and one click took the page back to the top, about 12 steps and about 2 minutes after the install. A collection page, a phone and the page choices were not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/scrolly-review.html#claim-vs-measured"
+      },
+      "plan": "Monthly Unlimited approval screen, not approved, development store",
+      "comparability": "The plan card text against one click on the Home page of an unsaved preview; no collection page was opened.",
+      "status": "confirmed",
+      "buying_consequence": "The back to top button works on the free plan with no code, but this test does not show how it helps on long collection pages.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/scrolly-review.html"
+     },
+     {
+      "claim": "Infinite Scroll: Auto loads more products in collection pages",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The plan screen lists Infinite Scroll only on the Unlimited Plan, and the dashboard said Infinite Scroll app embed Off, Upgrade required. The Shopify approval screen for Unlimited asked for a payment method, so the plan was not approved and Infinite Scroll was not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/scrolly-review.html#claim-vs-measured"
+      },
+      "plan": "Monthly Unlimited approval screen, not approved, development store",
+      "comparability": "A paid feature that was not enabled because the approval screen needed a payment method.",
+      "status": "not_testable",
+      "buying_consequence": "The feature that gives the app its name is on the paid plan, and whether it loads more products on a collection page was not seen.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/scrolly-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-17; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -482,12 +799,6 @@
    "question_id": "scrolly:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "scrolly:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

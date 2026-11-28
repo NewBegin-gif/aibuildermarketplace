@@ -1686,7 +1686,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/gelato-review.html
 
 ## GemPages (gempages.net)
-- **Verified pricing:** (read 2026-11-19 on gempages.net/pricing and in the app, USD) Free plan: 1 published page (limit seen in our test).
+- **Verified pricing:** (read 2026-11-28 on gempages.net/pricing; in-app prices 2026-11-19, USD) Free plan: 1 published page (limit seen in our test).
 - **Honest take:** Shopify page and funnel builder with a free plan (1 published page); paid plans from $29 a month.
 - **Best for:** Shopify merchants who want a drag-and-drop page and funnel builder with upsells and A/B offer testing
 - **Flags:** Free tier
@@ -2132,7 +2132,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (re-verified 2026-10-03 on their own plans page, USD, tax excluded) Managed WordPress hosting from $35/mo for a single site, or $30/mo billed annually at $350 a year, with the first month f…
 - **Honest take:** You pay a premium for managed speed and support: worth it if performance matters, wasteful on a low-traffic hobby site a $5 shared host would carry fine.
 - **Best for:** business-critical WordPress sites where speed, uptime and expert support directly affect revenue
-- **Flags:** Usage-metered, Add-ons extra
+- **Flags:** Usage-metered, Add-ons extra, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/kinsta-review.html
 
 ## Kit (kit.com)

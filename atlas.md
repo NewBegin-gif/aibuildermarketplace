@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 710 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
+All 712 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -125,6 +125,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** small teams without a data analyst who want to ask their own database questions in plain English and turn the answers into dashboards and scheduled alerts
 - **Flags:** Per-seat pricing, Usage-metered, Annual commit, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/ai-for-database-review/
+
+## AIIPWorld (aiipworld.com)
+- **Verified pricing:** (read 2026-11-29 on aiipworld.com/pricing, USD) Free: $0, 100 credits a month, 30 API requests per minute.
+- **Honest take:** HTML to PDF, screenshot and URL to PDF render service with a free plan of 100 credits a month; paid plans from $19 a month.
+- **Best for:** Developers and small teams who want HTML turned into PDF or screenshots without hosting a headless browser
+- **Flags:** Usage-metered, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/aiipworld-review/
 
 ## Aira (aira.app)
 - **Verified pricing:** (re-verified 2026-10-15 on aira.app/pricing; first read in this form 2026-10-10) Aira now sells one product on its pricing page: Aira Connect at €499 a month, billed annually (€5,988 a year…
@@ -2335,6 +2342,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** marketers and small teams who want branded short links and dynamic QR codes with click reports, and who are fine staying within a monthly link allowance
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/linkshortener-io-review.html
+
+## LiveChat (livechat.com)
+- **Verified pricing:** (read 2026-11-29 on livechat.com/pricing, USD, per user) Essential: $19 a month billed yearly, or $25 billed monthly; 10 AI resolutions, 10,000 API calls.
+- **Honest take:** Live chat with an AI agent and human handover (now Text by LiveChat); 14 day trial with no card, from $19 per user a month billed yearly.
+- **Best for:** Small online shops and support teams who want live chat on their site with an AI agent and a human handover
+- **Flags:** Per-seat pricing
+- **Full review:** https://aibuildermarketplace.com/b2b/livechat-review/
 
 ## Livestorm (livestorm.com)
 - **Verified pricing:** (re-verified 2026-09-05 and again 2026-09-30 on their own pricing page) There is still no plan price.

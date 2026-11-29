@@ -299,7 +299,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/atlas-ai-store-builder-review.html
 
 ## Atria (tryatria.com)
-- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07 on their own pricing page, annual billing, which Atria advertises as 20% off) Core is $129/mo, a stated $360 saving a year.
+- **Verified pricing:** (read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00…
 - **Honest take:** Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus.
 - **Best for:** performance marketers and creative teams that want competitor ad research and AI ad-creative generation for Meta and TikTok in one platform
 - **Flags:** Usage-metered, Annual commit
@@ -375,7 +375,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/b12-review/
 
 ## BabyLoveGrowth (babylovegrowth.ai)
-- **Verified pricing:** (prices re-verified 2026-10-07 on babylovegrowth.ai/en/pricing from a European connection, where it prices in euros) Two plans and a Monthly/Yearly toggle that swaps the amounts.
+- **Verified pricing:** (read 29 November 2026 on babylovegrowth.ai/en/pricing: the served HTML and a browser render with the yearly toggle; prices in euros) Two plans and a Monthly/Yearly toggle.
 - **Honest take:** The honest concern here isn't the price: it's the model, and the guarantee that is supposed to cover you if the model fails.
 - **Best for:** solo founders and lean startups who want hands-off SEO content velocity fast, are comfortable with AI-generated articles at scale, and value the 90-day guarantee as a safety net
 - **Full review:** https://aibuildermarketplace.com/b2b/babylovegrowth-review/
@@ -522,7 +522,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/bold-subscriptions-review.html
 
 ## Bold Upsell (boldcommerce.com)
-- **Verified pricing:** (read 2026-10-06 on the Shopify App Store listing at apps.shopify.com/product-upsell, prices in USD) Four plans, and you do not choose between them: each is named after a Shopify plan, so t…
+- **Verified pricing:** (read 2026-10-06 and again 2026-11-29 on the Shopify App Store listing at apps.shopify.com/product-upsell, prices in USD) Four plans, and you do not choose between them: each is named after…
 - **Honest take:** The price follows your Shopify plan, not your use: $4.99 on Basic but $74.99 on Advanced for the same features, and checkout offers only on Plus at $399.99 a month.
 - **Best for:** Shopify stores on the Basic or Grow plan that want upsells, cross-sells, free gifts and post-purchase offers across product page, cart and thank-you page for a flat monthly fee that does not grow with order volume
 - **Full review:** https://marketingandsalessoftware.com/bold-upsell-review.html
@@ -938,7 +938,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/cognism-review.html
 
 ## CometChat (cometchat.com)
-- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07 against CometChat's own machine-readable pricing reference, which they publish for AI agents and last verified themselves on 2026-05-20, and on 2026-1…
+- **Verified pricing:** (re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against CometChat's own machine-readable pricing reference at cometchat.com/pricing.md, which on 29 November said CometChat last verified …
 - **Honest take:** The pricing cliff is the honest headline: from a 100-MAU free tier straight to ~$239/mo is a brutal jump for an early-stage app, and users report plan structures changing under them.
 - **Best for:** product teams that want proven in-app text/voice/video chat with SDKs for every major framework, without building messaging infrastructure themselves
 - **Flags:** Usage-metered, Add-ons extra, Free tier
@@ -2199,7 +2199,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/kopage-review/
 
 ## KrispCall (krispcall.com)
-- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo billed annually …
+- **Verified pricing:** (re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo bill…
 - **Honest take:** Same honest math as most budget VoIP: the plan buys the platform, the meter buys the conversations: per-minute and per-SMS charges land on top of every seat.
 - **Best for:** sales and support teams that need virtual numbers across many countries with a shared dashboard, dialer and CRM hooks at a budget seat price
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra

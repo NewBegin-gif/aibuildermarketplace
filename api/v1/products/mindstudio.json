@@ -15,31 +15,15 @@
   "entry_price": "$20",
   "entry_price_terms": "a month plus usage ($16 billed yearly)",
   "from_price_usd_month": 20.0,
-  "plans": [
-   {
-    "name": "Free",
-    "price": "$0/month plus usage",
-    "includes": "caps at one agent and 1,000 runs a month"
-   },
-   {
-    "name": "Individual",
-    "price": "$20/month plus usage, or $16/month plus usage billed yearly (20% saving)",
-    "includes": "unlimited agents and unlimited runs"
-   },
-   {
-    "name": "Business",
-    "price": "quote-based",
-    "includes": ""
-   }
-  ],
-  "plans_source": "summarised from pricing.notes; every plan name and amount appears verbatim in those notes",
-  "notes": "(prices re-verified 2026-09-18 and again 2026-10-05 on mindstudio.ai/pricing) The subscription is a floor, not the bill: every tier reads “+ usage”, so model calls are charged on top. Free is $0/month plus usage and caps you at one agent and 1,000 runs a month. Individual is $20/month plus usage, or $16/month plus usage billed yearly, a stated 20% saving, and lifts both caps to unlimited agents and unlimited runs. Business is quote-based. Because the metered part is uncapped by the plan, the tier you pick says little about what you will actually pay — the run volume does.\n\nThe metered half is more governable than that makes it sound, and the page is specific about it. A run is one execution of an agent, triggered manually or automatically. MindStudio states it does not mark up model cost — its FAQ says you pay exactly the same price as bringing your own API keys from the providers — and that you can set per-agent and total spend limits and track run cost per agent. All tiers reach 200+ models through its Service Router without API keys of your own, with bring-your-own keys as an option, and hitting a run limit triggers a notification with the choice of upgrading or buying additional runs rather than a hard stop mid-month.",
-  "verified_at": "2026-10-05",
+  "plans": null,
+  "plans_source": null,
+  "notes": "(read 29 November 2026 on mindstudio.ai/pricing and goremy.ai/pricing) The pricing page now opens with 'MindStudio is now Remy'. Remy is a 30-day free trial, then $99 a month, or $79 a month billed once a year, for up to 5 builders on one account, unlimited projects and unlimited end users, with hosting, databases and authentication included. AI tokens are billed on top at the providers' rates with no markup, from a balance you fund or through your own Anthropic, OpenAI or Google keys. The annual toggle says 'Save 2 months'; $79 times 12 is $948 against $1,188, a saving of $240. A HIPAA Business Associate Agreement costs $100 a month extra. Below that, under 'Or continue with legacy MindStudio', the agent builder this review covers keeps two plans: Individual at $20 a month plus usage, or $16 a month plus usage billed yearly (a stated 20% saving), with unlimited agents and unlimited runs, and Business on a custom quote with team workspaces, SSO, audit logs, self-hosting and custom domains. The Free plan ($0 plus usage, one agent, 1,000 runs a month), listed on every reading from August to 5 October 2026, is no longer on the pricing page; whether a free account can still be opened is not confirmed. The FAQ still says a run is one execution of an agent, that you can set per-agent and total spend limits and see the cost per agent, and that MindStudio does not mark up model cost.\n\nThe metered half is more governable than that makes it sound, and the page is specific about it. A run is one execution of an agent, triggered manually or automatically. MindStudio states it does not mark up model cost — its FAQ says you pay exactly the same price as bringing your own API keys from the providers — and that you can set per-agent and total spend limits and track run cost per agent. All tiers reach 200+ models through its Service Router without API keys of your own, with bring-your-own keys as an option. On the readings up to 5 October 2026, hitting a run limit on Free triggered a notification with the choice of upgrading or buying additional runs; that line is gone with the Free plan.",
+  "verified_at": "2026-11-29",
   "source_url": null,
   "schema_offer": {
-   "price": 20.0,
+   "price": 16.0,
    "currency": "USD",
-   "description": "Individual, per month, billed month-to-month. From our pricing notes: “Free is $0/month plus usage and caps you at one agent and 1,000 runs a month. Individual is $20/month plus usage, or $16/month plus usage billed yearly, a stated 20% saving, and lifts both caps to unlimited agents and…” Read on the vendor's own pricing page on 2026-10-24.",
+   "description": "Individual, per month billed yearly, plus model usage at cost; $20 billed monthly. The Free plan was no longer listed on 29 November 2026. Read on the vendor's own pricing page on 2026-11-29.",
    "page": "https://officesoftwaremarketplace.com/mindstudio-review.html"
   },
   "source_quotes": null,
@@ -47,13 +31,20 @@
   "price_history": null
  },
  "free_plan": true,
- "free_plan_evidence": "Free is $0/month plus usage and caps you at one agent and 1,000 runs a month.",
+ "free_plan_evidence": "The Free plan ($0 plus usage, one agent, 1,000 runs a month), listed on every reading from August to 5 October 2026, is no longer on the pricing page; whether a free account can still be opened is not confirmed.",
  "cost_traps": [
+  {
+   "id": "per_seat",
+   "label": "Per-seat pricing",
+   "evidence": "The FAQ still says a run is one execution of an agent, that you can set per-agent and total spend limits and see the cost per agent, and that MindStudio does not mark up model cost.",
+   "verified_at": "2026-11-29",
+   "source_url": null
+  },
   {
    "id": "usage_metered",
    "label": "Usage-metered",
-   "evidence": "Because the metered part is uncapped by the plan, the tier you pick says little about what you will actually pay — the run volume does.",
-   "verified_at": "2026-10-05",
+   "evidence": "The metered half is more governable than that makes it sound, and the page is specific about it.",
+   "verified_at": "2026-11-29",
    "source_url": null
   }
  ],
@@ -90,41 +81,32 @@
    "axis": "users",
    "plans": [
     {
-     "id": "free",
-     "name": "Free",
-     "model": "flat",
-     "monthly": 0,
-     "annual_month": 0,
-     "max_units": 1,
-     "evidence": "Free is $0/month plus usage and caps you at one agent and 1,000 runs a month. Individual is $20/month plus usage, or $16/month plus usage billed yearly, a stated 20% saving, and lifts both caps to unlimited agents and unlimited runs. Business is quote-based."
-    },
-    {
      "id": "individual",
      "name": "Individual",
      "model": "flat",
      "monthly": 20,
      "annual_month": 16,
      "max_units": 1,
-     "evidence": "Free is $0/month plus usage and caps you at one agent and 1,000 runs a month. Individual is $20/month plus usage, or $16/month plus usage billed yearly, a stated 20% saving, and lifts both caps to unlimited agents and unlimited runs. Business is quote-based."
+     "evidence": "Individual at $20 a month plus usage, or $16 a month plus usage billed yearly (a stated 20% saving), with unlimited agents and unlimited runs"
     },
     {
      "id": "business",
      "name": "Business",
      "model": "quote",
-     "evidence": "Free is $0/month plus usage and caps you at one agent and 1,000 runs a month. Individual is $20/month plus usage, or $16/month plus usage billed yearly, a stated 20% saving, and lifts both caps to unlimited agents and unlimited runs. Business is quote-based."
+     "evidence": "Business on a custom quote with team workspaces, SSO, audit logs, self-hosting and custom domains"
     }
    ],
    "notes": [
-    "Single-user subscription floor only; team collaboration is on Business. Free is deliberately a zero-priced flat subscription, not an all-in free plan.",
-    "Live pricing source: https://www.mindstudio.ai/pricing (read 2026-10-24)."
+    "Single-user subscription floor for the agent builder ('legacy MindStudio'); team collaboration is on Business. The Free plan was no longer listed on 29 November 2026.",
+    "Remy, the app builder now shown first on the same page ($99 a month, or $79 a month billed once a year, for up to 5 builders), is a separate product and not modelled here."
    ],
-   "rules_verified_at": "2026-10-24",
    "not_computable": [
     {
-     "text": "Every subscription is plus usage; model calls and additional runs have no single price per unit here and are excluded. Free is capped at one agent and 1,000 runs/month.",
+     "text": "Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit.",
      "affects_cost": true
     }
-   ]
+   ],
+   "rules_verified_at": "2026-11-29"
   },
   "growth": {
    "annual": {
@@ -136,16 +118,15 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
+      "cheapest_plan": "individual",
+      "cheapest_plan_name": "Individual",
+      "total_month": 16.0,
       "billed": {
-       "amount": 0.0,
+       "amount": 192.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "free": 0.0,
        "individual": 16.0,
        "business": "quote"
       }
@@ -158,7 +139,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -171,7 +151,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -184,7 +163,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -197,7 +175,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -210,7 +187,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -223,7 +199,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -236,7 +211,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -249,7 +223,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -262,7 +235,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -272,15 +244,15 @@
      {
       "from_units": 1,
       "to_units": 2,
-      "from_plan": "free",
+      "from_plan": "individual",
       "to_plan": null,
-      "from_plan_name": "Free",
+      "from_plan_name": "Individual",
       "to_plan_name": null
      }
     ],
     "conflicts": [],
     "unknowns": [
-     "Every subscription is plus usage; model calls and additional runs have no single price per unit here and are excluded. Free is capped at one agent and 1,000 runs/month."
+     "Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit."
     ],
     "measured": [
      {
@@ -313,16 +285,15 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
+      "cheapest_plan": "individual",
+      "cheapest_plan_name": "Individual",
+      "total_month": 20.0,
       "billed": {
-       "amount": 0.0,
+       "amount": 20.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "free": 0.0,
        "individual": 20.0,
        "business": "quote"
       }
@@ -335,7 +306,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -348,7 +318,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -361,7 +330,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -374,7 +342,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -387,7 +354,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -400,7 +366,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -413,7 +378,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -426,7 +390,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -439,7 +402,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "individual": "not_eligible",
        "business": "quote"
       }
@@ -449,15 +411,15 @@
      {
       "from_units": 1,
       "to_units": 2,
-      "from_plan": "free",
+      "from_plan": "individual",
       "to_plan": null,
-      "from_plan_name": "Free",
+      "from_plan_name": "Individual",
       "to_plan_name": null
      }
     ],
     "conflicts": [],
     "unknowns": [
-     "Every subscription is plus usage; model calls and additional runs have no single price per unit here and are excluded. Free is capped at one agent and 1,000 runs/month."
+     "Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit."
     ],
     "measured": [
      {
@@ -484,6 +446,7 @@
   }
  },
  "unknowns": [
+  "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
@@ -547,7 +510,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-11-28T02:18:04.096247Z",
+   "observed_at": "2026-11-29T02:18:03.266595Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 1,
@@ -654,7 +617,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-11-28",
+    "observed_on": "2026-11-29",
     "evidence_url": null
    }
   }
@@ -735,7 +698,7 @@
   {
    "question_id": "mindstudio:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Every subscription is plus usage; model calls and additional runs have no single price per unit here and are excluded. Free is capped at one agent and 1,000 runs/month. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

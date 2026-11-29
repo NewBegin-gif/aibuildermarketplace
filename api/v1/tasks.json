@@ -3263,6 +3263,107 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Guideflow",
+   "product_id": "guideflow",
+   "run_date": "26 November 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 26 November 2026 in the Guideflow web app, with the interface in English. We built a two step demo of our own homepage from uploaded screenshots, without the Chrome extension, previewed it and opened the share link. We stopped at the payment screen and paid nothing.",
+   "findings": [
+    "Start: the new guideflow screen suggests the Chrome extension, but Start from scratch works without it. Uploading pictures (PNG, JPEG, WEBP, GIF), videos and a PowerPoint import all worked as ways in.",
+    "First result: from the first step to a played share link took about 6 minutes. We moved one hotspot onto the main button and wrote a title and description per step.",
+    "Without the extension: no automatic click capture and no HTML capture. The app names the extension, a Windows or Mac app and a Figma plugin as the capture routes.",
+    "Share: the dialog offers a public link, embed, GIF and video, PDF and HTML. The player showed a Guideflow logo in the bottom right corner, and the Watermark setting was switched on.",
+    "Plan: the app showed our account on Solo with a renewal date of 11 December 2026 and no free plan, although the public pricing page lists one.",
+    "Prices in the app: Solo $40 a month ($35 a month billed yearly), Growth $599 ($499), Advanced $1,799 ($1,499) and Enterprise $3,499 ($2,999). The checkout for Solo monthly showed $40.00 plus VAT, and we stopped before Continue."
+   ],
+   "not_tested": [
+    "automatic click capture with the Chrome extension, and HTML capture",
+    "what a logged out viewer sees on a share link",
+    "the 5 guideflow limit of the free plan",
+    "switching the watermark off",
+    "what happens to the account after 11 December",
+    "team invites, API keys and a support reply"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "WiseStamp",
+   "product_id": "wisestamp",
+   "run_date": "27 November 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 27 November 2026 in the WiseStamp web app, with the interface in English, on a 14 day trial with no card. We edited the draft signature, switched the template, tried to copy the signature out and opened the Pro+ yearly checkout up to the card field. We entered no card and paid nothing.",
+   "findings": [
+    "Start: the setup page opened with a draft signature and the note that 14 trial days were left. No card was asked. The trial banner says it ends on 10 December 2026 and that signatures then stop showing in emails.",
+    "Editing: switching to the Logo First template and changing the details took a few clicks and saved at once, about 1.4 minutes in.",
+    "Getting the signature out: Copy signature and Copy HTML code both said 'Upgrade to unlock this install method' during the trial. Gmail and Outlook on the web need the WiseStamp Chrome extension, which we did not install.",
+    "Checkout: Pro+ for one person showed $9 a month billed $108 yearly, extra team members at $2 a month and a 14 day money back guarantee. Yearly billing was preselected.",
+    "Team plans for 10 employees, yearly: Basic $29 a month ($348 a year), Grow $59 ($708) and Platform $199 ($2,388)."
+   ],
+   "not_tested": [
+    "installing the signature in Gmail or Outlook with the Chrome extension",
+    "inviting employees, roles and directory sync",
+    "support",
+    "tax at checkout, because no country was chosen",
+    "cancelling or downgrading a paid plan"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "Get started for free. No credit card required.",
+     "claim_source": "https://webapp.wisestamp.com/signup",
+     "claim_read_on": "2026-11-27",
+     "observed": "The trial started without a card, but copying the signature or its HTML is locked until you upgrade, and the trial ends on 10 Dec 2026 when signatures stop showing.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://officesoftwaremarketplace.com/wisestamp-review.html#claim-vs-measured"
+     },
+     "plan": "14 day trial",
+     "comparability": "Same signup route as the claim.",
+     "status": "confirmed",
+     "buying_consequence": "You can design a signature for free, but using it in a mail client without the extension needs a paid plan.",
+     "buyer_direction": "unfavourable",
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-11-27",
+    "what": "A WiseStamp trial on 27 November 2026, used in the web app only. Setup opened with a draft signature built from the signup details. We changed the name and title, switched to another template in one click, and the preview updated at once. We then tried to get the signature into a mail client without installing anything and could not: copying the signature or its HTML is locked until you upgrade, and Gmail or Outlook on the web need the WiseStamp Chrome extension.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The trial does not let you copy your signature or its HTML. The draft signature took the phone number from signup without asking. A cleared phone field still shows the placeholder 'Employee phone' in the signature.",
+    "friction": {
+     "export_route": "Copy signature or Copy HTML code, both locked during the trial.",
+     "format": "No file or HTML was exported.",
+     "reimport": "Not applicable.",
+     "cancellation": "No card on file; the trial ends on 10 December 2026 and signatures stop showing."
+    },
+    "not_tested": [
+     "The Chrome extension, Outlook add-in and desktop app",
+     "Copying the signature after an upgrade",
+     "Team deployment through Google Workspace or Microsoft 365",
+     "Banners and analytics"
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Reviewers.com",
    "product_id": "reviewers-com",
    "run_date": "19 November 2026",

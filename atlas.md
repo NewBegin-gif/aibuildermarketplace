@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 708 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
+All 710 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -1775,6 +1775,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Add-ons extra
 - **Full review:** https://officesoftwaremarketplace.com/guesty-review.html
 
+## Guideflow (guideflow.com)
+- **Verified pricing:** (read 2026-11-29 on guideflow.com/pricing, USD) Free: $0, 5 guideflows, 7 days of analytics, watermark, 1 team member.
+- **Honest take:** Interactive product demo builder: upload screenshots, video or slides and share a clickable demo link in minutes; click capture needs the extension.
+- **Best for:** Product marketers and sales teams who want a clickable demo from screenshots or video without a developer
+- **Flags:** Free tier
+- **Full review:** https://marketingandsalessoftware.com/guideflow-review.html
+
 ## Gushwork (gushwork.ai)
 - **Verified pricing:** (read 21 September 2026 on www.gushwork.ai/pricing) Gushwork publishes one number and no ladder.
 - **Honest take:** One published number, and it is the floor. $900 a month is where Gushwork starts and the pricing page never says where it stops: the FAQ puts the final figure down to page volume, growth speed and paid support, confirmed on a call.
@@ -2468,10 +2475,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/migrationpro-review.html
 
 ## MindStudio (mindstudio.ai)
-- **Verified pricing:** (prices re-verified 2026-09-18 and again 2026-10-05 on mindstudio.ai/pricing) The subscription is a floor, not the bill: every tier reads “+ usage”, so model calls are charged on top.
+- **Verified pricing:** (read 29 November 2026 on mindstudio.ai/pricing and goremy.ai/pricing) The pricing page now opens with 'MindStudio is now Remy'.
 - **Honest take:** Your real cost is subscription plus model spend, and an agent that loops or processes big documents burns provider credits invisibly until you set limits.
 - **Best for:** operators and teams that want to build and deploy real AI agents and workflows visually, across many models, without engineering time
-- **Flags:** Usage-metered, Free tier
+- **Flags:** Per-seat pricing, Usage-metered, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/mindstudio-review.html
 
 ## Miro (miro.com)
@@ -4670,6 +4677,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** You're renting a person, not automating a task: a good VA is real leverage, but only if you already have documented, delegatable work.
 - **Best for:** founders drowning in delegatable admin who have processes to hand off and want a managed VA without recruiting one themselves
 - **Full review:** https://officesoftwaremarketplace.com/wing-assistant-review.html
+
+## WiseStamp (wisestamp.com)
+- **Verified pricing:** (read 2026-11-29 on wisestamp.com/pricing, USD, billed yearly) Pro+: $9 a month, $108 a year, 1 team member, extra members $2 a month.
+- **Honest take:** Email signature maker with a 14 day trial and no card; copying the signature out needs a paid plan or the Chrome extension.
+- **Best for:** Individuals and small teams who want a designed, consistent email signature without writing HTML
+- **Flags:** Per-seat pricing, Add-ons extra
+- **Full review:** https://officesoftwaremarketplace.com/wisestamp-review.html
 
 ## Wistia (wistia.com)
 - **Verified pricing:** (re-verified 2026-10-19 on wistia.com/pricing, Video Platform tab; the monthly-toggle rates below are from the 19 September 2026 reading and were not re-read, because the page renders them …

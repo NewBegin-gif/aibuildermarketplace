@@ -17,8 +17,8 @@
   "from_price_usd_month": 129.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 2026-08-17 and 2026-10-07 on their own pricing page, annual billing, which Atria advertises as 20% off) Core is $129/mo, a stated $360 saving a year. That covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage and 3 brand profiles. Plus $479/mo (a stated $1,440 saving): 8 seats, 10,000 credits, 100 brands with AI insights, 10 ad accounts, $1M of ad spend, 1TB storage, 8 brand profiles. Business $959/mo (a stated $2,880 saving): 15 seats, 25,000 credits, 200 brands with AI insights, unlimited ad accounts and ad spend. Enterprise is custom. Extra seats are $20 each a month on every tier. Note the step from Core to Plus is far steeper than the tier names suggest — it is roughly 3.7x the price for 2.5x the credits. Billed monthly, read 7 October 2026: Core $159, Plus $599, Business $1,199. Against those monthly rates annual billing saves 18.9% on Core ($360 a year) and 20.0% on Plus and Business, so the 'Save 20%' label is slightly generous on Core. Core also includes 600 MCP calls and 1,200 REST API calls a month, and each call over the cap costs 1 AI credit; on Plus and above both are unlimited.",
-  "verified_at": "2026-10-07",
+  "notes": "(read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00 AM') Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo. Billed monthly: Core $159, Plus $429, Business $1,199. Enterprise is custom. Each card now shows a struck-through 'Was' price of $219, $549 and $1,549, and the savings it prints ($1,080, $2,472 and $7,080 a year on annual billing, $720, $1,440 and $4,200 on monthly) are measured from those 'Was' prices, which we have never seen charged. Measured from the monthly rate instead, annual billing saves $30 a month on Core (18.9%), $86 on Plus (20.0%) and $240 on Business (20.0%). Core and Business cost exactly what they did on 7 October 2026. Plus is lower: it was $479 annual and $599 monthly then. Whether the Plus price holds after the offer ends on 1 December is not confirmed. Core covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage, 3 brand profiles, 600 MCP calls and 1,200 REST API calls a month. Plus: 8 seats, 10,000 credits, 100 brands with AI insights, 10 ad accounts, $1M of ad spend, 1TB storage, 8 brand profiles and unlimited MCP and REST API calls. Business: 15 seats, 25,000 credits, 200 brands with AI insights, unlimited ad accounts and ad spend, 5TB storage, unlimited brand profiles, custom metrics and guests. Extra seats are $20 each a month on Core, Plus and Business. Each team plan now has a credit selector (Core 4,000, 14,000 or 24,000 credits; Plus 10,000, 25,000 or 40,000; Business 25,000, 50,000 or 75,000), and the prices above are for the smallest step. New since October are two Maker plans for one creator, without the ad library, brand tracking, ad analytics or Radar: Maker Starter at $19 a month, 'Same price monthly or annually', with 1,500 credits and 1GB storage, and Maker Pro at $43 billed monthly or $39 billed annually, with 4,000 credits and 3GB storage; both include 100 MCP and 100 REST API calls a month. The page says plan credits 'refresh on your billing date every month'. On the 7 October reading each MCP or REST call over Core's cap cost 1 AI credit.",
+  "verified_at": "2026-11-29",
   "source_url": null,
   "schema_offer": null,
   "source_quotes": null,
@@ -36,15 +36,15 @@
   {
    "id": "usage_metered",
    "label": "Usage-metered",
-   "evidence": "That covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage and 3 brand profiles.",
-   "verified_at": "2026-10-07",
+   "evidence": "Core covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage, 3 brand profiles, 600 MCP calls and 1,200 REST API calls a month.",
+   "verified_at": "2026-11-29",
    "source_url": null
   },
   {
    "id": "annual_lock",
    "label": "Annual commitment",
-   "evidence": "(re-verified 2026-08-17 and 2026-10-07 on their own pricing page, annual billing, which Atria advertises as 20% off) Core is $129/mo, a stated $360 saving a year.",
-   "verified_at": "2026-10-07",
+   "evidence": "(read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00 AM') Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo.",
+   "verified_at": "2026-11-29",
    "source_url": null
   }
  ],
@@ -79,7 +79,7 @@
    "currency": "USD",
    "unit": "seat",
    "axis": "users",
-   "extra_evidence": "Billed monthly, read 7 October 2026: Core $159, Plus $599, Business $1,199",
+   "extra_evidence": "Billed monthly: Core $159, Plus $429, Business $1,199",
    "plans": [
     {
      "id": "core",
@@ -88,16 +88,16 @@
      "max_units": 5,
      "annual_month": 129,
      "monthly": 159,
-     "evidence": "Core is $129/mo, a stated $360 saving a year. That covers 5 seats"
+     "evidence": "Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo"
     },
     {
      "id": "plus",
      "name": "Plus",
      "model": "flat",
      "max_units": 8,
-     "annual_month": 479,
-     "monthly": 599,
-     "evidence": "Plus $479/mo (a stated $1,440 saving): 8 seats"
+     "annual_month": 343,
+     "monthly": 429,
+     "evidence": "Plus $343/mo"
     },
     {
      "id": "business",
@@ -106,7 +106,7 @@
      "max_units": 15,
      "annual_month": 959,
      "monthly": 1199,
-     "evidence": "Business $959/mo (a stated $2,880 saving): 15 seats"
+     "evidence": "Business $959/mo"
     },
     {
      "id": "enterprise",
@@ -116,12 +116,14 @@
     }
    ],
    "not_computable": [
-    "Extra seats at $20 each a month on every tier are not added in; the rule caps each plan at its included seats."
+    "Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats.",
+    "Higher credit steps on each team plan (Core 14,000 or 24,000, Plus 25,000 or 40,000, Business 50,000 or 75,000 credits) cost more; the rule uses the smallest step."
    ],
    "notes": [
-    "AI credits, ad accounts and analysed ad spend differ per tier and are not part of the seat calculation."
+    "Read 29 November 2026 under a Black Friday banner ending 1 December; Plus was $479 annual and $599 monthly on 7 October, and whether $343 holds after the offer is not confirmed.",
+    "The one-seat Maker plans (Maker Starter $19, Maker Pro $39 annual or $43 monthly) leave out the ad library, brand tracking, analytics and Radar and are not part of this team rule."
    ],
-   "rules_verified_at": "2026-10-23"
+   "rules_verified_at": "2026-11-29"
   },
   "growth": {
    "annual": {
@@ -143,7 +145,7 @@
       "ranges": [],
       "per_plan": {
        "core": 129.0,
-       "plus": 479.0,
+       "plus": 343.0,
        "business": 959.0,
        "enterprise": "quote"
       }
@@ -160,7 +162,7 @@
       "ranges": [],
       "per_plan": {
        "core": 129.0,
-       "plus": 479.0,
+       "plus": 343.0,
        "business": 959.0,
        "enterprise": "quote"
       }
@@ -177,7 +179,7 @@
       "ranges": [],
       "per_plan": {
        "core": 129.0,
-       "plus": 479.0,
+       "plus": 343.0,
        "business": 959.0,
        "enterprise": "quote"
       }
@@ -194,7 +196,7 @@
       "ranges": [],
       "per_plan": {
        "core": 129.0,
-       "plus": 479.0,
+       "plus": 343.0,
        "business": 959.0,
        "enterprise": "quote"
       }
@@ -310,7 +312,8 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Extra seats at $20 each a month on every tier are not added in; the rule caps each plan at its included seats."
+     "Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats.",
+     "Higher credit steps on each team plan (Core 14,000 or 24,000, Plus 25,000 or 40,000, Business 50,000 or 75,000 credits) cost more; the rule uses the smallest step."
     ],
     "measured": [
      {
@@ -353,7 +356,7 @@
       "ranges": [],
       "per_plan": {
        "core": 159.0,
-       "plus": 599.0,
+       "plus": 429.0,
        "business": 1199.0,
        "enterprise": "quote"
       }
@@ -370,7 +373,7 @@
       "ranges": [],
       "per_plan": {
        "core": 159.0,
-       "plus": 599.0,
+       "plus": 429.0,
        "business": 1199.0,
        "enterprise": "quote"
       }
@@ -387,7 +390,7 @@
       "ranges": [],
       "per_plan": {
        "core": 159.0,
-       "plus": 599.0,
+       "plus": 429.0,
        "business": 1199.0,
        "enterprise": "quote"
       }
@@ -404,7 +407,7 @@
       "ranges": [],
       "per_plan": {
        "core": 159.0,
-       "plus": 599.0,
+       "plus": 429.0,
        "business": 1199.0,
        "enterprise": "quote"
       }
@@ -520,7 +523,8 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Extra seats at $20 each a month on every tier are not added in; the rule caps each plan at its included seats."
+     "Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats.",
+     "Higher credit steps on each team plan (Core 14,000 or 24,000, Plus 25,000 or 40,000, Business 50,000 or 75,000 credits) cost more; the rule uses the smallest step."
     ],
     "measured": [
      {
@@ -896,7 +900,13 @@
   {
    "question_id": "atria:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Extra seats at $20 each a month on every tier are not added in; the rule caps each plan at its included seats. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "atria:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Higher credit steps on each team plan (Core 14,000 or 24,000, Plus 25,000 or 40,000, Business 50,000 or 75,000 credits) cost more; the rule uses the smallest step. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

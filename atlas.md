@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 708 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-28.
+All 708 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -83,7 +83,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The honest math is 10% of the ad spend Adwisely manages, with the monthly minimum as a floor rather than a fee on top.
 - **Best for:** e-commerce stores (Shopify, WooCommerce, BigCommerce) that want automated, largely hands-off retargeting and prospecting ads on Meta and Google
 - **Flags:** Usage-metered
-- **Full review:** https://aibuildermarketplace.com/b2b/adwisely-review/
+- **Full review:** https://marketingandsalessoftware.com/adwisely-review.html
 
 ## AfterSell (aftersell.com)
 - **Verified pricing:** (read 2026-11-17 on apps.shopify.com/aftersell and in our own test that day) Three plans, each metered by monthly order volume, read on aftersell.com/pricing and on the Shopify App Store li…
@@ -2541,7 +2541,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** A pricing page with a form where the prices should be.
 - **Best for:** fleets large enough that ELD compliance and dash-cam evidence are already costing you money, and who will negotiate a quote rather than accept the first one
 - **Flags:** Hidden pricing
-- **Full review:** https://aibuildermarketplace.com/b2b/motive-review/
+- **Full review:** https://officesoftwaremarketplace.com/motive-review.html
 
 ## Movavi (movavi.com)
 - **Verified pricing:** (read 2026-11-09 on movavi.com/video-editor-plus/buynow.html) The purchase page lists three paid options, with prices in euros including VAT.
@@ -3856,7 +3856,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** You are billed per social profile, not per person, and a profile is one brand account on one network.
 - **Best for:** solo marketers and small agencies who post to several networks on a schedule and want evergreen recycling rather than a queue that empties
 - **Flags:** Add-ons extra
-- **Full review:** https://aibuildermarketplace.com/b2b/socialbee-review/
+- **Full review:** https://marketingandsalessoftware.com/socialbee-review.html
 
 ## SocialDesk (socialdesk.ai)
 - **Verified pricing:** (read 2026-11-06 on socialdesk.ai) SocialDesk sells four monthly plans and every one starts with a 7-day free trial that, per the page, needs no credit card.
@@ -3923,7 +3923,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The copy protection cannot stop screenshots, developer tools or automated scrapers, which is how stores actually get cloned; the real work is detection and takedown.
 - **Best for:** Shopify merchants with their own product photography and a brand worth copying, especially those whose store has already been cloned, who want lookalike-domain and clone alerts plus DMCA notices pre-filled with the evidence
 - **Flags:** Usage-metered
-- **Full review:** https://aibuildermarketplace.com/b2b/storelock-review/
+- **Full review:** https://officesoftwaremarketplace.com/storelock-review.html
 
 ## StoreSEO (storeseo.com)
 - **Verified pricing:** (read 2026-08-19 on apps.shopify.com/storeseo, re-verified 2026-09-28 and 2026-11-12; Lite was repriced in between) Free Forever covers 25 products with SEO scoring, 200 AI credits, 25 imag…
@@ -4212,7 +4212,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-09-19 on thryv.com/pricing in a real browser with the billing toggle switched both ways; the page refuses plain HTTP clients with a 403) Two published tiers and a quote-only thir…
 - **Honest take:** Two published tiers, $85 and $340, and nothing between them.
 - **Best for:** small service businesses (trades, salons, clinics) that currently run on a diary, a spreadsheet and a separate invoicing tool, and would retire all three
-- **Full review:** https://aibuildermarketplace.com/b2b/thryv-review/
+- **Full review:** https://officesoftwaremarketplace.com/thryv-review.html
 
 ## TicketTailor (tickettailor.com)
 - **Verified pricing:** (re-verified 2026-09-09 and re-read unchanged 2026-09-26 on tickettailor.com/pricing with the currency switched to USD) No subscription and no contract: pay-as-you-sell $0.85 a ticket, or p…
@@ -4663,7 +4663,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** It is a feature ladder, not a volume ladder, and the features most people picture when they say wholesale sit high on it.
 - **Best for:** Shopify merchants who already have wholesale buyers and want them ordering from the same store as retail customers: custom price groups, a signup and approval flow
 - **Flags:** Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/wholesale-gorilla-review/
+- **Full review:** https://marketingandsalessoftware.com/wholesale-gorilla-review.html
 
 ## Wing Assistant (wingassistant.com)
 - **Verified pricing:** (re-verified 2026-11-21 and 2026-11-24 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time and $999 full-time unchanged) (re-verified 2026-08-17 and again on 2026…

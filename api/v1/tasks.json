@@ -3263,6 +3263,260 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "AIIPWorld",
+   "product_id": "aiipworld",
+   "run_date": "27 November 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 27 November 2026 in the AIIPWorld dashboard, with the interface in English, on a free account with no card. We rendered our own test HTML page to PDF, rendered a public URL to PDF and to PNG, checked the downloaded PDF and opened the Starter checkout up to the card field. We entered nothing and paid nothing.",
+   "findings": [
+    "Start: the dashboard said we were on the free plan with 100 credits a month and that plan credits reset on 1 December 2026. No card was asked.",
+    "HTML to PDF: our test page came back as a 2 page A4 PDF of 22.8 KB in 1.13 seconds for 1 credit. The downloaded file held every test word, the accents (café, naïve, Zürich, Łódź), the total $137.50 and the forced page break, with the page two marker on page 2. The first PDF came about 1 minute after opening the dashboard.",
+    "Screenshot and URL to PDF: a 1280 x 800 PNG of example.com took 1.69 seconds and a 1 page PDF of the same URL took 1.01 seconds, each for 1 credit. The dashboard then showed 97 of 100 credits and listed the three jobs.",
+    "Plans in Billing: Starter $19 a month for 2,750 credits, Pro $59 for 10,000, Business $149 for 30,000 and Scale $299 for 75,000; yearly costs 10 months. A credit pack of $10 buys 1,400 credits that do not expire.",
+    "Checkout: Starter monthly showed US$ 19.00 per month, or US$ 190.00 yearly, on Lemon Squeezy with card, PayPal, Google Pay and Cash App Pay offered. The total was US$ 19.00 before a billing country was chosen.",
+    "Terms: Billing says subscriptions and credit packs are not refundable except where the law requires it. Settings offers Export my data and Delete account, which we did not click."
+   ],
+   "not_tested": [
+    "the API with a key",
+    "a paid plan and its rate limits",
+    "full page screenshots",
+    "pages behind a login",
+    "export, support and cancelling a paid plan"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "No card needed",
+     "claim_source": "https://aiipworld.com/pricing/",
+     "claim_read_on": "2026-11-27",
+     "observed": "The free account worked without a card; 100 credits a month and three renders used 3 credits.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://officesoftwaremarketplace.com/aiipworld-review.html#claim-vs-measured"
+     },
+     "plan": "Free",
+     "comparability": "Same free plan as the pricing page claim.",
+     "status": "confirmed",
+     "buying_consequence": "You can test the renderer on real pages before paying.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    },
+    {
+     "claim": "1 credit per simple render",
+     "claim_source": "https://aiipworld.com/tools/html-to-pdf/",
+     "claim_read_on": "2026-11-27",
+     "observed": "HTML to PDF (2 pages), URL to PDF and a 1280 x 800 screenshot each charged 1 credit.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://officesoftwaremarketplace.com/aiipworld-review.html#claim-vs-measured"
+     },
+     "plan": "Free",
+     "comparability": "Same web tools while signed in.",
+     "status": "confirmed",
+     "buying_consequence": "The free plan covers about 100 simple renders a month; Starter about 2,750 for $19.",
+     "buyer_direction": null,
+     "claim_changed_on": "2026-11-28"
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-11-27",
+    "what": "A free AIIPWorld account on 27 November 2026. We rendered our own test HTML page to PDF and checked the file: every test word, the accented names, the total and a forced page break came through, in about a second for 1 credit. A URL to PDF and a website screenshot of a public page also took 1 credit each, and the dashboard showed 97 of 100 monthly credits left with the three jobs listed.",
+    "first_import": null,
+    "file_inspected": true,
+    "reimport_tested": false,
+    "awkward": "Results from the web tools are deleted after 10 minutes. The checkout showed no tax until a billing country is picked, and refunds are only where the law requires them.",
+    "friction": {
+     "export_route": "Settings > Your data > Export my data; not run.",
+     "format": "PDF and PNG renders were downloaded; no account export.",
+     "reimport": "Not applicable.",
+     "cancellation": "Free plan, nothing to cancel; Delete account is in Settings."
+    },
+    "not_tested": [
+     "The API with a key",
+     "A paid plan and its rate limits",
+     "Full page screenshots",
+     "Pages behind a login"
+    ],
+    "came_along": [
+     "The rendered PDF (2 pages, A4)"
+    ],
+    "lost": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "LiveChat",
+   "product_id": "livechat",
+   "run_date": "27 November 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 27 November 2026 in the LiveChat app, which now opens as Text by LiveChat, with the interface in English, on the 14 day trial with no card. We let it scan our site to train its AI agent, used the preview page to send a test visitor question, took over the chat as an agent and read the billing screens. We added no card and paid nothing.",
+   "findings": [
+    "Start: the signup opened Text, the company's new app. Four setup screens (channels, website scan, widget style, invite teammates) led to the app with 14 trial days left. No card was asked.",
+    "Preview: the 'Preview on your site' page showed our home page with the widget, without making it visible to real visitors.",
+    "AI agent: a test visitor question was answered within about 10 seconds. The answer was right in substance but named section titles we could not confirm, and then asked for the visitor's name and email.",
+    "Human takeover: asking for a human moved the chat to the agent inbox, and our agent reply showed up in the widget. The first two way test chat came about 3 minutes after the first setup screen.",
+    "Billing: the trial runs on the Growth plan at $99 per user a month billed monthly, starting on 11 December 2026, with $0 billed now. Essential showed $25 per user a month. Extra AI resolutions cost $49.50 per 50 and extra API calls $29.50 per 100,000.",
+    "Leaving: we found no cancel route in Billing, Company details, the profile menu or the in-app search. No card was on file, so the trial cannot bill."
+   ],
+   "not_tested": [
+    "placing the widget on a live site",
+    "email, WhatsApp and other channels",
+    "ticketing and reports",
+    "Essential plan limits in practice",
+    "export, roles, API access and support"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "Free 14-day trial",
+     "claim_source": "https://www.livechat.com/",
+     "claim_read_on": "2026-11-27",
+     "observed": "The trial ran 14 days on the Growth plan ($99 per user/mo), ending on Dec 11, 2026, without a card; the signup moved us to text.com.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://zerotouchsupport.com/livechat-review.html#claim-vs-measured"
+     },
+     "plan": "Growth trial",
+     "comparability": "Same signup route as the claim.",
+     "status": "confirmed",
+     "buying_consequence": "You test the $99 plan; check what the $25 Essential plan drops before you buy.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    },
+    {
+     "claim": "No credit card required",
+     "claim_source": "https://www.livechat.com/",
+     "claim_read_on": "2026-11-27",
+     "observed": "No card was asked; Payment details showed only 'Add card', and Manage subscription showed $0 billed now.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://zerotouchsupport.com/livechat-review.html#claim-vs-measured"
+     },
+     "plan": "Growth trial",
+     "comparability": "Same trial.",
+     "status": "confirmed",
+     "buying_consequence": "Without a card the trial cannot bill you.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-11-27",
+    "what": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The trial runs on the $99 per user Growth plan, while Essential is $25. The AI answer named review section titles it could not know for sure, then asked for the visitor's name and email. We found no cancel button in the app; without a card the trial simply ends.",
+    "friction": {
+     "export_route": "Not tested.",
+     "format": "No file was exported.",
+     "reimport": "Not tested.",
+     "cancellation": "No cancel route found in the app; no card on file, trial ends on 11 December 2026."
+    },
+    "not_tested": [
+     "Placing the widget on a live site",
+     "Email, WhatsApp and other channels",
+     "Ticketing and reports",
+     "The Essential plan limits in practice"
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Mozello",
+   "product_id": "mozello",
+   "run_date": "27 November 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 27 November 2026 in the Mozello editor, with the interface in English, on the free plan. We picked a template, gave the built in AI assistant a short brief for a made up bakery, read the plan overview and opened the Premium checkout. We did not click Subscribe now and paid nothing.",
+   "findings": [
+    "Start: the free plan asked for no card. After the template picker the editor opened with the template 'Beginning'.",
+    "First result: the AI assistant rebuilt the home page in about 1.5 minutes, about 2 minutes after picking a template. The hero, the About section and the opening hours matched the brief, with an AI photo.",
+    "Limits of the AI: it left the template menu pages (News, Services, About Us, Contact) and the site title as they were. It said the site was not public until Publish.",
+    "Plans in the app: Free on a mozellosite.com address with 2000 AI credits a month; Premium EUR 9, Premium Plus EUR 18 and Premium Pro EUR 27 a month, each with a free individual domain name. VAT is extra for EU residents.",
+    "Checkout: Premium showed annual billing preselected, EUR 9 a month and a total of EUR 108 a year; quarterly was EUR 11 a month. The terms checkbox was already ticked.",
+    "Leaving: Settings > Delete website with one confirmation removed the test site, and its address then showed 'page not found'."
+   ],
+   "not_tested": [
+    "publishing and a custom domain",
+    "SEO settings",
+    "the online store",
+    "bookings and forms",
+    "paid plans in use",
+    "export, roles, API access and support"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "Start for free! No credit card required.",
+     "claim_source": "https://www.mozello.com/",
+     "claim_read_on": "2026-11-27",
+     "observed": "The account ran on the Free plan with no card asked; the AI assistant and editor worked on Free, with 2000 AI credits a month listed.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://aibuildermarketplace.com/b2b/mozello-review/#claim-vs-measured"
+     },
+     "plan": "Free",
+     "comparability": "Same signup route as the claim.",
+     "status": "confirmed",
+     "buying_consequence": "You can try the AI builder before paying; your own domain needs Premium.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-11-27",
+    "what": "A Mozello test on 27 November 2026 on the free plan. We picked a template and gave the built in AI assistant a short brief for a made up bakery. About a minute and a half later the home page had a new hero, an About section and the opening hours we asked for, with an AI photo, and the site stayed private until you press Publish.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The AI rebuilt only the home page: the template menu pages and the site title stayed as they were. At checkout the annual plan and the terms checkbox were already ticked, and VAT comes on top for EU buyers.",
+    "friction": {
+     "export_route": "Not tested.",
+     "format": "No file was exported.",
+     "reimport": "Not tested.",
+     "cancellation": "Deleting the site took one click and one confirmation in Settings."
+    },
+    "not_tested": [
+     "Publishing and a custom domain",
+     "SEO settings",
+     "The online store",
+     "Bookings and forms",
+     "Paid plans in use"
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Guideflow",
    "product_id": "guideflow",
    "run_date": "26 November 2026",

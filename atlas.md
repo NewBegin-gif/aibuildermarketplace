@@ -131,7 +131,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** HTML to PDF, screenshot and URL to PDF render service with a free plan of 100 credits a month; paid plans from $19 a month.
 - **Best for:** Developers and small teams who want HTML turned into PDF or screenshots without hosting a headless browser
 - **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/aiipworld-review/
+- **Full review:** https://officesoftwaremarketplace.com/aiipworld-review.html
 
 ## Aira (aira.app)
 - **Verified pricing:** (re-verified 2026-10-15 on aira.app/pricing; first read in this form 2026-10-10) Aira now sells one product on its pricing page: Aira Connect at €499 a month, billed annually (€5,988 a year…
@@ -1626,8 +1626,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/frase-review.html
 
 ## FreshBooks (freshbooks.com)
-- **Verified pricing:** (2026-10-07, read on their own pricing page) The regular rates have not moved since 1 August 2026 — Lite $23, Plus $43, Premium $70 a month — but the promotion in front of them changed.
-- **Honest take:** Two things multiply the number you first see. The promotional rates end: Lite is $1 a month for the first year and $23 after that, and Plus and Premium are 80% off for three months only.
+- **Verified pricing:** (read 29 November 2026 on freshbooks.com/pricing) The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month.
+- **Honest take:** Two things multiply the number you first see. The promotional rates end: on 29 November 2026 the page shows 90% off for four months (Lite $2.30, Plus $4.30, Premium $7 a month), after which you pay $23, $43 or $70.
 - **Best for:** freelancers and small service firms who bill time and want invoicing that chases payment for them: the client cap is generous enough at Plus for most one-person businesses
 - **Flags:** Per-seat pricing, Renewal jump, Add-ons extra
 - **Full review:** https://officesoftwaremarketplace.com/freshbooks-review.html
@@ -2261,7 +2261,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/langwill-review.html
 
 ## Later (later.com)
-- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against monthly.
+- **Verified pricing:** (re-verified 2026-08-17, 2026-10-07 and 2026-11-29) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against …
 - **Honest take:** The Starter caps are where the price really lives: 30 posts per profile and 3 months of analytics run out fast for an active brand, pushing real users toward Growth.
 - **Best for:** creators and visual-first brands (Instagram/TikTok-centric) that want drag-and-drop visual planning, link-in-bio and scheduling in one
 - **Flags:** Usage-metered, Add-ons extra
@@ -2348,7 +2348,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Live chat with an AI agent and human handover (now Text by LiveChat); 14 day trial with no card, from $19 per user a month billed yearly.
 - **Best for:** Small online shops and support teams who want live chat on their site with an AI agent and a human handover
 - **Flags:** Per-seat pricing
-- **Full review:** https://aibuildermarketplace.com/b2b/livechat-review/
+- **Full review:** https://zerotouchsupport.com/livechat-review.html
 
 ## Livestorm (livestorm.com)
 - **Verified pricing:** (re-verified 2026-09-05 and again 2026-09-30 on their own pricing page) There is still no plan price.
@@ -2462,7 +2462,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/meetgeek-review/
 
 ## Melio (meliopayments.com)
-- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that.
+- **Verified pricing:** (re-verified 2026-08-17, 2026-10-07 and 2026-11-29 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that.
 - **Honest take:** The free plan suits low bill volume, but the value narrows as you scale into paid tiers, and the 2.9% card fee only makes sense when you deliberately float cash on a card.
 - **Best for:** small businesses that want to pay bills by bank transfer or card and get paid, starting free with no subscription
 - **Flags:** Annual commit, Free tier
@@ -2662,7 +2662,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/nextify-ai-review.html
 
 ## Ngram (ngram.com)
-- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off.
+- **Verified pricing:** (read 29 November 2026 on ngram.com/pricing) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off.
 - **Honest take:** The sticker price buys a credit allowance, not finished video, and the two are easy to confuse.
 - **Best for:** product and marketing teams that want to turn docs, screenshots and recordings into polished, on-brand videos quickly and repeatably
 - **Flags:** Usage-metered, Annual commit
@@ -3303,7 +3303,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/redeemly-review.html
 
 ## Reditus (getreditus.com)
-- **Verified pricing:** (re-verified 2026-10-07; figures unchanged since 2026-08-17) 14-day free trial, no credit card.
+- **Verified pricing:** (re-verified 2026-10-07 and 2026-11-29; figures unchanged since 2026-08-17) 14-day free trial, no credit card.
 - **Honest take:** The advertised $99 is the annual-commitment rate: month-to-month is $149.
 - **Best for:** B2B SaaS teams with a product-led motion that want to launch an affiliate program and tap an affiliate-discovery network, and are comfortable committing annually
 - **Flags:** Usage-metered

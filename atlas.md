@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 709 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
+All 710 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -2550,6 +2550,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** solo creators and small teams who want a desktop video editor with one-click AI subtitles, background removal and noise reduction, without a heavy learning curve
 - **Flags:** Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/movavi-review/
+
+## Mozello (mozello.com)
+- **Verified pricing:** (read 2026-11-29 on mozello.com/pricing, EUR, VAT extra for EU residents) Free: EUR 0, mozellosite.com address, 0.5 GB storage, 2000 AI credits a month, 5 products.
+- **Honest take:** Website builder with an AI assistant that drafts a home page from a short brief; free plan, paid plans from EUR 9 a month billed annually.
+- **Best for:** Small business owners who want a simple website with an AI first draft and a free plan to start on
+- **Flags:** Usage-metered, Annual commit, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/mozello-review/
 
 ## MRPeasy (mrpeasy.com)
 - **Verified pricing:** (re-verified 2026-08-24, 2026-09-28 and again, unchanged, 2026-11-28 on their own pricing page) Four tiers, per user per month: Starter $49, Professional $69, Enterprise $99 and Unlimited $…

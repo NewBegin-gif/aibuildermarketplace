@@ -1014,7 +1014,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/convert-review/
 
 ## CrankWheel (crankwheel.com)
-- **Verified pricing:** (read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a…
+- **Verified pricing:** (read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for t…
 - **Honest take:** It's deliberately narrow (instant, no-download screen sharing for sales calls) so it's excellent at that one job and thin everywhere else.
 - **Best for:** sales reps, insurance agents and consultants who need prospects to view a screen instantly with no download or install, on any device
 - **Flags:** Free tier
@@ -1776,7 +1776,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/gravity-forms-review.html
 
 ## Guesty (guesty.com)
-- **Verified pricing:** (price re-verified 2026-09-22 against the vendor's own pricing page and the Guesty Lite package page, read from a Dutch exit) Guesty Lite is $9/mo PER LISTING plus 1% per reservation in 34 …
+- **Verified pricing:** (price re-verified 2026-09-22 against the vendor's own pricing page and the Guesty Lite package page, read from a Dutch exit; re-read 2026-11-29 with the geo table and the three Lite cards …
 - **Honest take:** Pricing runs higher than leaner rivals, onboarding has a learning curve, and some users flag support: it earns its keep at scale, but it's heavy for a single listing.
 - **Best for:** hosts with 1-3 listings starting on Guesty Lite (~$9/mo + ~1% per reservation) who may grow into the full property-management platform
 - **Flags:** Add-ons extra
@@ -1891,7 +1891,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/hopp-review.html
 
 ## Hostinger (hostinger.com)
-- **Verified pricing:** (re-verified 2026-10-09, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term.
+- **Verified pricing:** (re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term.
 - **Honest take:** The headline price only holds if you prepay years up front: renewals run several times the intro rate, the number-one complaint.
 - **Best for:** budget-conscious owners and side projects that want cheap, decent hosting and will prepay a multi-year term
 - **Flags:** Renewal jump
@@ -2808,8 +2808,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/ownr-review.html
 
 ## Oyster (oysterhr.com)
-- **Verified pricing:** (re-verified 2026-10-09 on their own pricing page; the figures are unchanged since 2026-08-14) Employer of Record USD 699 per employee per month, with annual discounts available; Global Con…
-- **Honest take:** Oyster holds a refundable deposit per EOR employee and takes an FX fee when currencies differ, and neither has a published figure, so $699 is the floor.
+- **Verified pricing:** (re-verified 2026-10-09 and 2026-11-29 on their own pricing page; the figures are unchanged since 2026-08-14) Employer of Record USD 699 per employee per month, with annual discounts availa…
+- **Honest take:** Oyster holds a refundable deposit per EOR employee (at least one month of fees under its terms) and takes an FX fee with no published rate when currencies differ, so $699 is the floor.
 - **Best for:** companies hiring their first employees in countries where they have no legal entity, and who would otherwise spend more on local counsel and payroll setup than the monthly fee
 - **Flags:** Per-seat pricing, Add-ons extra
 - **Full review:** https://officesoftwaremarketplace.com/oyster-review.html
@@ -3019,7 +3019,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/pixasocial-review.html
 
 ## Pixel Union (pixelunion.net)
-- **Verified pricing:** Read on 7 September 2026, re-read on 12 September 2026 and again, unchanged, on 27 September 2026.
+- **Verified pricing:** Read on 7 September 2026, re-read on 12 September 2026 and again, unchanged, on 27 September and 29 November 2026.
 - **Honest take:** A $360 theme on a store with weak product pages or slow images still converts weakly, and heavily customized premium themes take more work to keep updated.
 - **Best for:** online retailers and larger-catalog stores that want a professionally designed, conversion-focused Shopify storefront without paying for custom development
 - **Full review:** https://marketingandsalessoftware.com/pixel-union-review.html
@@ -3644,10 +3644,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/serpstat-review.html
 
 ## ServiceM8 (servicem8.com)
-- **Verified pricing:** (re-verified 2026-09-19 on their own pricing page, USD) Priced by jobs per month, with unlimited users on every paid tier.
+- **Verified pricing:** (re-verified 2026-09-19 and again on 2026-11-29 on their own pricing page, USD) Priced by jobs per month, with unlimited users on every paid tier.
 - **Honest take:** Unlimited users on every paid tier is unusual in this category and worth saying first: put your whole crew in without the bill moving.
 - **Best for:** trades and service businesses with a crew, where per-user pricing elsewhere punishes you for having enough people: this is one of the few tools in the category that does not
-- **Flags:** Usage-metered, Free tier
+- **Flags:** Usage-metered, Add-ons extra, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/servicem8-review.html
 
 ## Shiftie (shiftie.co)
@@ -4224,7 +4224,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/thetop-review.html
 
 ## Thordata (thordata.com)
-- **Verified pricing:** (price re-verified 2026-09-23 against the vendor's own pricing page) (2026) Usage-metered, with free trials on the APIs.
+- **Verified pricing:** (price re-verified 2026-09-23 and again on 2026-11-29 against the vendor's own pricing page) (2026) Usage-metered, with free trials on the APIs.
 - **Honest take:** Everything is a meter (per GB, per IP, per 1K responses) so the bill scales with usage.
 - **Best for:** data teams scraping at scale (price intelligence, SERP tracking, AI-training data) who want proxy infrastructure plus ready-made scraping APIs at aggressive per-unit rates
 - **Flags:** Usage-metered

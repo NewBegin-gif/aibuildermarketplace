@@ -73,16 +73,498 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "pro-plus",
+     "name": "Pro+",
+     "model": "flat",
+     "included_units": 1,
+     "annual_month": 9,
+     "annual_year": 108,
+     "monthly_status": "unknown",
+     "extra_unit": {
+      "annual_month": 2,
+      "monthly_status": "unknown"
+     },
+     "evidence": "Pro+: $9 a month, $108 a year, 1 team member, extra members $2 a month"
+    },
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "flat",
+     "included_units": 0,
+     "annual_month": 19,
+     "monthly_status": "unknown",
+     "extra_unit": {
+      "annual_month": 1,
+      "monthly_status": "unknown"
+     },
+     "evidence": "Basic: $19 a month plus $1 per employee"
+    },
+    {
+     "id": "grow",
+     "name": "Grow",
+     "model": "flat",
+     "included_units": 0,
+     "annual_month": 49,
+     "monthly_status": "unknown",
+     "extra_unit": {
+      "annual_month": 1,
+      "monthly_status": "unknown"
+     },
+     "evidence": "Grow: $49 a month plus $1 per employee"
+    },
+    {
+     "id": "platform",
+     "name": "Platform",
+     "model": "flat",
+     "included_units": 0,
+     "annual_month": 189,
+     "monthly_status": "unknown",
+     "extra_unit": {
+      "annual_month": 1,
+      "monthly_status": "unknown"
+     },
+     "evidence": "Platform: $189 a month plus $1 per employee"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise: custom price"
+    }
+   ],
+   "notes": [
+    "All amounts are from the yearly-billing view of 29 November 2026 ('billed yearly'); monthly-billing prices are not in our notes.",
+    "On Basic, Grow and Platform the $1 is per employee with a signature, counted here as one user each."
+   ],
+   "not_computable": [
+    "Whether Pro+ can go beyond a small team, and any minimum employee count on Basic to Platform, is not stated in our notes."
+   ],
+   "rules_verified_at": "2026-11-29"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "wisestamp",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "pro-plus",
+      "cheapest_plan_name": "Pro+",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 108.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 9.0,
+       "basic": 20.0,
+       "grow": 50.0,
+       "platform": 190.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "pro-plus",
+      "cheapest_plan_name": "Pro+",
+      "total_month": 11.0,
+      "billed": {
+       "amount": 132.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 11.0,
+       "basic": 21.0,
+       "grow": 51.0,
+       "platform": 191.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "pro-plus",
+      "cheapest_plan_name": "Pro+",
+      "total_month": 13.0,
+      "billed": {
+       "amount": 156.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 13.0,
+       "basic": 22.0,
+       "grow": 52.0,
+       "platform": 192.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro-plus",
+      "cheapest_plan_name": "Pro+",
+      "total_month": 17.0,
+      "billed": {
+       "amount": 204.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 17.0,
+       "basic": 24.0,
+       "grow": 54.0,
+       "platform": 194.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro-plus",
+      "cheapest_plan_name": "Pro+",
+      "total_month": 27.0,
+      "billed": {
+       "amount": 324.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 27.0,
+       "basic": 29.0,
+       "grow": 59.0,
+       "platform": 199.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 34.0,
+      "billed": {
+       "amount": 408.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 37.0,
+       "basic": 34.0,
+       "grow": 64.0,
+       "platform": 204.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 39.0,
+      "billed": {
+       "amount": 468.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 47.0,
+       "basic": 39.0,
+       "grow": 69.0,
+       "platform": 209.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 44.0,
+      "billed": {
+       "amount": 528.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 57.0,
+       "basic": 44.0,
+       "grow": 74.0,
+       "platform": 214.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 69.0,
+      "billed": {
+       "amount": 828.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 107.0,
+       "basic": 69.0,
+       "grow": 99.0,
+       "platform": 239.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 119.0,
+      "billed": {
+       "amount": 1428.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": 207.0,
+       "basic": 119.0,
+       "grow": 149.0,
+       "platform": 289.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "pro-plus",
+      "to_plan": "basic",
+      "from_plan_name": "Pro+",
+      "to_plan_name": "Basic"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Whether Pro+ can go beyond a small team, and any minimum employee count on Basic to Platform, is not stated in our notes."
+    ],
+    "measured": [
+     {
+      "claim": "Get started for free. No credit card required.",
+      "claim_source": "https://webapp.wisestamp.com/signup",
+      "claim_read_on": "2026-11-27",
+      "observed": "The trial started without a card, but copying the signature or its HTML is locked until you upgrade, and the trial ends on 10 Dec 2026 when signatures stop showing.",
+      "observed_on": "2026-11-27",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/wisestamp-review.html#claim-vs-measured"
+      },
+      "plan": "14 day trial",
+      "comparability": "Same signup route as the claim.",
+      "status": "confirmed",
+      "buying_consequence": "You can design a signature for free, but using it in a mail client without the extension needs a paid plan.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/wisestamp-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "wisestamp",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro-plus": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing",
+       "platform": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Whether Pro+ can go beyond a small team, and any minimum employee count on Basic to Platform, is not stated in our notes."
+    ],
+    "measured": [
+     {
+      "claim": "Get started for free. No credit card required.",
+      "claim_source": "https://webapp.wisestamp.com/signup",
+      "claim_read_on": "2026-11-27",
+      "observed": "The trial started without a card, but copying the signature or its HTML is locked until you upgrade, and the trial ends on 10 Dec 2026 when signatures stop showing.",
+      "observed_on": "2026-11-27",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/wisestamp-review.html#claim-vs-measured"
+      },
+      "plan": "14 day trial",
+      "comparability": "Same signup route as the claim.",
+      "status": "confirmed",
+      "buying_consequence": "You can design a signature for free, but using it in a mail client without the extension needs a paid plan.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/wisestamp-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-27; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -295,9 +777,15 @@
    "status": "open"
   },
   {
-   "question_id": "wisestamp:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "wisestamp:monthly_billing",
+   "key": "monthly_billing",
+   "question": "Which plans can be bought month to month, and at what price?",
+   "status": "open"
+  },
+  {
+   "question_id": "wisestamp:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Whether Pro+ can go beyond a small team, and any minimum employee count on Basic to Platform, is not stated in our notes. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

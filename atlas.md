@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 710 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
+All 709 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -1834,12 +1834,6 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** content sites, blogs and stores that already have traffic and a worthwhile offer, and want sticky bars, popups and slide-ins with A/B testing to convert more of that traffic into subscribers
 - **Flags:** Usage-metered, Annual commit, Free tier
 - **Full review:** https://marketingandsalessoftware.com/hello-bar-review.html
-
-## Helm (pactai.app)
-- **Verified pricing:** (re-read 2026-10-04 on apps.shopify.com/helm, served HTML) One plan, called Operator, at $129 a month or $1,299 a year — the listing puts the annual saving at 16% — billed in USD every 30 d…
-- **Honest take:** Four weeks old and still trading under more than one name.
-- **Best for:** nobody for now: we do not recommend Helm while its app opens an AI video editor and not the analytics dashboard its listing describes (checked 17 November 2026)
-- **Full review:** https://aibuildermarketplace.com/b2b/helm-review/
 
 ## Help Scout (helpscout.com)
 - **Verified pricing:** (read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 100 contacts a month, with 10 saved replies and 10 ta…

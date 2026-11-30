@@ -101,15 +101,615 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "individual",
+     "name": "Individual",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 69,
+     "annual_month": 50,
+     "evidence": "Individual $69/month, or $50 on annual billing"
+    },
+    {
+     "id": "team",
+     "name": "Team",
+     "model": "flat",
+     "max_units": 3,
+     "monthly": 129,
+     "annual_month": 100,
+     "evidence": "Team $129, or $100 annually"
+    },
+    {
+     "id": "team-x2",
+     "name": "Team x2",
+     "model": "flat",
+     "max_units": 6,
+     "monthly": 209,
+     "annual_month": 169,
+     "evidence": "Team x2 $209, or $169"
+    },
+    {
+     "id": "agency",
+     "name": "Agency",
+     "model": "flat",
+     "max_units": 30,
+     "monthly": 499,
+     "annual_month": 410,
+     "evidence": "Agency $499, or $410"
+    }
+   ],
+   "notes": [
+    "Seats are capped rather than sold: Individual is single-user, Team 3, Team x2 6, Agency 30, and no per-seat price is published, so a fourth user means the next tier.",
+    "The monthly column is not in the page's HTML; the monthly figures follow from the printed annual savings and were last read directly on 24 July 2026.",
+    "A Black Friday offer (23 to 30 November 2026) cut the first billing period only; the rules use the standard price."
+   ],
+   "not_computable": [
+    {
+     "text": "Team has a hidden middle step (more position checks and API credits) at $169 monthly or $135 annually, chosen through dropdowns rather than by seat count.",
+     "affects_cost": true
+    },
+    {
+     "text": "Extra AI Visibility checks at $20 per 1,000 with a $40 minimum top-up.",
+     "affects_cost": true
+    }
+   ],
+   "rules_verified_at": "2026-11-30"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "serpstat",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "individual",
+      "cheapest_plan_name": "Individual",
+      "total_month": 50.0,
+      "billed": {
+       "amount": 600.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": 50.0,
+       "team": 100.0,
+       "team-x2": 169.0,
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 1200.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": 100.0,
+       "team-x2": 169.0,
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 1200.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": 100.0,
+       "team-x2": 169.0,
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "team-x2",
+      "cheapest_plan_name": "Team x2",
+      "total_month": 169.0,
+      "billed": {
+       "amount": 2028.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": 169.0,
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 410.0,
+      "billed": {
+       "amount": 4920.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 410.0,
+      "billed": {
+       "amount": 4920.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 410.0,
+      "billed": {
+       "amount": 4920.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 410.0,
+      "billed": {
+       "amount": 4920.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 410.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "individual",
+      "to_plan": "team",
+      "from_plan_name": "Individual",
+      "to_plan_name": "Team"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "team",
+      "to_plan": "team-x2",
+      "from_plan_name": "Team",
+      "to_plan_name": "Team x2"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "team-x2",
+      "to_plan": "agency",
+      "from_plan_name": "Team x2",
+      "to_plan_name": "Agency"
+     },
+     {
+      "from_units": 25,
+      "to_units": 50,
+      "from_plan": "agency",
+      "to_plan": null,
+      "from_plan_name": "Agency",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Team has a hidden middle step (more position checks and API credits) at $169 monthly or $135 annually, chosen through dropdowns rather than by seat count.",
+     "Extra AI Visibility checks at $20 per 1,000 with a $40 minimum top-up."
+    ],
+    "measured": [
+     {
+      "claim": "API is unavailable for your plan",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The trial account shows API credits 0/0 with this line, which matches the dossier: no API on the entry plan.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/serpstat-review.html#claim-vs-measured"
+      },
+      "plan": "Serpstat Individual, 7-day trial with a $1 verification, $69 a month after the trial",
+      "comparability": "The account limits against the dossier plan text.",
+      "status": "confirmed",
+      "buying_consequence": "Pick Team or higher if you need the API.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/serpstat-review.html"
+     },
+     {
+      "claim": "of 2,000 (total: 212,514)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The trial lists at most 2,000 of 212,514 backlinks for one domain; the dossier gives 10,000 results per report for Team and above but no figure for Individual.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/serpstat-review.html#claim-vs-measured"
+      },
+      "plan": "Serpstat Individual, 7-day trial with a $1 verification, $69 a month after the trial",
+      "comparability": "A trial limit against a paid-plan limit.",
+      "status": "not_comparable",
+      "buying_consequence": "Expect a shallow backlink list in the trial.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/serpstat-review.html"
+     },
+     {
+      "claim": "Once auto-payment is cancelled, most reports and tools will be locked.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "End my trial switched the plan to Registered user with Automatic renewal Off at once; no reason, offer or password. The dialog itself also says You still have 7 days of trial left.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/serpstat-review.html#claim-vs-measured"
+      },
+      "plan": "Serpstat Individual, 7-day trial with a $1 verification, $69 a month after the trial",
+      "comparability": "The cancellation in the session against the dossier note that the plan bills after seven days unless you cancel.",
+      "status": "confirmed",
+      "buying_consequence": "Cancel on the last day if you want the full trial.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/serpstat-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "serpstat",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "individual",
+      "cheapest_plan_name": "Individual",
+      "total_month": 69.0,
+      "billed": {
+       "amount": 69.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": 69.0,
+       "team": 129.0,
+       "team-x2": 209.0,
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 129.0,
+      "billed": {
+       "amount": 129.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": 129.0,
+       "team-x2": 209.0,
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 129.0,
+      "billed": {
+       "amount": 129.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": 129.0,
+       "team-x2": 209.0,
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "team-x2",
+      "cheapest_plan_name": "Team x2",
+      "total_month": 209.0,
+      "billed": {
+       "amount": 209.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": 209.0,
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 499.0,
+      "billed": {
+       "amount": 499.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 499.0,
+      "billed": {
+       "amount": 499.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 499.0,
+      "billed": {
+       "amount": 499.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 499.0,
+      "billed": {
+       "amount": 499.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": 499.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "team": "not_eligible",
+       "team-x2": "not_eligible",
+       "agency": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "individual",
+      "to_plan": "team",
+      "from_plan_name": "Individual",
+      "to_plan_name": "Team"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "team",
+      "to_plan": "team-x2",
+      "from_plan_name": "Team",
+      "to_plan_name": "Team x2"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "team-x2",
+      "to_plan": "agency",
+      "from_plan_name": "Team x2",
+      "to_plan_name": "Agency"
+     },
+     {
+      "from_units": 25,
+      "to_units": 50,
+      "from_plan": "agency",
+      "to_plan": null,
+      "from_plan_name": "Agency",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Team has a hidden middle step (more position checks and API credits) at $169 monthly or $135 annually, chosen through dropdowns rather than by seat count.",
+     "Extra AI Visibility checks at $20 per 1,000 with a $40 minimum top-up."
+    ],
+    "measured": [
+     {
+      "claim": "API is unavailable for your plan",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The trial account shows API credits 0/0 with this line, which matches the dossier: no API on the entry plan.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/serpstat-review.html#claim-vs-measured"
+      },
+      "plan": "Serpstat Individual, 7-day trial with a $1 verification, $69 a month after the trial",
+      "comparability": "The account limits against the dossier plan text.",
+      "status": "confirmed",
+      "buying_consequence": "Pick Team or higher if you need the API.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/serpstat-review.html"
+     },
+     {
+      "claim": "of 2,000 (total: 212,514)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The trial lists at most 2,000 of 212,514 backlinks for one domain; the dossier gives 10,000 results per report for Team and above but no figure for Individual.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/serpstat-review.html#claim-vs-measured"
+      },
+      "plan": "Serpstat Individual, 7-day trial with a $1 verification, $69 a month after the trial",
+      "comparability": "A trial limit against a paid-plan limit.",
+      "status": "not_comparable",
+      "buying_consequence": "Expect a shallow backlink list in the trial.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/serpstat-review.html"
+     },
+     {
+      "claim": "Once auto-payment is cancelled, most reports and tools will be locked.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "End my trial switched the plan to Registered user with Automatic renewal Off at once; no reason, offer or password. The dialog itself also says You still have 7 days of trial left.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/serpstat-review.html#claim-vs-measured"
+      },
+      "plan": "Serpstat Individual, 7-day trial with a $1 verification, $69 a month after the trial",
+      "comparability": "The cancellation in the session against the dossier note that the plan bills after seven days unless you cancel.",
+      "status": "confirmed",
+      "buying_consequence": "Cancel on the last day if you want the full trial.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/serpstat-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Data export tested on 2026-11-19; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -521,9 +1121,15 @@
    "status": "open"
   },
   {
-   "question_id": "serpstat:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "serpstat:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Team has a hidden middle step (more position checks and API credits) at $169 monthly or $135 annually, chosen through dropdowns rather than by seat count. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "serpstat:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Extra AI Visibility checks at $20 per 1,000 with a $40 minimum top-up. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

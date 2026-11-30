@@ -3046,10 +3046,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/planday-review.html
 
 ## Plansom (plansom.com)
-- **Verified pricing:** No public price.
-- **Honest take:** The thing you cannot check is the price.
-- **Best for:** small teams that want AI-assisted planning and are willing to ask for a quote: the site publishes no price at all, and the product is now sold as goal-to-plan work that AI agents help execute rather than as a task list
-- **Flags:** Usage-metered
+- **Verified pricing:** Read 30 November 2026 on plansom.com/pricing.html, both billing toggles, in a rendered browser and in the served HTML.
+- **Honest take:** The price is now public, but what it buys is not fully spelled out.
+- **Best for:** small teams that want AI to pull priorities out of their inbox and turn goals into plans, and can test the free plan or 14-day trial before paying $28 a user a month
+- **Flags:** Per-seat pricing, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/plansom-review.html
 
 ## Plesk (plesk.com)

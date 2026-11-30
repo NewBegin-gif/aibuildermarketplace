@@ -3849,7 +3849,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/smartli-review/
 
 ## SmartSuite (smartsuite.com)
-- **Verified pricing:** (re-verified 2026-11-16 and 2026-11-23 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with no credit ca…
+- **Verified pricing:** (re-verified 2026-11-16, 2026-11-23 and 2026-11-30 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with …
 - **Honest take:** It's a broad, do-everything work-management platform.
 - **Best for:** teams consolidating projects, CRM and operations into one flexible, database-driven work-management platform
 - **Flags:** Per-seat pricing
@@ -4004,7 +4004,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/sucuri-review.html
 
 ## Sunsama (sunsama.com)
-- **Verified pricing:** (re-read 19 and 23 November 2026 on sunsama.com/pricing and sunsama.com/llms.txt) Pro costs $22 a month per person billed monthly, or $17 a month billed yearly ($204 a year), with unlimited…
+- **Verified pricing:** (re-read 19, 23 and 30 November 2026 on sunsama.com/pricing and sunsama.com/llms.txt) Pro costs $22 a month per person billed monthly, or $17 a month billed yearly ($204 a year), with unlim…
 - **Honest take:** There is no free plan after the 14-day trial and no cheaper tier: Pro at $22 a month billed monthly, or $17 billed yearly, per person, is the only self-serve option.
 - **Best for:** people whose problem is deciding what to do today rather than tracking what exists: it pulls from your existing tools and forces a daily plan, which is the whole product
 - **Flags:** Annual commit

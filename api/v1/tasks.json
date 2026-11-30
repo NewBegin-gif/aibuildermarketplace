@@ -3263,6 +3263,98 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Format",
+   "product_id": "format",
+   "run_date": "27 November 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant started a Format trial on 27 November 2026 in the browser, with the interface in English. It answered two onboarding questions, picked the Reflex photography theme, uploaded three test photos, read the subscription page, opened the Pro checkout up to the card field and then cancelled the trial. We paid nothing.",
+   "findings": [
+    "Start: the trial asked for no card. Two screens (profile, theme) led to the dashboard on a Pro Plus trial with 14 days left, about 30 seconds after the first screen.",
+    "First result: three test JPGs uploaded in about 10 seconds and showed in the preview in a three column gallery, about 1.1 minutes after the first onboarding screen. The editor then asked to save changes; we left without saving, and the plan meter read Images 0 of 70.",
+    "Trial terms: the trial ran on Pro Plus billed yearly at $312, with a billing date of 11 December 2026.",
+    "Checkout: Pro annual showed $204.00 a year, minus $91.80 with the code CYBER2026, so $112.20 billed now. A Custom Domain add-on was ticked by default; it is free the first year and $30 a year after. The plan renews at $204.00 a year after the first year.",
+    "Leaving: Settings > Subscription > Cancel > Deactivate took two clicks and no discount was offered. The trial ended at once, not after the 14 days, and the site went inactive; Format says the content is archived for 12 months."
+   ],
+   "not_tested": [
+    "a paid plan",
+    "client galleries and proofing",
+    "selling and the store",
+    "connecting a custom domain",
+    "export of site content",
+    "support, roles and API access"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "No credit card required.",
+     "claim_source": "https://www.format.com/",
+     "claim_read_on": "2026-11-27",
+     "observed": "The trial started and worked without a card; no charge is possible without one.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://aibuildermarketplace.com/b2b/format-review/#claim-vs-measured"
+     },
+     "plan": "Pro Plus trial",
+     "comparability": "Same trial route as the home page claim.",
+     "status": "confirmed",
+     "buying_consequence": "You can try the editor and upload photos before paying.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    },
+    {
+     "claim": "See why creatives love Format with a 14 day free trial",
+     "claim_source": "https://www.format.com/",
+     "claim_read_on": "2026-11-27",
+     "observed": "The trial ran on Pro Plus Yearly until December 11, 2026 (14 days); cancelling ended it at once instead of at the end of the 14 days.",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://aibuildermarketplace.com/b2b/format-review/#claim-vs-measured"
+     },
+     "plan": "Pro Plus trial",
+     "comparability": "Same trial.",
+     "status": "confirmed",
+     "buying_consequence": "Cancel only when you are done testing: the site goes offline right away.",
+     "buyer_direction": "unfavourable",
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-11-27",
+    "what": "A Format trial on 27 November 2026, started without a card. We chose a photography theme, uploaded three test photos and saw them in the gallery preview about a minute after starting. We read the plans and took the Pro checkout up to the card field, then cancelled the trial from the subscription page.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The trial runs on the top plan billed yearly at $312, with a billing date set for 11 December 2026. The checkout ticks a custom domain add-on by default that costs $30 a year after the first year. Cancelling ends the trial at once rather than at the end of the 14 days.",
+    "friction": {
+     "export_route": "Not tested.",
+     "format": "No file was exported.",
+     "reimport": "Not tested.",
+     "cancellation": "Settings > Subscription > Cancel > Deactivate; the trial and site end at once."
+    },
+    "not_tested": [
+     "A paid plan",
+     "Client galleries and proofing",
+     "Selling and the store",
+     "Connecting a custom domain",
+     "Export of site content"
+    ],
+    "available_fields": [],
+    "not_offered": [
+     "The test gallery: the site went inactive as soon as we cancelled"
+    ],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "AIIPWorld",
    "product_id": "aiipworld",
    "run_date": "27 November 2026",

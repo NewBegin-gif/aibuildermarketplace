@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 712 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-30.
+All 713 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-30.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -1603,6 +1603,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** small sales teams, agencies and VC/partnership teams who want a clean, fast-to-set-up CRM with a great LinkedIn enrichment extension
 - **Flags:** Per-seat pricing, Annual commit
 - **Full review:** https://marketingandsalessoftware.com/folk-review.html
+
+## Format (format.com)
+- **Verified pricing:** (read 2026-11-30 on format.com/pricing, USD) Basic: $10 a month billed annually, $14 monthly, 4 pages, 70 images.
+- **Honest take:** Portfolio website builder for photographers and creatives; 14 day trial, paid plans from $10 a month billed annually.
+- **Best for:** Photographers and creatives who want a portfolio site with gallery themes and a 14 day trial to start on
+- **Flags:** Add-ons extra
+- **Full review:** https://aibuildermarketplace.com/b2b/format-review/
 
 ## Forwardly (forwardly.com)
 - **Verified pricing:** (read 2026-11-14 on forwardly.com/pricing, US dollars) Forwardly has no monthly platform fee.

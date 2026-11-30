@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 713 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-30.
+All 714 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-30.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -586,6 +586,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-10-18 in a browser on brand24.com/prices in the monthly and annual view, USD) Five plans, priced per month.
 - **Honest take:** No free plan; Individual covers 3 keywords and 1 user.
 - **Best for:** marketing and PR teams, agencies and growing businesses that want to track mentions of their brand, competitors and campaigns across social media, news, blogs and Reddit, with AI sentiment analysis
+- **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/brand24-review.html
 
 ## Brandify (brandify.io)
@@ -878,7 +879,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/cloro-review.html
 
 ## Close (close.com)
-- **Verified pricing:** (re-verified 2026-11-19 and 2026-11-23 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $…
+- **Verified pricing:** (re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/…
 - **Honest take:** The built-in calling is the draw, but call and SMS credits stack on top of the seat price: a '$99' plan can effectively cost ~$160/user once a rep dials 50+ times a day.
 - **Best for:** inside-sales teams that live on the phone and want calling, SMS and CRM in one place
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra
@@ -972,10 +973,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/connecteam-review/
 
 ## Consensus (consensus.app)
-- **Verified pricing:** (re-verified 28 September 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month.
+- **Verified pricing:** (re-verified 28 September and 30 November 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month.
 - **Honest take:** It searches peer-reviewed literature, which is its strength and its boundary: it can tell you what published studies found, not whether those studies are good.
 - **Best for:** researchers, clinicians, students and writers who want evidence-backed answers drawn from peer-reviewed papers instead of the open web
-- **Flags:** Per-seat pricing, Free tier
+- **Flags:** Per-seat pricing, Usage-metered, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/consensus-review/
 
 ## Consentmo (consentmo.com)
@@ -1472,7 +1473,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** Pricing read 25 November 2026 on expertex.ai/pricing.
 - **Honest take:** The plan cards and the calculator on the same page do not agree, and the gap is large enough to pick the wrong tier.
 - **Best for:** online stores that need a steady stream of product photos and short video ads and would otherwise pay a studio or a freelancer per shoot -- the e-commerce studio pushes results straight to the live store on Ultra and above
-- **Flags:** Per-seat pricing, Usage-metered, Free tier
+- **Flags:** Per-seat pricing, Usage-metered, Renewal jump, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/expertex-review.html
 
 ## Expertise AI (expertise.ai)
@@ -3385,6 +3386,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/reviewers-com-review.html
 
+## Revive Social (revive.social)
+- **Verified pricing:** (read 2026-11-30 on revive.social/plugins/revive-old-post/, USD a year) Revive Social is a WordPress plugin that shares your posts to social networks.
+- **Honest take:** Re-shares old WordPress posts; $99 the first year, $129 to renew.
+- **Best for:** WordPress site owners with a backlog of older posts who want them re-shared to Facebook or X on a schedule, and agencies that need one licence across many client sites
+- **Flags:** Free tier
+- **Full review:** https://marketingandsalessoftware.com/revive-social-review.html
+
 ## Rewardful (rewardful.com)
 - **Verified pricing:** (read 2026-11-17 on rewardful.com/pricing, US dollars, taxes extra) Starter $49 a month or $490 a year (up to $7,500 a month in affiliate revenue, 1 campaign, 2 team members); Growth $99 a …
 - **Honest take:** Affiliate tracking for Stripe SaaS: from $49 a month, 0% transaction fee.
@@ -4856,7 +4864,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The free plan is a catalogue browser rather than a working tier: it allows no linked products, so nothing can actually be sold through it.
 - **Best for:** Shopify merchants starting or scaling a dropshipping or print-on-demand store who want sourcing, automated fulfilment, tracking and custom branding in one app
 - **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/zendrop-review/
+- **Full review:** https://marketingandsalessoftware.com/zendrop-review.html
 
 ## Zenind (zenind.com)
 - **Verified pricing:** (read 2026-10-07 on zenind.com/pricing in a browser render, USD) Three US company formation packages, each a one-time fee plus state filing fees, which the page showed as $120.00 as it load…

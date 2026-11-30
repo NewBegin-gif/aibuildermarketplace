@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 712 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-29.
+All 712 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full founder-written review. Snapshot: 2026-11-30.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -607,7 +607,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Two meters to watch: it prices per WEBSITE (multi-site setups multiply the $49) and the AI features run on compute-credit blocks that stack as usage grows.
 - **Best for:** marketing and revenue teams that want engaged visitors (people who filled a form or left an email) automatically enriched, scored and nurtured, on a usable freemium tier
 - **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/bread-butter-review/
+- **Full review:** https://marketingandsalessoftware.com/bread-butter-review.html
 
 ## Breezy HR (breezy.hr)
 - **Verified pricing:** (plan status re-read 21 November 2026) The Breezy pricing page now says there is no free plan: new accounts can try every feature free for 14 days with no credit card.
@@ -1011,7 +1011,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The meter is tested users, and it keeps running: blow past your monthly allowance and overuse blocks land at $399-699 unless you hard-cap them, and every extra custom domain is $1,000 a year.
 - **Best for:** CRO teams running serious A/B and multivariate testing who want a privacy-first, GDPR-friendly alternative to the big experimentation suites
 - **Flags:** Usage-metered
-- **Full review:** https://aibuildermarketplace.com/b2b/convert-review/
+- **Full review:** https://marketingandsalessoftware.com/convert-review.html
 
 ## CrankWheel (crankwheel.com)
 - **Verified pricing:** (read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for t…
@@ -1383,7 +1383,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** None of the prices on that page is a price you can budget from.
 - **Best for:** companies with a real office and a front desk problem: visitor compliance, desk booking and deliveries in one system, where the per-location price is spread over enough employees to be worth it
 - **Flags:** Per-seat pricing, Usage-metered
-- **Full review:** https://aibuildermarketplace.com/b2b/envoy-review/
+- **Full review:** https://officesoftwaremarketplace.com/envoy-review.html
 
 ## eReleases (ereleases.com)
 - **Verified pricing:** (read 2026-11-12 on ereleases.com/pricing, US dollars) eReleases sells press release distribution by the release, not by subscription.
@@ -1540,7 +1540,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Nothing is priced, so everything is negotiable, which cuts both ways.
 - **Best for:** law firms past the point where a general project tool works, with enough matters that case-specific workflows and intake tracking pay back a negotiated annual contract
 - **Flags:** Hidden pricing
-- **Full review:** https://aibuildermarketplace.com/b2b/filevine-review/
+- **Full review:** https://officesoftwaremarketplace.com/filevine-review.html
 
 ## Finale Inventory (finaleinventory.com)
 - **Verified pricing:** (re-verified 2026-08-31 on finaleinventory.com/pricing) Essentials starts at $499/mo (positioned for 1-2 warehouses); Growth starts at $799/mo and adds the Mobile Barcode WMS module plus em…
@@ -2396,7 +2396,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** You buy credits, not images: highest quality costs 2 credits against 1 for standard, so the better setting halves every allowance on the page: Starter's 75 credits is 37 images a month, not 75.
 - **Best for:** small Shopify merchants who want studio and lifestyle product shots out of the photos they already have, without hiring a photographer or a studio
 - **Flags:** Usage-metered, Annual commit, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/lumencart-review/
+- **Full review:** https://marketingandsalessoftware.com/lumencart-review.html
 
 ## Lusha (lusha.com)
 - **Verified pricing:** (read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and …

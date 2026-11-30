@@ -49,7 +49,7 @@
   "schema_offer": {
    "price": 49.0,
    "currency": "USD",
-   "description": "Start (3 live funnels, 1 user), month-to-month, $29 a month is the annual rate; there is a free plan. Read on the vendor's own pricing page on 2026-11-23.",
+   "description": "Start (3 live funnels, 1 user), month-to-month, $29 a month is the annual rate; there is a free plan. Read on the vendor's own pricing page on 2026-11-30.",
    "page": "https://marketingandsalessoftware.com/involve-me-review.html"
   },
   "source_quotes": [
@@ -128,15 +128,492 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "stale",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "There is a free plan"
+    },
+    {
+     "id": "start",
+     "name": "Start",
+     "model": "flat",
+     "monthly": 49,
+     "annual_month": 29,
+     "max_units": 1,
+     "evidence": "Start $29 / $49 with 3 live funnels and 1 user"
+    },
+    {
+     "id": "grow",
+     "name": "Grow",
+     "model": "flat",
+     "monthly": 99,
+     "annual_month": 69,
+     "included_units": 2,
+     "extra_unit": {
+      "monthly": 10,
+      "annual_status": "unknown"
+     },
+     "evidence": "Grow $69 / $99 with 5 funnels and 2 users, Scale $139 / $199 with 25 funnels, 5 users, A/B testing and lead verification. More users are sold as additional seats at $10 a user a month on Grow and Scale, and not on Start."
+    },
+    {
+     "id": "scale",
+     "name": "Scale",
+     "model": "flat",
+     "monthly": 199,
+     "annual_month": 139,
+     "included_units": 5,
+     "extra_unit": {
+      "monthly": 10,
+      "annual_status": "unknown"
+     },
+     "evidence": "Grow $69 / $99 with 5 funnels and 2 users, Scale $139 / $199 with 25 funnels, 5 users, A/B testing and lead verification. More users are sold as additional seats at $10 a user a month on Grow and Scale, and not on Start."
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise is from $499/mo on annual contracts only"
+    }
+   ],
+   "notes": [
+    "Prices are per month for the whole plan; Start includes 1 user, Grow 2 and Scale 5 (comparison table on involve.me/pricing, read 23 November 2026).",
+    "The free plan has no team seats and is capped at 50 submissions or 500 visits a month.",
+    "The public table prices an extra seat at $10 a user a month without saying whether the annual rate differs; inside the app an extra seat was priced in euros (EUR 7.50).",
+    "Rule re-checked on 30 November 2026 after that day's price read (list prices unchanged); the Black Friday price is still left out."
+   ],
+   "not_computable": [
+    "Visit, contact, AI-credit and funnel top-ups are priced in euros inside the app.",
+    "A Black Friday price on Grow and Scale (50% off, at every renewal) ran on 23 November 2026 with no printed end date; the rule uses the list prices.",
+    "Enterprise is from $499 a month on annual contracts only, with custom limits.",
+    "Prices exclude EU VAT."
+   ],
+   "rules_verified_at": "2026-11-30"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "involve-me",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "start": 29.0,
+       "grow": 69.0,
+       "scale": 139.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 69.0,
+      "billed": {
+       "amount": 828.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 69.0,
+       "scale": 139.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 139.0,
+      "billed": {
+       "amount": 1668.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": 139.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 139.0,
+      "billed": {
+       "amount": 1668.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": 139.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "grow",
+      "from_plan_name": "Free",
+      "to_plan_name": "Grow"
+     },
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "grow",
+      "to_plan": "scale",
+      "from_plan_name": "Grow",
+      "to_plan_name": "Scale"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "scale",
+      "to_plan": null,
+      "from_plan_name": "Scale",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Visit, contact, AI-credit and funnel top-ups are priced in euros inside the app.",
+     "A Black Friday price on Grow and Scale (50% off, at every renewal) ran on 23 November 2026 with no printed end date; the rule uses the list prices.",
+     "Enterprise is from $499 a month on annual contracts only, with custom limits.",
+     "Prices exclude EU VAT."
+    ]
+   },
+   "monthly": {
+    "product_id": "involve-me",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "start": 49.0,
+       "grow": 99.0,
+       "scale": 199.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 99.0,
+      "billed": {
+       "amount": 99.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 99.0,
+       "scale": 199.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 109.0,
+      "billed": {
+       "amount": 109.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 109.0,
+       "scale": 199.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 129.0,
+      "billed": {
+       "amount": 129.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 129.0,
+       "scale": 199.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 179.0,
+      "billed": {
+       "amount": 179.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 179.0,
+       "scale": 249.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 229.0,
+      "billed": {
+       "amount": 229.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 229.0,
+       "scale": 299.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 279.0,
+      "billed": {
+       "amount": 279.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 279.0,
+       "scale": 349.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 329.0,
+      "billed": {
+       "amount": 329.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 329.0,
+       "scale": 399.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 579.0,
+      "billed": {
+       "amount": 579.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 579.0,
+       "scale": 649.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "grow",
+      "cheapest_plan_name": "Grow",
+      "total_month": 1079.0,
+      "billed": {
+       "amount": 1079.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "start": "not_eligible",
+       "grow": 1079.0,
+       "scale": 1149.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "grow",
+      "from_plan_name": "Free",
+      "to_plan_name": "Grow"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Visit, contact, AI-credit and funnel top-ups are priced in euros inside the app.",
+     "A Black Friday price on Grow and Scale (50% off, at every renewal) ran on 23 November 2026 with no printed end date; the rule uses the list prices.",
+     "Enterprise is from $499 a month on annual contracts only, with custom limits.",
+     "Prices exclude EU VAT."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -194,9 +671,27 @@
    "status": "open"
   },
   {
-   "question_id": "involve-me:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "involve-me:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Visit, contact, AI-credit and funnel top-ups are priced in euros inside the app. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "involve-me:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: A Black Friday price on Grow and Scale (50% off, at every renewal) ran on 23 November 2026 with no printed end date; the rule uses the list prices. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "involve-me:pricing_gap_3",
+   "key": "pricing_gap_3",
+   "question": "Our price check could not put a number on this part of the cost: Enterprise is from $499 a month on annual contracts only, with custom limits. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "involve-me:pricing_gap_4",
+   "key": "pricing_gap_4",
+   "question": "Our price check could not put a number on this part of the cost: Prices exclude EU VAT. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

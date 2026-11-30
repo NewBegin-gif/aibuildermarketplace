@@ -73,16 +73,593 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "stale",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "max_units": 3,
+     "monthly": 40,
+     "annual_status": "not_offered",
+     "evidence": "Four plans with the AI Agent included, as gorgias.com/pricing shows them by default: Starter $40 a month, Basic $90, Pro $550 and Advanced $1,430, or $77, $471 and $1,227 a month billed annually ($924, $5,652 and $14,724 a year); Starter bills monthly only."
+    },
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "flat",
+     "max_units": 500,
+     "monthly": 90,
+     "annual_month": 77,
+     "annual_year": 924,
+     "evidence": "Four plans with the AI Agent included, as gorgias.com/pricing shows them by default: Starter $40 a month, Basic $90, Pro $550 and Advanced $1,430, or $77, $471 and $1,227 a month billed annually ($924, $5,652 and $14,724 a year); Starter bills monthly only."
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "max_units": 500,
+     "monthly": 550,
+     "annual_month": 471,
+     "annual_year": 5652,
+     "evidence": "Four plans with the AI Agent included, as gorgias.com/pricing shows them by default: Starter $40 a month, Basic $90, Pro $550 and Advanced $1,430, or $77, $471 and $1,227 a month billed annually ($924, $5,652 and $14,724 a year); Starter bills monthly only."
+    },
+    {
+     "id": "advanced",
+     "name": "Advanced",
+     "model": "flat",
+     "max_units": 500,
+     "monthly": 1430,
+     "annual_month": 1227,
+     "annual_year": 14724,
+     "evidence": "Four plans with the AI Agent included, as gorgias.com/pricing shows them by default: Starter $40 a month, Basic $90, Pro $550 and Advanced $1,430, or $77, $471 and $1,227 a month billed annually ($924, $5,652 and $14,724 a year); Starter bills monthly only."
+    },
+    {
+     "id": "custom",
+     "name": "Custom",
+     "model": "quote",
+     "evidence": "Above 5,000 conversations a month it is quote only"
+    }
+   ],
+   "not_computable": [
+    "The bill is driven by tickets, not users: each plan includes a ticket allowance (50, 300, 2,000, 5,000); beyond it Starter charges $0.40 a ticket, Basic $40 per additional 100 tickets and Pro and Advanced $36 per 100. Price the plan against your own monthly ticket count.",
+    "AI Agent interactions over the plan allowance: the comparison table prices them at $1.00 on Starter, $0.90 on Basic and Pro and $0.85 on Advanced, while the page's structured data still names $1.50."
+   ],
+   "notes": [
+    "The App Store listing prints only the helpdesk part of each plan (Starter $10, Basic $60 or $600 a year, Pro $360, Advanced $900); the AI Agent is added on top.",
+    "Re-read 2026-11-23 from the plan data on gorgias.com/pricing: all amounts unchanged."
+   ],
+   "rules_verified_at": "2026-11-30"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "gorgias",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_offered_on_billing",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_offered_on_billing",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_offered_on_billing",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 77.0,
+      "billed": {
+       "amount": 924.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 77.0,
+       "pro": 471.0,
+       "advanced": 1227.0,
+       "custom": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "The bill is driven by tickets, not users: each plan includes a ticket allowance (50, 300, 2,000, 5,000); beyond it Starter charges $0.40 a ticket, Basic $40 per additional 100 tickets and Pro and Advanced $36 per 100. Price the plan against your own monthly ticket count.",
+     "AI Agent interactions over the plan allowance: the comparison table prices them at $1.00 on Starter, $0.90 on Basic and Pro and $0.85 on Advanced, while the page's structured data still names $1.50."
+    ],
+    "measured": [
+     {
+      "claim": "From $10/month. Free trial available.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Billing page said the free trial started on 17 November 2026 and expires on 24 November 2026, seven days, with Starter at $10 a month and 0 of 50 tickets used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/gorgias-review.html#claim-vs-measured"
+      },
+      "plan": "Trial of Starter and AI Agent in the app; no approval screen reached",
+      "comparability": "Listing trial and $10 price versus the Billing page of the app on a development store; no charge was made.",
+      "status": "confirmed",
+      "buying_consequence": "A store can try the helpdesk for a week without paying, on the path used.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://zerotouchsupport.com/gorgias-review.html"
+     },
+     {
+      "claim": "0 of 30 automated interactions used",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The AI Agent was listed separately at $30 a month with 0 of 30 automated interactions used, next to Starter at $10 with 50 tickets, so the two together are $40 a month, as the dossier says.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/gorgias-review.html#claim-vs-measured"
+      },
+      "plan": "Trial of Starter and AI Agent in the app; no approval screen reached",
+      "comparability": "Dossier price of Starter with the AI Agent versus the two plan cards on the Billing page.",
+      "status": "confirmed",
+      "buying_consequence": "The honest entry price with the AI Agent is $40 a month, not the $10 of the listing headline.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://zerotouchsupport.com/gorgias-review.html"
+     },
+     {
+      "claim": "or $600/year and save 17%",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing gives Basic at $60 a month or $600 a year, the dossier gives $90 a month or $77 a month billed annually; Basic was not opened in the app, so the difference comes from the listing and is not a test result.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/gorgias-review.html#claim-vs-measured"
+      },
+      "plan": "Trial of Starter and AI Agent in the app; no approval screen reached",
+      "comparability": "Listing Basic price versus dossier Basic price; the app showed only Starter and the AI Agent.",
+      "status": "not_testable",
+      "buying_consequence": "The Basic price a buyer meets is not known from this test, so the dossier price needs a new check against the live price.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://zerotouchsupport.com/gorgias-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "gorgias",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.0,
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.0,
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.0,
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "basic": 90.0,
+       "pro": 550.0,
+       "advanced": 1430.0,
+       "custom": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "starter",
+      "to_plan": "basic",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Basic"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "The bill is driven by tickets, not users: each plan includes a ticket allowance (50, 300, 2,000, 5,000); beyond it Starter charges $0.40 a ticket, Basic $40 per additional 100 tickets and Pro and Advanced $36 per 100. Price the plan against your own monthly ticket count.",
+     "AI Agent interactions over the plan allowance: the comparison table prices them at $1.00 on Starter, $0.90 on Basic and Pro and $0.85 on Advanced, while the page's structured data still names $1.50."
+    ],
+    "measured": [
+     {
+      "claim": "From $10/month. Free trial available.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Billing page said the free trial started on 17 November 2026 and expires on 24 November 2026, seven days, with Starter at $10 a month and 0 of 50 tickets used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/gorgias-review.html#claim-vs-measured"
+      },
+      "plan": "Trial of Starter and AI Agent in the app; no approval screen reached",
+      "comparability": "Listing trial and $10 price versus the Billing page of the app on a development store; no charge was made.",
+      "status": "confirmed",
+      "buying_consequence": "A store can try the helpdesk for a week without paying, on the path used.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://zerotouchsupport.com/gorgias-review.html"
+     },
+     {
+      "claim": "0 of 30 automated interactions used",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The AI Agent was listed separately at $30 a month with 0 of 30 automated interactions used, next to Starter at $10 with 50 tickets, so the two together are $40 a month, as the dossier says.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/gorgias-review.html#claim-vs-measured"
+      },
+      "plan": "Trial of Starter and AI Agent in the app; no approval screen reached",
+      "comparability": "Dossier price of Starter with the AI Agent versus the two plan cards on the Billing page.",
+      "status": "confirmed",
+      "buying_consequence": "The honest entry price with the AI Agent is $40 a month, not the $10 of the listing headline.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://zerotouchsupport.com/gorgias-review.html"
+     },
+     {
+      "claim": "or $600/year and save 17%",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing gives Basic at $60 a month or $600 a year, the dossier gives $90 a month or $77 a month billed annually; Basic was not opened in the app, so the difference comes from the listing and is not a test result.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/gorgias-review.html#claim-vs-measured"
+      },
+      "plan": "Trial of Starter and AI Agent in the app; no approval screen reached",
+      "comparability": "Listing Basic price versus dossier Basic price; the app showed only Starter and the AI Agent.",
+      "status": "not_testable",
+      "buying_consequence": "The Basic price a buyer meets is not known from this test, so the dossier price needs a new check against the live price.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://zerotouchsupport.com/gorgias-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-17; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -503,9 +1080,15 @@
    "status": "open"
   },
   {
-   "question_id": "gorgias:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "gorgias:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: The bill is driven by tickets, not users: each plan includes a ticket allowance (50, 300, 2,000, 5,000); beyond it Starter charges $0.40 a ticket, Basic $40 per additional 100 tickets and Pro and Advanced $36 per 100. Price the plan against your own monthly ticket count. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "gorgias:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: AI Agent interactions over the plan allowance: the comparison table prices them at $1.00 on Starter, $0.90 on Basic and Pro and $0.85 on Advanced, while the page's structured data still names $1.50. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

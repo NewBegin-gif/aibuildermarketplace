@@ -108,7 +108,7 @@
  ],
  "compare_with": {
   "name": "Browse.ai",
-  "why": "Both turn a website into a scheduled, reusable data robot without code. Browse.ai is the older name and prices per robot run on a credit ladder that starts at $19 a month on annual billing, $48 monthly; BrowserAct starts lower at $13 yearly and bundles managed browsers, proxies and CAPTCHA solving into the same credit pool. If your bottleneck is blocked pages, BrowserAct's infrastructure is the difference; if it is simply extracting a table on a schedule, either does the job and Browse.ai has the longer track record."
+  "why": "Both turn a website into a scheduled, reusable data robot without code. Browse.ai is the older name and prices per robot run on a credit ladder that starts at $19 a month on annual billing, $48 monthly; BrowserAct starts at $23 a month on yearly billing (read 30 Nov 2026) and bundles managed browsers, proxies and CAPTCHA solving into the same credit pool. If your bottleneck is blocked pages, BrowserAct's infrastructure is the difference; if it is simply extracting a table on a schedule, either does the job and Browse.ai has the longer track record."
  },
  "links": {
   "record": "https://aibuildermarketplace.com/api/v1/products/browseract.json",
@@ -124,7 +124,7 @@
   "disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links."
  },
  "provenance": {
-  "research": "hand-researched dossier, read on the vendor's own pages",
+  "research": "researched dossier, read on the vendor's own pages",
   "researched_since": "2026-07",
   "method": "https://aibuildermarketplace.com/how-we-review/",
   "license": "CC BY 4.0. Credit 'AIBuilder Marketplace' with a link to https://aibuildermarketplace.com/atlas/.",
@@ -160,7 +160,7 @@
     "findings": [
      "Accuracy: 80 of 80 fields correct, three times over. The build's own verification output, run 1 and run 2 each returned 20 rows with title, price, availability and URL identical to our ground truth, including the parenthetical stock counts ('In stock (22 available)') and the currency symbol, which the Bot kept as displayed rather than converting.",
      "The build costs more than the runs. Building the Bot took 4 minutes 59 seconds and 278 credits; the agent inspected the listing and a detail page, wrote a small package (a SKILL.md, a run.py and two DOM helpers), compiled it, and ran it end to end before declaring it ready. On that day's free tier that was about a fifth of the sign-up credits spent before the first real run. The pricing page now estimates 300 to 500 credits for a simple Agent build, and today's free card lists 2 free Agent Builds alongside its 200 credits.",
-     "Runs are cheap but not deterministic in cost. Run 1 used 21 credits in 1 minute 56 seconds; run 2, the same Bot on the same 20 pages, used 27 credits in 3 minutes 12 seconds. Identical output, 29% more credits and 65% more wall time. At Basic's 10,000 credits for $13 a month on yearly billing, a run of this size is roughly three cents, so the variance is small in money and worth knowing about in budgeting.",
+     "Runs are cheap but not deterministic in cost. Run 1 used 21 credits in 1 minute 56 seconds; run 2, the same Bot on the same 20 pages, used 27 credits in 3 minutes 12 seconds. Identical output, 29% more credits and 65% more wall time. At Basic's 20,000 credits for $23 a month on yearly billing (read 30 Nov 2026), a run of this size is roughly three cents, so the variance is small in money and worth knowing about in budgeting.",
      "The meter is honest at the account level and confusing at the task level. Balance went 1,500 to 1,222 after the build, 1,201 after run 1 and 1,174 after run 2, which reconciles exactly with the per-task figures in the history list. But the task detail panel showed 'Credits used: 0' for a run that the history list, seconds later, priced at 21. Trust the list and the balance, not the panel.",
      "The agent made one silent design decision. The prompt said 'the first 20 books', and the Bot was built with no parameters and 'first 20' hard-coded; it says so in its own summary and offers to change it on request. Fine for this test, but a Bot you intend to reuse should be built with the count as an input, and you have to ask for that.",
      "Historical: on 4 September the app and the website showed different prices. On first login the app opened a '7-days free trial' panel listing Basic at $16, Essential at $70 and Advanced at $120 a month, with $20, $100 and $200 struck through, while the public pricing page, read the day before, still charged $20, $100 and $200 monthly. That gap closed by 13 September: the public page now shows the same $16, $70 and $120."

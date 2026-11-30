@@ -48294,6 +48294,77 @@
   },
   {
    "source": "session",
+   "product_name": "ExpertEx",
+   "product_id": "expertex",
+   "run_date": "27 November 2026",
+   "session_type": "hands_on",
+   "what": "We ran the test on 27 November 2026 on the $2 three day Ultra trial, in the web app in English. We gave Product Shots one plain photo of a blue mug with AIBM TEST printed on it and asked for a wooden kitchen table in soft morning light, with three outputs. Afterwards we cancelled the trial in Settings.",
+   "findings": [
+    "Output: three shots came back in about a minute for 30 of the 2,000 trial credits. In all three the AIBM TEST print on the mug was spelled right and readable, in the scene we asked for.",
+    "The new shots only appeared in the gallery after we reloaded the page.",
+    "Price: the plans page showed Ultra at $45 a month, but after the $2 trial the subscription page said: \"Your Ultra plan automatically renews at $75/month on Dec 1, 2026.\" Check that line right after you start a trial.",
+    "Billing: the $2 showed up as a \"Credits purchase\" invoice and the trial as a $0 \"New subscription\".",
+    "Cancelling: Settings, Subscription, Plan cancellation, Cancel subscription and one confirmation. It ended the trial and the remaining credits at once, not at the end of the three days, so test first and cancel last."
+   ],
+   "not_tested": [
+    "video ads, reels and voice",
+    "higher quality settings, Brand DNA and avatars",
+    "downloading or exporting the shots",
+    "the paid monthly plan after the trial",
+    "support"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "Ultra $45/month, trial $2 for 3 days",
+     "claim_source": "https://www.app.expertex.ai/subscription-plans/individuals",
+     "claim_read_on": "2026-11-27",
+     "observed": "After the $2 trial the subscription page said: 'Your Ultra plan automatically renews at $75/month on Dec 1, 2026.'",
+     "observed_on": "2026-11-27",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://officesoftwaremarketplace.com/expertex-review.html#claim-vs-measured"
+     },
+     "plan": "Ultra Trial",
+     "comparability": "Same plan, same account, same day.",
+     "status": "contradicted",
+     "buying_consequence": "Check the renewal price on the subscription page right after starting the trial; we saw $75, not $45.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-11-27",
+    "what": "An ExpertEx test on 27 November 2026 on the $2 three day Ultra trial. We gave Product Shots one plain picture of a blue mug with AIBM TEST printed on it and asked for a wooden kitchen table in soft morning light. Three shots came back in about a minute for 30 of the 2,000 trial credits, and in all three the print was spelled right and readable.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The plans page shows Ultra at $45 a month, but the subscription page said the trial renews at $75 a month. The new shots only appeared after a reload. Cancelling is in Settings, but it ends the trial and wipes the remaining credits at once, so test first and cancel last.",
+    "friction": {
+     "export_route": "Not tested.",
+     "format": "No file was exported.",
+     "reimport": "Not tested.",
+     "cancellation": "Settings, Subscription, Cancel subscription, one confirmation; access and credits end immediately."
+    },
+    "not_tested": [
+     "Video, reels and voice",
+     "Higher quality settings",
+     "Brand DNA and avatars",
+     "The paid monthly plan after the trial"
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Prezi",
    "product_id": "prezi",
    "run_date": "2026-11-06",
@@ -53023,7 +53094,7 @@
    "findings": [
     "Accuracy: 80 of 80 fields correct, three times over. The build's own verification output, run 1 and run 2 each returned 20 rows with title, price, availability and URL identical to our ground truth, including the parenthetical stock counts ('In stock (22 available)') and the currency symbol, which the Bot kept as displayed rather than converting.",
     "The build costs more than the runs. Building the Bot took 4 minutes 59 seconds and 278 credits; the agent inspected the listing and a detail page, wrote a small package (a SKILL.md, a run.py and two DOM helpers), compiled it, and ran it end to end before declaring it ready. On that day's free tier that was about a fifth of the sign-up credits spent before the first real run. The pricing page now estimates 300 to 500 credits for a simple Agent build, and today's free card lists 2 free Agent Builds alongside its 200 credits.",
-    "Runs are cheap but not deterministic in cost. Run 1 used 21 credits in 1 minute 56 seconds; run 2, the same Bot on the same 20 pages, used 27 credits in 3 minutes 12 seconds. Identical output, 29% more credits and 65% more wall time. At Basic's 10,000 credits for $13 a month on yearly billing, a run of this size is roughly three cents, so the variance is small in money and worth knowing about in budgeting.",
+    "Runs are cheap but not deterministic in cost. Run 1 used 21 credits in 1 minute 56 seconds; run 2, the same Bot on the same 20 pages, used 27 credits in 3 minutes 12 seconds. Identical output, 29% more credits and 65% more wall time. At Basic's 20,000 credits for $23 a month on yearly billing (read 30 Nov 2026), a run of this size is roughly three cents, so the variance is small in money and worth knowing about in budgeting.",
     "The meter is honest at the account level and confusing at the task level. Balance went 1,500 to 1,222 after the build, 1,201 after run 1 and 1,174 after run 2, which reconciles exactly with the per-task figures in the history list. But the task detail panel showed 'Credits used: 0' for a run that the history list, seconds later, priced at 21. Trust the list and the balance, not the panel.",
     "The agent made one silent design decision. The prompt said 'the first 20 books', and the Bot was built with no parameters and 'first 20' hard-coded; it says so in its own summary and offers to change it on request. Fine for this test, but a Bot you intend to reuse should be built with the count as an input, and you have to ask for that.",
     "Historical: on 4 September the app and the website showed different prices. On first login the app opened a '7-days free trial' panel listing Basic at $16, Essential at $70 and Advanced at $120 a month, with $20, $100 and $200 struck through, while the public pricing page, read the day before, still charged $20, $100 and $200 monthly. That gap closed by 13 September: the public page now shows the same $16, $70 and $120."
@@ -58202,6 +58273,32 @@
     "not_offered": [],
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Revive Social",
+   "product_id": "revive-social",
+   "run_date": "24 November 2026",
+   "session_type": "hands_on",
+   "what": "We installed the free Revive Social plugin, version 9.4.6 from wordpress.org, on a temporary WordPress test site (WordPress Playground) on 24 November 2026, with four test posts that were 5, 60, 200 and 400 days old. We did not get as far as sharing an old post: the plugin needs a connected social account first, and connecting one did not work in our single attempt.",
+   "findings": [
+    "Networks: the free version unlocks Facebook and X (Twitter). LinkedIn, Tumblr, Google Business Profile, VK, Webhook, Telegram, Mastodon, Bluesky and Instagram showed a lock for the Pro version.",
+    "Free settings: at least 12 hours between shares and a minimum post age of 30 days. Maximum post age (365 days) and the number of posts per share (1) were marked \"This feature is only available in the Pro version.\"",
+    "Starting without an account showed: \"You will need at least one active account to start sharing.\" The sharing queue stayed empty.",
+    "X asks for the API Key and API secret key of your own X application; the plugin does not sign in to X for you, so you need an X developer account first.",
+    "Facebook showed \"Sign in to Facebook\", but on our test site the click opened no sign in window (one attempt)."
+   ],
+   "not_tested": [
+    "sharing an old post to a social network",
+    "the sharing queue with real posts",
+    "Pro features and the Pro checkout"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
    "in_catalog": true
   }
  ]

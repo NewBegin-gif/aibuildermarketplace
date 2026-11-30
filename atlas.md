@@ -1463,7 +1463,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/evolve-review.html
 
 ## Expandi (expandi.io)
-- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers) 7-day free trial, no free plan; the FAQ says you are charged only once you dec…
+- **Verified pricing:** (re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers, and 2026-11-30) 7-day free trial, no free plan.
 - **Honest take:** There is no free tier and no cheap entry: Expandi starts at $99 a month per seat, and the friendlier $79 assumes annual commitment.
 - **Best for:** sales teams and agencies running LinkedIn (and email) outreach at scale who want smart sending limits, warm-up and multi-account management
 - **Flags:** Per-seat pricing, Add-ons extra, Annual commit

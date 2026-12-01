@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 714 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
+All 716 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -3171,6 +3171,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Per-seat pricing, Renewal jump, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/proton-drive-review.html
 
+## Proveway PayPal Tracking Sync (apps.shopify.com)
+- **Verified pricing:** (read 2026-11-24 on apps.shopify.com/add-paypal-tracking-by-uptrack, USD) Free: 50 PayPal and Stripe orders synced, 50 shipments tracked, labelled for development stores.
+- **Honest take:** Shopify app that sends tracking numbers to PayPal and Stripe and adds a tracking page; paid plans from $9.99 a month.
+- **Best for:** Shopify stores that take PayPal or Stripe payments and want tracking numbers pushed to the payment account without copy pasting
+- **Flags:** Usage-metered, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/proveway-paypal-tracking-sync-review/
+
 ## PulseMonitor (pulsemonitor.io)
 - **Verified pricing:** (re-read 2026-11-25 on pulsemonitor.io/pricing, the documentation and the terms and refund policy, both now dated 25 November 2026: plans, prices, limits and refund rules unchanged; read 20…
 - **Honest take:** Paid fees are non-refundable, and the terms do not say which company runs it; Slack, PagerDuty and status pages need Pro.
@@ -4318,6 +4325,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** Shopify stores shipping from a few dozen to tens of thousands of orders a month, dropshippers included, that want a branded tracking page and order lookup on their own store, PayPal and Stripe tracking sync
 - **Flags:** Usage-metered, Annual commit, Free tier
 - **Full review:** https://marketingandsalessoftware.com/track123-review.html
+
+## Tracking Bridge (apps.shopify.com)
+- **Verified pricing:** (read 2026-11-24 on apps.shopify.com/swiftnode-one, USD) One paid plan: Pro Conversion, $49 a month, unlimited conversion volume, 14 day free trial.
+- **Honest take:** Shopify app that sends conversions to Meta from the browser and the server and merges duplicates; $49 a month after a 14 day trial.
+- **Best for:** Shopify stores that advertise on Meta and want one app to run the browser pixel and server side events with duplicates merged
+- **Full review:** https://aibuildermarketplace.com/b2b/tracking-bridge-review/
 
 ## Trackr (parceltrackr.com)
 - **Verified pricing:** (read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four tiers and no free plan, billed in USD every 30…

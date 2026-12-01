@@ -3263,6 +3263,98 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "AI Studios",
+   "product_id": "ai-studios",
+   "run_date": "1 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant tested AI Studios on 1 December 2026 on the free plan, with the interface in English. We made an avatar video from a typed script, asked the Video Agent for a 30-second training video from one sentence, and dubbed our own 10-second clip into Dutch. We downloaded every file and checked the speech with a transcript. We paid nothing and did not clone a real face or voice.",
+   "findings": [
+    "Start: the free plan asked for no card and gave 12 starter credits. A plain export worked at once, but the Video Agent preview first asked for a verified email address.",
+    "Script video: a 9-second video with a stock avatar rendered in about 2 minutes and cost 0 credits. It used one of the 3 free exports and carries an AI Studios watermark at 720p.",
+    "Video Agent: one sentence became an 8-scene outline at 0 credits. The preview took about 2.5 minutes and the export about 9 more. The 30-second target came out as a 46-second video, and the three steps we asked for were all spoken.",
+    "Dutch dub: our 10-second clip was dubbed with lip sync in about 6 minutes and cost 2 credits. The transcript kept the meaning, but 'AIBM' came out as 'IBM' and 'review test' became a stiff 'beoordelingstest'.",
+    "Locked on the free plan: 1080p and 4K, watermark removal, proofreading and caption editing. After the test 10 of the 12 credits were left."
+   ],
+   "not_tested": [
+    "paid plans in use, including 1080p and 4K export",
+    "watermark removal",
+    "custom avatars and voice cloning (we do not clone a real person)",
+    "Interactive Avatar and the Video Generator",
+    "team features, the API and support",
+    "videos longer than 1 minute"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "Free starter credits: 12",
+     "claim_source": "https://account.aistudios.com/user/credit?service=aistudios",
+     "claim_read_on": "2026-12-01",
+     "observed": "12 credits at signup. A 9-second script video and a 46-second Video Agent video each cost 0 credits; a 9-second Dutch lip-sync dub cost 2 credits. 10 credits left.",
+     "observed_on": "2026-12-01",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://aibuildermarketplace.com/b2b/ai-studios-review/#claim-vs-measured"
+     },
+     "plan": "Free",
+     "comparability": "Same session.",
+     "status": "confirmed",
+     "buying_consequence": "On the free plan you can try all three main features; dubbing uses credits, standard exports did not.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    },
+    {
+     "claim": "Personal plan $29 a month with 700 credits per month",
+     "claim_source": "https://app.aistudios.com/dashboard",
+     "claim_read_on": "2026-12-01",
+     "observed": "In-app popup: Personal $29/mo ($24/mo billed yearly), 700 credits per month; Team $69/seat/mo ($55 yearly), 1,000 shared credits per seat. Not bought.",
+     "observed_on": "2026-12-01",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://aibuildermarketplace.com/b2b/ai-studios-review/#claim-vs-measured"
+     },
+     "plan": "Personal",
+     "comparability": "Read only.",
+     "status": "not_testable",
+     "buying_consequence": "1080p and watermark-free exports need a paid plan.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-12-01",
+    "what": "An AI Studios test on 1 December 2026 on the free plan (12 starter credits). We made an avatar video from a typed script, asked the Video Agent for a 30-second training video from one sentence, and dubbed our own clip into Dutch. We downloaded every file and checked the speech with a transcript.",
+    "first_import": null,
+    "file_inspected": true,
+    "reimport_tested": false,
+    "awkward": "The Video Agent asked for a verified email before its preview, while a plain export worked without it. Its 30-second target became a 46-second video. Every free export has an AI Studios watermark, and caption editing is locked.",
+    "friction": {
+     "export_route": "Share page, Download, mp4.",
+     "format": "mp4 h264 with aac audio.",
+     "reimport": "Not tested.",
+     "cancellation": "Free plan, nothing to cancel."
+    },
+    "not_tested": [
+     "Paid plans: 1080p and 4K, watermark removal, proofreading",
+     "Custom avatar and voice cloning (we do not clone a real person)",
+     "Interactive Avatar and Video Generator",
+     "Team features, API and support",
+     "Longer videos than 1 minute"
+    ],
+    "came_along": [
+     "Three mp4 files (720p)"
+    ],
+    "lost": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "EComposer",
    "product_id": "ecomposer",
    "run_date": "1 December 2026",
@@ -30532,6 +30624,96 @@
      "Roles, API entitlement, downgrade, cancellation and passive follow up.",
      "Enterprise or on premises use for confidential files, other source types, and the accuracy of answers beyond the two questions.",
      "Session and source-reading date: 13 November 2026. Times are CET. The session started at about 17:35 CET. These are approximate tester observations, not benchmark timings. Midnight timestamps are required date anchors, not measured event times."
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Qoyod",
+   "product_id": "qoyod",
+   "run_date": "1 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant tested Qoyod on 1 December 2026 on the 14-day free trial, with the interface switched to English and a made-up wholesale company registered for VAT. We let Qoyod AI set up the books, issued one invoice with 15% VAT, tried the ZATCA connection and read the plans. We paid nothing.",
+   "findings": [
+    "Card: the trial ran without a payment method; the subscription page showed 'Free Trial', 'Expires in 14 days' and Next Payment Amount 0.00.",
+    "Setup: Qoyod AI drafted 8 extra accounts, 3 product categories and 10 products with SAR prices for us to approve; the categories stayed in Arabic with the interface in English.",
+    "Invoice: 3 x 25.00 SAR with 15% VAT gave 75.00 + 11.25 = 86.25, matching our own sum, about four minutes after the setup wizard opened.",
+    "ZATCA: during the trial both Fatoora Portal and Fatoora Simulation were locked with 'Unsupported Feature. Upgrade your subscription to access a wider range of features.'",
+    "Plans in the app: Basic 1,200 SAR a year with E-invoicing (Phase 1), Pro 1,800 SAR a year with E-invoicing (Phase 1 & 2), Advanced 2,211 SAR a year; VAT not included."
+   ],
+   "not_tested": [
+    "ZATCA Phase 2 clearing, which is locked in the trial",
+    "the ZATCA QR code for a Saudi company with a VAT number (our test company was not Saudi and its printed invoice had no QR code)",
+    "purchases, inventory and reports",
+    "extra users and branches",
+    "export and a support reply"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "14 days free trial without a credit card",
+     "claim_source": "https://www.qoyod.com/",
+     "claim_read_on": "2026-11-30",
+     "observed": "Trial active with no payment method; Next Payment Amount 0.00; expires 15 Dec 2026.",
+     "observed_on": "2026-12-01",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://officesoftwaremarketplace.com/qoyod-review.html#claim-vs-measured"
+     },
+     "plan": "Free Trial",
+     "comparability": "One day after reading the claim.",
+     "status": "confirmed",
+     "buying_consequence": "You can try it without a card.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    },
+    {
+     "claim": "ZATCA Phase 2 e-invoicing from Pro",
+     "claim_source": "https://app.qoyod.com/tenant/subscription/select_plan",
+     "claim_read_on": "2026-12-01",
+     "observed": "In the trial both Fatoora Portal and Fatoora Simulation are locked: 'Unsupported Feature. Upgrade your subscription'. Plans: Basic Phase 1 only, Pro and Advanced Phase 1 & 2.",
+     "observed_on": "2026-12-01",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://officesoftwaremarketplace.com/qoyod-review.html#claim-vs-measured"
+     },
+     "plan": "Pro, 1,800 SAR a year",
+     "comparability": "Same session.",
+     "status": "confirmed",
+     "buying_consequence": "To test or use Phase 2 clearing you need Pro or higher; the trial does not show it.",
+     "buyer_direction": null,
+     "claim_changed_on": null
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-12-01",
+    "what": "A Qoyod test on 1 December 2026 on the 14-day trial, with a made-up wholesale company. We let Qoyod AI set up the books, issued one invoice with 15% VAT and checked the totals, then tried the ZATCA simulation and read the plans.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The app opened in Arabic; English is in the top-right menu. AI-made categories stayed in Arabic. ZATCA Phase 2, even the simulation, is locked during the trial. In our setup the printed invoice had no QR code.",
+    "friction": {
+     "export_route": "Not tested.",
+     "format": "No file was exported.",
+     "reimport": "Not tested.",
+     "cancellation": "Trial with no payment method; it expires after 14 days."
+    },
+    "not_tested": [
+     "ZATCA Phase 2 clearing (locked in the trial, from Pro)",
+     "ZATCA QR code on invoices for a Saudi-registered company with a VAT number",
+     "Purchases, inventory and reports",
+     "Extra users and branches",
+     "Support",
+     "Export and import"
     ],
     "available_fields": [],
     "not_offered": [],

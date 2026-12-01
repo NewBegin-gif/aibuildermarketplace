@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 717 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
+All 718 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -125,6 +125,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** small teams without a data analyst who want to ask their own database questions in plain English and turn the answers into dashboards and scheduled alerts
 - **Flags:** Per-seat pricing, Usage-metered, Annual commit, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/ai-for-database-review/
+
+## AI Studios (aistudios.com)
+- **Verified pricing:** (read 2026-12-01 on aistudios.com/pricing, USD) Free: $0, 3 videos of up to 1 minute, 720p, 12 one-time credits.
+- **Honest take:** AI avatar video tool with a script-to-video editor, a Video Agent and lip-sync dubbing; free plan with 12 credits, paid plans from $24 a month billed yearly.
+- **Best for:** Trainers and small teams who want short avatar videos and dubbed versions without filming, with a free plan to try first
+- **Flags:** Per-seat pricing, Usage-metered, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/ai-studios-review/
 
 ## AIIPWorld (aiipworld.com)
 - **Verified pricing:** (read 2026-11-29 on aiipworld.com/pricing, USD) Free: $0, 100 credits a month, 30 API requests per minute.
@@ -1301,7 +1308,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Shopify page builder with a free plan and 400+ templates; paid plans from $25 a month after a 7 day trial.
 - **Best for:** Shopify stores that want to build a landing page or two without a developer and are happy to start on a free plan
 - **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/ecomposer-review/
+- **Full review:** https://marketingandsalessoftware.com/ecomposer-review.html
 
 ## EcomXray (ecomxray.io)
 - **Verified pricing:** (re-verified 21 November 2026 on apps.shopify.com/ecomxray; unchanged since 21 August 2026) Two tiers.
@@ -1655,10 +1662,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/freshchat-review.html
 
 ## Freshservice (freshservice.com)
-- **Verified pricing:** (price re-verified 2026-11-24 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', Freddy AI Copilot $29 and Day Passe…
+- **Verified pricing:** (price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Co…
 - **Honest take:** The ITSM features most IT teams buy for (change/problem management, deeper analytics) live at Pro, and so does Freddy AI Copilot, a $29-an-agent add-on.
 - **Best for:** IT teams that want proper ITSM (incidents, assets, changes, service catalog) running in weeks, without enterprise-suite implementation pain
-- **Flags:** Per-seat pricing, Usage-metered, Add-ons extra
+- **Flags:** Per-seat pricing, Usage-metered, Add-ons extra, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/freshservice-review.html
 
 ## Freshworks (freshworks.com)
@@ -2113,7 +2120,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** Starting at $320 a month billed monthly for the whole platform, with no feature-based tiers and no free plan (re-read 21 and 24 November 2026 from the plan data behind the calculator on kea…
 - **Honest take:** Cost is the big one (56% of reviewers flag it), the interface feels dated, and there's a real 2–4 week learning curve on the automation builder.
 - **Best for:** service-based small businesses, coaches and solopreneurs who want CRM, email, payments and automation in one tool, and will invest the time to learn it
-- **Flags:** Usage-metered, Annual commit
+- **Flags:** Per-seat pricing, Usage-metered, Annual commit
 - **Full review:** https://marketingandsalessoftware.com/keap-review.html
 
 ## Kedra AI Index (kedra.io)

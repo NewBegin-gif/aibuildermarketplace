@@ -73,16 +73,511 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "seat",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "audience": "personal",
+     "max_units": 1,
+     "evidence": "Free: $0, 3 videos of up to 1 minute, 720p, 12 one-time credits."
+    },
+    {
+     "id": "personal",
+     "name": "Personal",
+     "model": "flat",
+     "audience": "personal",
+     "max_units": 1,
+     "annual_month": 24,
+     "monthly": 29,
+     "evidence": "Personal: $24 a month billed yearly ($29 billed monthly per the in-app popup)"
+    },
+    {
+     "id": "team",
+     "name": "Team",
+     "model": "per_unit",
+     "annual_month": 55,
+     "monthly": 69,
+     "evidence": "Team: $55 per seat a month billed yearly ($69 billed monthly per the in-app popup)"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise: custom."
+    }
+   ],
+   "notes": [
+    "The notes give no seat count for Free and Personal; they are modelled here as single-user plans by their names, so a team is priced on Team.",
+    "The monthly rates come from the in-app popup, not from the public pricing page.",
+    "Credits are a second meter: 700 a month on Personal, 1,000 shared credits per seat on Team."
+   ],
+   "not_computable": [
+    "Extra credits beyond the plan allowance: no price in our notes."
+   ],
+   "rules_verified_at": "2026-12-01"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "ai-studios",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 55.0,
+      "billed": {
+       "amount": 660.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 55.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 110.0,
+      "billed": {
+       "amount": 1320.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 110.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 165.0,
+      "billed": {
+       "amount": 1980.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 165.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 275.0,
+      "billed": {
+       "amount": 3300.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 275.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 550.0,
+      "billed": {
+       "amount": 6600.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 550.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 825.0,
+      "billed": {
+       "amount": 9900.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 825.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1100.0,
+      "billed": {
+       "amount": 13200.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 1100.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1375.0,
+      "billed": {
+       "amount": 16500.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 1375.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 2750.0,
+      "billed": {
+       "amount": 33000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 2750.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 5500.0,
+      "billed": {
+       "amount": 66000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 5500.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Extra credits beyond the plan allowance: no price in our notes."
+    ],
+    "measured": [
+     {
+      "claim": "Free starter credits: 12",
+      "claim_source": "https://account.aistudios.com/user/credit?service=aistudios",
+      "claim_read_on": "2026-12-01",
+      "observed": "12 credits at signup. A 9-second script video and a 46-second Video Agent video each cost 0 credits; a 9-second Dutch lip-sync dub cost 2 credits. 10 credits left.",
+      "observed_on": "2026-12-01",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/ai-studios-review/#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "On the free plan you can try all three main features; dubbing uses credits, standard exports did not.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://aibuildermarketplace.com/b2b/ai-studios-review/"
+     },
+     {
+      "claim": "Personal plan $29 a month with 700 credits per month",
+      "claim_source": "https://app.aistudios.com/dashboard",
+      "claim_read_on": "2026-12-01",
+      "observed": "In-app popup: Personal $29/mo ($24/mo billed yearly), 700 credits per month; Team $69/seat/mo ($55 yearly), 1,000 shared credits per seat. Not bought.",
+      "observed_on": "2026-12-01",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/ai-studios-review/#claim-vs-measured"
+      },
+      "plan": "Personal",
+      "comparability": "Read only.",
+      "status": "not_testable",
+      "buying_consequence": "1080p and watermark-free exports need a paid plan.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://aibuildermarketplace.com/b2b/ai-studios-review/"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "ai-studios",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 69.0,
+      "billed": {
+       "amount": 69.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 69.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 138.0,
+      "billed": {
+       "amount": 138.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 138.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 207.0,
+      "billed": {
+       "amount": 207.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 207.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 345.0,
+      "billed": {
+       "amount": 345.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 345.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 690.0,
+      "billed": {
+       "amount": 690.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 690.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1035.0,
+      "billed": {
+       "amount": 1035.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 1035.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1380.0,
+      "billed": {
+       "amount": 1380.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 1380.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1725.0,
+      "billed": {
+       "amount": 1725.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 1725.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 3450.0,
+      "billed": {
+       "amount": 3450.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 3450.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 6900.0,
+      "billed": {
+       "amount": 6900.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "team": 6900.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Extra credits beyond the plan allowance: no price in our notes."
+    ],
+    "measured": [
+     {
+      "claim": "Free starter credits: 12",
+      "claim_source": "https://account.aistudios.com/user/credit?service=aistudios",
+      "claim_read_on": "2026-12-01",
+      "observed": "12 credits at signup. A 9-second script video and a 46-second Video Agent video each cost 0 credits; a 9-second Dutch lip-sync dub cost 2 credits. 10 credits left.",
+      "observed_on": "2026-12-01",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/ai-studios-review/#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "On the free plan you can try all three main features; dubbing uses credits, standard exports did not.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://aibuildermarketplace.com/b2b/ai-studios-review/"
+     },
+     {
+      "claim": "Personal plan $29 a month with 700 credits per month",
+      "claim_source": "https://app.aistudios.com/dashboard",
+      "claim_read_on": "2026-12-01",
+      "observed": "In-app popup: Personal $29/mo ($24/mo billed yearly), 700 credits per month; Team $69/seat/mo ($55 yearly), 1,000 shared credits per seat. Not bought.",
+      "observed_on": "2026-12-01",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/ai-studios-review/#claim-vs-measured"
+      },
+      "plan": "Personal",
+      "comparability": "Read only.",
+      "status": "not_testable",
+      "buying_consequence": "1080p and watermark-free exports need a paid plan.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://aibuildermarketplace.com/b2b/ai-studios-review/"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-12-01; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -336,9 +831,9 @@
    "status": "open"
   },
   {
-   "question_id": "ai-studios:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "ai-studios:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Extra credits beyond the plan allowance: no price in our notes. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

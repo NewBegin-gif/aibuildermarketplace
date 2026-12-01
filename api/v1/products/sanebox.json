@@ -17,8 +17,8 @@
   "from_price_usd_month": 5.42,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-read 21 and 24 November 2026 from the plan data that sanebox.com/pricing embeds for its client-side price cards) Three plans, billed yearly or month to month. The two-year option we recorded on 24 September 2026 (Snack $4.54 a month, $109 every 2 years) is no longer offered: the served page now carries a flag that hides it and no two-year price for any plan. Snack $5.42/mo billed $65 a year, or $9.49 month to month: 1 email account and 2 of the Sane features. Lunch $9.08/mo ($109 a year) or $15.99: 2 accounts and 6 features. Dinner $26.58/mo ($319 a year) or $42.99: 4 accounts, every listed feature, and the AI features SaneDrafts, SaneSummary and Digest Plus. The page states the yearly saving as 43% on Snack and Lunch and 38% on Dinner against twelve monthly payments. The free trial is 7 days. On 24 September the page also offered education, non-profit and government buyers another 25% off on request during the trial; that line is not in the page served on 21 November, so ask before counting on it.",
-  "verified_at": "2026-11-24",
+  "notes": "(re-read 21 and 24 November 2026 from the plan data that sanebox.com/pricing embeds for its client-side price cards) Three plans, billed yearly or month to month. The two-year option we recorded on 24 September 2026 (Snack $4.54 a month, $109 every 2 years) is no longer offered: the served page now carries a flag that hides it and no two-year price for any plan. Snack $5.42/mo billed $65 a year, or $9.49 month to month: 1 email account and 2 of the Sane features. Lunch $9.08/mo ($109 a year) or $15.99: 2 accounts and 6 features. Dinner $26.58/mo ($319 a year) or $42.99: 4 accounts, every listed feature, and the AI features SaneDrafts, SaneSummary and Digest Plus. The page states the yearly saving as 43% on Snack and Lunch and 38% on Dinner against twelve monthly payments. The free trial is 7 days. On 24 September the page also offered education, non-profit and government buyers another 25% off on request during the trial; that line was missing from the page served on 21 November, but the rendered page of 1 December 2026 carries it again in its FAQ: 'We offer an additional 25% off for educational, non-profit and government agencies. Reach out to support during your free trial to claim your discount.' The three plan prices were unchanged on 1 December.",
+  "verified_at": "2026-12-01",
   "source_url": null,
   "schema_offer": {
    "price": 5.42,
@@ -97,12 +97,14 @@
     }
    ],
    "notes": [
-    "The axis here is email accounts connected to one SaneBox subscription, not team seats: Snack covers 1, Lunch 2 and Dinner 4. The plans also differ in which Sane features they include (2, 6, all), so the cheapest plan for an account count may still lack a feature you need."
+    "The axis here is email accounts connected to one SaneBox subscription, not team seats: Snack covers 1, Lunch 2 and Dinner 4. The plans also differ in which Sane features they include (2, 6, all), so the cheapest plan for an account count may still lack a feature you need.",
+    "Education, non-profit and government buyers can ask support for an additional 25% off during the trial (back on the page on 1 December 2026); not modelled."
    ],
    "not_computable": [
-    "More than 4 email accounts: the notes give no price above Dinner"
+    "More than 4 email accounts: the notes give no price above Dinner",
+    "The 25% education, non-profit and government discount is granted on request, not computed here."
    ],
-   "rules_verified_at": "2026-11-28"
+   "rules_verified_at": "2026-12-01"
   },
   "growth": {
    "annual": {
@@ -280,7 +282,8 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "More than 4 email accounts: the notes give no price above Dinner"
+     "More than 4 email accounts: the notes give no price above Dinner",
+     "The 25% education, non-profit and government discount is granted on request, not computed here."
     ]
    },
    "monthly": {
@@ -458,7 +461,8 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "More than 4 email accounts: the notes give no price above Dinner"
+     "More than 4 email accounts: the notes give no price above Dinner",
+     "The 25% education, non-profit and government discount is granted on request, not computed here."
     ]
    }
   }
@@ -499,6 +503,12 @@
    "question_id": "sanebox:pricing_gap_1",
    "key": "pricing_gap_1",
    "question": "Our price check could not put a number on this part of the cost: More than 4 email accounts: the notes give no price above Dinner. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "sanebox:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: The 25% education, non-profit and government discount is granted on request, not computed here. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

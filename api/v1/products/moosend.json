@@ -94,16 +94,534 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "stale",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "subscriber",
+   "axis": "contacts",
+   "plans": [
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "ladder",
+     "beyond": "unknown",
+     "rungs": [
+      {
+       "units": 500,
+       "monthly": 9,
+       "annual_month": 7
+      },
+      {
+       "units": 1000,
+       "monthly": 16,
+       "annual_month": 13
+      },
+      {
+       "units": 2000,
+       "monthly": 24,
+       "annual_month": 19
+      },
+      {
+       "units": 3000,
+       "monthly": 32,
+       "annual_month": 26
+      },
+      {
+       "units": 5000,
+       "monthly": 48,
+       "annual_month": 38
+      },
+      {
+       "units": 8000,
+       "monthly": 64,
+       "annual_month": 51
+      },
+      {
+       "units": 10000,
+       "monthly": 88,
+       "annual_month": 70
+      },
+      {
+       "units": 25000,
+       "monthly": 160,
+       "annual_month": 128
+      },
+      {
+       "units": 50000,
+       "monthly": 315,
+       "annual_month": 252
+      },
+      {
+       "units": 75000,
+       "monthly": 416,
+       "annual_month": 333
+      },
+      {
+       "units": 100000,
+       "monthly": 624,
+       "annual_month": 499
+      },
+      {
+       "units": 150000,
+       "monthly": 936,
+       "annual_month": 749
+      },
+      {
+       "units": 200000,
+       "monthly": 1216,
+       "annual_month": 973
+      },
+      {
+       "units": 250000,
+       "monthly": 1520,
+       "annual_month": 1216
+      },
+      {
+       "units": 300000,
+       "monthly": 1808,
+       "annual_month": 1446
+      },
+      {
+       "units": 400000,
+       "monthly": 2352,
+       "annual_month": 1882
+      },
+      {
+       "units": 500000,
+       "monthly": 2896,
+       "annual_month": 2317
+      },
+      {
+       "units": 600000,
+       "monthly": 3536,
+       "annual_month": 2829
+      },
+      {
+       "units": 700000,
+       "monthly": 4080,
+       "annual_month": 3264
+      },
+      {
+       "units": 800000,
+       "monthly": 4640,
+       "annual_month": 3712
+      },
+      {
+       "units": 1000000,
+       "monthly": 5840,
+       "annual_month": 4672
+      }
+     ],
+     "evidence": "Re-read on 9 October 2026 from the page's own selector, Pro per month billed monthly / biannually / annually: 500 $9 / $8 / $7, 1,000 $16 / $14 / $13, 2,000 $24 / $20 / $19, 3,000 $32 / $27 / $26, 5,000 $48 / $41 / $38, 8,000 $64 / $54 / $51, 10,000 $88 / $75 / $70, 25,000 $160 / $136 / $128, 50,000 $315 / $268 / $252, 75,000 $416 / $354 / $333, 100,000 $624 / $530 / $499, 150,000 $936 / $796 / $749, 200,000 $1,216 / $1,034 / $973, 250,000 $1,520 / $1,292 / $1,216, 300,000 $1,808 / $1,537 / $1,446, 400,000 $2,352 / $1,999 / $1,882, 500,000 $2,896 / $2,462 / $2,317, 600,000 $3,536 / $3,006 / $2,829, 700,000 $4,080 / $3,468 / $3,264, 800,000 $4,640 / $3,944 / $3,712, 1,000,000 $5,840 / $4,964 / $4,672."
+    }
+   ],
+   "notes": [
+    "Biannual billing (sold as 15% off) is not modelled; monthly and annual are.",
+    "The annual figures are the standing rates read 9 October 2026. On 23 November 2026 the annual column showed a BFCM50 Black Friday price instead ($4.27 a month at 500 contacts); that promotion is not modelled.",
+    "Monthly and biannual columns re-read on moosend.com/pricing on 30 November 2026, unchanged on all 21 steps; the annual column still showed the BFCM50 promotion instead of the standing annual rate, so the annual rungs here remain the 9 October 2026 standing rates."
+   ],
+   "rules_verified_at": "2026-12-01"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "moosend",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "subscriber",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 7.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "pro": 7.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Create your free account today!",
+      "claim_source": "https://identity.moosend.com/register/?utm_campaign=pricing_mn",
+      "claim_read_on": "2026-10-29",
+      "observed": "The app shows 30 trial days, 1,000 maximum members and no payment method.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/moosend-review.html#claim-vs-measured"
+      },
+      "plan": "Free trial (30 days, 1K)",
+      "comparability": "Compared on the account we tested: the free trial on the 1,000-member allowance, not a paid plan.",
+      "status": "confirmed",
+      "buying_consequence": "The free route is available; the paid Pro selection starts at 500 subscribers.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/moosend-review.html"
+     },
+     {
+      "claim": "30-day free trial",
+      "claim_source": "https://moosend.com/pricing/",
+      "claim_read_on": "2026-10-29",
+      "observed": "Home shows 30 days and 1,000-member allowance; Billing shows no payment method.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/moosend-review.html#claim-vs-measured"
+      },
+      "plan": "Free trial (30 days, 1K)",
+      "comparability": "Same trial account; the 30 days are the counter shown in the app on the signup day.",
+      "status": "confirmed",
+      "buying_consequence": "The observed trial matches the duration quoted in the source notes.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/moosend-review.html"
+     },
+     {
+      "claim": "$9 Per month",
+      "claim_source": "https://moosend.com/pricing/",
+      "claim_read_on": "2026-10-29",
+      "observed": "Monthly Pro 500 shows $9 on the price page and $9 / monthly on checkout. Tax and final payable total are not visible.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/moosend-review.html#claim-vs-measured"
+      },
+      "plan": "Free trial (30 days, 1K)",
+      "comparability": "Same basis on both sides: Pro, 500 contacts, billed monthly, in USD; tax was not shown at checkout.",
+      "status": "confirmed",
+      "buying_consequence": "Monthly base matches; final tax-inclusive total unknown.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-10-30",
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/moosend-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "moosend",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "subscriber",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro": 9.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Create your free account today!",
+      "claim_source": "https://identity.moosend.com/register/?utm_campaign=pricing_mn",
+      "claim_read_on": "2026-10-29",
+      "observed": "The app shows 30 trial days, 1,000 maximum members and no payment method.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/moosend-review.html#claim-vs-measured"
+      },
+      "plan": "Free trial (30 days, 1K)",
+      "comparability": "Compared on the account we tested: the free trial on the 1,000-member allowance, not a paid plan.",
+      "status": "confirmed",
+      "buying_consequence": "The free route is available; the paid Pro selection starts at 500 subscribers.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/moosend-review.html"
+     },
+     {
+      "claim": "30-day free trial",
+      "claim_source": "https://moosend.com/pricing/",
+      "claim_read_on": "2026-10-29",
+      "observed": "Home shows 30 days and 1,000-member allowance; Billing shows no payment method.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/moosend-review.html#claim-vs-measured"
+      },
+      "plan": "Free trial (30 days, 1K)",
+      "comparability": "Same trial account; the 30 days are the counter shown in the app on the signup day.",
+      "status": "confirmed",
+      "buying_consequence": "The observed trial matches the duration quoted in the source notes.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/moosend-review.html"
+     },
+     {
+      "claim": "$9 Per month",
+      "claim_source": "https://moosend.com/pricing/",
+      "claim_read_on": "2026-10-29",
+      "observed": "Monthly Pro 500 shows $9 on the price page and $9 / monthly on checkout. Tax and final payable total are not visible.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/moosend-review.html#claim-vs-measured"
+      },
+      "plan": "Free trial (30 days, 1K)",
+      "comparability": "Same basis on both sides: Pro, 500 contacts, billed monthly, in USD; tax was not shown at checkout.",
+      "status": "confirmed",
+      "buying_consequence": "Monthly base matches; final tax-inclusive total unknown.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-10-30",
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/moosend-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-10-29; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -296,7 +814,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-11-30T02:18:03.180248Z",
+   "observed_at": "2026-12-01T02:18:02.486857Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 1,
@@ -463,7 +981,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-11-30",
+    "observed_on": "2026-12-01",
     "evidence_url": null
    }
   }
@@ -599,12 +1117,6 @@
    "question_id": "moosend:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "moosend:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

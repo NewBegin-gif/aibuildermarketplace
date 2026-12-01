@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 716 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
+All 717 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -826,7 +826,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (2026) Professional about $89/mo billed annually, Business $199/mo annual, Scale $419/mo annual, plus a custom Circle Plus tier for fully branded apps.
 - **Honest take:** The sticker is only the entry: Circle keeps a commission on every sale on top of Stripe's processing fees, and email marketing is a separate add-on.
 - **Best for:** creators and brands running a paid community: courses, memberships, events and discussions in one branded home, with a built-in payments stack and even branded mobile apps
-- **Flags:** Usage-metered, Add-ons extra, Annual commit
+- **Flags:** Usage-metered, Add-ons extra, Annual commit, Free tier
 - **Full review:** https://marketingandsalessoftware.com/circle-review.html
 
 ## CiteRoute (citeroute.com)
@@ -1295,6 +1295,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** service businesses, payroll-focused teams and law firms that want employee time tracking, client billing and payroll exports in one tool, priced per user with free payroll and accounting integrations
 - **Flags:** Per-seat pricing, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/ebillity-review.html
+
+## EComposer (apps.shopify.com)
+- **Verified pricing:** (read 2026-12-01 on apps.shopify.com/ecomposer, USD) Free: 1 live page or section, 50 AI credits, basic templates.
+- **Honest take:** Shopify page builder with a free plan and 400+ templates; paid plans from $25 a month after a 7 day trial.
+- **Best for:** Shopify stores that want to build a landing page or two without a developer and are happy to start on a free plan
+- **Flags:** Usage-metered, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/ecomposer-review/
 
 ## EcomXray (ecomxray.io)
 - **Verified pricing:** (re-verified 21 November 2026 on apps.shopify.com/ecomxray; unchanged since 21 August 2026) Two tiers.
@@ -3176,7 +3183,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Shopify app that sends tracking numbers to PayPal and Stripe and adds a tracking page; paid plans from $9.99 a month.
 - **Best for:** Shopify stores that take PayPal or Stripe payments and want tracking numbers pushed to the payment account without copy pasting
 - **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/proveway-paypal-tracking-sync-review/
+- **Full review:** https://marketingandsalessoftware.com/proveway-paypal-tracking-sync-review.html
 
 ## PulseMonitor (pulsemonitor.io)
 - **Verified pricing:** (re-read 2026-11-25 on pulsemonitor.io/pricing, the documentation and the terms and refund policy, both now dated 25 November 2026: plans, prices, limits and refund rules unchanged; read 20…
@@ -4330,7 +4337,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-11-24 on apps.shopify.com/swiftnode-one, USD) One paid plan: Pro Conversion, $49 a month, unlimited conversion volume, 14 day free trial.
 - **Honest take:** Shopify app that sends conversions to Meta from the browser and the server and merges duplicates; $49 a month after a 14 day trial.
 - **Best for:** Shopify stores that advertise on Meta and want one app to run the browser pixel and server side events with duplicates merged
-- **Full review:** https://aibuildermarketplace.com/b2b/tracking-bridge-review/
+- **Full review:** https://marketingandsalessoftware.com/tracking-bridge-review.html
 
 ## Trackr (parceltrackr.com)
 - **Verified pricing:** (read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four tiers and no free plan, billed in USD every 30…

@@ -66,16 +66,429 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "stale",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "seat",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "team",
+     "name": "Team",
+     "model": "per_unit",
+     "annual_month": 15,
+     "monthly": 20,
+     "min_units": 3,
+     "evidence": "Team is $15 per seat a month billed annually, or $20 billed monthly, with a minimum of 3 billable users"
+    },
+    {
+     "id": "professional",
+     "name": "Professional",
+     "model": "per_unit",
+     "annual_month": 32,
+     "monthly": 36,
+     "min_units": 5,
+     "evidence": "Professional is $32 per seat annually, or $36 monthly, with a minimum of 5 billable users"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise is custom priced with a minimum of 25 billable users on an annual plan"
+    },
+    {
+     "id": "signature",
+     "name": "Signature",
+     "model": "quote",
+     "evidence": "a further Signature plan sits above it, on request"
+    }
+   ],
+   "notes": [
+    "Read-only users, commenters and form submitters are not billed (vendor FAQ).",
+    "Enterprise is sold from 25 billable users on an annual plan, at a quoted price.",
+    "Re-read 2026-11-30 on smartsuite.com/pricing: seat prices and minimums unchanged."
+   ],
+   "not_computable": [
+    "Storage over the plan limit is added automatically and billed in 100GB blocks at $10 a month."
+   ],
+   "rules_verified_at": "2026-12-01"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "smartsuite",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 540.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 45.0,
+       "professional": 160.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 540.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 45.0,
+       "professional": 160.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 540.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 45.0,
+       "professional": 160.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 75.0,
+      "billed": {
+       "amount": 900.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 75.0,
+       "professional": 160.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 150.0,
+      "billed": {
+       "amount": 1800.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 150.0,
+       "professional": 320.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 225.0,
+      "billed": {
+       "amount": 2700.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 225.0,
+       "professional": 480.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 300.0,
+      "billed": {
+       "amount": 3600.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 300.0,
+       "professional": 640.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 375.0,
+      "billed": {
+       "amount": 4500.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 375.0,
+       "professional": 800.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 750.0,
+      "billed": {
+       "amount": 9000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 750.0,
+       "professional": 1600.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1500.0,
+      "billed": {
+       "amount": 18000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 1500.0,
+       "professional": 3200.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Storage over the plan limit is added automatically and billed in 100GB blocks at $10 a month."
+    ]
+   },
+   "monthly": {
+    "product_id": "smartsuite",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 60.0,
+      "billed": {
+       "amount": 60.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 60.0,
+       "professional": 180.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 60.0,
+      "billed": {
+       "amount": 60.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 60.0,
+       "professional": 180.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 60.0,
+      "billed": {
+       "amount": 60.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 60.0,
+       "professional": 180.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 100.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 100.0,
+       "professional": 180.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 200.0,
+      "billed": {
+       "amount": 200.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 200.0,
+       "professional": 360.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 300.0,
+      "billed": {
+       "amount": 300.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 300.0,
+       "professional": 540.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 400.0,
+      "billed": {
+       "amount": 400.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 400.0,
+       "professional": 720.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 500.0,
+      "billed": {
+       "amount": 500.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 500.0,
+       "professional": 900.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1000.0,
+      "billed": {
+       "amount": 1000.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 1000.0,
+       "professional": 1800.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 2000.0,
+      "billed": {
+       "amount": 2000.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team": 2000.0,
+       "professional": 3600.0,
+       "enterprise": "quote",
+       "signature": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Storage over the plan limit is added automatically and billed in 100GB blocks at $10 a month."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -279,9 +692,9 @@
    "status": "open"
   },
   {
-   "question_id": "smartsuite:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "smartsuite:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Storage over the plan limit is added automatically and billed in 100GB blocks at $10 a month. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

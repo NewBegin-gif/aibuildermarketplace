@@ -1851,7 +1851,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/healthie-review/
 
 ## Heard (joinheard.com)
-- **Verified pricing:** (re-verified 2026-11-22 on joinheard.com/pricing, rendered, and in joinheard.com/llms.txt, and again 2026-11-25 by plain fetch of both; the Lite and Essential prices match the 27 October 20…
+- **Verified pricing:** (re-verified 2026-11-22 on joinheard.com/pricing, rendered, and in joinheard.com/llms.txt, again 2026-11-25 and 2026-12-01 by plain fetch of both; the Lite and Essential prices match the 27…
 - **Honest take:** Price the tier that actually includes filing.
 - **Best for:** therapists and health-and-wellness practice owners (SLPs, dieticians, chiropractors, audiologists, coaches, massage and physical therapists) who want books
 - **Flags:** Add-ons extra
@@ -3345,7 +3345,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/remote-coworker-review.html
 
 ## Remote People (remotepeople.com)
-- **Verified pricing:** (read 2026-11-12 and re-read unchanged 2026-11-22 and 2026-11-25 on their own pricing page.
+- **Verified pricing:** (read 2026-11-12 and re-read unchanged 2026-11-22, 2026-11-25 and 2026-12-01 on their own pricing page.
 - **Honest take:** Every rate is a 'from' price with no country-level figure, and recruitment fees charged as a share of salary can dwarf the subscription.
 - **Best for:** small and mid-size teams hiring a handful of people abroad, above all in the countries and salary ranges that EOR Select covers. Read on 12 November 2026, EOR Select starts at $199 per employee a month
 - **Flags:** Per-seat pricing, Annual commit
@@ -4099,7 +4099,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/surveysparrow-review.html
 
 ## Survicate (survicate.com)
-- **Verified pricing:** (read 2026-09-08 and re-read unchanged 2026-09-26, 2026-11-11, 2026-11-22 and 2026-11-25 (Growth from $56, Pro $349, Enterprise $569) in the plan data embedded in survicate.com/pricing; fro…
+- **Verified pricing:** (read 2026-09-08 and re-read unchanged 2026-09-26, 2026-11-11, 2026-11-22, 2026-11-25 and 2026-12-01 (Growth from $56, Pro $349, Enterprise $569) in the plan data embedded in survicate.com/…
 - **Honest take:** The plan is metered by response volume, not by surveys: a viral NPS month can push you a tier up, and the free plan's 30-day retention quietly deletes your history.
 - **Best for:** product and CX teams running always-on feedback (NPS, CSAT and in-app surveys) piped into the CRM and analytics stack they already use
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -4127,7 +4127,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/switchstation-review/
 
 ## Synthesia (synthesia.io)
-- **Verified pricing:** (re-read 25 November 2026: Starter $19 a month or $14 billed yearly ($168) and Pro $89 or $59 billed yearly ($708) are unchanged.
+- **Verified pricing:** (re-read 1 December 2026: Starter, Pro and Team list prices and the Pro credit ladder up to 48,000 credits at $676 a month are unchanged; the Black Friday and Cyber Week offer was still on …
 - **Honest take:** The minute caps are tight: Starter's 1,250 credits a month is roughly 10 to 12 minutes of finished video, and the meter counts seconds.
 - **Best for:** teams making talking-head training, explainer and onboarding videos without cameras, actors or editing
 - **Flags:** Usage-metered, Renewal jump, Add-ons extra, Free tier
@@ -4382,7 +4382,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/trainual-review/
 
 ## Tresorit (tresorit.com)
-- **Verified pricing:** (re-verified 2026-11-26 on tresorit.com/pricing/business: the euro yearly rates are unchanged at €28.80, €19.20 and €24; the euro monthly toggle did not load in that reading, so the €36, €2…
+- **Verified pricing:** (re-verified 2026-12-01 on tresorit.com/pricing/business, rendered with both billing toggles from a Netherlands locale: €36, €24 and €30 per user a month on monthly billing and €28.80, €19.…
 - **Honest take:** You pay the Swiss-E2EE premium (noticeably above mainstream clouds and above Proton Drive per GB) and the encryption trade-offs are inherent.
 - **Best for:** businesses and professionals with confidentiality obligations (legal, health, finance) that need end-to-end-encrypted storage, granular sharing controls and compliance features
 - **Flags:** Per-seat pricing, Add-ons extra

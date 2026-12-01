@@ -858,7 +858,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/claude-review.html
 
 ## Clay (clay.com)
-- **Verified pricing:** (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of t…
+- **Verified pricing:** (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verifie…
 - **Honest take:** Two honest catches: a steep learning curve (expect 2–4 weeks, many teams need a dedicated Clay expert), and credits that are hard to forecast at scale.
 - **Best for:** modern GTM and ops teams who want waterfall enrichment and custom research workflows, and have someone to own it
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -1318,7 +1318,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/ecomxray-review.html
 
 ## eDesk (edesk.com)
-- **Verified pricing:** (re-verified 2026-11-10, 2026-11-22 and 2026-11-25, seat prices unchanged) No free plan: 'Start for free' opens a 14-day full-feature trial with no credit card.
+- **Verified pricing:** (price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and…
 - **Honest take:** The per-agent price is the entry ticket, but the AI Agent charges $0.99 for every automated resolution on top, a variable line that scales with your ticket volume.
 - **Best for:** e-commerce and marketplace sellers who want one unified inbox across Amazon, eBay, Shopify and email: with order data and AI-assisted replies where support and revenue overlap
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra
@@ -1844,7 +1844,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/harbor-compliance-review.html
 
 ## Healthie (gethealthie.com)
-- **Verified pricing:** (re-verified 2026-11-15, 2026-11-22 and 2026-11-25 by plain fetch of gethealthie.com/healthie-pricing, tier prices unchanged; yearly billing saves 10%) The public ladder now starts at Essen…
+- **Verified pricing:** (price re-verified 2026-12-01 on gethealthie.com/healthie-pricing: Essentials $49.99 monthly or $45 yearly, Plus $129.99 or $115, Group $149.99+ or $135+, team members $50 per clinician, Cl…
 - **Honest take:** Two honest limits: it's pricier than alternatives with thin mid-tier options, and several users report slow customer service (sometimes a week or more to reply).
 - **Best for:** growing group practices (10+ clinicians) in health, wellness and nutrition that need multi-provider scheduling, telehealth and a real API to automate operations
 - **Flags:** Usage-metered, Add-ons extra
@@ -4688,7 +4688,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/webflow-review/
 
 ## WebinarGeek (webinargeek.com)
-- **Verified pricing:** (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise.
+- **Verified pricing:** (price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'sav…
 - **Honest take:** The friendly €59 headline is the annual rate for 75 viewers, and the real cost lives in add-ons.
 - **Best for:** marketing and sales teams running live and automated webinars in Europe who want a polished, GDPR-friendly platform with viewer-tier pricing
 - **Flags:** Add-ons extra, Annual commit
@@ -4730,7 +4730,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/wholesale-gorilla-review.html
 
 ## Wing Assistant (wingassistant.com)
-- **Verified pricing:** (re-verified 2026-11-21 and 2026-11-24 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time and $999 full-time unchanged) (re-verified 2026-08-17 and again on 2026…
+- **Verified pricing:** (price re-verified 2026-12-01 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time, $999 full-time, Executive Assistant $1,299 and Super Assistant $4,999 unchanged…
 - **Honest take:** You're renting a person, not automating a task: a good VA is real leverage, but only if you already have documented, delegatable work.
 - **Best for:** founders drowning in delegatable admin who have processes to hand off and want a managed VA without recruiting one themselves
 - **Full review:** https://officesoftwaremarketplace.com/wing-assistant-review.html

@@ -3492,7 +3492,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-11-23 on www.salesmessage.com/pricing, both billing modes, from the page's own tier data; earlier reads 8 August, 10 September, 13 October and 13 November 2026) Repriced since ou…
 - **Honest take:** Two things cost money here. First, calling runs on the same meter as texting (1 credit a minute, 2 a minute when forwarding), so voice minutes eat the allowance you budgeted for messages.
 - **Best for:** sales and service teams that want two-way texting and calling in one CRM-linked inbox, and can estimate their monthly credit burn, messages plus call minutes, before they sign
-- **Flags:** Usage-metered, Annual commit, Free tier
+- **Flags:** Usage-metered, Annual commit
 - **Full review:** https://zerotouchsupport.com/salesmessage-review.html
 
 ## SalesTarget.ai (salestarget.ai)

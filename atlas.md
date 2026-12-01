@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 714 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-11-30.
+All 714 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -786,7 +786,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Check the developer is Profitonium before you install.
 - **Best for:** Shopify stores with catalogues in the thousands that need descriptions, titles, meta tags and alt text written in bulk and in several languages, and have the discipline to check a sample before running the whole catalogue
 - **Flags:** Usage-metered, Add-ons extra, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/chatgpt-ai-product-description-review/
+- **Full review:** https://marketingandsalessoftware.com/chatgpt-ai-product-description-review.html
 
 ## Chatwith (chatwith.tools)
 - **Verified pricing:** (read 2026-11-24 on chatwith.tools/pricing.
@@ -3120,7 +3120,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The paid ladder rises fast: Starter at $49 buys only 100 SKUs, repricing waits for Pro at $99, and price updates run at most twice a day even on Enterprise.
 - **Best for:** e-commerce sellers monitoring competitor prices and repricing catalogs up to ~25,000 SKUs on rules or autopilot
 - **Flags:** Annual commit, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/pricefy-review/
+- **Full review:** https://marketingandsalessoftware.com/pricefy-review.html
 
 ## Printify (printify.com)
 - **Verified pricing:** (re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a…
@@ -3204,7 +3204,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Pythago bills per store, so every store you add adds a full subscription and the bill scales linearly: ten stores is $390 a month, twenty is $780, and there is no enterprise step that flattens the curve.
 - **Best for:** dropshippers running multiple Shopify stores who want real-time ROAS and ROI tracking plus AI product research in one dashboard
 - **Flags:** Usage-metered
-- **Full review:** https://aibuildermarketplace.com/b2b/pythago-review/
+- **Full review:** https://marketingandsalessoftware.com/pythago-review.html
 
 ## Qoyod (qoyod.com)
 - **Verified pricing:** (prices read 2026-08-18 in-browser on app.qoyod.com/home/select_plan_en; the marketing site returns 403 to plain fetches) Billed in Saudi riyal, which is pegged to the dollar at 3.75, so th…
@@ -4296,7 +4296,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Toggl's honesty problem is the good kind: the free tier is so capable that many teams never need to pay: the paid line is drawn exactly at 'do you bill clients' (budgets, rates, profitability).
 - **Best for:** freelancers, consultants and agencies that bill by the hour and want frictionless tracking with budgets, rates and profitability per project
 - **Flags:** Per-seat pricing, Add-ons extra, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/toggl-review/
+- **Full review:** https://officesoftwaremarketplace.com/toggl-review.html
 
 ## Top Echelon (topechelon.com)
 - **Verified pricing:** (2026-09-10, read on their own pricing page, both billing toggles; re-verified unchanged on 2026-10-06 and again on 2026-11-23) TE Recruit (the ATS and CRM) runs $79 per seat per month bill…

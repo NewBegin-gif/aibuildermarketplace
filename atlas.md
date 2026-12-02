@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 718 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-02.
+All 719 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-02.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -3066,6 +3066,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** small teams that want AI to pull priorities out of their inbox and turn goals into plans, and can test the free plan or 14-day trial before paying $28 a user a month
 - **Flags:** Per-seat pricing, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/plansom-review.html
+
+## Playout (playout.video)
+- **Verified pricing:** (read 2026-12-02 on playout.video/pricing, both billing views, USD per stream) Free: $0, one stream with the Playout watermark, 2 hours per session, no card.
+- **Honest take:** 24/7 livestream tool that plays your uploaded videos to YouTube, Twitch and other platforms; free plan with a watermark, paid plans from $19 a month billed yearly.
+- **Best for:** Channel owners and small shows who want a 24/7 stream from videos they already have, with a free plan to set it up first
+- **Flags:** Add-ons extra, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/playout-review/
 
 ## Plesk (plesk.com)
 - **Verified pricing:** (read 2026-08-30 on plesk.com/pricing from a US exit; re-verified 2026-09-20 and, for the euro figures, 2026-11-11 from the Netherlands against the page's own PleskPricing rate card, which …

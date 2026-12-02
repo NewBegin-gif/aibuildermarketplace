@@ -203,10 +203,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/all-in-one-seo-review.html
 
 ## Alli AI (alliai.com)
-- **Verified pricing:** (prices re-verified 2026-09-19 on alliai.com/pricing) Billed in USD, no free tier, a 10-day free trial on every plan and cancellation from the dashboard at any time.
+- **Verified pricing:** (prices re-verified 2026-09-19 on alliai.com/pricing, and again on 2026-12-02 through a text render of the same page, when every Business and Agency figure below was unchanged) Billed in US…
 - **Honest take:** The entry is $299 a month paid monthly, agency-grade automation priced accordingly, and every tier meters on FOUR axes at once (sites, seats, keywords, pages).
 - **Best for:** consultants and agencies managing SEO across a portfolio of client sites who want bulk on-page changes, optimization rules and keyword tracking from one dashboard
-- **Flags:** Add-ons extra
+- **Flags:** Add-ons extra, Annual commit
 - **Full review:** https://marketingandsalessoftware.com/alli-ai-review.html
 
 ## Alohi (alohi.com)
@@ -2452,7 +2452,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** Read on their own pricing page, 6 September 2026, and again, unchanged, 25 September 2026.
 - **Honest take:** Without the paid AI add-on, flows are button-and-script based: type something unexpected and the bot falls back.
 - **Best for:** creators and brands running comment-to-DM and multi-channel (Instagram, Messenger, WhatsApp) marketing funnels: its killer feature works reliably
-- **Flags:** Add-ons extra, Free tier
+- **Flags:** Usage-metered, Add-ons extra, Free tier
 - **Full review:** https://marketingandsalessoftware.com/manychat-review.html
 
 ## MarketerHire (marketerhire.com)

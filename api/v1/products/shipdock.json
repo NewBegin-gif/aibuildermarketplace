@@ -114,15 +114,246 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "lite",
+     "name": "Lite",
+     "model": "per_unit",
+     "monthly": 9.99,
+     "annual_year": 107.88,
+     "evidence": "On the listing Lite is $9.99 a month ($107.88 a year)"
+    },
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "per_unit",
+     "monthly": 14.99,
+     "annual_year": 161.89,
+     "evidence": "Basic $14.99 ($161.89)"
+    },
+    {
+     "id": "shopify-plus",
+     "name": "Shopify Plus",
+     "model": "per_unit",
+     "monthly": 24.99,
+     "annual_year": 269.89,
+     "evidence": "Shopify Plus $24.99 ($269.89)"
+    }
+   ],
+   "not_computable": [
+    "Lite exports orders to CSV only; Basic is the first tier that prints shipping labels",
+    "Shopify Plus moves the pickup-point widget into checkout and only fits a Shopify Plus store",
+    "inside the app (test session 17 November 2026) the billing page showed two plans, Lite $9.99 and Full $14.99, or $8.99 and $13.49 a month billed annually, and no Shopify Plus plan"
+   ],
+   "notes": [
+    "Shopify App Store listing prices, read 17 November 2026; charges in USD, recurring every 30 days; the in-app billing page names the label tier Full instead of Basic."
+   ],
+   "rules_verified_at": "2026-12-02"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "shipdock",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 8.99,
+      "billed": {
+       "amount": 107.88,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 8.99,
+       "basic": 13.49,
+       "shopify-plus": 22.49
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 17.98,
+      "billed": {
+       "amount": 215.76,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 17.98,
+       "basic": 26.98,
+       "shopify-plus": 44.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 26.97,
+      "billed": {
+       "amount": 323.64,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 26.97,
+       "basic": 40.47,
+       "shopify-plus": 67.47
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 44.95,
+      "billed": {
+       "amount": 539.4,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 44.95,
+       "basic": 67.45,
+       "shopify-plus": 112.45
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 89.9,
+      "billed": {
+       "amount": 1078.8,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 89.9,
+       "basic": 134.91,
+       "shopify-plus": 224.91
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Lite exports orders to CSV only; Basic is the first tier that prints shipping labels",
+     "Shopify Plus moves the pickup-point widget into checkout and only fits a Shopify Plus store",
+     "inside the app (test session 17 November 2026) the billing page showed two plans, Lite $9.99 and Full $14.99, or $8.99 and $13.49 a month billed annually, and no Shopify Plus plan"
+    ]
+   },
+   "monthly": {
+    "product_id": "shipdock",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 9.99,
+      "billed": {
+       "amount": 9.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 9.99,
+       "basic": 14.99,
+       "shopify-plus": 24.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 19.98,
+      "billed": {
+       "amount": 19.98,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 19.98,
+       "basic": 29.98,
+       "shopify-plus": 49.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 29.97,
+      "billed": {
+       "amount": 29.97,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 29.97,
+       "basic": 44.97,
+       "shopify-plus": 74.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 49.95,
+      "billed": {
+       "amount": 49.95,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 49.95,
+       "basic": 74.95,
+       "shopify-plus": 124.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 99.9,
+      "billed": {
+       "amount": 99.9,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 99.9,
+       "basic": 149.9,
+       "shopify-plus": 249.9
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Lite exports orders to CSV only; Basic is the first tier that prints shipping labels",
+     "Shopify Plus moves the pickup-point widget into checkout and only fits a Shopify Plus store",
+     "inside the app (test session 17 November 2026) the billing page showed two plans, Lite $9.99 and Full $14.99, or $8.99 and $13.49 a month billed annually, and no Shopify Plus plan"
+    ]
+   }
+  }
  },
  "unknowns": [
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -152,9 +383,21 @@
    "status": "open"
   },
   {
-   "question_id": "shipdock:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "shipdock:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Lite exports orders to CSV only; Basic is the first tier that prints shipping labels. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "shipdock:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Shopify Plus moves the pickup-point widget into checkout and only fits a Shopify Plus store. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "shipdock:pricing_gap_3",
+   "key": "pricing_gap_3",
+   "question": "Our price check could not put a number on this part of the cost: inside the app (test session 17 November 2026) the billing page showed two plans, Lite $9.99 and Full $14.99, or $8.99 and $13.49 a month billed annually, and no Shopify Plus plan. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

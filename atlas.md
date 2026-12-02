@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 718 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-01.
+All 718 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-02.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -90,7 +90,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Post-purchase upsells only move the needle with steady order volume and a sensible complementary-offer strategy: bolt it onto a store with little traffic and there's nothing to upsell.
 - **Best for:** Shopify stores with steady order volume that want to lift average order value with one-click post-purchase and checkout upsells
 - **Flags:** Usage-metered
-- **Full review:** https://aibuildermarketplace.com/b2b/aftersell-review/
+- **Full review:** https://marketingandsalessoftware.com/aftersell-review.html
 
 ## AgencyAnalytics (agencyanalytics.com)
 - **Verified pricing:** One published rate: $20 USD per client / month billed annually, with no clients included in the base, so cost scales directly with your roster (24 clients cost $480 a month; from 25 clients…
@@ -3540,7 +3540,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Almost three years on the App Store and one review.
 - **Best for:** Shopify merchants who want ready-made theme sections and the occasional AI-generated layout inside the native theme editor, and who can live with an app that has almost no public track record
 - **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/section-library-review/
+- **Full review:** https://marketingandsalessoftware.com/section-library-review.html
 
 ## Section Store (apps.shopify.com)
 - **Verified pricing:** (read 2026-11-25 on apps.shopify.com/section-factory, USD) Section Store: free to install, free sections, premium sections for a one time charge (about $9 each in our test).
@@ -4365,7 +4365,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Per-user pricing is honest and simple, but it means the cost scales linearly with headcount: a ten-person crew is a real monthly number, not the single-seat sticker.
 - **Best for:** electricians, plumbers, HVAC and other trades businesses that want quoting, scheduling, job tracking and invoicing from the field in one simple app
 - **Flags:** Per-seat pricing, Add-ons extra
-- **Full review:** https://aibuildermarketplace.com/b2b/tradify-review/
+- **Full review:** https://officesoftwaremarketplace.com/tradify-review.html
 
 ## Trainerize (trainerize.com)
 - **Verified pricing:** (re-verified 2026-09-27 on www.trainerize.com/pricing in the browser pane, both billing toggles and every seat selector operated; prices in USD and subject to applicable taxes, annual plans…
@@ -4774,7 +4774,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The $7-per-100-prospects unit reads cheap, but a real outbound motion stacks add-ons fast.
 - **Best for:** outbound teams that want usage-priced cold email plus LinkedIn outreach, with unlimited seats and email accounts included instead of per-user fees
 - **Flags:** Usage-metered, Add-ons extra
-- **Full review:** https://aibuildermarketplace.com/b2b/woodpecker-review/
+- **Full review:** https://marketingandsalessoftware.com/woodpecker-review.html
 
 ## WordPerfect Office (wordperfect.com)
 - **Verified pricing:** (read 2026-10-22 on the WordPerfect product pages at wordperfect.com, US English; dollar prices) WordPerfect Office is sold as a one-time purchase, not a subscription.

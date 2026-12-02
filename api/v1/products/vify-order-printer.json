@@ -9,16 +9,16 @@
  "summary": "Shopify invoice and order printer app: customisable PDF invoices, packing slips, refunds, quotes and B2B invoices with VAT numbers, in several languages and currencies, with bulk printing and automatic invoice emails.",
  "best_for": "Shopify stores that want branded PDF invoices, packing slips and refunds emailed automatically with each order, including B2B and multi-language invoices",
  "skip_if": "you only print an occasional packing slip, which a free app covers, or you need a confirmed e-invoicing format before you know which plan includes it",
- "honest_knock": "Free only reaches your 50 latest orders and keeps Vify's branding; unlimited orders and automatic invoice emails start on the $10.99 Starter plan, and invoices from your own sender address on the $29.99 Premium plan. The listing advertises Peppol, ZUGFeRD and Factur-X e-invoicing and B2B VAT numbers without saying which plan includes them, and the developer API on the $69.99 plan is still listed as coming soon. We have not used the app ourselves.",
+ "honest_knock": "Free only reaches your 50 latest orders and keeps Vify's branding; unlimited orders and automatic invoice emails start on the $8.99 Starter plan, and invoices from your own sender address on the $29.99 Premium plan. The listing advertises Peppol, ZUGFeRD and Factur-X e-invoicing and B2B VAT numbers without saying which plan includes them, and the developer API on the $69.99 plan is still listed as coming soon. We have not used the app ourselves.",
  "pricing": {
   "status": "public",
-  "entry_price": "$10.99",
-  "entry_price_terms": "Starter · per month, or $109 a year",
+  "entry_price": "$8.99",
+  "entry_price_terms": "Starter · per month, or $89 a year",
   "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-10-11 on the Shopify App Store listing apps.shopify.com/vify-order-printer, USD; the listing says recurring charges are billed every 30 days) Four plans. Free: freely customised templates, the 50 latest orders, PDF invoice download for customers on the storefront, auto-detected address formats, draft orders and 24/7 support. Starter is $10.99 a month or $109 a year (the listing says save 17%) and adds bulk processing, branding removal, unlimited orders, automatic PDF invoices by email, invoice editing, custom invoice numbers and language detection. Premium is $29.99 a month or $299 a year and adds more templates, custom invoices and quotes, a custom sender email, commercial invoices, product metafields and free customisation. Ultimate is $69.99 a month or $699 a year and adds priority live chat support and free custom templates tailored to your design; its developer API is listed as coming soon. Every paid plan has a 14-day free trial. The listing also says the app supports the European e-invoicing standards Peppol, ZUGFeRD and Factur-X and captures customer VAT numbers on B2B invoices, without saying which plan those belong to.",
-  "verified_at": "2026-10-11",
+  "notes": "(price re-verified 2026-12-02 on the Shopify App Store listing: Starter is now $8.99 a month or $89 a year, where our 11 October read had $10.99 and $109. The listing now matches the $8.99 our hands-on test saw inside the app. Free, Premium $29.99 or $299 a year, Ultimate $69.99 or $699 a year, the 14-day trials, the 30-day billing note and the coming-soon API are unchanged) (read 2026-10-11 on the Shopify App Store listing apps.shopify.com/vify-order-printer, USD; the listing says recurring charges are billed every 30 days) Four plans. Free: freely customised templates, the 50 latest orders, PDF invoice download for customers on the storefront, auto-detected address formats, draft orders and 24/7 support. Starter is $8.99 a month or $89 a year (the listing says save 18%) and adds bulk processing, branding removal, unlimited orders, automatic PDF invoices by email, invoice editing, custom invoice numbers and language detection. Premium is $29.99 a month or $299 a year and adds more templates, custom invoices and quotes, a custom sender email, commercial invoices, product metafields and free customisation. Ultimate is $69.99 a month or $699 a year and adds priority live chat support and free custom templates tailored to your design; its developer API is listed as coming soon. Every paid plan has a 14-day free trial. The listing also says the app supports the European e-invoicing standards Peppol, ZUGFeRD and Factur-X and captures customer VAT numbers on B2B invoices, without saying which plan those belong to.",
+  "verified_at": "2026-12-02",
   "source_url": "https://apps.shopify.com/vify-order-printer",
   "schema_offer": {
    "price": 10.99,
@@ -58,16 +58,384 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Free: freely customised templates, the 50 latest orders"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "per_unit",
+     "monthly": 8.99,
+     "annual_status": "unknown",
+     "evidence": "Starter is $8.99 a month or $89 a year"
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "per_unit",
+     "monthly": 29.99,
+     "annual_status": "unknown",
+     "evidence": "Premium is $29.99 a month or $299 a year"
+    },
+    {
+     "id": "ultimate",
+     "name": "Ultimate",
+     "model": "per_unit",
+     "monthly": 69.99,
+     "annual_status": "unknown",
+     "evidence": "Ultimate is $69.99 a month or $699 a year"
+    }
+   ],
+   "notes": [
+    "A Shopify app is billed per store that installs it; the listing says recurring charges are billed every 30 days.",
+    "Yearly prices are $89, $299 and $699; they are not computed here.",
+    "Read 2 December 2026 on the App Store listing: Starter dropped from $10.99 to $8.99 a month."
+   ],
+   "not_computable": [
+    "Yearly billing ($89, $299 and $699 a year) is not modelled here."
+   ],
+   "rules_verified_at": "2026-12-02"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "vify-order-printer",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "ultimate": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "ultimate": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "ultimate": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "ultimate": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "ultimate": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Yearly billing ($89, $299 and $699 a year) is not modelled here."
+    ],
+    "measured": [
+     {
+      "claim": "Starter $10.99",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Plans page shows STARTER at $8.99 USD/Month (monthly) and the Shopify screen shows $8,99 USD every 30 days; the listing and the dossier name $10.99. The Yearly view was not opened.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vify-order-printer-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "Dossier Starter price versus the Starter card and the approval screen.",
+      "status": "contradicted",
+      "buying_consequence": "The monthly price of Starter in the app is lower than the dossier price.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/vify-order-printer-review.html"
+     },
+     {
+      "claim": "Print invoice",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "An invoice for the test order #1001 opened about 1 minute after the start of the install and 3 clicks from the order list, as an HTML print view; the tab stayed on the print dialog and the real PDF was not opened, so the evidence image is our own local rendering.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vify-order-printer-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "Dossier invoice wording versus the invoice print page of one test order; the PDF itself was not opened.",
+      "status": "confirmed",
+      "buying_consequence": "An invoice for an order is quick to get, but we did not see the real PDF file.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vify-order-printer-review.html"
+     },
+     {
+      "claim": "Branding removal",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Free invoice carries Created by VIFY and a LOGO placeholder, and Starter lists Branding removal; the removal itself was not tried and the app also offers verification of the store to get it for free.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vify-order-printer-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "Dossier branding wording versus the Free invoice and the Starter list; removal was not tried.",
+      "status": "confirmed",
+      "buying_consequence": "Branding sits on the Free invoice and is listed as removed from Starter; removing it was not tried.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vify-order-printer-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "vify-order-printer",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 8.99,
+       "premium": 29.99,
+       "ultimate": 69.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 17.98,
+      "billed": {
+       "amount": 17.98,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 17.98,
+       "premium": 59.98,
+       "ultimate": 139.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 26.97,
+      "billed": {
+       "amount": 26.97,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 26.97,
+       "premium": 89.97,
+       "ultimate": 209.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 44.95,
+      "billed": {
+       "amount": 44.95,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 44.95,
+       "premium": 149.95,
+       "ultimate": 349.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 89.9,
+      "billed": {
+       "amount": 89.9,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 89.9,
+       "premium": 299.9,
+       "ultimate": 699.9
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Yearly billing ($89, $299 and $699 a year) is not modelled here."
+    ],
+    "measured": [
+     {
+      "claim": "Starter $10.99",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Plans page shows STARTER at $8.99 USD/Month (monthly) and the Shopify screen shows $8,99 USD every 30 days; the listing and the dossier name $10.99. The Yearly view was not opened.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vify-order-printer-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "Dossier Starter price versus the Starter card and the approval screen.",
+      "status": "contradicted",
+      "buying_consequence": "The monthly price of Starter in the app is lower than the dossier price.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/vify-order-printer-review.html"
+     },
+     {
+      "claim": "Print invoice",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "An invoice for the test order #1001 opened about 1 minute after the start of the install and 3 clicks from the order list, as an HTML print view; the tab stayed on the print dialog and the real PDF was not opened, so the evidence image is our own local rendering.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vify-order-printer-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "Dossier invoice wording versus the invoice print page of one test order; the PDF itself was not opened.",
+      "status": "confirmed",
+      "buying_consequence": "An invoice for an order is quick to get, but we did not see the real PDF file.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vify-order-printer-review.html"
+     },
+     {
+      "claim": "Branding removal",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Free invoice carries Created by VIFY and a LOGO placeholder, and Starter lists Branding removal; the removal itself was not tried and the app also offers verification of the store to get it for free.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vify-order-printer-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "Dossier branding wording versus the Free invoice and the Starter list; removal was not tried.",
+      "status": "confirmed",
+      "buying_consequence": "Branding sits on the Free invoice and is listed as removed from Starter; removing it was not tried.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vify-order-printer-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-17; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -542,9 +910,9 @@
    "status": "open"
   },
   {
-   "question_id": "vify-order-printer:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "vify-order-printer:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Yearly billing ($89, $299 and $699 a year) is not modelled here. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

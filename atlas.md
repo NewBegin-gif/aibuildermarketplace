@@ -1062,7 +1062,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/crowdstrike-review.html
 
 ## Database Mart (databasemart.com)
-- **Verified pricing:** (read 2026-11-25 on databasemart.com/pricing and its Black Friday page) Windows VPS, which includes the Microsoft licence, runs from $8.99 to $63.99 at regular monthly rates.
+- **Verified pricing:** (price re-verified 2026-12-02 on databasemart.com/pricing during the Cyber Monday sale, whose banner says up to 80% off: rows marked 'save N%' are sale prices, for example the Lite dedicate…
 - **Honest take:** Older Xeon E3/E5 processors sit under most GPU servers, many with a 100Mbps port, and every server is in Dallas, Texas.
 - **Best for:** developers, trading desks and small AI teams that want a cheap US-hosted VPS, a Windows VPS with the licence included, or a GPU server that runs all month at a flat price
 - **Flags:** Add-ons extra
@@ -1865,8 +1865,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/hello-bar-review.html
 
 ## Help Scout (helpscout.com)
-- **Verified pricing:** (read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 100 contacts a month, with 10 saved replies and 10 ta…
-- **Honest take:** Free stops at 100 contacts a month; Pro needs at least 10 users.
+- **Verified pricing:** (price re-verified 2026-12-02 on helpscout.com/pricing, monthly and annual cards, comparison table and FAQ: Standard $25 annual or $30 monthly, Plus $45 or $54, Pro $75 or $90, Inbox and Do…
+- **Honest take:** Free stops at 25 contacts a month; Pro needs at least 10 users.
 - **Best for:** small and mid-sized support teams that want an email-first shared inbox with live chat and a help centre, priced per user without a minimum below Pro
 - **Flags:** Per-seat pricing, Add-ons extra, Annual commit, Free tier
 - **Full review:** https://zerotouchsupport.com/help-scout-review.html
@@ -2421,7 +2421,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/lumencart-review.html
 
 ## Lusha (lusha.com)
-- **Verified pricing:** (read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and …
+- **Verified pricing:** (price re-verified 2026-12-02 on lusha.com/pricing: Free $0 with 40 credits a month; Starter $37.45 yearly or $49.90 monthly, Pro $52.45 or $69.90, Premium $299.95 or $399.90; 4,800, 7,200 …
 - **Honest take:** A phone number costs 5 credits; Starter's 400 monthly credits buy 80 phones.
 - **Best for:** sales reps and small B2B teams who want verified emails and direct dials from a Chrome extension on LinkedIn and company sites, paid by the credit
 - **Flags:** Usage-metered, Free tier
@@ -4519,7 +4519,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/usertrail-review.html
 
 ## Vanity Number (vanitynumber.com)
-- **Verified pricing:** (read 2026-10-11 on vanitynumber.com and its FAQ page, USD) VanityNumber.com sells memorable North American local and toll-free phone numbers as a one-time purchase, not phone service.
+- **Verified pricing:** (price re-verified 2026-12-02 on the vanitynumber.com home page: numbers from $99.99, the price bands, on-sale listings at $199.99 and $200, VIP listings at $2,000 to $3,000 and the 30% off…
 - **Honest take:** A one-time fee buys the number only; your carrier still bills the line, and refunds are not possible.
 - **Best for:** US and Canadian businesses that want a memorable local or toll-free number for advertising, vehicles or signage and keep it on the carrier they already use
 - **Full review:** https://zerotouchsupport.com/vanity-number-review.html
@@ -4581,8 +4581,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/vidpal-review.html
 
 ## Vify Order Printer (vify.io)
-- **Verified pricing:** (read 2026-10-11 on the Shopify App Store listing apps.shopify.com/vify-order-printer, USD; the listing says recurring charges are billed every 30 days) Four plans.
-- **Honest take:** Free covers only the 50 latest orders; automatic invoice emails and unlimited orders start at $10.99 a month.
+- **Verified pricing:** (price re-verified 2026-12-02 on the Shopify App Store listing: Starter is now $8.99 a month or $89 a year, where our 11 October read had $10.99 and $109.
+- **Honest take:** Free covers only the 50 latest orders; automatic invoice emails and unlimited orders start at $8.99 a month.
 - **Best for:** Shopify stores that want branded PDF invoices, packing slips and refunds emailed automatically with each order, including B2B and multi-language invoices
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/vify-order-printer-review.html

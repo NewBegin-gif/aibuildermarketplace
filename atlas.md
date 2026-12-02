@@ -632,7 +632,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/brevo-review/
 
 ## Bright Data (brightdata.com)
-- **Verified pricing:** Usage-based (re-verified 2026-10-02): residential proxies start at $4.00/GB with no commitment, against a struck-through $8 — the $2.50/GB rate the overview page leads with is the $1,999/mo…
+- **Verified pricing:** (price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $…
 - **Honest take:** The per-GB meter looks small until you multiply by real scraping volume, and the committed tiers only pay off if your usage is steady.
 - **Best for:** data teams and enterprises with real, ongoing web-data needs (pricing intelligence, market research) that justify committed volume and pass use-case vetting
 - **Flags:** Usage-metered, Free tier
@@ -1551,7 +1551,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/feedyio-review.html
 
 ## Filevine (filevine.com)
-- **Verified pricing:** (2026-08-29 to 2026-10-06, read on their own pricing page) No prices are shown.
+- **Verified pricing:** (re-verified 2026-12-02: filevine.com/pricing still says all packages are custom built and sends you to sales for a quote; LOIS Explore is still offered as the free way in with no credit ca…
 - **Honest take:** Nothing is priced, so everything is negotiable, which cuts both ways.
 - **Best for:** law firms past the point where a general project tool works, with enough matters that case-specific workflows and intake tracking pay back a negotiated annual contract
 - **Flags:** Hidden pricing
@@ -1599,7 +1599,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/flexiquiz-review.html
 
 ## Flippa (flippa.com)
-- **Verified pricing:** (re-verified 2026-09-03 on their own pricing page, USD, and unchanged band by band on 2026-09-29) Sellers pay an upfront listing fee plus a success fee when the business sells, and BOTH cha…
+- **Verified pricing:** (price re-verified 2026-12-02 on flippa.com/pricing, band by band: the listing fees below $100K, every success-fee step and the buyer subscription at $49 a month or $490 a year are unchange…
 - **Honest take:** The real cost is the success fee, and it's a flat bracket rate on the whole sale price, not marginal: a mid-five-figure sale can hand over a four- to five-figure commission.
 - **Best for:** buyers and sellers of small-to-mid online businesses, SaaS, apps and domains who want the largest marketplace and are comfortable doing their own due diligence
 - **Flags:** Usage-metered
@@ -2574,7 +2574,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/motionui-review/
 
 ## Motive (gomotive.com)
-- **Verified pricing:** (2026-08-30 and 2026-10-04, read on their own pricing page) No prices are shown.
+- **Verified pricing:** (re-verified 2026-12-02: gomotive.com/pricing still redirects to the get-in-touch lead form and publishes no price) (2026-08-30 and 2026-10-04, read on their own pricing page) No prices are…
 - **Honest take:** A pricing page with a form where the prices should be.
 - **Best for:** fleets large enough that ELD compliance and dash-cam evidence are already costing you money, and who will negotiate a quote rather than accept the first one
 - **Flags:** Hidden pricing
@@ -3165,7 +3165,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/proposall-review.html
 
 ## ProtectMyOrder (protectmyorder.com)
-- **Verified pricing:** (re-read 2026-09-18 and again on 2026-10-05) The App Store route has closed.
+- **Verified pricing:** (price re-verified 2026-12-02: the Shopify App Store listing still says the app is not currently available, and protectmyorder.com/pricing is unchanged at 19.99%, 24.99% and 44.99% of upsel…
 - **Honest take:** Read on 18 September, on 5 October and again in our own test session on 17 November 2026, the Shopify App Store listing for this app is gone.
 - **Best for:** nobody for now: we do not recommend ProtectMyOrder while it is no longer listed in the Shopify App Store (checked 17 November 2026)
 - **Flags:** Usage-metered

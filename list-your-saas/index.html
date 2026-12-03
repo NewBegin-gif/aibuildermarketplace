@@ -186,7 +186,7 @@
       <span class="vp-mini">Shown on Founding partner pages</span>
       <label for="lys-price_from">Pricing (from), must match your live pricing page</label><input id="lys-price_from" name="price_from" maxlength="60" placeholder="e.g. Free plan + paid from $19/mo">
       <label for="lys-logo_url">Logo URL (direct image link, square works best)</label><input id="lys-logo_url" name="logo_url" maxlength="300" type="url">
-      <label for="lys-shots">Screenshot URLs (up to 3, comma-separated direct image links)</label><input id="lys-shots" name="shots" maxlength="900" placeholder="https://…/screen1.png, https://…/screen2.png">
+      <label for="lys-shots">Screenshot URLs (up to 5, comma-separated direct image links)</label><input id="lys-shots" name="shots" maxlength="900" placeholder="https://…/screen1.png, https://…/screen2.png">
       <label for="lys-coupon_code">Exclusive reader code (optional)</label><input id="lys-coupon_code" name="coupon_code" maxlength="40" placeholder="e.g. AIBM20" style="text-transform:uppercase">
       <label for="lys-coupon_deal">What the code gives (exactly, including when the normal rate returns)</label><input id="lys-coupon_deal" name="coupon_deal" maxlength="160" placeholder="e.g. 20% off the first 3 months of the Pro plan">
     </div>
@@ -296,7 +296,7 @@
     m.textContent = 'Sending…';
     var p = plan();
     var pr = f.querySelector('input[name=paid_review]:checked');
-    var shots = (f.shots.value || '').split(',').map(function(s){return s.trim();}).filter(function(s){return s.indexOf('http')===0;}).slice(0,3);
+    var shots = (f.shots.value || '').split(',').map(function(s){return s.trim();}).filter(function(s){return s.indexOf('http')===0;}).slice(0,5);
     var addons = f.addon_audit.checked ? ['audit'] : [];
     fetch('https://api.aibuildermarketplace.com/listing', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({website:f.website.value, name:f.name.value, tagline:f.tagline.value, category:f.category.value,

@@ -5,7 +5,7 @@
  "research_status": "researched",
  "vendor_domain": "backlog.com",
  "category": "Operations & Workflow",
- "task": null,
+ "task": "Projects, planning & team workflow",
  "summary": "Project management with tasks, a board, Git and Subversion hosting and Gantt charts on paid plans, free for up to 10 users and 1 project.",
  "best_for": "Small teams and developer-heavy teams that want tasks, a board and Git or Subversion in one tool, with a free plan to try first",
  "skip_if": "you run more than one project on a zero budget, or you need proof that export, Git and cancelling work before you commit",
@@ -66,16 +66,512 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 10,
+     "evidence": "Free: $0, up to 10 users, 1 project"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "monthly": 35,
+     "annual_status": "unknown",
+     "max_units": 30,
+     "evidence": "Starter: $35, up to 30 users, 5 projects"
+    },
+    {
+     "id": "standard",
+     "name": "Standard",
+     "model": "flat",
+     "monthly": 100,
+     "annual_status": "unknown",
+     "evidence": "Standard: $100, unlimited users, 100 projects"
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "flat",
+     "monthly": 175,
+     "annual_status": "unknown",
+     "evidence": "Premium: $175, unlimited users and projects"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise: on request"
+    }
+   ],
+   "notes": [
+    "Prices are the monthly billing view, a flat price per workspace, not per user; the plans differ in user, project and storage limits.",
+    "Yearly billing saves 17 percent according to the page; the yearly amounts are not in our notes, so they are not computed."
+   ],
+   "not_computable": [
+    "Yearly billing (17 percent saving, amounts not read)",
+    "AI credit packages (Light $60, Basic $130, Advanced $210 a month)"
+   ],
+   "rules_verified_at": "2026-12-03"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "backlog",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "standard": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Yearly billing (17 percent saving, amounts not read)",
+     "AI credit packages (Light $60, Basic $130, Advanced $210 a month)"
+    ],
+    "measured": [
+     {
+      "claim": "Free forever: 10 users and 1 project",
+      "claim_source": "https://nulab.com/pricing/backlog/",
+      "claim_read_on": "2026-12-02",
+      "observed": "We created one project and one issue on the free plan. The Gantt chart showed an upgrade prompt for Standard, Premium or On-Premise.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/backlog-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "The free plan covers one small project; planning with a Gantt chart needs Standard.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-12-03",
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/backlog-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "backlog",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 35.0,
+      "billed": {
+       "amount": 35.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 35.0,
+      "billed": {
+       "amount": 35.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 35.0,
+      "billed": {
+       "amount": 35.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 35.0,
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 100.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 100.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "standard": 100.0,
+       "premium": 175.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     },
+     {
+      "from_units": 25,
+      "to_units": 50,
+      "from_plan": "starter",
+      "to_plan": "standard",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Standard"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Yearly billing (17 percent saving, amounts not read)",
+     "AI credit packages (Light $60, Basic $130, Advanced $210 a month)"
+    ],
+    "measured": [
+     {
+      "claim": "Free forever: 10 users and 1 project",
+      "claim_source": "https://nulab.com/pricing/backlog/",
+      "claim_read_on": "2026-12-02",
+      "observed": "We created one project and one issue on the free plan. The Gantt chart showed an upgrade prompt for Standard, Premium or On-Premise.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/backlog-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "The free plan covers one small project; planning with a Gantt chart needs Standard.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-12-03",
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/backlog-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-12-02; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -126,7 +622,7 @@
     "status": "confirmed",
     "buying_consequence": "The free plan covers one small project; planning with a Gantt chart needs Standard.",
     "buyer_direction": null,
-    "claim_changed_on": null
+    "claim_changed_on": "2026-12-03"
    }
   ],
   "exit_test": {
@@ -239,7 +735,7 @@
       "status": "confirmed",
       "buying_consequence": "The free plan covers one small project; planning with a Gantt chart needs Standard.",
       "buyer_direction": null,
-      "claim_changed_on": null
+      "claim_changed_on": "2026-12-03"
      }
     ],
     "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
@@ -292,9 +788,15 @@
    "status": "open"
   },
   {
-   "question_id": "backlog:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "backlog:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Yearly billing (17 percent saving, amounts not read). Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "backlog:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: AI credit packages (Light $60, Basic $130, Advanced $210 a month). Can you publish the price or the rule?",
    "status": "open"
   }
  ],

@@ -187,6 +187,7 @@
       <label for="lys-price_from">Pricing (from), must match your live pricing page</label><input id="lys-price_from" name="price_from" maxlength="60" placeholder="e.g. Free plan + paid from $19/mo">
       <label for="lys-logo_url">Logo URL (direct image link, square works best)</label><input id="lys-logo_url" name="logo_url" maxlength="300" type="url">
       <label for="lys-shots">Screenshot URLs (up to 5, comma-separated direct image links)</label><input id="lys-shots" name="shots" maxlength="900" placeholder="https://…/screen1.png, https://…/screen2.png">
+      <label for="lys-demo">Demo video URL (optional; YouTube, Vimeo, Loom or a page on your own site, https only)</label><input id="lys-demo" name="demo_url" maxlength="300" type="url" placeholder="https://www.youtube.com/watch?v=…">
       <label for="lys-coupon_code">Exclusive reader code (optional)</label><input id="lys-coupon_code" name="coupon_code" maxlength="40" placeholder="e.g. AIBM20" style="text-transform:uppercase">
       <label for="lys-coupon_deal">What the code gives (exactly, including when the normal rate returns)</label><input id="lys-coupon_deal" name="coupon_deal" maxlength="160" placeholder="e.g. 20% off the first 3 months of the Pro plan">
     </div>
@@ -308,7 +309,7 @@
     var addons = f.addon_audit.checked ? ['audit'] : [];
     fetch('https://api.aibuildermarketplace.com/listing', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({website:f.website.value, name:f.name.value, tagline:f.tagline.value, category:f.category.value,
-        desc:f.desc.value, price_from:f.price_from.value, url:f.url.value, logo_url:f.logo_url.value, shot_urls:shots, email:f.email.value,
+        desc:f.desc.value, price_from:f.price_from.value, url:f.url.value, logo_url:f.logo_url.value, shot_urls:shots, demo_url:(f.demo_url.value||'').trim(), email:f.email.value,
         coupon_code:(f.coupon_code.value||'').toUpperCase().trim(), coupon_deal:f.coupon_deal.value,
         plan:p, addons:addons, paid_review:(p==='partner' && pr) ? pr.value : '',
         bron:window.__vfBron||'', claim_slug:window.__vfClaim||''})})

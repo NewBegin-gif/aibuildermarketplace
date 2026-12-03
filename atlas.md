@@ -399,7 +399,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Project management tool with tasks, a board, Git and Subversion hosting and a Gantt chart on paid plans; free for up to 10 users and 1 project, paid plans priced per plan from $35 a month.
 - **Best for:** Small teams and developer-heavy teams that want tasks, a board and Git or Subversion in one tool, with a free plan to try first
 - **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/backlog-review/
+- **Full review:** https://officesoftwaremarketplace.com/backlog-review.html
 
 ## BackupMaster (backupmaster.io)
 - **Verified pricing:** (read 2026-08-22 on apps.shopify.com/backup-master) Four tiers, each paid one with a 7-day free trial.
@@ -2094,7 +2094,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Field service software with quotes, invoices, online booking and payments; 14-day free trial, paid plans from $29 a month billed yearly for 1 user.
 - **Best for:** Solo and small home-service businesses, such as lawn care, cleaning and repairs, that want quotes, invoices and booking in one tool, with a card-free trial to try first
 - **Flags:** Add-ons extra
-- **Full review:** https://aibuildermarketplace.com/b2b/jobber-review/
+- **Full review:** https://officesoftwaremarketplace.com/jobber-review.html
 
 ## Joiin (joiin.co)
 - **Verified pricing:** (re-verified 2026-10-24 in a browser render of joiin.co/pricing in US dollars at 1, 2, 10 and 100 companies on both billing periods, unchanged; the 5, 20 and 50 company steps and the above-…

@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 719 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-02.
+All 723 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-03.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -392,7 +392,14 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 29 November 2026 on babylovegrowth.ai/en/pricing: the served HTML and a browser render with the yearly toggle; prices in euros) Two plans and a Monthly/Yearly toggle.
 - **Honest take:** The honest concern here isn't the price: it's the model, and the guarantee that is supposed to cover you if the model fails.
 - **Best for:** solo founders and lean startups who want hands-off SEO content velocity fast, are comfortable with AI-generated articles at scale, and value the 90-day guarantee as a safety net
-- **Full review:** https://aibuildermarketplace.com/b2b/babylovegrowth-review/
+- **Full review:** https://marketingandsalessoftware.com/babylovegrowth-review.html
+
+## Backlog (backlog.com)
+- **Verified pricing:** (read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent) Free: $0, up to 10 users, 1 project, 100 MB storage, Git and Subversion,…
+- **Honest take:** Project management tool with tasks, a board, Git and Subversion hosting and a Gantt chart on paid plans; free for up to 10 users and 1 project, paid plans priced per plan from $35 a month.
+- **Best for:** Small teams and developer-heavy teams that want tasks, a board and Git or Subversion in one tool, with a free plan to try first
+- **Flags:** Usage-metered, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/backlog-review/
 
 ## BackupMaster (backupmaster.io)
 - **Verified pricing:** (read 2026-08-22 on apps.shopify.com/backup-master) Four tiers, each paid one with a 7-day free trial.
@@ -1957,7 +1964,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (re-verified 2026-09-29, every contact band read on their own pricing page; previously verified 2026-08-17) No permanent free plan: a 30-day free trial, then from $9 a month for Standard at…
 - **Honest take:** Pricing feels a touch high for what you get, and the Standard plan's hard caps on automations and landing pages push growing teams to upgrade sooner than expected.
 - **Best for:** small businesses and nonprofits who want a simple, reliable email tool with strong deliverability and a real marketing advisor included on every paid plan
-- **Full review:** https://aibuildermarketplace.com/b2b/icontact-review/
+- **Full review:** https://marketingandsalessoftware.com/icontact-review.html
 
 ## IDrive (idrive.com)
 - **Verified pricing:** (2026, re-verified 27 Nov 2026) Free 10 GB Basic tier.
@@ -1977,7 +1984,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-11-17 on apps.shopify.com/custom-falling-effect and in our own test the same day; earlier reads 2026-09-20 and 2026-10-20 on the same listing, when the monthly plan was $2.99) Bi…
 - **Honest take:** The free plan is development and partner stores only, so a real storefront pays $4.99 from the first day after a 7-day trial, while a free app in the same category has a far deeper public record.
 - **Best for:** shopify stores that want their own logo falling down the page, or a marquee of partner, payment and press logos, rather than generic snow, and that have no artwork ready
-- **Full review:** https://aibuildermarketplace.com/b2b/imgify-review/
+- **Full review:** https://marketingandsalessoftware.com/imgify-review.html
 
 ## Inbox Zero (getinboxzero.com)
 - **Verified pricing:** (read 2026-10-15 in a live browser on getinboxzero.com/pricing with its comparison table and FAQ, the home page, the terms of service dated 16 July 2023 and the privacy policy) Three plans …
@@ -2081,6 +2088,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** teams that need clock-ins, overtime calculations and payroll exports for unlimited people at no cost, and can live with one admin and no approval step: for them it is free, which nothing else in this category offers
 - **Flags:** Per-seat pricing, Annual commit, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/jibble-review.html
+
+## Jobber (getjobber.com)
+- **Verified pricing:** (read 2026-12-02 on getjobber.com/pricing in a real browser, USD per month, each plan for 1 user; the site blocked a later automated re-read) Core: $29 billed yearly, $49 billed monthly; on…
+- **Honest take:** Field service software with quotes, invoices, online booking and payments; 14-day free trial, paid plans from $29 a month billed yearly for 1 user.
+- **Best for:** Solo and small home-service businesses, such as lawn care, cleaning and repairs, that want quotes, invoices and booking in one tool, with a card-free trial to try first
+- **Flags:** Add-ons extra
+- **Full review:** https://aibuildermarketplace.com/b2b/jobber-review/
 
 ## Joiin (joiin.co)
 - **Verified pricing:** (re-verified 2026-10-24 in a browser render of joiin.co/pricing in US dollars at 1, 2, 10 and 100 companies on both billing periods, unchanged; the 5, 20 and 50 company steps and the above-…
@@ -2447,6 +2461,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** small and mid-sized teams that want to connect several apps and AI steps in a visual builder, with branching logic, and are happy to watch a credit meter
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/make-review.html
+
+## Mangools (mangools.com)
+- **Verified pricing:** (read 2026-12-02 on mangools.com/plans-and-pricing, both billing views, EUR per month) Free: EUR 0, 5 keyword, 5 SERP and 5 site lookups per 24 hours, no card.
+- **Honest take:** Keyword research suite with KWFinder, rank tracking and backlinks; free plan with 5 lookups a day, paid plans from EUR 37.70 a month billed yearly.
+- **Best for:** Freelancers and small teams who want keyword research, SERP checks and rank tracking in one subscription, with a free plan to try the keyword tool first
+- **Flags:** Free tier
+- **Full review:** https://marketingandsalessoftware.com/mangools-review.html
 
 ## ManyChat (manychat.com)
 - **Verified pricing:** Read on their own pricing page, 6 September 2026, and again, unchanged, 25 September 2026.
@@ -3615,6 +3636,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** creators selling digital products, subscriptions and print-on-demand who want a simple store with zero platform commission
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/sellfy-review.html
+
+## Semrush (semrush.com)
+- **Verified pricing:** (read 2026-12-03 on semrush.com/pricing, both billing views, EUR per month) Free: $0, no card, 1 demo project, 10 reports per day.
+- **Honest take:** Large SEO and AI-visibility suite with keyword research, tracking and audits; free account with limited reports, paid plans from EUR 112.52 a month billed yearly.
+- **Best for:** Agencies and in-house SEO teams who want keyword research, rank tracking and site audits in one suite, with a free account to look around first
+- **Flags:** Per-seat pricing, Add-ons extra, Free tier
+- **Full review:** https://marketingandsalessoftware.com/semrush-review.html
 
 ## Sendcloud (sendcloud.com)
 - **Verified pricing:** (price re-verified 2026-11-23 against the vendor's own pricing page, read from our EU server; every figure below matched the 2026-11-17 reading, including the carrier rates; earlier reading…

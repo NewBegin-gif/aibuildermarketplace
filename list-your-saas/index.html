@@ -216,7 +216,7 @@
   <p id="listing-receipt" class="vp-lead"></p>
   <div id="pay" class="vp-pay" hidden>
     <h2 class="vp-h2">Complete your payment</h2>
-    <p>Pay securely with PayPal (card or PayPal balance). In the PayPal note, paste this so we can match your payment:</p>
+    <p>Pay securely with PayPal (card or PayPal balance). PayPal asks for a note called &ldquo;Product name and order code&rdquo;: paste this line there so we can match your payment:</p>
     <p class="vp-paynote"><code id="paynote"></code> <button type="button" class="vp-copy" id="paycopy">Copy</button></p>
     <div class="vp-pay-btns">
       <a class="vp-btn" id="pay-founding" href="https://www.paypal.com/ncp/payment/VP69MWAKRST5A" target="_blank" rel="noopener" hidden>Pay $100 with PayPal</a>
@@ -256,7 +256,7 @@
 (function(){
   var f = document.getElementById('lform');
   var lastId = null;
-  var BASIC_PAY = ''; // PayPal-link voor Basic ($25). Leeg = Basic-aanmelding dicht (3 dec 2026, CEO)
+  var BASIC_PAY = 'https://www.paypal.com/ncp/payment/GBUQ8KQ6ETQTC'; // PayPal-link voor Basic ($25), open sinds 3 dec 2026 (CEO)
   function toonBetaling(founding, audit, basic){
     var naam = (f.name.value || '').trim();
     var slug = naam.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,50);

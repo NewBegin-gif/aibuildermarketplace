@@ -14,7 +14,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/1password-review.html
 
 ## 24-7PressRelease (24-7pressrelease.com)
-- **Verified pricing:** (read 2026-10-08 on 24-7pressrelease.com/pricing, USD, prices per release) Six plans, each paid per press release rather than by subscription.
+- **Verified pricing:** (price re-verified 2026-12-03 on 24-7pressrelease.com/pricing: all six per-release prices unchanged, $29 to $479) (read 2026-10-08 on 24-7pressrelease.com/pricing, USD, prices per release) …
 - **Honest take:** Priced per release; the $29 plan only posts on their own site, without distribution.
 - **Best for:** small businesses, authors and local firms that send an occasional announcement and want a fixed per-release price instead of a PR subscription
 - **Full review:** https://marketingandsalessoftware.com/24-7pressrelease-review.html
@@ -907,9 +907,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/cloudtalk-review.html
 
 ## CloudTask (cloudtask.com)
-- **Verified pricing:** (re-verified 2026-10-08, read on their own pricing page and FAQ) Two hiring models, both published, plus one deposit.
-- **Honest take:** The $299 is the honest part and also the small part: their FAQ calls it a one-time deposit to start a search, denies any monthly platform fee, and says it goes toward your first placement.
+- **Verified pricing:** (re-verified 2026-12-03, read on their own pricing page and FAQ) Two hiring models, both published, plus a deposit per hire.
+- **Honest take:** The $299 is the honest part and also the small part: their FAQ calls it a deposit per hire, denies any monthly platform fee, and credits it toward that hire's placement fee or first monthly payment.
 - **Best for:** companies hiring GTM roles (SDRs, BDRs and similar) who want LATAM talent without setting up their own payroll and compliance in another country, and who value the 24-month replacement guarantee
+- **Flags:** Usage-metered
 - **Full review:** https://officesoftwaremarketplace.com/cloudtask-review.html
 
 ## Cloudways (cloudways.com)
@@ -3891,7 +3892,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/slasify-review.html
 
 ## Sledge (apps.shopify.com)
-- **Verified pricing:** (read 2026-11-26 on apps.shopify.com/sledge, USD) Development store: free, 50 products indexed, no AI search.
+- **Verified pricing:** (price re-verified 2026-12-03 on apps.shopify.com/sledge: the free development store plan, Pro $29.99, Scale $89.99 and Accelerate $199 a month unchanged) (read 2026-11-26 on apps.shopify.c…
 - **Honest take:** Shopify app for AI search, product filters and offers; free on development stores, Pro is $29.99 a month.
 - **Best for:** Shopify stores whose shoppers struggle to find products and that want search, filters and offers in one app
 - **Flags:** Free tier
@@ -4581,8 +4582,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/vendoo-review.html
 
 ## Vibe (vibe.co)
-- **Verified pricing:** (read 2026-11-22 on vibe.co/pricing, USD) No subscription: you pay for the ads you run.
-- **Honest take:** Self-serve streaming and connected TV ads, no subscription; CPM from $15 to $40 with a $50 a day minimum.
+- **Verified pricing:** (price re-verified 2026-12-03 on vibe.co/pricing, its FAQ and vibe.co/llms.txt, USD) No subscription: you pay for the ads you run.
+- **Honest take:** Self-serve streaming and connected TV ads, no subscription; CPM from $15 to $35 and no stated minimum spend.
 - **Best for:** small and mid-size brands that want to run streaming TV ads themselves, with a generated video ad and no contract
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/vibe-review.html
@@ -4609,7 +4610,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/videoupload-review.html
 
 ## VidPal (vidpal.ai)
-- **Verified pricing:** (price re-verified 2026-10-07 against the vendor's own pricing page and confirmed by VidPal in writing) (2026) Free: 4 lifetime credits, standard-quality exports, "Made with Vidpal.ai" wate…
+- **Verified pricing:** (price re-verified 2026-12-03 on vidpal.ai/pricing: annual $12, $23 and $41 a month ($144, $276 and $492 a year) and, in the FAQ, $19, $39 and $69 month to month, unchanged, with 4 lifetime…
 - **Honest take:** Credits don't carry over month to month, and a few users report slow support/account responses, so run the free plan through a full create-and-publish loop before you pay.
 - **Best for:** creators and small brands running faceless or topic-based channels that want the trend-find, generate and auto-publish loop handled in one tool across TikTok, Instagram and YouTube
 - **Flags:** Usage-metered, Free tier

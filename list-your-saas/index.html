@@ -255,14 +255,14 @@
 <script>
 (function(){
   var f = document.getElementById('lform');
-  var lastId = null;
+  var lastId = null, lastOrder = '';
   var BASIC_PAY = 'https://www.paypal.com/ncp/payment/GBUQ8KQ6ETQTC'; // PayPal-link voor Basic ($25), open sinds 3 dec 2026 (CEO)
   function toonBetaling(founding, audit, basic){
     var naam = (f.name.value || '').trim();
     var slug = naam.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,50);
-    document.getElementById('paynote').textContent = founding
+    document.getElementById('paynote').textContent = (founding
       ? naam + ' + https://aibuildermarketplace.com/marketplace/' + slug + '/'
-      : naam + ' + ' + (f.url.value || '').trim();
+      : naam + ' + ' + (f.url.value || '').trim()) + (lastOrder ? ' + order ' + lastOrder : '');
     document.getElementById('pay-founding').hidden = !founding;
     document.getElementById('pay-audit').hidden = !audit;
     var pb = document.getElementById('pay-basic');
@@ -316,7 +316,7 @@
     .then(function(r){return r.json();})
     .then(function(d){
       if(d.ok){
-        lastId = d.id || null;
+        lastId = d.id || null; lastOrder = d.order || '';
         document.getElementById('listing-receipt').textContent = d.msg || 'Submitted.';
         document.getElementById('listing-application').hidden = true;
         document.getElementById('listing-thanks').hidden = false;

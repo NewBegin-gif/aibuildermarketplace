@@ -90,16 +90,340 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "stale",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "order a month",
+   "axis": "orders_per_month",
+   "plans": [
+    {
+     "id": "reviews",
+     "name": "Reviews",
+     "model": "ladder",
+     "billing": "unspecified",
+     "rungs": [
+      {
+       "units": 200,
+       "monthly": 23
+      },
+      {
+       "units": 1000,
+       "monthly": 99
+      },
+      {
+       "units": 5000,
+       "monthly": 199
+      },
+      {
+       "units": 20000,
+       "monthly": 399
+      },
+      {
+       "units": 50000,
+       "monthly": 599
+      }
+     ],
+     "evidence": "Reviews is $23 a month at 200 orders, $99 at 1,000, $199 at 5,000, $399 at 20,000, $599 at 50,000 and $799 on Unlimited"
+    }
+   ],
+   "notes": [
+    "Only the Reviews product is modelled; Unlimited orders on Reviews is $799 a month.",
+    "A new install starts on a free Reviews (Lite) plan that does not show reviews on the store, so the modelled cost starts at the $23 step."
+   ],
+   "not_computable": [
+    "Repeat is a separate product ($299 at 5,000 orders up to $1,999 on Unlimited) and is not sold below 5,000 orders; Loyalty has no card on stamped.io/pricing but the app sold it on 17 November 2026 from $299 a month for up to 5,000 orders; multi-product access is $798 in the FAQ.",
+    "Additional domains beyond two are $100 a month each; taxes are added."
+   ],
+   "rules_verified_at": "2026-12-04"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "stamped",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "order a month",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "reviews": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Repeat is a separate product ($299 at 5,000 orders up to $1,999 on Unlimited) and is not sold below 5,000 orders; Loyalty has no card on stamped.io/pricing but the app sold it on 17 November 2026 from $299 a month for up to 5,000 orders; multi-product access is $798 in the FAQ.",
+     "Additional domains beyond two are $100 a month each; taxes are added."
+    ]
+   },
+   "monthly": {
+    "product_id": "stamped",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "order a month",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 23.0,
+      "billed": {
+       "amount": 23.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 23.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 23.0,
+      "billed": {
+       "amount": 23.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 23.0
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 99.0,
+      "billed": {
+       "amount": 99.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 99.0
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 99.0,
+      "billed": {
+       "amount": 99.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 99.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 99.0,
+      "billed": {
+       "amount": 99.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 99.0
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 199.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 199.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 399.0,
+      "billed": {
+       "amount": 399.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 399.0
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 399.0,
+      "billed": {
+       "amount": 399.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 399.0
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "reviews",
+      "cheapest_plan_name": "Reviews",
+      "total_month": 599.0,
+      "billed": {
+       "amount": 599.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "reviews": 599.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Repeat is a separate product ($299 at 5,000 orders up to $1,999 on Unlimited) and is not sold below 5,000 orders; Loyalty has no card on stamped.io/pricing but the app sold it on 17 November 2026 from $299 a month for up to 5,000 orders; multi-product access is $798 in the FAQ.",
+     "Additional domains beyond two are $100 a month each; taxes are added."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -137,9 +461,15 @@
    "status": "open"
   },
   {
-   "question_id": "stamped:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "stamped:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Repeat is a separate product ($299 at 5,000 orders up to $1,999 on Unlimited) and is not sold below 5,000 orders; Loyalty has no card on stamped.io/pricing but the app sold it on 17 November 2026 from $299 a month for up to 5,000 orders; multi-product access is $798 in the FAQ. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "stamped:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Additional domains beyond two are $100 a month each; taxes are added. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

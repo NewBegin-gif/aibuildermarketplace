@@ -5,7 +5,7 @@
  "research_status": "researched",
  "vendor_domain": "getjobber.com",
  "category": "Operations & Workflow",
- "task": null,
+ "task": "Projects, planning & team workflow",
  "summary": "Field service software for quotes, invoices, online booking and payments, with a 14-day free trial.",
  "best_for": "Solo and small home-service businesses, such as lawn care, cleaning and repairs, that want quotes, invoices and booking in one tool, with a card-free trial to try first",
  "skip_if": "you expect a quote to become an invoice in one click, or you need proof that payments, scheduling and cancelling work before you commit",
@@ -66,16 +66,413 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "core",
+     "name": "Core",
+     "model": "flat",
+     "annual_month": 29,
+     "monthly": 49,
+     "max_units": 1,
+     "evidence": "Core: $29 billed yearly, $49 billed monthly"
+    },
+    {
+     "id": "connect",
+     "name": "Connect",
+     "model": "flat",
+     "annual_month": 99,
+     "monthly": 139,
+     "max_units": 1,
+     "evidence": "Connect: $99 billed yearly, $139 billed monthly"
+    },
+    {
+     "id": "grow",
+     "name": "Grow",
+     "model": "flat",
+     "annual_month": 149,
+     "monthly": 199,
+     "max_units": 1,
+     "evidence": "Grow: $149 billed yearly, $199 billed monthly"
+    }
+   ],
+   "notes": [
+    "Each plan is priced for 1 user on the page we read; the price of extra users is not in our notes, so teams larger than 1 are not computed."
+   ],
+   "not_computable": [
+    "Extra users beyond the 1 included (price not read)",
+    "Add-ons: Marketing Tools $99 a month, Receptionist $99 a month"
+   ],
+   "rules_verified_at": "2026-12-03"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "jobber",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 348.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": 29.0,
+       "connect": 99.0,
+       "grow": 149.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "core",
+      "to_plan": null,
+      "from_plan_name": "Core",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extra users beyond the 1 included (price not read)",
+     "Add-ons: Marketing Tools $99 a month, Receptionist $99 a month"
+    ],
+    "measured": [
+     {
+      "claim": "No credit card required",
+      "claim_source": "https://getjobber.com/pricing/",
+      "claim_read_on": "2026-12-02",
+      "observed": "Day 1 of the trial: no card, payment, sales call or phone check was asked at any point in our test.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/jobber-review.html#claim-vs-measured"
+      },
+      "plan": "Trial",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "You can build and save a quote during the trial without paying; we did not test what happens when it ends.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/jobber-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "jobber",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": 49.0,
+       "connect": 139.0,
+       "grow": 199.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "not_eligible",
+       "grow": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "core",
+      "to_plan": null,
+      "from_plan_name": "Core",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extra users beyond the 1 included (price not read)",
+     "Add-ons: Marketing Tools $99 a month, Receptionist $99 a month"
+    ],
+    "measured": [
+     {
+      "claim": "No credit card required",
+      "claim_source": "https://getjobber.com/pricing/",
+      "claim_read_on": "2026-12-02",
+      "observed": "Day 1 of the trial: no card, payment, sales call or phone check was asked at any point in our test.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/jobber-review.html#claim-vs-measured"
+      },
+      "plan": "Trial",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "You can build and save a quote during the trial without paying; we did not test what happens when it ends.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/jobber-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-12-02; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -86,8 +483,44 @@
  "measured": {
   "support": null,
   "onboarding": null,
-  "inbox": null,
-  "invites": null,
+  "inbox": {
+   "timeline": {
+    "signup_at": null,
+    "messages": []
+   },
+   "window_start": "2026-12-01T23:00:00Z",
+   "window_end": "2026-12-15T23:00:00Z",
+   "window_days": 14,
+   "time_basis": "signup_date_midnight_Europe_Amsterdam",
+   "status": "partial",
+   "observed_at": "2026-12-04T02:18:02.748792Z",
+   "counts": {
+    "transactional": 0,
+    "onboarding_tips": 0,
+    "sales_upsell": 0,
+    "personal_looking_sales": 0
+   },
+   "first_sales_email_hours": null,
+   "has_list_unsubscribe": false,
+   "uncertain": 0,
+   "after_cancel": {
+    "status": "not_tested"
+   },
+   "after_deletion": {
+    "status": "not_tested"
+   },
+   "after_unsubscribe": {
+    "status": "not_tested"
+   }
+  },
+  "invites": {
+   "status": "not_tested",
+   "default_on": "not_tested",
+   "plus_accepted": "not_tested",
+   "invitee_can_unsubscribe": "not_tested",
+   "address_book_requested": "not_tested",
+   "workspace_requested": "not_tested"
+  },
   "entry_exit": {
    "signup": {
     "screens": "not_tested",
@@ -189,7 +622,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-02",
+    "observed_on": "2026-12-04",
     "evidence_url": null
    }
   }
@@ -295,9 +728,15 @@
    "status": "open"
   },
   {
-   "question_id": "jobber:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "jobber:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Extra users beyond the 1 included (price not read). Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "jobber:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Add-ons: Marketing Tools $99 a month, Receptionist $99 a month. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

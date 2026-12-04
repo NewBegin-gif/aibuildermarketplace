@@ -5,7 +5,7 @@
  "research_status": "researched",
  "vendor_domain": "mangools.com",
  "category": "SEO & Marketing",
- "task": null,
+ "task": "SEO, content & landing pages",
  "summary": "Keyword research, SERP, rank tracking and backlink tools in one subscription, with a free plan to try the keyword tool.",
  "best_for": "Freelancers and small teams who want keyword research, SERP checks and rank tracking in one subscription, with a free plan to try the keyword tool first",
  "skip_if": "you need proof that rank tracking, backlink data and the AI Search Watcher work before you commit, or you need more than 5 lookups a day on a free plan",
@@ -46,8 +46,8 @@
  "purchase": {
   "seller": "the vendor",
   "how": "AIBuilder Marketplace does not sell this software. Sign up, start a trial or buy on the vendor's site.",
-  "handoff_url": "https://marketingandsalessoftware.com/mangools-review.html",
-  "affiliate": true,
+  "handoff_url": "https://mangools.com/",
+  "affiliate": false,
   "disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links."
  },
  "provenance": {
@@ -58,16 +58,487 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "EUR",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Free: EUR 0"
+    },
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "flat",
+     "annual_month": 37.7,
+     "monthly": 61,
+     "max_units": 1,
+     "evidence": "Basic: EUR 37.70 a month billed yearly (EUR 452.40 a year), EUR 61 billed monthly"
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "flat",
+     "annual_month": 52.7,
+     "monthly": 81,
+     "max_units": 4,
+     "evidence": "Premium: EUR 52.70 a month billed yearly (EUR 632.40 a year), EUR 81 billed monthly"
+    },
+    {
+     "id": "agency",
+     "name": "Agency",
+     "model": "flat",
+     "annual_month": 97.7,
+     "monthly": 141,
+     "max_units": 6,
+     "evidence": "Agency: EUR 97.70 a month billed yearly (EUR 1,172.40 a year), EUR 141 billed monthly"
+    }
+   ],
+   "notes": [
+    "Basic has no extra seats; Premium adds 3 extra seats and Agency 5 extra seats, so the user caps are 1, 4 and 6 including the account owner."
+   ],
+   "not_computable": [
+    "More seats than the caps (price not read)"
+   ],
+   "rules_verified_at": "2026-12-03"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "mangools",
+    "currency": "EUR",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 37.7,
+       "premium": 52.7,
+       "agency": 97.7
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 52.7,
+      "billed": {
+       "amount": 632.4,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": 52.7,
+       "agency": 97.7
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 52.7,
+      "billed": {
+       "amount": 632.4,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": 52.7,
+       "agency": 97.7
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 97.7,
+      "billed": {
+       "amount": 1172.4,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": 97.7
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "premium",
+      "from_plan_name": "Free",
+      "to_plan_name": "Premium"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "premium",
+      "to_plan": "agency",
+      "from_plan_name": "Premium",
+      "to_plan_name": "Agency"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "agency",
+      "to_plan": null,
+      "from_plan_name": "Agency",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "More seats than the caps (price not read)"
+    ],
+    "measured": [
+     {
+      "claim": "Free plan: 5 keyword lookups per 24 hours",
+      "claim_source": "https://app.mangools.com/",
+      "claim_read_on": "2026-12-02",
+      "observed": "One KWFinder search used 1 of the 5 free keyword lookups; the account menu then showed 4 left with a reset in about a day.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/mangools-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "The free plan fits a quick check of a few keywords a day, not a research session.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/mangools-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "mangools",
+    "currency": "EUR",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 61.0,
+       "premium": 81.0,
+       "agency": 141.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 81.0,
+      "billed": {
+       "amount": 81.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": 81.0,
+       "agency": 141.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 81.0,
+      "billed": {
+       "amount": 81.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": 81.0,
+       "agency": 141.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "agency",
+      "cheapest_plan_name": "Agency",
+      "total_month": 141.0,
+      "billed": {
+       "amount": 141.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": 141.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "not_eligible",
+       "premium": "not_eligible",
+       "agency": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "premium",
+      "from_plan_name": "Free",
+      "to_plan_name": "Premium"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "premium",
+      "to_plan": "agency",
+      "from_plan_name": "Premium",
+      "to_plan_name": "Agency"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "agency",
+      "to_plan": null,
+      "from_plan_name": "Agency",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "More seats than the caps (price not read)"
+    ],
+    "measured": [
+     {
+      "claim": "Free plan: 5 keyword lookups per 24 hours",
+      "claim_source": "https://app.mangools.com/",
+      "claim_read_on": "2026-12-02",
+      "observed": "One KWFinder search used 1 of the 5 free keyword lookups; the account menu then showed 4 left with a reset in about a day.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/mangools-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "The free plan fits a quick check of a few keywords a day, not a research session.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/mangools-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-12-02; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -78,8 +549,69 @@
  "measured": {
   "support": null,
   "onboarding": null,
-  "inbox": null,
-  "invites": null,
+  "inbox": {
+   "timeline": {
+    "signup_at": null,
+    "messages": [
+     {
+      "received_at": "2026-12-02T12:58:35Z",
+      "sender_name": "Mangools team",
+      "sender_domain": "account.mangools.com",
+      "subject": "Confirm email address to start your FREE+",
+      "folder": "inbox",
+      "offer": null
+     },
+     {
+      "received_at": "2026-12-02T13:31:16Z",
+      "sender_name": "Mangools team",
+      "sender_domain": "mail.mangools.com",
+      "subject": "Welcome to Mangools. Let's find your first keywords",
+      "folder": "inbox",
+      "offer": null
+     },
+     {
+      "received_at": "2026-12-03T13:53:01Z",
+      "sender_name": "Mangools team",
+      "sender_domain": "mail.mangools.com",
+      "subject": "The fastest way to find keywords that actually rank",
+      "folder": "inbox",
+      "offer": null
+     }
+    ]
+   },
+   "window_start": "2026-12-01T23:00:00Z",
+   "window_end": "2026-12-15T23:00:00Z",
+   "window_days": 14,
+   "time_basis": "signup_date_midnight_Europe_Amsterdam",
+   "status": "partial",
+   "observed_at": "2026-12-04T02:18:02.748792Z",
+   "counts": {
+    "transactional": 1,
+    "onboarding_tips": 1,
+    "sales_upsell": 0,
+    "personal_looking_sales": 0
+   },
+   "first_sales_email_hours": null,
+   "has_list_unsubscribe": true,
+   "uncertain": 1,
+   "after_cancel": {
+    "status": "not_tested"
+   },
+   "after_deletion": {
+    "status": "not_tested"
+   },
+   "after_unsubscribe": {
+    "status": "not_tested"
+   }
+  },
+  "invites": {
+   "status": "not_tested",
+   "default_on": "not_tested",
+   "plus_accepted": "not_tested",
+   "invitee_can_unsubscribe": "not_tested",
+   "address_book_requested": "not_tested",
+   "workspace_requested": "not_tested"
+  },
   "entry_exit": {
    "signup": {
     "screens": "not_tested",
@@ -181,7 +713,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-02",
+    "observed_on": "2026-12-04",
     "evidence_url": null
    }
   }
@@ -282,9 +814,9 @@
    "status": "open"
   },
   {
-   "question_id": "mangools:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "mangools:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: More seats than the caps (price not read). Can you publish the price or the rule?",
    "status": "open"
   }
  ],

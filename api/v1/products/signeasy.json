@@ -74,16 +74,468 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "personal",
+     "name": "Personal",
+     "model": "flat",
+     "annual_month": 10,
+     "monthly": 15,
+     "max_units": 1,
+     "evidence": "Personal $15 a month billed monthly or $10 billed yearly ($120), single seat"
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "per_unit",
+     "annual_month": 20,
+     "monthly": 30,
+     "evidence": "Business $30 or $20 a seat ($240)"
+    },
+    {
+     "id": "business-pro",
+     "name": "Business Pro",
+     "model": "per_unit",
+     "annual_month": 30,
+     "monthly": 40,
+     "evidence": "Business Pro $40 or $30 a seat ($360)"
+    }
+   ],
+   "notes": [
+    "eSignature tiers only; Build Your Plan (5+ seats or high volume) is custom-priced, and ICM and API plans are separate products."
+   ],
+   "not_computable": [
+    "Build Your Plan (custom)",
+    "Intelligent Contract Management tab (ICM Core $45, ICM Pro $60, minimum 3 seats)",
+    "Signature API plans"
+   ],
+   "rules_verified_at": "2026-12-03"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "signeasy",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "personal",
+      "cheapest_plan_name": "Personal",
+      "total_month": 10.0,
+      "billed": {
+       "amount": 120.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": 10.0,
+       "business": 20.0,
+       "business-pro": 30.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 480.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 40.0,
+       "business-pro": 60.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 60.0,
+      "billed": {
+       "amount": 720.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 60.0,
+       "business-pro": 90.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 1200.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 100.0,
+       "business-pro": 150.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 200.0,
+      "billed": {
+       "amount": 2400.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 200.0,
+       "business-pro": 300.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 300.0,
+      "billed": {
+       "amount": 3600.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 300.0,
+       "business-pro": 450.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 400.0,
+      "billed": {
+       "amount": 4800.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 400.0,
+       "business-pro": 600.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 500.0,
+      "billed": {
+       "amount": 6000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 500.0,
+       "business-pro": 750.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 1000.0,
+      "billed": {
+       "amount": 12000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 1000.0,
+       "business-pro": 1500.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 2000.0,
+      "billed": {
+       "amount": 24000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 2000.0,
+       "business-pro": 3000.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "personal",
+      "to_plan": "business",
+      "from_plan_name": "Personal",
+      "to_plan_name": "Business"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Build Your Plan (custom)",
+     "Intelligent Contract Management tab (ICM Core $45, ICM Pro $60, minimum 3 seats)",
+     "Signature API plans"
+    ],
+    "measured": [
+     {
+      "claim": "€14 / month / seat",
+      "claim_source": "https://app.signeasy.com/payment/plans",
+      "claim_read_on": "2026-10-24",
+      "observed": "Yearly is preselected. The Business price is EUR 14 per seat per month, billed as EUR 168 yearly; one seat shows EUR 168 billed now. No VAT line is shown.",
+      "observed_on": "2026-10-24",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/signeasy-review/#claim-vs-measured"
+      },
+      "plan": "Business yearly, 1 seat",
+      "comparability": "Same Business plan, yearly term, EUR and one seat; the dossier records EUR 14 on annual billing. No cost rule exists and tax-inclusive total is unknown.",
+      "status": "not_testable",
+      "buying_consequence": "Annual billing is selected by default; VAT remains unknown.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://aibuildermarketplace.com/b2b/signeasy-review/"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "signeasy",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "personal",
+      "cheapest_plan_name": "Personal",
+      "total_month": 15.0,
+      "billed": {
+       "amount": 15.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": 15.0,
+       "business": 30.0,
+       "business-pro": 40.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 60.0,
+      "billed": {
+       "amount": 60.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 60.0,
+       "business-pro": 80.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 90.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 90.0,
+       "business-pro": 120.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 150.0,
+      "billed": {
+       "amount": 150.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 150.0,
+       "business-pro": 200.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 300.0,
+      "billed": {
+       "amount": 300.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 300.0,
+       "business-pro": 400.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 450.0,
+      "billed": {
+       "amount": 450.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 450.0,
+       "business-pro": 600.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 600.0,
+      "billed": {
+       "amount": 600.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 600.0,
+       "business-pro": 800.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 750.0,
+      "billed": {
+       "amount": 750.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 750.0,
+       "business-pro": 1000.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 1500.0,
+      "billed": {
+       "amount": 1500.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 1500.0,
+       "business-pro": 2000.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 3000.0,
+      "billed": {
+       "amount": 3000.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "personal": "not_eligible",
+       "business": 3000.0,
+       "business-pro": 4000.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "personal",
+      "to_plan": "business",
+      "from_plan_name": "Personal",
+      "to_plan_name": "Business"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Build Your Plan (custom)",
+     "Intelligent Contract Management tab (ICM Core $45, ICM Pro $60, minimum 3 seats)",
+     "Signature API plans"
+    ],
+    "measured": [
+     {
+      "claim": "€14 / month / seat",
+      "claim_source": "https://app.signeasy.com/payment/plans",
+      "claim_read_on": "2026-10-24",
+      "observed": "Yearly is preselected. The Business price is EUR 14 per seat per month, billed as EUR 168 yearly; one seat shows EUR 168 billed now. No VAT line is shown.",
+      "observed_on": "2026-10-24",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/signeasy-review/#claim-vs-measured"
+      },
+      "plan": "Business yearly, 1 seat",
+      "comparability": "Same Business plan, yearly term, EUR and one seat; the dossier records EUR 14 on annual billing. No cost rule exists and tax-inclusive total is unknown.",
+      "status": "not_testable",
+      "buying_consequence": "Annual billing is selected by default; VAT remains unknown.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://aibuildermarketplace.com/b2b/signeasy-review/"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-10-24; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -210,7 +662,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-03T02:18:02.329016Z",
+   "observed_at": "2026-12-04T02:18:02.748792Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 0,
@@ -340,7 +792,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-03",
+    "observed_on": "2026-12-04",
     "evidence_url": null
    }
   }
@@ -441,9 +893,21 @@
    "status": "open"
   },
   {
-   "question_id": "signeasy:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "signeasy:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Build Your Plan (custom). Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "signeasy:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Intelligent Contract Management tab (ICM Core $45, ICM Pro $60, minimum 3 seats). Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "signeasy:pricing_gap_3",
+   "key": "pricing_gap_3",
+   "question": "Our price check could not put a number on this part of the cost: Signature API plans. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

@@ -17,13 +17,13 @@
   "from_price_usd_month": 9.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month. Free: 10 posts, 10 images, 1 workflow, basic SEO. Starter $9: 30 posts, 30 images, 3 workflows, brand voices, auto-publish, expert SEO. Pro $29: 100 posts, 100 images, 10 workflows, product references, generation priority. Business $79: 300 posts, 300 images, 30 workflows, support priority. All charges are billed in USD every 30 days. Correction to our own earlier note: on 18 August we wrote that the listing showed no paid tiers, which was our reading failing on a client-side table, not the vendor withholding prices. One conflict remains: the vendor's own FAQ on autowrite.blog, read 9 October 2026, says the Free plan includes 3 blog posts a month, against 10 on the App Store listing.",
-  "verified_at": "2026-10-09",
+  "notes": "(re-verified 2026-12-03 on apps.shopify.com/autowrite, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month. Free: 10 posts, 10 images, 1 workflow, basic SEO. Starter $9: 30 posts, 30 images, 3 workflows, brand voices, auto-publish, expert SEO. Pro $29: 100 posts, 100 images, 10 workflows, product references, generation priority. Business $79: 300 posts, 300 images, 30 workflows, support priority. All charges are billed in USD every 30 days. Correction to our own earlier note: on 18 August we wrote that the listing showed no paid tiers, which was our reading failing on a client-side table, not the vendor withholding prices. One conflict remains: the vendor's own FAQ on autowrite.blog, read 9 October 2026, says the Free plan includes 3 blog posts a month, against 10 on the App Store listing. Re-read on 3 December 2026: the four tiers and their amounts are unchanged, the listing still shows no reviews, and the vendor FAQ at autowrite.blog/faq still says the Free plan includes 3 blog posts a month against 10 on the App Store listing, so that conflict is open.",
+  "verified_at": "2026-12-03",
   "source_url": "https://apps.shopify.com/autowrite",
   "schema_offer": {
    "price": 9.0,
    "currency": "USD",
-   "description": "Starter, per month, billed every 30 days in USD; a free tier exists at 10 posts a month. Read on the vendor's own pricing page on 2026-10-09.",
+   "description": "Starter, per month, billed every 30 days in USD; a free tier exists at 10 posts a month. Read on the vendor's own pricing page on 2026-12-03.",
    "page": "https://marketingandsalessoftware.com/autowrite-review.html"
   },
   "source_quotes": null,
@@ -36,8 +36,8 @@
   {
    "id": "usage_metered",
    "label": "Usage-metered",
-   "evidence": "(re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month.",
-   "verified_at": "2026-10-09",
+   "evidence": "(re-verified 2026-12-03 on apps.shopify.com/autowrite, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month.",
+   "verified_at": "2026-12-03",
    "source_url": "https://apps.shopify.com/autowrite"
   }
  ],
@@ -63,16 +63,392 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "evidence": "Free: 10 posts, 10 images, 1 workflow, basic SEO"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "per_unit",
+     "monthly": 9,
+     "annual_status": "unknown",
+     "evidence": "Starter $9: 30 posts, 30 images, 3 workflows"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "per_unit",
+     "monthly": 29,
+     "annual_status": "unknown",
+     "evidence": "Pro $29: 100 posts, 100 images, 10 workflows"
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "per_unit",
+     "monthly": 79,
+     "annual_status": "unknown",
+     "evidence": "Business $79: 300 posts, 300 images, 30 workflows"
+    }
+   ],
+   "notes": [
+    "A Shopify app is billed per store that installs it; all charges are billed in USD every 30 days.",
+    "Plans are sized by posts, images and workflows a month."
+   ],
+   "conflicts": [
+    {
+     "about": "posts included on the Free plan",
+     "evidence": "says the Free plan includes 3 blog posts a month, against 10 on the App Store listing"
+    }
+   ],
+   "not_computable": [
+    "The post, image and workflow caps per plan: the engine counts stores, so pick the plan by your expected monthly volume."
+   ],
+   "rules_verified_at": "2026-12-03"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "autowrite",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [
+     {
+      "about": "posts included on the Free plan",
+      "evidence": "says the Free plan includes 3 blog posts a month, against 10 on the App Store listing"
+     }
+    ],
+    "unknowns": [
+     "The post, image and workflow caps per plan: the engine counts stores, so pick the plan by your expected monthly volume."
+    ],
+    "measured": [
+     {
+      "claim": "Brand voices",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The dossier lists brand voices as a Starter feature, but on the Free plan Settings accepted a new voice and showed Brand voice saved and 1 voice, Test voice, professional. Whether the voice is used in a generation on Free was not tested.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/autowrite-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; the paid plans were Not available on a development store",
+      "comparability": "Dossier plan split for brand voices against the saved voice on Free; use in a generation was not tested.",
+      "status": "contradicted",
+      "buying_consequence": "A store on Free can save a brand voice, which is more than the dossier says; its effect on a generated post is not known.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/autowrite-review.html"
+     },
+     {
+      "claim": "10 posts every 30 days",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Free plan in the app and on the Shopify plan screen gives 10 posts and 10 images every 30 days, and the counter went from 0 / 10 to 1 / 10 after one post. The vendor FAQ read before the test said 3 posts; the app and the plan screen say 10, as the listing does.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/autowrite-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; the paid plans were Not available on a development store",
+      "comparability": "Dossier and listing figure of 10 free posts against the Usage & Plan page and the counter after one post; one post was made, not ten.",
+      "status": "confirmed",
+      "buying_consequence": "A store on Free can make up to 10 posts a month according to the app counter; the older FAQ figure of 3 should not be used.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/autowrite-review.html"
+     },
+     {
+      "claim": "Content quality 95/100",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The post got 95/100 from the app itself, with checks for length, titles, headings, readability and AI filler phrases. The text reads well but opens with an invented anecdote and has no sources. The score was not checked by a second tool.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/autowrite-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; the paid plans were Not available on a development store",
+      "comparability": "The app's own score of its own output; no independent score and no ranking outcome was available.",
+      "status": "not_testable",
+      "buying_consequence": "The 95/100 is the app's own measure of its own post and says little about whether the post would rank or whether it is accurate.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/autowrite-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "autowrite",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 9.0,
+       "pro": 29.0,
+       "business": 79.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 18.0,
+       "pro": 58.0,
+       "business": 158.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 27.0,
+       "pro": 87.0,
+       "business": 237.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 45.0,
+       "pro": 145.0,
+       "business": 395.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 90.0,
+       "pro": 290.0,
+       "business": 790.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [
+     {
+      "about": "posts included on the Free plan",
+      "evidence": "says the Free plan includes 3 blog posts a month, against 10 on the App Store listing"
+     }
+    ],
+    "unknowns": [
+     "The post, image and workflow caps per plan: the engine counts stores, so pick the plan by your expected monthly volume."
+    ],
+    "measured": [
+     {
+      "claim": "Brand voices",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The dossier lists brand voices as a Starter feature, but on the Free plan Settings accepted a new voice and showed Brand voice saved and 1 voice, Test voice, professional. Whether the voice is used in a generation on Free was not tested.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/autowrite-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; the paid plans were Not available on a development store",
+      "comparability": "Dossier plan split for brand voices against the saved voice on Free; use in a generation was not tested.",
+      "status": "contradicted",
+      "buying_consequence": "A store on Free can save a brand voice, which is more than the dossier says; its effect on a generated post is not known.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/autowrite-review.html"
+     },
+     {
+      "claim": "10 posts every 30 days",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Free plan in the app and on the Shopify plan screen gives 10 posts and 10 images every 30 days, and the counter went from 0 / 10 to 1 / 10 after one post. The vendor FAQ read before the test said 3 posts; the app and the plan screen say 10, as the listing does.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/autowrite-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; the paid plans were Not available on a development store",
+      "comparability": "Dossier and listing figure of 10 free posts against the Usage & Plan page and the counter after one post; one post was made, not ten.",
+      "status": "confirmed",
+      "buying_consequence": "A store on Free can make up to 10 posts a month according to the app counter; the older FAQ figure of 3 should not be used.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/autowrite-review.html"
+     },
+     {
+      "claim": "Content quality 95/100",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The post got 95/100 from the app itself, with checks for length, titles, headings, readability and AI filler phrases. The text reads well but opens with an invented anecdote and has no sources. The score was not checked by a second tool.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/autowrite-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; the paid plans were Not available on a development store",
+      "comparability": "The app's own score of its own output; no independent score and no ranking outcome was available.",
+      "status": "not_testable",
+      "buying_consequence": "The 95/100 is the app's own measure of its own post and says little about whether the post would rank or whether it is accurate.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/autowrite-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-17; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -93,7 +469,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-02T02:18:03.158033Z",
+   "observed_at": "2026-12-04T02:18:02.748792Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -291,7 +667,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-02",
+    "observed_on": "2026-12-04",
     "evidence_url": "https://marketingandsalessoftware.com/autowrite-review.html#inbox-timeline"
    }
   }
@@ -468,9 +844,9 @@
    "status": "open"
   },
   {
-   "question_id": "autowrite:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "autowrite:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: The post, image and workflow caps per plan: the engine counts stores, so pick the plan by your expected monthly volume. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

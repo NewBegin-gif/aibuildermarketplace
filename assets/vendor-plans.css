@@ -23,6 +23,8 @@ body.vp{margin:0;background:var(--vp-bg);color:var(--vp-text);font-family:Inter,
 .vp-dot{opacity:.5;margin:0 4px}
 .vp-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
 .vp-btn{display:inline-block;background:var(--vp-accent);color:#04120c!important;text-decoration:none;border:0;border-radius:10px;padding:13px 24px;font-weight:750;font-size:1rem;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(16,185,129,.22)}
+/* 4 dec 2026: display van .vp-btn overschreef [hidden]; daardoor stonden alle betaalknoppen tegelijk */
+.vp-btn[hidden],.vp-pay [hidden]{display:none!important}
 .vp-btn:hover{filter:brightness(1.06)}.vp-btn:focus-visible,.vp-choice:focus-within,.vp-textlink:focus-visible{outline:2px solid var(--vp-link);outline-offset:3px}
 .vp-btn-full{width:100%;margin-top:22px;padding:15px 24px;font-size:1.05rem}
 .vp-textlink{display:inline-block;padding:11px 0;color:var(--vp-muted)!important;font-size:.95rem}

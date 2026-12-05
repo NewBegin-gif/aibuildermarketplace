@@ -71,7 +71,7 @@
     <a class="vp-btn" href="#form-section" data-plan="partner">Choose Founding partner</a>
   </section>
 </div>
-<p class="vp-basic-line">Prefer a simpler listing? A <strong>Basic listing</strong> is $25 for 12 months, one payment by PayPal, no automatic renewal. It shows your logo, up to five screenshots and a demo video next to your name, tagline, category, a short description and a link, and goes live within 5 business days after payment. It has no sponsored spot, paid review or pricing check. <a class="vp-plain" href="#form-section" data-plan="basic">Choose Basic &rarr;</a></p>
+<p class="vp-basic-line">Prefer a simpler listing? A <strong>Basic listing</strong> is $25 for 12 months, one payment by PayPal, no automatic renewal. It shows your logo and up to five screenshots next to your name, tagline, category, a short description and a link, and goes live within 5 business days after payment. It has no sponsored spot, paid review or pricing check. <a class="vp-plain" href="#form-section" data-plan="basic">Choose Basic &rarr;</a></p>
 <!-- /offer -->
   <p class="vp-note"><strong>Our editorial review is the same either way.</strong> Our reviews, verdicts, scores, picks, best-of places and links are not for sale. A paid review appears only on your own listing page, always labelled. <a href="/sponsorship/?bron=formulier">Full plan details and terms &rarr;</a></p>
 </section>
@@ -167,7 +167,7 @@
     <label class="vp-choice vp-choice-basic">
       <input type="radio" name="plan" value="basic">
       <span class="vp-choice-body"><strong>Basic listing</strong> <span class="vp-choice-price">$25 for 12 months</span>
-        <span class="vp-choice-sub">Name, tagline, category, a 200-character description and a link to your site. Includes your logo, up to five screenshots and a demo video. No sponsored spot, paid review or pricing check. One payment by PayPal, no automatic renewal; live within 5 business days after payment.</span></span>
+        <span class="vp-choice-sub">Name, tagline, category, a 200-character description and a link to your site. Includes your logo and up to five screenshots. No sponsored spot, paid review or pricing check. One payment by PayPal, no automatic renewal; live within 5 business days after payment.</span></span>
     </label>
     <label class="vp-addon"><input type="checkbox" name="addon_audit" value="audit">
       <span><strong>Add a product audit report, $50.</strong> A private PDF within 5 business days: pricing page clarity, onboarding friction, cost traps, trust signals, SEO and accessibility basics, with five fixes ranked. Private. Never published. Has no effect on any review, score or placement.</span></label>
@@ -183,11 +183,11 @@
     <textarea id="lys-desc" name="desc" rows="6" maxlength="1500" required></textarea>
     <label for="lys-url">Website URL *</label><input id="lys-url" name="url" maxlength="200" type="url" required placeholder="https://…">
     <div class="vp-paidfields">
-      <span class="vp-mini">Logo and screenshots show on Basic and Founding partner pages; pricing and the reader code on Founding partner pages only</span>
+      <span class="vp-mini">Logo and screenshots show on Basic and Founding partner pages; the demo video, pricing and the reader code on Founding partner pages only</span>
       <label for="lys-price_from">Pricing (from), must match your live pricing page</label><input id="lys-price_from" name="price_from" maxlength="60" placeholder="e.g. Free plan + paid from $19/mo">
       <label for="lys-logo_url">Logo URL (direct image link, square works best)</label><input id="lys-logo_url" name="logo_url" maxlength="300" type="url">
       <label for="lys-shots">Screenshot URLs (up to 5, comma-separated direct image links)</label><input id="lys-shots" name="shots" maxlength="900" placeholder="https://…/screen1.png, https://…/screen2.png">
-      <label for="lys-demo">Demo video URL (optional; YouTube, Vimeo, Loom or a page on your own site, https only)</label><input id="lys-demo" name="demo_url" maxlength="300" type="url" placeholder="https://www.youtube.com/watch?v=…">
+      <div id="lys-demo-wrap"><label for="lys-demo">Demo video URL (optional, Founding partner only; YouTube, Vimeo, Loom or a page on your own site, https only)</label><input id="lys-demo" name="demo_url" maxlength="300" type="url" placeholder="https://www.youtube.com/watch?v=…"></div>
       <label for="lys-coupon_code">Exclusive reader code (optional)</label><input id="lys-coupon_code" name="coupon_code" maxlength="40" placeholder="e.g. AIBM20" style="text-transform:uppercase">
       <label for="lys-coupon_deal">What the code gives (exactly, including when the normal rate returns)</label><input id="lys-coupon_deal" name="coupon_deal" maxlength="160" placeholder="e.g. 20% off the first 3 months of the Pro plan">
     </div>
@@ -206,7 +206,7 @@
 <section class="vp-wrap vp-section">
   <h2 class="vp-h2">How listing works</h2>
   <p class="vp-lead"><strong>Founding partner:</strong> $100 for 12 months, one payment by PayPal, no automatic renewal. Your full page goes live within one business day after payment; our pricing check, your spotlight and your paid review follow within 10 business days.</p>
-  <p class="vp-lead"><strong>Basic:</strong> $25 for 12 months, one payment by PayPal, no automatic renewal. Your logo, up to five screenshots, a demo video, name, tagline, category, a short description and a link. No sponsored spot, paid review or pricing check. It goes live within 5 business days after payment.</p>
+  <p class="vp-lead"><strong>Basic:</strong> $25 for 12 months, one payment by PayPal, no automatic renewal. Your logo, up to five screenshots, name, tagline, category, a short description and a link. No sponsored spot, paid review or pricing check. It goes live within 5 business days after payment.</p>
   <p class="vp-lead">Either way, our editorial reviews, scores and rankings stay the same.</p>
 </section>
 </main>
@@ -281,6 +281,7 @@
     var p = plan(), btn = document.getElementById('lsubmit');
     document.body.classList.toggle('vp-basic', p === 'basic');
     document.getElementById('paidreview').hidden = (p !== 'partner');
+    document.getElementById('lys-demo-wrap').hidden = (p !== 'partner');
     btn.textContent = p === 'partner' ? 'Continue as Founding partner' : (BASIC_PAY ? 'Continue as Basic ($25)' : 'Basic opens shortly');
     btn.disabled = (p === 'basic' && !BASIC_PAY);
     var bm = document.getElementById('lmsg');
@@ -309,7 +310,7 @@
     var addons = f.addon_audit.checked ? ['audit'] : [];
     fetch('https://api.aibuildermarketplace.com/listing', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({website:f.website.value, name:f.name.value, tagline:f.tagline.value, category:f.category.value,
-        desc:f.desc.value, price_from:f.price_from.value, url:f.url.value, logo_url:f.logo_url.value, shot_urls:shots, demo_url:(f.demo_url.value||'').trim(), email:f.email.value,
+        desc:f.desc.value, price_from:f.price_from.value, url:f.url.value, logo_url:f.logo_url.value, shot_urls:shots, demo_url:(p === 'partner' ? (f.demo_url.value||'').trim() : ''), email:f.email.value,
         coupon_code:(f.coupon_code.value||'').toUpperCase().trim(), coupon_deal:f.coupon_deal.value,
         plan:p, addons:addons, paid_review:(p==='partner' && pr) ? pr.value : '',
         bron:window.__vfBron||'', claim_slug:window.__vfClaim||''})})

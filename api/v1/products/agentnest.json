@@ -63,16 +63,374 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Free: unlimited catalogue scans, a catalogue readiness score, product-level issue reports and the full findings view"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 19,
+     "annual_status": "unknown",
+     "evidence": "Starter $19 a month: 100 successful automated fixes a month"
+    },
+    {
+     "id": "growth",
+     "name": "Growth",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 49,
+     "annual_status": "unknown",
+     "evidence": "Growth $49 a month: 1,000 fixes a month"
+    },
+    {
+     "id": "scale",
+     "name": "Scale",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 99,
+     "annual_status": "unknown",
+     "evidence": "Scale $99 a month: 5,000 fixes a month"
+    }
+   ],
+   "notes": [
+    "Billed in USD every 30 days; no tier shows a free trial.",
+    "Paid tiers differ by the number of successful automated fixes a month (100, 1,000, 5,000); the listing never defines a successful automated fix."
+   ],
+   "not_computable": [
+    "Which tier a store needs depends on how many fixes its catalogue needs, and the unit 'successful automated fix' is undefined."
+   ],
+   "rules_verified_at": "2026-12-04"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "agentnest",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Which tier a store needs depends on how many fixes its catalogue needs, and the unit 'successful automated fix' is undefined."
+    ],
+    "measured": [
+     {
+      "claim": "Unlimited catalog scans",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Free plan was approved without a card and the scan button was clicked five times in about 2 minutes; the dashboard stayed at -- out of 100 with no message and no scan result, so the scans could not be judged; why is not known.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/agentnest-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan approved at $0; paid plans not available on a development store",
+      "comparability": "Listing Free scans versus five clicks with an empty dashboard; no result was produced on a development store.",
+      "status": "not_testable",
+      "buying_consequence": "The scan that the Free plan is meant for gave nothing on this store; whether it works on a live shop is unknown.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/agentnest-review.html"
+     },
+     {
+      "claim": "Catalog readiness score",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The score ring read -- out of 100 before and after the scan attempts, and the cards showed of 0 products for critical issues, 1-click fixes and input needed; no readiness score was shown.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/agentnest-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan approved at $0; paid plans not available on a development store",
+      "comparability": "Listing readiness score versus a ring that never filled; the scan gave nothing.",
+      "status": "not_testable",
+      "buying_consequence": "No readiness score was seen, so its content and use are unknown.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/agentnest-review.html"
+     },
+     {
+      "claim": "View and edit store data",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "At the install already on the Free plan, the dialog asked for rights to view and edit store data (products, orders, Shopify admin), while the Free plan applies no fixes.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/agentnest-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan approved at $0; paid plans not available on a development store",
+      "comparability": "Free plan with no applied fixes versus the permission list in the install dialog.",
+      "status": "confirmed",
+      "buying_consequence": "The app asks for edit rights over the catalog before any paid fix is bought.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/agentnest-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "agentnest",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 19.0,
+       "growth": 49.0,
+       "scale": 99.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Which tier a store needs depends on how many fixes its catalogue needs, and the unit 'successful automated fix' is undefined."
+    ],
+    "measured": [
+     {
+      "claim": "Unlimited catalog scans",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Free plan was approved without a card and the scan button was clicked five times in about 2 minutes; the dashboard stayed at -- out of 100 with no message and no scan result, so the scans could not be judged; why is not known.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/agentnest-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan approved at $0; paid plans not available on a development store",
+      "comparability": "Listing Free scans versus five clicks with an empty dashboard; no result was produced on a development store.",
+      "status": "not_testable",
+      "buying_consequence": "The scan that the Free plan is meant for gave nothing on this store; whether it works on a live shop is unknown.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/agentnest-review.html"
+     },
+     {
+      "claim": "Catalog readiness score",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The score ring read -- out of 100 before and after the scan attempts, and the cards showed of 0 products for critical issues, 1-click fixes and input needed; no readiness score was shown.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/agentnest-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan approved at $0; paid plans not available on a development store",
+      "comparability": "Listing readiness score versus a ring that never filled; the scan gave nothing.",
+      "status": "not_testable",
+      "buying_consequence": "No readiness score was seen, so its content and use are unknown.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/agentnest-review.html"
+     },
+     {
+      "claim": "View and edit store data",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "At the install already on the Free plan, the dialog asked for rights to view and edit store data (products, orders, Shopify admin), while the Free plan applies no fixes.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/agentnest-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan approved at $0; paid plans not available on a development store",
+      "comparability": "Free plan with no applied fixes versus the permission list in the install dialog.",
+      "status": "confirmed",
+      "buying_consequence": "The app asks for edit rights over the catalog before any paid fix is bought.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/agentnest-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-17; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -537,9 +895,9 @@
    "status": "open"
   },
   {
-   "question_id": "agentnest:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "agentnest:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Which tier a store needs depends on how many fixes its catalogue needs, and the unit 'successful automated fix' is undefined. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

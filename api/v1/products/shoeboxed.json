@@ -61,16 +61,457 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "max_units": 3,
+     "monthly": 9,
+     "annual_year": 97,
+     "evidence": "Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "max_units": 5,
+     "monthly": 29,
+     "annual_year": 297,
+     "evidence": "Pro $297/yr or $29/mo (250 digital scans/mo, 50 paper scans/mo, 1 Magic Envelope per quarter, Gmail receipt sync, QuickBooks Online/Xero, 5 users)"
+    },
+    {
+     "id": "plus",
+     "name": "Plus",
+     "model": "flat",
+     "max_units": 10,
+     "monthly": 79,
+     "annual_year": 797,
+     "evidence": "Plus $797/yr or $79/mo (1,000 digital scans/mo, 150 paper scans/mo, 1 Magic Envelope/mo, 10 users)"
+    },
+    {
+     "id": "paper-plus",
+     "name": "Paper Plus",
+     "model": "flat",
+     "max_units": 10,
+     "monthly": 179,
+     "annual_year": 1997,
+     "evidence": "Paper Plus $1,997/yr or $179/mo (5,000 digital scans/mo, 300 paper scans/mo, 2 envelopes/mo, 10 users)"
+    }
+   ],
+   "notes": [
+    "Plans are also capped by digital scans, paper scans and Magic Envelopes per period, not only by users.",
+    "The yearly saving the page labels 11%, 17% and 19% recomputes to 10.2%, 14.7%, 15.9% and 7.0% against twelve monthly payments."
+   ],
+   "not_computable": [
+    "Overages per digital scan ($0.19/$0.09/$0.09/$0.07), per paper scan ($2.00/$0.97/$0.87/$0.77) and $9 per extra envelope depend on volume, not users.",
+    "No plan is published above 10 users."
+   ],
+   "rules_verified_at": "2026-12-05"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "shoeboxed",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 8.08,
+      "billed": {
+       "amount": 97.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 8.08,
+       "pro": 24.75,
+       "plus": 66.42,
+       "paper-plus": 166.42
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 8.08,
+      "billed": {
+       "amount": 97.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 8.08,
+       "pro": 24.75,
+       "plus": 66.42,
+       "paper-plus": 166.42
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 8.08,
+      "billed": {
+       "amount": 97.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 8.08,
+       "pro": 24.75,
+       "plus": 66.42,
+       "paper-plus": 166.42
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 24.75,
+      "billed": {
+       "amount": 297.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 24.75,
+       "plus": 66.42,
+       "paper-plus": 166.42
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 66.42,
+      "billed": {
+       "amount": 797.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": 66.42,
+       "paper-plus": 166.42
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "starter",
+      "to_plan": "pro",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Pro"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "pro",
+      "to_plan": "plus",
+      "from_plan_name": "Pro",
+      "to_plan_name": "Plus"
+     },
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "plus",
+      "to_plan": null,
+      "from_plan_name": "Plus",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Overages per digital scan ($0.19/$0.09/$0.09/$0.07), per paper scan ($2.00/$0.97/$0.87/$0.77) and $9 per extra envelope depend on volume, not users.",
+     "No plan is published above 10 users."
+    ]
+   },
+   "monthly": {
+    "product_id": "shoeboxed",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 9.0,
+       "pro": 29.0,
+       "plus": 79.0,
+       "paper-plus": 179.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 9.0,
+       "pro": 29.0,
+       "plus": 79.0,
+       "paper-plus": 179.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 9.0,
+       "pro": 29.0,
+       "plus": 79.0,
+       "paper-plus": 179.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 29.0,
+       "plus": 79.0,
+       "paper-plus": 179.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 79.0,
+      "billed": {
+       "amount": 79.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": 79.0,
+       "paper-plus": 179.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "plus": "not_eligible",
+       "paper-plus": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "starter",
+      "to_plan": "pro",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Pro"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "pro",
+      "to_plan": "plus",
+      "from_plan_name": "Pro",
+      "to_plan_name": "Plus"
+     },
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "plus",
+      "to_plan": null,
+      "from_plan_name": "Plus",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Overages per digital scan ($0.19/$0.09/$0.09/$0.07), per paper scan ($2.00/$0.97/$0.87/$0.77) and $9 per extra envelope depend on volume, not users.",
+     "No plan is published above 10 users."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -100,9 +541,15 @@
    "status": "open"
   },
   {
-   "question_id": "shoeboxed:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "shoeboxed:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Overages per digital scan ($0.19/$0.09/$0.09/$0.07), per paper scan ($2.00/$0.97/$0.87/$0.77) and $9 per extra envelope depend on volume, not users. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "shoeboxed:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: No plan is published above 10 users. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

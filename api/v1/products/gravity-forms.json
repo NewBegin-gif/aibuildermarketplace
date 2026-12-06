@@ -90,10 +90,240 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "site",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "flat",
+     "max_units": 1,
+     "annual_year": 59,
+     "monthly_status": "not_offered",
+     "evidence": "Basic $59/yr (1 site, standard support)"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "max_units": 3,
+     "annual_year": 159,
+     "monthly_status": "not_offered",
+     "evidence": "Pro $159/yr (3 sites, standard support)"
+    },
+    {
+     "id": "elite",
+     "name": "Elite",
+     "model": "flat",
+     "annual_year": 259,
+     "monthly_status": "not_offered",
+     "evidence": "Elite $259/yr (unlimited sites, WordPress Multisite, priority support and every first-party add-on)"
+    }
+   ],
+   "notes": [
+    "The calculation uses the number of WordPress sites covered by one annual license. Check which license includes your add-on before choosing by site count."
+   ],
+   "not_computable": [
+    "Extensions from other developers are priced separately."
+   ],
+   "rules_verified_at": "2026-12-06"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "gravity-forms",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "site",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 4.92,
+      "billed": {
+       "amount": 59.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "basic": 4.92,
+       "pro": 13.25,
+       "elite": 21.58
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 13.25,
+      "billed": {
+       "amount": 159.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": 13.25,
+       "elite": 21.58
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 13.25,
+      "billed": {
+       "amount": 159.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": 13.25,
+       "elite": 21.58
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "elite",
+      "cheapest_plan_name": "Elite",
+      "total_month": 21.58,
+      "billed": {
+       "amount": 259.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "elite": 21.58
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "elite",
+      "cheapest_plan_name": "Elite",
+      "total_month": 21.58,
+      "billed": {
+       "amount": 259.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "elite": 21.58
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "basic",
+      "to_plan": "pro",
+      "from_plan_name": "Basic",
+      "to_plan_name": "Pro"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "pro",
+      "to_plan": "elite",
+      "from_plan_name": "Pro",
+      "to_plan_name": "Elite"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extensions from other developers are priced separately."
+    ]
+   },
+   "monthly": {
+    "product_id": "gravity-forms",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "site",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_offered_on_billing",
+       "pro": "not_offered_on_billing",
+       "elite": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": "not_offered_on_billing",
+       "elite": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": "not_offered_on_billing",
+       "elite": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_offered_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Extensions from other developers are priced separately."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",

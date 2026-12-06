@@ -213,7 +213,6 @@
 
 <section class="vp-wrap vp-section" id="listing-thanks" aria-labelledby="listing-thanks-title" hidden>
   <h2 class="vp-h2" id="listing-thanks-title" tabindex="-1">Thanks, we have your listing</h2>
-  <p id="listing-receipt" class="vp-lead"></p>
   <div id="pay" class="vp-pay" hidden>
     <h2 class="vp-h2">Complete your payment</h2>
     <p>Pay securely with PayPal (card or PayPal balance). PayPal asks for a note called &ldquo;Product name and order code&rdquo;: paste this line there so we can match your payment:</p>
@@ -225,6 +224,8 @@
     </div>
     <p class="vp-note">A Founding partner page goes live within one business day after we receive the payment, a Basic listing within 5 business days; we email you when it is up. Prefer an invoice? <a href="mailto:daniel@aibuildermarketplace.com?subject=Invoice%20request">Email us</a> and we send a PayPal invoice instead.</p>
   </div>
+  <p id="listing-receipt" class="vp-lead"></p>
+  <p class="vp-note" id="other-product" hidden><button type="button" class="vp-textlink" id="other-product-btn" style="background:none;border:0;cursor:pointer;font-family:inherit;text-decoration:underline">Submit a different product</button></p>
   <div id="thanks-upgrade" hidden>
   <!-- offer:bedankt -->
 <div class="vp-plans">
@@ -269,6 +270,42 @@
     if(pb){ if(basic && BASIC_PAY){ pb.href = BASIC_PAY; pb.hidden = false; } else { pb.hidden = true; } }
     document.getElementById('pay').hidden = false;
   }
+  // 6 dec 2026 (CEO, Daan ja): open order onthouden; wie terugkomt ziet zijn betaalknop weer, zonder nieuw order
+  var OK = 'aibm_open_order';
+  function bewaar(o){ try{ localStorage.setItem(OK, JSON.stringify(o)); }catch(e){} }
+  function vergeet(){ try{ localStorage.removeItem(OK); }catch(e){} }
+  function naarBetaling(){
+    var t = document.getElementById('listing-thanks-title');
+    try{ t.focus({preventScroll:true}); }catch(e){ t.focus(); }
+    var pay = document.getElementById('pay');
+    (pay.hidden ? t : pay).scrollIntoView({block:'start'});
+  }
+  document.getElementById('other-product-btn').addEventListener('click', function(){
+    vergeet(); lastId = null; lastOrder = '';
+    document.getElementById('listing-thanks').hidden = true;
+    document.getElementById('listing-application').hidden = false;
+    document.getElementById('form-section').scrollIntoView({block:'start'});
+  });
+  (function(){
+    var o = null; try{ o = JSON.parse(localStorage.getItem(OK) || 'null'); }catch(e){}
+    if(!o || !o.id || !(Date.now() - (o.t || 0) < 30*864e5)){ if(o) vergeet(); return; }
+    fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({id:o.id})})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(!d.ok || !d.open){ vergeet(); return; }
+      lastId = o.id; lastOrder = d.order || '';
+      f.name.value = o.name || d.name || ''; f.url.value = o.url || '';
+      document.getElementById('listing-receipt').textContent = 'You already sent ' + (o.name || d.name) + '. Order ' + lastOrder + ' is waiting for your payment, so no new order is needed: pay with the button above. Payment is once, for 12 months, with no automatic renewal.';
+      document.getElementById('listing-application').hidden = true;
+      document.getElementById('listing-thanks').hidden = false;
+      document.getElementById('other-product').hidden = false;
+      document.getElementById('thanks-upgrade').hidden = true;
+      toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic');
+      naarBetaling();
+    })
+    .catch(function(){});
+  })();
   document.getElementById('paycopy').addEventListener('click', function(){
     var t = document.getElementById('paynote').textContent, b = this;
     if(navigator.clipboard){ navigator.clipboard.writeText(t).then(function(){ b.textContent = 'Copied'; }); }
@@ -323,7 +360,9 @@
         document.getElementById('listing-thanks').hidden = false;
         document.getElementById('thanks-upgrade').hidden = (p !== 'basic' || !lastId);
         if(p === 'partner' || p === 'basic' || addons.length) toonBetaling(p === 'partner', addons.length > 0, p === 'basic');
-        document.getElementById('listing-thanks-title').focus();
+        if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now()});
+        document.getElementById('other-product').hidden = false;
+        naarBetaling();
         if(window.gtag) gtag('event','listing_submit',{plan:p, audit:addons.length ? 'yes' : 'no', src:window.__vfBron||'', transport_type:'beacon'});
       } else {
         m.textContent = d.error || 'Something went wrong.';

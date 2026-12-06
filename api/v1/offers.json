@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2026-12-05T00:34:07Z",
+ "built_at": "2026-12-05T22:25:31Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -13,6 +13,69 @@
   "partner_link": "Partner link"
  },
  "offers": [
+  {
+   "offer_id": "algomo-reader-offer",
+   "product_id": "algomo",
+   "product": "Algomo",
+   "offer_type": "price_discount",
+   "type_label": "Price discount",
+   "benefit": "20% off the Business plan for the first 3 months",
+   "duration": "First 3 months",
+   "code": null,
+   "claim_mechanism": "ask_sales",
+   "claim_steps": "Sign up for the Free plan, then email info@algomo.com and mention AIBuilder Marketplace. There is no code.",
+   "limits": [
+    "New Algomo accounts only",
+    "Business plan only",
+    "Valid until 31 March 2027",
+    "We have not run the claim through ourselves"
+   ],
+   "eligibility": {
+    "customer": "new",
+    "plans": [
+     "Business"
+    ],
+    "billing": null,
+    "regions": null
+   },
+   "structure": {
+    "kind": "percent",
+    "percent": 20,
+    "months": 3
+   },
+   "starts_at": null,
+   "expires_at": "2027-04-01T11:59:59Z",
+   "expires_as_stated": "31 Mar 2027 (the vendor gave no time or time zone)",
+   "evidence": {
+    "kind": "vendor_in_writing",
+    "by": "Harry Sfyrakis, Algomo",
+    "summary": "Confirmed in writing by Harry Sfyrakis, Algomo, 5 Dec 2026"
+   },
+   "confirmed_at": "2026-12-05",
+   "checked_at": "2026-12-05",
+   "verification_status": "vendor_confirmed",
+   "checkout_tested_at": null,
+   "stacking": "unknown",
+   "exclusive_to_our_readers": true,
+   "published_by_vendor": false,
+   "post_offer_price": "Standard Business plan rate afterwards",
+   "terms": "20% off the Business plan for the first 3 months. To claim it, sign up for the Free plan, then email info@algomo.com and mention AIBuilder Marketplace; there is no code. It applies to new Algomo accounts and the Business plan only, and Algomo says it is valid until 31 March 2027. Algomo sent us this offer in writing on 5 December 2026. If you have trouble claiming it, reply to the same address. We have not run the claim through ourselves.",
+   "handoff_url": "https://aibuildermarketplace.com/b2b/algomo-review/",
+   "affiliate": true,
+   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
+   "test_before_you_pay": "Check the discount is confirmed by Algomo in writing before you pay for the Business plan.",
+   "trial_kit": null,
+   "site_membership": [
+    "aibm",
+    "mss"
+   ],
+   "shown_on": [
+    "https://aibuildermarketplace.com/deals/#q=algomo",
+    "https://marketingandsalessoftware.com/deals.html#q=algomo"
+   ],
+   "version": "49f5f304a6",
+   "time_status_at_build": "active"
+  },
   {
    "offer_id": "babylovegrowth-reader-offer",
    "product_id": "babylovegrowth",

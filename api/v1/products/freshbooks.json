@@ -88,16 +88,409 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "lite",
+     "name": "Lite",
+     "model": "flat",
+     "included_units": 1,
+     "monthly": 23,
+     "extra_unit": {
+      "monthly": 11,
+      "annual_status": "unknown"
+     },
+     "evidence": "The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month.",
+     "annual_status": "unknown"
+    },
+    {
+     "id": "plus",
+     "name": "Plus",
+     "model": "flat",
+     "included_units": 1,
+     "monthly": 43,
+     "annual_status": "unknown",
+     "extra_unit": {
+      "monthly": 11,
+      "annual_status": "unknown"
+     },
+     "evidence": "The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month."
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "flat",
+     "included_units": 1,
+     "monthly": 70,
+     "annual_status": "unknown",
+     "extra_unit": {
+      "monthly": 11,
+      "annual_status": "unknown"
+     },
+     "evidence": "The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month."
+    },
+    {
+     "id": "select",
+     "name": "Select",
+     "model": "quote",
+     "evidence": "Select is quote-only."
+    }
+   ],
+   "notes": [
+    "Regular rates. Until 6 January 2027 the page runs 'End 2026 with a gift from FreshBooks': 80% off for three months (Lite $4.60, Plus $8.60, Premium $14.00 a month).",
+    "Lite allows 5 billable clients, Plus 50, Premium unlimited.",
+    "The base price is counted as covering the account owner; each further team member is $11 a month. Yearly billing: the page data puts Lite at $248.40 a year (10% off twelve regular months); the yearly rate for Plus, Premium and extra team members is not in our notes.",
+    "Add-ons not computed: Advanced Payments $20 a month and Payroll $40 a month plus $6 per user."
+   ],
+   "extra_evidence": "Team members are $11 a month each on every tier, with 2 included on Select.",
+   "rules_verified_at": "2026-12-05"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "freshbooks",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "premium": "price_unknown_on_billing",
+       "select": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   },
+   "monthly": {
+    "product_id": "freshbooks",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 23.0,
+      "billed": {
+       "amount": 23.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 23.0,
+       "plus": 43.0,
+       "premium": 70.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 34.0,
+      "billed": {
+       "amount": 34.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 34.0,
+       "plus": 54.0,
+       "premium": 81.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 45.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 45.0,
+       "plus": 65.0,
+       "premium": 92.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 67.0,
+      "billed": {
+       "amount": 67.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 67.0,
+       "plus": 87.0,
+       "premium": 114.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 122.0,
+      "billed": {
+       "amount": 122.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 122.0,
+       "plus": 142.0,
+       "premium": 169.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 177.0,
+      "billed": {
+       "amount": 177.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 177.0,
+       "plus": 197.0,
+       "premium": 224.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 232.0,
+      "billed": {
+       "amount": 232.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 232.0,
+       "plus": 252.0,
+       "premium": 279.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 287.0,
+      "billed": {
+       "amount": 287.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 287.0,
+       "plus": 307.0,
+       "premium": 334.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 562.0,
+      "billed": {
+       "amount": 562.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 562.0,
+       "plus": 582.0,
+       "premium": 609.0,
+       "select": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 1112.0,
+      "billed": {
+       "amount": 1112.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 1112.0,
+       "plus": 1132.0,
+       "premium": 1159.0,
+       "select": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -108,11 +501,11 @@
   "source_url": "https://status.freshbooks.com",
   "platform": "statuspage",
   "period": {
-   "from": "2026-09-05T05:40:05.904111Z",
-   "to": "2026-12-04T05:40:05.904111Z",
+   "from": "2026-09-07T05:40:06.006589Z",
+   "to": "2026-12-06T05:40:06.006589Z",
    "days": 90
   },
-  "read_at": "2026-12-04T05:40:05.904111Z",
+  "read_at": "2026-12-06T05:40:06.006589Z",
   "source_urls": [
    "https://status.freshbooks.com/history.rss"
   ],
@@ -276,12 +669,6 @@
    "question_id": "freshbooks:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "freshbooks:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

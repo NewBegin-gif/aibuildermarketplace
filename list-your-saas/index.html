@@ -198,7 +198,7 @@
     <label for="lys-email">Contact e-mail * <span class="vp-hint">(not published; for your listing and invoice only)</span></label><input id="lys-email" autocomplete="email" name="email" maxlength="80" type="email" required>
   </fieldset>
 
-  <button type="submit" id="lsubmit" class="vp-btn vp-btn-full">Continue as Founding partner</button>
+  <button type="submit" id="lsubmit" class="vp-btn vp-btn-full">Continue as Founding partner ($100)</button>
   <p id="lmsg" class="vp-msg" role="status"></p>
 </form>
 </section>
@@ -319,7 +319,7 @@
     document.body.classList.toggle('vp-basic', p === 'basic');
     document.getElementById('paidreview').hidden = (p !== 'partner');
     document.getElementById('lys-demo-wrap').hidden = (p !== 'partner');
-    btn.textContent = p === 'partner' ? 'Continue as Founding partner' : (BASIC_PAY ? 'Continue as Basic ($25)' : 'Basic opens shortly');
+    btn.textContent = p === 'partner' ? 'Continue as Founding partner ($100)' : (BASIC_PAY ? 'Continue as Basic ($25)' : 'Basic opens shortly');
     btn.disabled = (p === 'basic' && !BASIC_PAY);
     var bm = document.getElementById('lmsg');
     if(p === 'basic' && !BASIC_PAY){ bm.textContent = 'Basic listings ($25 for 12 months) open shortly. Founding partner is open now.'; }

@@ -53,16 +53,352 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "forever-free",
+     "name": "Forever Free",
+     "model": "free",
+     "evidence": "Forever Free costs nothing"
+    },
+    {
+     "id": "lite",
+     "name": "Lite",
+     "model": "per_unit",
+     "monthly": 9.99,
+     "annual_year": 99.99,
+     "evidence": "Lite is $9.99 a month or $99.99 a year"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "per_unit",
+     "monthly": 25.99,
+     "annual_year": 259.99,
+     "evidence": "Pro is $25.99 a month or $259.99 a year"
+    }
+   ],
+   "notes": [
+    "A Shopify app is billed per store that installs it, in USD, recurring every 30 days.",
+    "No order cap or revenue meter; tiers differ by discount types and targeting. Both paid tiers carry a 7-day free trial.",
+    "The in-app Billing page can show promo, coupon or legacy pricing and is the source of truth for the price a shop sees."
+   ],
+   "rules_verified_at": "2026-12-06"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "smarty-discounts",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 8.33,
+       "pro": 21.67
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 16.67,
+       "pro": 43.33
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 25.0,
+       "pro": 65.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 41.66,
+       "pro": 108.33
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 83.33,
+       "pro": 216.66
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Pro $9.99 /month",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The app shows Free, Pro at $9.99 a month with unlimited discount rules, all discount types and a 7 day trial, and Custom at $99 a month. The dossier lists Lite at $9.99 and Pro at $25.99 and says Buy X Get Y and active time periods are only on the top tier; the app showed no Lite and no Pro at $25.99.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/smarty-discounts-review.html#claim-vs-measured"
+      },
+      "plan": "Pro approval screen, cancelled, development store",
+      "comparability": "Dossier plan names and prices versus the three plan columns of the Billing page on a Basic store.",
+      "status": "contradicted",
+      "buying_consequence": "On a Shopify Basic store the single paid plan costs $9.99 and lists all discount types, which is cheaper than the $25.99 top tier in the dossier.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/smarty-discounts-review.html"
+     },
+     {
+      "claim": "Shopify merchants with promotions beyond basic codes",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "A volume discount with two quantity tiers (10 percent from 2 pieces, 20 percent from 4) was made as an automatic percentage discount on all products and showed Active; the dollar cap and tiers by weight were not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/smarty-discounts-review.html#claim-vs-measured"
+      },
+      "plan": "Pro approval screen, cancelled, development store",
+      "comparability": "Dossier audience for promotions beyond basic codes versus one quantity tier discount; cap and weight tiers were not opened.",
+      "status": "not_testable",
+      "buying_consequence": "The kind of rule beyond a basic code can be made, but the capped and weight based rules of the dossier were not tested.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/smarty-discounts-review.html"
+     },
+     {
+      "claim": "This discount is automatically applied at checkout.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The app and Shopify show the discount as Active, Automatic, Used 0. We did not run a cart through the store, because the store has a password, so the discount was never seen at work.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/smarty-discounts-review.html#claim-vs-measured"
+      },
+      "plan": "Pro approval screen, cancelled, development store",
+      "comparability": "App wording on automatic application at checkout versus a status Active with Used 0 and no cart.",
+      "status": "not_testable",
+      "buying_consequence": "Whether the tiers take the right amount off a real cart is not known from this test.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/smarty-discounts-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "smarty-discounts",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 9.99,
+       "pro": 25.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 19.98,
+       "pro": 51.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 29.97,
+       "pro": 77.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 49.95,
+       "pro": 129.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "forever-free",
+      "cheapest_plan_name": "Forever Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "forever-free": 0.0,
+       "lite": 99.9,
+       "pro": 259.9
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Pro $9.99 /month",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The app shows Free, Pro at $9.99 a month with unlimited discount rules, all discount types and a 7 day trial, and Custom at $99 a month. The dossier lists Lite at $9.99 and Pro at $25.99 and says Buy X Get Y and active time periods are only on the top tier; the app showed no Lite and no Pro at $25.99.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/smarty-discounts-review.html#claim-vs-measured"
+      },
+      "plan": "Pro approval screen, cancelled, development store",
+      "comparability": "Dossier plan names and prices versus the three plan columns of the Billing page on a Basic store.",
+      "status": "contradicted",
+      "buying_consequence": "On a Shopify Basic store the single paid plan costs $9.99 and lists all discount types, which is cheaper than the $25.99 top tier in the dossier.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/smarty-discounts-review.html"
+     },
+     {
+      "claim": "Shopify merchants with promotions beyond basic codes",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "A volume discount with two quantity tiers (10 percent from 2 pieces, 20 percent from 4) was made as an automatic percentage discount on all products and showed Active; the dollar cap and tiers by weight were not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/smarty-discounts-review.html#claim-vs-measured"
+      },
+      "plan": "Pro approval screen, cancelled, development store",
+      "comparability": "Dossier audience for promotions beyond basic codes versus one quantity tier discount; cap and weight tiers were not opened.",
+      "status": "not_testable",
+      "buying_consequence": "The kind of rule beyond a basic code can be made, but the capped and weight based rules of the dossier were not tested.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/smarty-discounts-review.html"
+     },
+     {
+      "claim": "This discount is automatically applied at checkout.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The app and Shopify show the discount as Active, Automatic, Used 0. We did not run a cart through the store, because the store has a password, so the discount was never seen at work.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/smarty-discounts-review.html#claim-vs-measured"
+      },
+      "plan": "Pro approval screen, cancelled, development store",
+      "comparability": "App wording on automatic application at checkout versus a status Active with Used 0 and no cart.",
+      "status": "not_testable",
+      "buying_consequence": "Whether the tiers take the right amount off a real cart is not known from this test.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/smarty-discounts-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-17; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -594,12 +930,6 @@
    "question_id": "smarty-discounts:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "smarty-discounts:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

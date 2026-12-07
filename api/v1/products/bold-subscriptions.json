@@ -9,16 +9,16 @@
  "summary": "Shopify subscription app by Bold: subscribe-and-save, replenishment, prepaid and subscription-box offers with a customer portal, dunning for failed payments, cancellation flows, upsells and free migration from other subscription apps.",
  "best_for": "Shopify stores starting or running subscribe-and-save, replenishment, prepaid or subscription-box offers that want unlimited subscribers, dunning and a customer portal from the entry plan, with free migration from another subscription app",
  "skip_if": "your subscription revenue is already large and you would rather pay a flat fee than a percentage that keeps growing; you need a guarantee of fast human support (every plan lists standard support); or you cannot accept an app that views sensitive customer data and edits orders",
- "honest_knock": "Bold Subscriptions never stops charging a percentage. Every plan adds a transaction fee of 0.9% to 2% on top of the monthly price, so the bill grows with your subscription revenue: at $30,000 a month it is about $350 even on the best plan. The higher plans buy nothing but that lower fee, and all three list the same standard support. The recent reviews we read are uneven: praise for chat support sits beside a merchant double-charged for nearly three years after a version merge (June 2026), a store down for 48 hours after an app update with no refund offered (February 2026), and a week without an answer to support emails (May 2026). The data access is wide, including viewing sensitive customer data and editing orders. We have not run the app ourselves; this dossier is read from the listing and its reviews.",
+ "honest_knock": "Bold Subscriptions never stops charging a percentage. Every plan adds a transaction fee of 0.9% to 2% on top of the monthly price, so the bill grows with the total value of orders that contain a recurring item: at $30,000 a month it is about $350 even on the best plan. Scale adds priority migration support according to Bold’s help centre. All three listed plans carry standard day-to-day support. The recent reviews we read are uneven: praise for chat support sits beside a merchant double-charged for nearly three years after a version merge (June 2026), a store down for 48 hours after an app update with no refund offered (February 2026), and a week without an answer to support emails (May 2026). The data access is wide, including viewing sensitive customer data and editing orders. Our 18 November 2026 test reached Shopify’s approval screen. We stopped before approving the subscription.",
  "pricing": {
   "status": "public",
   "entry_price": "$24.99",
-  "entry_price_terms": "Launch · per month, plus a 2% transaction fee",
+  "entry_price_terms": "Launch · per month, plus 2% of the full order when it includes a recurring item",
   "from_price_usd_month": 24.99,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/bold-subscriptions, prices in USD) Three plans, each a monthly fee plus a transaction fee, and each with a 30-day free trial. Launch is $24.99 a month plus a 2% transaction fee and already includes the working core: subscription maximizers, customizable frequencies, order-based and fixed-date billing, dunning, prepaid subscriptions, unlimited subscribers and standard support. Grow is $49.99 a month plus 1%, and Scale is $74.99 a month plus 0.9%. The listing names no feature that Grow or Scale adds beyond the lower fee; the support line reads 'Standard support' on all three. All charges are billed in USD, and recurring and usage-based charges are billed every 30 days. The listing does not say which transactions the fee is charged on; we read it as the subscription orders the app processes, and that is worth confirming before you install. Our install on 18 November 2026 showed two more tiers in the app's own plan picker: Ultimate Retention at $399.99 a month plus 0.90%, and Enterprise on request; the picker says 'A 30-day free trial is available to first-time installs on all plans, excluding Ultimate Retention.' Choosing Launch opened Shopify's 'Approve subscription' screen with 'You have a 30-day free trial ending on 18 Dec', a total of $24.99 due 18 Dec and an 'Add payment method' row, and Approve stayed disabled until a payment method was added. We approved nothing.",
-  "verified_at": "2026-11-18",
+  "notes": "(read 2026-12-07 on the Shopify App Store listing and the Bold Help Center, prices in USD) The listing shows three plans. First-time installs get a 30-day waiver of the monthly fee on Launch, Grow and Scale. Bold still charges transaction fees during the trial. Launch is $24.99 a month plus a 2% transaction fee and already includes the working core: subscription maximizers, customizable frequencies, order-based and fixed-date billing, dunning, prepaid subscriptions, unlimited subscribers and standard support. Grow is $49.99 a month plus 1%, and Scale is $74.99 a month plus 0.9%. The listing shows standard support on all three plans. Bold’s help centre separately lists priority migration support on Scale. All charges are billed in USD, and recurring and usage-based charges are billed every 30 days. Bold applies the percentage to the entire order whenever it contains a recurring item, including one-time items in the same cart. Our install on 18 November 2026 showed two more tiers in the app's own plan picker: Ultimate Retention at $399.99 a month plus 0.90%, and Enterprise on request. On 7 December 2026 Bold’s pricing overview also showed $399.99, while its transaction-fee guide listed $399.00. Confirm the price on the approval screen. The November picker says 'A 30-day free trial is available to first-time installs on all plans, excluding Ultimate Retention.' Choosing Launch opened Shopify's 'Approve subscription' screen with 'You have a 30-day free trial ending on 18 Dec', a total of $24.99 due 18 Dec and an 'Add payment method' row, and Approve stayed disabled until a payment method was added. We approved nothing.",
+  "verified_at": "2026-12-07",
   "source_url": null,
   "schema_offer": {
    "price": 24.99,
@@ -103,14 +103,6 @@
      "evidence": "and Scale is $74.99 a month plus 0.9%"
     },
     {
-     "id": "ultimate-retention",
-     "name": "Ultimate Retention",
-     "model": "per_unit",
-     "monthly": 399.99,
-     "annual_status": "unknown",
-     "evidence": "Ultimate Retention at $399.99 a month plus 0.90%"
-    },
-    {
      "id": "enterprise",
      "name": "Enterprise",
      "model": "quote",
@@ -120,25 +112,23 @@
    "usage": [
     {
      "id": "revenue_processed",
-     "label": "Transaction fee on revenue processed",
-     "unit": "USD of revenue a month",
+     "label": "Full value of orders that contain a recurring item",
+     "unit": "USD in orders containing a recurring item per month",
      "percent_by_plan": {
       "launch": 2,
       "grow": 1,
-      "scale": 0.9,
-      "ultimate-retention": 0.9
+      "scale": 0.9
      },
      "evidence": "Launch is $24.99 a month plus a 2% transaction fee and already includes the working core: subscription maximizers, customizable frequencies, order-based and fixed-date billing, dunning, prepaid subscriptions, unlimited subscribers and standard support. Grow is $49.99 a month plus 1%, and Scale is $74.99 a month plus 0.9%"
     }
    ],
    "notes": [
-    "A Shopify app is billed per store that installs it; charges are billed in USD every 30 days.",
-    "Ultimate Retention and Enterprise showed only in the app's own plan picker on 18 November 2026, not on the Shopify listing; the 30-day free trial excludes Ultimate Retention."
+    "Charges are in USD every 30 days. Enter the full amount of orders that contain a recurring item, including one-time items on those orders. The first-install trial waives the monthly fee on Launch, Grow and Scale. Usage fees still apply."
    ],
    "not_computable": [
-    "The listing does not say which transactions the fee is charged on; the revenue you enter is treated as the subscription revenue the app processes."
+    "Ultimate Retention: Bold’s pricing overview and fee guide give different monthly amounts. Advanced cancellation sessions also have their own allowance and overage."
    ],
-   "rules_verified_at": "2026-11-18"
+   "rules_verified_at": "2026-12-07"
   },
   "growth": {
    "annual": {
@@ -159,7 +149,6 @@
        "launch": "price_unknown_on_billing",
        "grow": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing",
-       "ultimate-retention": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
@@ -174,7 +163,6 @@
        "launch": "price_unknown_on_billing",
        "grow": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing",
-       "ultimate-retention": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
@@ -189,7 +177,6 @@
        "launch": "price_unknown_on_billing",
        "grow": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing",
-       "ultimate-retention": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
@@ -204,7 +191,6 @@
        "launch": "price_unknown_on_billing",
        "grow": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing",
-       "ultimate-retention": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
@@ -219,7 +205,6 @@
        "launch": "price_unknown_on_billing",
        "grow": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing",
-       "ultimate-retention": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      }
@@ -227,7 +212,7 @@
     "switch_points": [],
     "conflicts": [],
     "unknowns": [
-     "The listing does not say which transactions the fee is charged on; the revenue you enter is treated as the subscription revenue the app processes."
+     "Ultimate Retention: Bold’s pricing overview and fee guide give different monthly amounts. Advanced cancellation sessions also have their own allowance and overage."
     ]
    },
    "monthly": {
@@ -251,7 +236,6 @@
        "launch": 24.99,
        "grow": 49.99,
        "scale": 74.99,
-       "ultimate-retention": 399.99,
        "enterprise": "quote"
       }
      },
@@ -269,7 +253,6 @@
        "launch": 49.98,
        "grow": 99.98,
        "scale": 149.98,
-       "ultimate-retention": 799.98,
        "enterprise": "quote"
       }
      },
@@ -287,7 +270,6 @@
        "launch": 74.97,
        "grow": 149.97,
        "scale": 224.97,
-       "ultimate-retention": 1199.97,
        "enterprise": "quote"
       }
      },
@@ -305,7 +287,6 @@
        "launch": 124.95,
        "grow": 249.95,
        "scale": 374.95,
-       "ultimate-retention": 1999.95,
        "enterprise": "quote"
       }
      },
@@ -323,7 +304,6 @@
        "launch": 249.9,
        "grow": 499.9,
        "scale": 749.9,
-       "ultimate-retention": 3999.9,
        "enterprise": "quote"
       }
      }
@@ -331,7 +311,7 @@
     "switch_points": [],
     "conflicts": [],
     "unknowns": [
-     "The listing does not say which transactions the fee is charged on; the revenue you enter is treated as the subscription revenue the app processes."
+     "Ultimate Retention: Bold’s pricing overview and fee guide give different monthly amounts. Advanced cancellation sessions also have their own allowance and overage."
     ]
    }
   }
@@ -371,7 +351,7 @@
   {
    "question_id": "bold-subscriptions:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: The listing does not say which transactions the fee is charged on; the revenue you enter is treated as the subscription revenue the app processes. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Ultimate Retention: Bold’s pricing overview and fee guide give different monthly amounts. Advanced cancellation sessions also have their own allowance and overage. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

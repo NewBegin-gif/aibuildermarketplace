@@ -33,9 +33,9 @@
    }
   ],
   "plans_source": "hand-curated from the vendor's pricing page",
-  "notes": "(re-verified 2026-10-06, read on their own plans page with the full comparison open) No free tier, and the line-up is down to two self-serve plans plus Enterprise. On yearly billing: Startup $19/mo and Small Business $49/mo; month to month the same two are $23 and $59. The yearly toggle is badged 2 MONTHS FREE (it read SAVE 15% in August); on these prices the yearly rate is about 17% lower ($19 against $23, $49 against $59). Enterprise is quote-only. Startup covers 250 minutes (1,000 in our 13 August read), 1 number, 1 user, 1 extension and 120 texts, with extra minutes and texts at $0.06. Small Business covers 3 numbers (toll-free, local or vanity), unlimited users and extensions, 500 texts at $0.04 beyond that, and minutes listed as unlimited subject to the Fair Usage Policy. Extra numbers are $15 each on both plans. The older Complete plan ($99 yearly, $119 monthly in August) no longer appears, and AI Agents now sit behind a separate AI Plan whose price we could not read. Every plan carries a 30-day money-back guarantee.",
-  "verified_at": "2026-10-06",
-  "source_url": null,
+  "notes": "(re-verified 2026-12-07, read on their own plans page with the full comparison open) No free tier, and the line-up is down to two self-serve plans plus Enterprise. On yearly billing: Startup $19/mo and Small Business $49/mo; month to month the same two are $23 and $59. The yearly toggle is badged 2 MONTHS FREE (it read SAVE 15% in August); on these prices the yearly rate is about 17% lower ($19 against $23, $49 against $59). Enterprise is quote-only. Startup covers 250 minutes (1,000 in our 13 August read), 1 number, 1 user, 1 extension and 120 texts, with extra minutes and texts at $0.06. Small Business covers 3 numbers (toll-free, local or vanity), unlimited users and extensions, 500 texts at $0.04 beyond that, and minutes listed as unlimited subject to the Fair Usage Policy. Extra numbers are $15 each on both plans. The older Complete plan ($99 yearly, $119 monthly in August) no longer appears, and AI Agents now sit behind a separate AI Plan whose price we could not read. Every plan carries a 30-day money-back guarantee. The public plan comparison shows 250 Startup minutes and $15 per additional number. The help centre’s August billing guide still says 1,000 minutes and $9 per extra Startup number. Confirm which allowances and fees apply to your account before ordering a second number or budgeting for overages.",
+  "verified_at": "2026-12-07",
+  "source_url": "https://www.800.com/plans",
   "schema_offer": {
    "price": 23.0,
    "currency": "USD",
@@ -48,7 +48,15 @@
  },
  "free_plan": false,
  "free_plan_evidence": null,
- "cost_traps": [],
+ "cost_traps": [
+  {
+   "id": "usage_metered",
+   "label": "Usage-metered",
+   "evidence": "Confirm which allowances and fees apply to your account before ordering a second number or budgeting for overages.",
+   "verified_at": "2026-12-07",
+   "source_url": "https://www.800.com/plans"
+  }
+ ],
  "compare_with": {
   "name": "Grasshopper or UniTel Voice",
   "why": "close virtual-number peers: compare included minutes and whether you need vanity numbers specifically"
@@ -80,7 +88,7 @@
    "currency": "USD",
    "unit": "user",
    "axis": "users",
-   "rules_verified_at": "2026-10-06",
+   "rules_verified_at": "2026-12-07",
    "plans": [
     {
      "id": "startup",
@@ -107,24 +115,11 @@
     }
    ],
    "limits_evidence": "Startup covers 250 minutes (1,000 in our 13 August read), 1 number, 1 user",
-   "usage": [
-    {
-     "id": "extra_minutes",
-     "label": "Minutes beyond 250 (Startup)",
-     "unit": "minute",
-     "price": 0.06,
-     "only_on": [
-      "startup"
-     ],
-     "evidence": "extra minutes and texts at $0.06"
-    },
-    {
-     "id": "extra_numbers",
-     "label": "Extra numbers",
-     "unit": "number",
-     "price": 15,
-     "evidence": "Extra numbers are $15 each on both plans"
-    }
+   "notes": [
+    "Startup is $23 monthly or $19 per month on annual billing. Small Business is $59 monthly or $49 per month on annual billing. Taxes and fees are extra. Small Business minutes are subject to the Fair Usage Policy."
+   ],
+   "not_computable": [
+    "The live price table and older billing guide disagree on Startup’s included minutes and the cost of extra numbers. Totals exclude overages and additional numbers."
    ]
   },
   "growth": {
@@ -307,7 +302,9 @@
      }
     ],
     "conflicts": [],
-    "unknowns": []
+    "unknowns": [
+     "The live price table and older billing guide disagree on Startup’s included minutes and the cost of extra numbers. Totals exclude overages and additional numbers."
+    ]
    },
    "monthly": {
     "product_id": "800-com",
@@ -488,7 +485,9 @@
      }
     ],
     "conflicts": [],
-    "unknowns": []
+    "unknowns": [
+     "The live price table and older billing guide disagree on Startup’s included minutes and the cost of extra numbers. Totals exclude overages and additional numbers."
+    ]
    }
   }
  },
@@ -527,6 +526,12 @@
    "question_id": "800-com:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
+   "status": "open"
+  },
+  {
+   "question_id": "800-com:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: The live price table and older billing guide disagree on Startup’s included minutes and the cost of extra numbers. Totals exclude overages and additional numbers. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

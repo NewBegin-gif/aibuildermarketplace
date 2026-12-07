@@ -6,7 +6,7 @@
  "vendor_domain": "apps.shopify.com",
  "category": "E-commerce",
  "task": "E-commerce growth",
- "summary": "Shopify slide cart drawer app with upsells under the cart, free for the first 20 orders and then priced by order volume.",
+ "summary": "Shopify cart drawer that can show product upsells inside the cart.",
  "best_for": "Shopify stores that want a slide cart with an upsell under it and are fine with a fee that steps up with order volume",
  "skip_if": "you run market-driven shipping, want a flat price that does not grow with orders, or need proof on a live storefront before you install",
  "honest_knock": "The Cartly plan table on 21 November 2026 priced Growth by order count. The public listing read on 3 December showed only “Free” under Pricing. The install screen said the app did not support shipping rules set by market. Cart status was off after install in our test.",
@@ -66,7 +66,8 @@
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
+  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
  ],
  "verification": {
   "price": "read",
@@ -87,7 +88,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-06T02:18:03.258685Z",
+   "observed_at": "2026-12-07T02:18:02.892046Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -173,7 +174,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-06",
+    "observed_on": "2026-12-07",
     "evidence_url": "https://marketingandsalessoftware.com/cartly-review.html#inbox-timeline"
    }
   }
@@ -226,6 +227,12 @@
    "question_id": "cartly:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
+   "status": "open"
+  },
+  {
+   "question_id": "cartly:minimum_seats",
+   "key": "minimum_seats",
+   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

@@ -17,13 +17,13 @@
   "from_price_usd_month": 30.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 2026-10-01 in surveymonkey.com/pricing.md, whose header now dates the content 2026-09-22, and on surveymonkey.com/pricing/ as served to a euro storefront) Team plans are billed annually and need three or more users; pricing.md no longer lists any monthly Team variant. Every Team seat costs the same, the first one included: in the US table Team Advantage Annual is $360 a user a year and Team Premier Annual $1,104, the $30 and $92 a month the SurveyMonkey partner team quoted by email on 24 September 2026, so three seats come to $1,080 or $3,312 a year. Euro storefronts read €360 and €900 a user a year, shown on the page as €30 and €75 a month. The euro pricing page states the included responses: 50,000 a year on Team Advantage and 100,000 on Team Premier, counted across all surveys and users; Enterprise (five or more users, custom quote) has a custom limit. Overage above the limit is priced per storefront: $0.15 a response in dollar countries, €0.10 in euro countries, £0.15 in sterling; SurveyMonkey Audience responses are sold separately. Individual plans in the US table: Standard Monthly $149 a month, Standard Annual $300 a year (US, GB and AU only, not offered to churned Basic users), Advantage Annual $468 and Premier Annual $1,668 a year. The pricing.md edition updated 27 October 2026 (read 12 November 2026) still lists $149 a month for the US. The $99 a month was a partner-team email quote of 24 September 2026 and appears in no published table. The €39 a month we saw at checkout matches the German euro row (the Irish row reads €35), so it is a different storefront, not a different US price. The free Basic plan allows 10 questions per survey, and pricing.md now shows its response limit as 10 outside Canada, where Basic users keep 25.",
-  "verified_at": "2026-11-12",
+  "notes": "(re-verified 2026-10-01 in surveymonkey.com/pricing.md, whose header now dates the content 2026-09-22, and on surveymonkey.com/pricing/ as served to a euro storefront) US Team plans are billed annually and need three or more users. The current pricing table lists a monthly Team Advantage option only for Canada. Every Team seat costs the same, the first one included: in the US table Team Advantage Annual is $360 a user a year and Team Premier Annual $1,104, the $30 and $92 a month the SurveyMonkey partner team quoted by email on 24 September 2026, so three seats come to $1,080 or $3,312 a year. Euro storefronts read €360 and €900 a user a year, shown on the page as €30 and €75 a month. The euro pricing page states the included responses: 50,000 a year on Team Advantage and 100,000 on Team Premier, counted across all surveys and users; Enterprise (five or more users, custom quote) has a custom limit. Overage above the limit is priced per storefront: $0.15 a response in dollar countries, €0.10 in euro countries, £0.15 in sterling; SurveyMonkey Audience responses are sold separately. Individual plans in the US table: Standard Monthly $149 a month, Standard Annual $300 a year (US, GB and AU only, not offered to churned Basic users), Advantage Annual $468 and Premier Annual $1,668 a year. The pricing.md edition updated 27 October 2026 (read 12 November 2026) still lists $149 a month for the US. The $99 a month was a partner-team email quote of 24 September 2026 and appears in no published table. The €39 a month we saw at checkout matches the German euro row (the Irish row reads €35), so it is a different storefront, not a different US price. The free Basic plan allows 10 questions per survey, and pricing.md now shows its response limit as 10 outside Canada, where Basic users keep 25. Pricing re-verified 2026-12-07 against the regional tariff table and the euro team cards. US and euro team rates and the euro response allowances were unchanged.",
+  "verified_at": "2026-12-07",
   "source_url": null,
   "schema_offer": {
    "price": 30.0,
    "currency": "USD",
-   "description": "Team Advantage, $360 a user a year on Team Advantage Annual in the US table of pricing.md (edition 22 Sep 2026), every seat priced the same, minimum three users, annual only; Team Premier $1,104 ($92 a month). Read on the vendor's own pricing page on 2026-10-01.",
+   "description": "Team Advantage, $360 a user a year on Team Advantage Annual in the US pricing table, minimum three users; Team Premier $1,104 a user a year ($92 a month). Team Advantage Monthly is listed for Canada only. Read on the vendor's own pricing page on 2026-12-07.",
    "page": "https://officesoftwaremarketplace.com/surveymonkey-review.html"
   },
   "source_quotes": null,
@@ -37,7 +37,7 @@
    "id": "usage_metered",
    "label": "Usage-metered",
    "evidence": "Overage above the limit is priced per storefront: $0.15 a response in dollar countries, €0.10 in euro countries, £0.15 in sterling; SurveyMonkey Audience responses are sold separately.",
-   "verified_at": "2026-11-12",
+   "verified_at": "2026-12-07",
    "source_url": null
   }
  ],
@@ -66,10 +66,458 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "team-advantage",
+     "name": "Team Advantage (US)",
+     "model": "per_unit",
+     "evidence": "Team Advantage Annual is $360 a user a year and Team Premier Annual $1,104",
+     "annual_year": 360,
+     "monthly_status": "not_offered",
+     "min_units": 3
+    },
+    {
+     "id": "team-premier",
+     "name": "Team Premier (US)",
+     "model": "per_unit",
+     "evidence": "Team Advantage Annual is $360 a user a year and Team Premier Annual $1,104",
+     "annual_year": 1104,
+     "monthly_status": "not_offered",
+     "min_units": 3
+    }
+   ],
+   "notes": [
+    "US team plans require three users and bill annually."
+   ],
+   "not_computable": [
+    "Responses above the account allowance and SurveyMonkey Audience purchases are separate."
+   ],
+   "rules_verified_at": "2026-12-07"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "surveymonkey",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 1080.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 90.0,
+       "team-premier": 276.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 1080.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 90.0,
+       "team-premier": 276.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 90.0,
+      "billed": {
+       "amount": 1080.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 90.0,
+       "team-premier": 276.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 150.0,
+      "billed": {
+       "amount": 1800.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 150.0,
+       "team-premier": 460.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 300.0,
+      "billed": {
+       "amount": 3600.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 300.0,
+       "team-premier": 920.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 450.0,
+      "billed": {
+       "amount": 5400.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 450.0,
+       "team-premier": 1380.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 600.0,
+      "billed": {
+       "amount": 7200.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 600.0,
+       "team-premier": 1840.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 750.0,
+      "billed": {
+       "amount": 9000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 750.0,
+       "team-premier": 2300.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 1500.0,
+      "billed": {
+       "amount": 18000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 1500.0,
+       "team-premier": 4600.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "team-advantage",
+      "cheapest_plan_name": "Team Advantage (US)",
+      "total_month": 3000.0,
+      "billed": {
+       "amount": 36000.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": 3000.0,
+       "team-premier": 9200.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Responses above the account allowance and SurveyMonkey Audience purchases are separate."
+    ],
+    "measured": [
+     {
+      "claim": "Total (VAT included) €39",
+      "claim_source": "https://www.surveymonkey.com/user/account/",
+      "claim_read_on": "2026-11-05",
+      "observed": "Checkout total says VAT included, but the renewal sentence says plus applicable taxes. Future tax basis is unresolved.",
+      "observed_on": "2026-11-05",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/surveymonkey-review.html#claim-vs-measured"
+      },
+      "plan": "Basic (Free)",
+      "comparability": "SurveyMonkey: Internal wording conflict on the same checkout; no calculated tax or overcharge inferred.",
+      "status": "contradicted",
+      "buying_consequence": "Confirm the tax basis for renewal before purchasing.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://officesoftwaremarketplace.com/surveymonkey-review.html"
+     },
+     {
+      "claim": "Basic (Free) Account",
+      "claim_source": "https://www.surveymonkey.com/user/account/",
+      "claim_read_on": "2026-11-05",
+      "observed": "Account summary shows the Basic response cap; no responses were submitted.",
+      "observed_on": "2026-11-05",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/surveymonkey-review.html#claim-vs-measured"
+      },
+      "plan": "Basic (Free)",
+      "comparability": "SurveyMonkey: Basic account counter, not a measurement of collection or export.",
+      "status": "confirmed",
+      "buying_consequence": "The cap applies to the tested free account.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/surveymonkey-review.html"
+     },
+     {
+      "claim": "Survey data storage: United States",
+      "claim_source": "https://www.surveymonkey.com/user/account/",
+      "claim_read_on": "2026-11-05",
+      "observed": "The account summary identifies United States storage; Benchmarks was on by default in the session notes.",
+      "observed_on": "2026-11-05",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/surveymonkey-review.html#claim-vs-measured"
+      },
+      "plan": "Basic (Free)",
+      "comparability": "SurveyMonkey: Storage/account settings only; no legal or backend assessment.",
+      "status": "confirmed",
+      "buying_consequence": "Check storage and benchmark preferences before collecting data.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/surveymonkey-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "surveymonkey",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "team-advantage": "not_offered_on_billing",
+       "team-premier": "not_offered_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Responses above the account allowance and SurveyMonkey Audience purchases are separate."
+    ],
+    "measured": [
+     {
+      "claim": "Total (VAT included) €39",
+      "claim_source": "https://www.surveymonkey.com/user/account/",
+      "claim_read_on": "2026-11-05",
+      "observed": "Checkout total says VAT included, but the renewal sentence says plus applicable taxes. Future tax basis is unresolved.",
+      "observed_on": "2026-11-05",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/surveymonkey-review.html#claim-vs-measured"
+      },
+      "plan": "Basic (Free)",
+      "comparability": "SurveyMonkey: Internal wording conflict on the same checkout; no calculated tax or overcharge inferred.",
+      "status": "contradicted",
+      "buying_consequence": "Confirm the tax basis for renewal before purchasing.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://officesoftwaremarketplace.com/surveymonkey-review.html"
+     },
+     {
+      "claim": "Basic (Free) Account",
+      "claim_source": "https://www.surveymonkey.com/user/account/",
+      "claim_read_on": "2026-11-05",
+      "observed": "Account summary shows the Basic response cap; no responses were submitted.",
+      "observed_on": "2026-11-05",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/surveymonkey-review.html#claim-vs-measured"
+      },
+      "plan": "Basic (Free)",
+      "comparability": "SurveyMonkey: Basic account counter, not a measurement of collection or export.",
+      "status": "confirmed",
+      "buying_consequence": "The cap applies to the tested free account.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/surveymonkey-review.html"
+     },
+     {
+      "claim": "Survey data storage: United States",
+      "claim_source": "https://www.surveymonkey.com/user/account/",
+      "claim_read_on": "2026-11-05",
+      "observed": "The account summary identifies United States storage; Benchmarks was on by default in the session notes.",
+      "observed_on": "2026-11-05",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/surveymonkey-review.html#claim-vs-measured"
+      },
+      "plan": "Basic (Free)",
+      "comparability": "SurveyMonkey: Storage/account settings only; no legal or backend assessment.",
+      "status": "confirmed",
+      "buying_consequence": "Check storage and benchmark preferences before collecting data.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/surveymonkey-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",

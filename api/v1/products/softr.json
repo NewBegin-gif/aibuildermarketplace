@@ -68,10 +68,436 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "builder",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 3,
+     "evidence": "A free plan with unlimited apps, up to 3 builders, 5 app users"
+    },
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "flat",
+     "evidence": "Basic $19/month, Pro $99/month and Business $329/month",
+     "annual_month": 19,
+     "monthly": 25,
+     "included_units": 1,
+     "extra_unit": {
+      "monthly": 5,
+      "annual_status": "unknown"
+     }
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "evidence": "Basic $19/month, Pro $99/month and Business $329/month",
+     "annual_month": 99,
+     "monthly": 119,
+     "included_units": 2,
+     "extra_unit": {
+      "monthly": 10,
+      "annual_status": "unknown"
+     }
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "flat",
+     "evidence": "Basic $19/month, Pro $99/month and Business $329/month",
+     "annual_month": 329,
+     "monthly": 395,
+     "included_units": 3,
+     "extra_unit": {
+      "monthly": 20,
+      "annual_status": "unknown"
+     }
+    }
+   ],
+   "notes": [
+    "Costs for builder seats. People who only use an app have separate allowances. On Free, the published allowance is 5 app users even when you use all 3 builder seats."
+   ],
+   "not_computable": [
+    "App users above the plan allowance, extra domains and AI credit purchases are outside this calculation."
+   ],
+   "extra_evidence": "Basic $25, Pro $119 and Business $395 a month, with 'two months off' for yearly billing, and on 28 November 2026 the public page carried the same monthly rates next to the yearly totals ($228, $1,188 and $3,948 billed yearly). Against twelve monthly payments that saves $240 on Pro and $792 on Business, two months each, and $72 on Basic, closer to three months. A new account starts on a 7-day trial of Business that drops back to Free on its own. App-user allowances are published per tier: Team 5 + Client 5 on Basic, Team 10 + Client 50 on Pro, Team 30 + Client 100 on Business, where Team users share a business email domain with one of your builders and everyone else counts as a Client user. Extra app users beyond the allowance start at $1/month on Pro and $2/month on Business. Paid plans include 1, 2 and 3 builders; extra builder seats are $5/month on Basic, $10 on Pro and $20 on Business",
+   "rules_verified_at": "2026-12-07"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "softr",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "builder",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 19.0,
+       "pro": 99.0,
+       "business": 329.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": "price_unknown_on_billing",
+       "pro": 99.0,
+       "business": 329.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": 329.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "App users above the plan allowance, extra domains and AI credit purchases are outside this calculation."
+    ]
+   },
+   "monthly": {
+    "product_id": "softr",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "builder",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 25.0,
+       "pro": 119.0,
+       "business": 395.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 30.0,
+       "pro": 119.0,
+       "business": 395.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 35.0,
+       "pro": 129.0,
+       "business": 395.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 45.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": 45.0,
+       "pro": 149.0,
+       "business": 435.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 70.0,
+      "billed": {
+       "amount": 70.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": 70.0,
+       "pro": 199.0,
+       "business": 535.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 95.0,
+      "billed": {
+       "amount": 95.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": 95.0,
+       "pro": 249.0,
+       "business": 635.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 120.0,
+      "billed": {
+       "amount": 120.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": 120.0,
+       "pro": 299.0,
+       "business": 735.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 145.0,
+      "billed": {
+       "amount": 145.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": 145.0,
+       "pro": 349.0,
+       "business": 835.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 270.0,
+      "billed": {
+       "amount": 270.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": 270.0,
+       "pro": 599.0,
+       "business": 1335.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 520.0,
+      "billed": {
+       "amount": 520.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "basic": 520.0,
+       "pro": 1099.0,
+       "business": 2335.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "free",
+      "to_plan": "basic",
+      "from_plan_name": "Free",
+      "to_plan_name": "Basic"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "App users above the plan allowance, extra domains and AI credit purchases are outside this calculation."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",

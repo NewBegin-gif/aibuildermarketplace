@@ -71,10 +71,480 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "branch",
+   "axis": "locations",
+   "plans": [
+    {
+     "id": "stamp-lite",
+     "name": "Stamp Lite",
+     "model": "flat",
+     "evidence": "Stamp Lite $29.99/month: 1 branch, 1 active stamp card",
+     "annual_year": 299.99,
+     "monthly": 29.99,
+     "max_units": 1
+    },
+    {
+     "id": "stamp-pro",
+     "name": "Stamp Pro",
+     "model": "flat",
+     "evidence": "Stamp Pro $49.99: 3 branches, 4 cards",
+     "annual_year": 499.99,
+     "monthly": 49.99,
+     "max_units": 3
+    },
+    {
+     "id": "stamp-elite",
+     "name": "Stamp Elite",
+     "model": "flat",
+     "evidence": "Stamp Elite $99.99: 10 branches, 12 cards",
+     "annual_year": 999.99,
+     "monthly": 99.99,
+     "max_units": 10
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise Plan: custom pricing based on locations, scale, usage and business requirements"
+    }
+   ],
+   "notes": [
+    "USD plan prices. Active card and notification allowances also vary by tier."
+   ],
+   "not_computable": [
+    "Enterprise pricing and custom limits require a quote."
+   ],
+   "extra_evidence": "The annual term (“Save 17%”) is in the plan data rather than on the cards: $299.99, $499.99 and $999.99 a year",
+   "rules_verified_at": "2026-12-07"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "stampezee",
+    "currency": "USD",
+    "axis": "locations",
+    "unit": "branch",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "stamp-lite",
+      "cheapest_plan_name": "Stamp Lite",
+      "total_month": 25.0,
+      "billed": {
+       "amount": 299.99,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": 25.0,
+       "stamp-pro": 41.67,
+       "stamp-elite": 83.33,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "stamp-pro",
+      "cheapest_plan_name": "Stamp Pro",
+      "total_month": 41.67,
+      "billed": {
+       "amount": 499.99,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": 41.67,
+       "stamp-elite": 83.33,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "stamp-pro",
+      "cheapest_plan_name": "Stamp Pro",
+      "total_month": 41.67,
+      "billed": {
+       "amount": 499.99,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": 41.67,
+       "stamp-elite": 83.33,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "stamp-elite",
+      "cheapest_plan_name": "Stamp Elite",
+      "total_month": 83.33,
+      "billed": {
+       "amount": 999.99,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": 83.33,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "stamp-elite",
+      "cheapest_plan_name": "Stamp Elite",
+      "total_month": 83.33,
+      "billed": {
+       "amount": 999.99,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": 83.33,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": "not_eligible",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": "not_eligible",
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "stamp-lite",
+      "to_plan": "stamp-pro",
+      "from_plan_name": "Stamp Lite",
+      "to_plan_name": "Stamp Pro"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "stamp-pro",
+      "to_plan": "stamp-elite",
+      "from_plan_name": "Stamp Pro",
+      "to_plan_name": "Stamp Elite"
+     },
+     {
+      "from_units": 10,
+      "to_units": 20,
+      "from_plan": "stamp-elite",
+      "to_plan": null,
+      "from_plan_name": "Stamp Elite",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Enterprise pricing and custom limits require a quote."
+    ],
+    "measured": [
+     {
+      "claim": "Subscription Details",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The account menu offers Dashboard, Subscription Details and Logout. Both links, also when the addresses were opened directly, sent the browser back to /en/pricing, so the app is only reachable after a plan is chosen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/stampezee-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was chosen; the pricing page was read and the dashboard stayed closed until a plan is chosen",
+      "comparability": "The menu links against our own attempts, including a direct address; only one account was used.",
+      "status": "confirmed",
+      "buying_consequence": "You cannot look around the dashboard or the billing page before you choose a plan.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/stampezee-review.html"
+     },
+     {
+      "claim": "14 DAYS FREE TRIAL",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "Every paid plan on the pricing page carries this label, with the button Get Started. No plan was chosen and the button was not touched, so the trial was not started and no card question was seen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/stampezee-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was chosen; the pricing page was read and the dashboard stayed closed until a plan is chosen",
+      "comparability": "A label on the pricing page against a test that stopped before the plan choice.",
+      "status": "not_testable",
+      "buying_consequence": "Whether the 14 days start without a card was not seen.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/stampezee-review.html"
+     },
+     {
+      "claim": "Stamp Lite EUR 19.99/month, Stamp Pro EUR 39.99/month",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The pricing page of 18 Nov 2026 (region Netherlands, euro) shows Stamp Lite EUR 19.99/month, Stamp Pro EUR 39.99/month (MOST POPULAR) and Stamp Elite EUR 69.99/month. These match the dossier, which also names the same limits and no free plan.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/stampezee-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was chosen; the pricing page was read and the dashboard stayed closed until a plan is chosen",
+      "comparability": "The public page against the dossier price field; the amounts were read on the pricing page and not at a checkout.",
+      "status": "confirmed",
+      "buying_consequence": "The three monthly prices in euro are the ones the review gives.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/stampezee-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "stampezee",
+    "currency": "USD",
+    "axis": "locations",
+    "unit": "branch",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "stamp-lite",
+      "cheapest_plan_name": "Stamp Lite",
+      "total_month": 29.99,
+      "billed": {
+       "amount": 29.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": 29.99,
+       "stamp-pro": 49.99,
+       "stamp-elite": 99.99,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "stamp-pro",
+      "cheapest_plan_name": "Stamp Pro",
+      "total_month": 49.99,
+      "billed": {
+       "amount": 49.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": 49.99,
+       "stamp-elite": 99.99,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "stamp-pro",
+      "cheapest_plan_name": "Stamp Pro",
+      "total_month": 49.99,
+      "billed": {
+       "amount": 49.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": 49.99,
+       "stamp-elite": 99.99,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "stamp-elite",
+      "cheapest_plan_name": "Stamp Elite",
+      "total_month": 99.99,
+      "billed": {
+       "amount": 99.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": 99.99,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "stamp-elite",
+      "cheapest_plan_name": "Stamp Elite",
+      "total_month": 99.99,
+      "billed": {
+       "amount": 99.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": 99.99,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": "not_eligible",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "stamp-lite": "not_eligible",
+       "stamp-pro": "not_eligible",
+       "stamp-elite": "not_eligible",
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "stamp-lite",
+      "to_plan": "stamp-pro",
+      "from_plan_name": "Stamp Lite",
+      "to_plan_name": "Stamp Pro"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "stamp-pro",
+      "to_plan": "stamp-elite",
+      "from_plan_name": "Stamp Pro",
+      "to_plan_name": "Stamp Elite"
+     },
+     {
+      "from_units": 10,
+      "to_units": 20,
+      "from_plan": "stamp-elite",
+      "to_plan": null,
+      "from_plan_name": "Stamp Elite",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Enterprise pricing and custom limits require a quote."
+    ],
+    "measured": [
+     {
+      "claim": "Subscription Details",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The account menu offers Dashboard, Subscription Details and Logout. Both links, also when the addresses were opened directly, sent the browser back to /en/pricing, so the app is only reachable after a plan is chosen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/stampezee-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was chosen; the pricing page was read and the dashboard stayed closed until a plan is chosen",
+      "comparability": "The menu links against our own attempts, including a direct address; only one account was used.",
+      "status": "confirmed",
+      "buying_consequence": "You cannot look around the dashboard or the billing page before you choose a plan.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/stampezee-review.html"
+     },
+     {
+      "claim": "14 DAYS FREE TRIAL",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "Every paid plan on the pricing page carries this label, with the button Get Started. No plan was chosen and the button was not touched, so the trial was not started and no card question was seen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/stampezee-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was chosen; the pricing page was read and the dashboard stayed closed until a plan is chosen",
+      "comparability": "A label on the pricing page against a test that stopped before the plan choice.",
+      "status": "not_testable",
+      "buying_consequence": "Whether the 14 days start without a card was not seen.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/stampezee-review.html"
+     },
+     {
+      "claim": "Stamp Lite EUR 19.99/month, Stamp Pro EUR 39.99/month",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The pricing page of 18 Nov 2026 (region Netherlands, euro) shows Stamp Lite EUR 19.99/month, Stamp Pro EUR 39.99/month (MOST POPULAR) and Stamp Elite EUR 69.99/month. These match the dossier, which also names the same limits and no free plan.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/stampezee-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was chosen; the pricing page was read and the dashboard stayed closed until a plan is chosen",
+      "comparability": "The public page against the dossier price field; the amounts were read on the pricing page and not at a checkout.",
+      "status": "confirmed",
+      "buying_consequence": "The three monthly prices in euro are the ones the review gives.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/stampezee-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",

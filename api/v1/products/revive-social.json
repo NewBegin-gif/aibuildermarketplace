@@ -17,8 +17,8 @@
   "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-30 on revive.social/plugins/revive-old-post/, USD a year) Revive Social is a WordPress plugin that shares your posts to social networks. A free version is on wordpress.org. The paid plans are priced per year. Starter is $99 for 1 website, Business is $199 for 3 websites and Marketer is $399 for unlimited websites. The page lists $129, $259 and $529 next to them and says: 'Special introductory pricing, all renewals are at full price.' Each plan includes 1 year of updates and support and a 30-day no-questions-asked money-back guarantee. Starter shares to Facebook, X, Tumblr, VKontakte and Mastodon; the page lists Instagram Business, Telegram, LinkedIn Company Pages and Google My Business on higher plans. We have not paid for a plan.",
-  "verified_at": "2026-11-30",
+  "notes": "(read 2026-12-07 on revive.social/plugins/revive-old-post/, USD a year) Revive Social is a WordPress plugin that shares your posts to social networks. A free version is on wordpress.org. The paid plans are priced per year. Starter is $99 for 1 website, Business is $199 for 3 websites and Marketer is $399 for unlimited websites. The page lists $129, $259 and $529 next to them and says: 'Special introductory pricing, all renewals are at full price.' Each plan includes 1 year of updates and support and a 30-day no-questions-asked money-back guarantee. Starter shares to Facebook, X, Tumblr, VKontakte and Mastodon; the page lists Instagram Business, Telegram, LinkedIn Company Pages and Google My Business on higher plans. We have not paid for a plan.",
+  "verified_at": "2026-12-07",
   "source_url": "https://revive.social/plugins/revive-old-post/",
   "schema_offer": {
    "price": 99.0,
@@ -58,16 +58,239 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "website",
+   "axis": "stores",
+   "rules_verified_at": "2026-12-07",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "annual_year": 99,
+     "monthly_status": "unknown",
+     "evidence": "Starter is $99 for 1 website, Business is $199 for 3 websites and Marketer is $399 for unlimited websites.",
+     "max_units": 1
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "flat",
+     "annual_year": 199,
+     "monthly_status": "unknown",
+     "evidence": "Starter is $99 for 1 website, Business is $199 for 3 websites and Marketer is $399 for unlimited websites.",
+     "max_units": 3
+    },
+    {
+     "id": "marketer",
+     "name": "Marketer",
+     "model": "flat",
+     "annual_year": 399,
+     "monthly_status": "unknown",
+     "evidence": "Starter is $99 for 1 website, Business is $199 for 3 websites and Marketer is $399 for unlimited websites."
+    }
+   ],
+   "notes": [
+    "Totals show the introductory year. The vendor lists full price renewals of $129, $259 and $529 for Starter, Business and Marketer.",
+    "The website count applies to a single license."
+   ]
+  },
+  "growth": {
+   "annual": {
+    "product_id": "revive-social",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "website",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 8.25,
+      "billed": {
+       "amount": 99.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 8.25,
+       "business": 16.58,
+       "marketer": 33.25
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 16.58,
+      "billed": {
+       "amount": 199.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": 16.58,
+       "marketer": 33.25
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 16.58,
+      "billed": {
+       "amount": 199.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": 16.58,
+       "marketer": 33.25
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "marketer",
+      "cheapest_plan_name": "Marketer",
+      "total_month": 33.25,
+      "billed": {
+       "amount": 399.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": "not_eligible",
+       "marketer": 33.25
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "marketer",
+      "cheapest_plan_name": "Marketer",
+      "total_month": 33.25,
+      "billed": {
+       "amount": 399.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": "not_eligible",
+       "marketer": 33.25
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "starter",
+      "to_plan": "business",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Business"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "business",
+      "to_plan": "marketer",
+      "from_plan_name": "Business",
+      "to_plan_name": "Marketer"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": []
+   },
+   "monthly": {
+    "product_id": "revive-social",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "website",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
+       "marketer": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": "price_unknown_on_billing",
+       "marketer": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": "price_unknown_on_billing",
+       "marketer": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": "not_eligible",
+       "marketer": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "business": "not_eligible",
+       "marketer": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -230,9 +453,9 @@
    "status": "open"
   },
   {
-   "question_id": "revive-social:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "revive-social:monthly_billing",
+   "key": "monthly_billing",
+   "question": "Which plans can be bought month to month, and at what price?",
    "status": "open"
   }
  ],

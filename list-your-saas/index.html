@@ -218,6 +218,7 @@
     <h2 class="vp-h2">Complete your payment</h2>
     <p>Pay securely with PayPal (card or PayPal balance). PayPal asks for a note called &ldquo;Product name and order code&rdquo;: paste this line there so we can match your payment:</p>
     <p class="vp-paynote"><code id="paynote"></code> <button type="button" class="vp-copy" id="paycopy">Copy</button></p>
+    <p class="vp-lead" id="pay-total" style="margin:10px 0 12px"></p>
     <div class="vp-pay-btns">
       <a class="vp-btn" id="pay-founding" href="https://www.paypal.com/ncp/payment/VP69MWAKRST5A" target="_blank" rel="noopener" hidden>Pay $100 with PayPal</a>
       <a class="vp-btn" id="pay-basic" href="" target="_blank" rel="noopener" hidden>Pay $25 with PayPal</a>
@@ -260,6 +261,15 @@
   var f = document.getElementById('lform');
   var lastId = null, lastOrder = '';
   var BASIC_PAY = 'https://www.paypal.com/ncp/payment/GBUQ8KQ6ETQTC'; // PayPal-link voor Basic ($25), open sinds 3 dec 2026 (CEO)
+  var PRIJS = {partner: 100, basic: 25, audit: 50};   // zelfde bedragen als review_api._order_bedrag
+  function totaal(p, audit){ return (p === 'partner' ? PRIJS.partner : PRIJS.basic) + (audit ? PRIJS.audit : 0); }
+  function samenvatting(p, audit){
+    var naam = p === 'partner' ? 'Founding partner' : 'Basic listing';
+    var t = 'Your order: ' + naam + ' $' + (p === 'partner' ? PRIJS.partner : PRIJS.basic) + ' for 12 months';
+    if(audit) t += ' + product audit report $' + PRIJS.audit;
+    t += '. Total: $' + totaal(p, audit) + (audit ? ', paid with the two PayPal buttons below.' : ', paid with the PayPal button below.');
+    return t + (audit ? ' One-off payments, no automatic renewal.' : ' One-off payment, no automatic renewal.');
+  }
   function toonBetaling(founding, audit, basic){
     var naam = (f.name.value || '').trim();
     var slug = naam.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,50);
@@ -270,6 +280,8 @@
     document.getElementById('pay-audit').hidden = !audit;
     var pb = document.getElementById('pay-basic');
     if(pb){ if(basic && BASIC_PAY){ pb.href = BASIC_PAY; pb.hidden = false; } else { pb.hidden = true; } }
+    var pt = document.getElementById('pay-total');
+    if(pt){ pt.textContent = (founding || basic) ? samenvatting(founding ? 'partner' : 'basic', audit) : (audit ? 'Your order: product audit report. Total: $' + PRIJS.audit + '.' : ''); }
     document.getElementById('pay').hidden = false;
   }
   // 6 dec 2026 (CEO, Daan ja): open order onthouden; wie terugkomt ziet zijn betaalknop weer, zonder nieuw order
@@ -321,7 +333,10 @@
     document.body.classList.toggle('vp-basic', p === 'basic');
     document.getElementById('paidreview').hidden = (p !== 'partner');
     document.getElementById('lys-demo-wrap').hidden = (p !== 'partner');
-    btn.textContent = p === 'partner' ? 'Continue as Founding partner ($100)' : (BASIC_PAY ? 'Continue as Basic ($25)' : 'Basic opens shortly');
+    var au = !!(f.addon_audit && f.addon_audit.checked);
+    var naamKnop = p === 'partner' ? 'Founding partner' : 'Basic';
+    btn.textContent = (p === 'basic' && !BASIC_PAY) ? 'Basic opens shortly'
+      : (au ? 'Continue as ' + naamKnop + ' + audit report ($' + totaal(p, true) + ' total)' : 'Continue as ' + naamKnop + ' ($' + totaal(p, false) + ')');
     btn.disabled = (p === 'basic' && !BASIC_PAY);
     var bm = document.getElementById('lmsg');
     if(p === 'basic' && !BASIC_PAY){ bm.textContent = 'Basic listings ($25 for 12 months) open shortly. Founding partner is open now.'; }
@@ -329,6 +344,7 @@
     if(window.gtag) gtag('event','plan_select',{plan:p});
   }
   Array.prototype.forEach.call(f.querySelectorAll('input[name=plan]'), function(r){ r.addEventListener('change', sync); });
+  if(f.addon_audit) f.addon_audit.addEventListener('change', sync);
   Array.prototype.forEach.call(document.querySelectorAll('[data-plan]'), function(a){
     a.addEventListener('click', function(){
       var r = f.querySelector('input[name=plan][value='+a.getAttribute('data-plan')+']');

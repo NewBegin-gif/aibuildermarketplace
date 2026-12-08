@@ -4,7 +4,7 @@
    dus Victor-regeneratie kan het niet wissen. Opt-out: <body data-skip-conv="1">.
    Eerlijk by design: geen verzonnen kortingen/urgentie, alles dismissbaar. */
 /* 21 okt 2026 (audit T21-32): wit op #10b981 haalde 2,54:1; #047857 haalt 5,48:1. De marketplace houdt zijn groen (Daan). */
-var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981' : '#047857';
+var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#0E1A17' : '#0E1A17';
 
 
 /* ===== Core Web Vitals: off-screen kaarten niet renderen (content-visibility) =====
@@ -124,7 +124,7 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
         if (isReview && h1 && !document.getElementById('trust-strip') && !document.querySelector('.rv-kaart')) {  /* 6 okt 2026: de feitenkaart draagt de disclosure al */
           var ts = document.createElement('div');
           ts.id = 'trust-strip';
-          ts.style.cssText = 'display:flex;gap:8px 16px;flex-wrap:wrap;margin:14px 0 22px;padding:9px 14px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);border-radius:8px;font-size:12.5px;color:#60a5fa;font-family:system-ui,-apple-system,sans-serif';
+          ts.style.cssText = 'display:flex;gap:8px 16px;flex-wrap:wrap;margin:14px 0 22px;padding:9px 14px;background:#CDEFE02D;border:1px solid #0E1A1726;border-radius:8px;font-size:12.5px;color:#0E1A17;font-family:system-ui,-apple-system,sans-serif';
           ts.innerHTML = '<span>✓ Independent research</span><span>✓ Honest pros &amp; cons</span><span>✓ Affiliate-disclosed</span><span>✓ Updated 2026</span>';
           h1.parentNode.insertBefore(ts, h1.nextSibling);
         }
@@ -165,18 +165,18 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
           var isMobile = window.innerWidth <= 768;
           var bar = document.createElement('div');
           bar.id = 'aibm-cta-bar';
-          var common = 'position:fixed;z-index:9998;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.45)';
+          var common = 'position:fixed;z-index:9998;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 6px 24px #0E1A1728';
           if (isMobile) {
-            bar.style.cssText = common + ';left:0;right:0;bottom:0;background:#0b0f17;border-top:1px solid #2a2f3a;padding:10px 14px;display:flex;align-items:center;gap:10px;transform:translateY(110%);transition:transform .35s ease';
+            bar.style.cssText = common + ';left:0;right:0;bottom:0;background:#FFFFFF;border-top:1px solid #E4E6DF;padding:10px 14px;display:flex;align-items:center;gap:10px;transform:translateY(110%);transition:transform .35s ease';
             bar.innerHTML =
-              '<div style="flex:1;color:#e5e7eb;font-size:12.5px;line-height:1.3"><strong>' + (ALT ? 'Not for you? See ' + tool : tool) + '</strong><br><span style="opacity:.65">Via our partner link · check current pricing</span></div>' +
+              '<div style="flex:1;color:#0E1A17;font-size:12.5px;line-height:1.3"><strong>' + (ALT ? 'Not for you? See ' + tool : tool) + '</strong><br><span style="opacity:.65">Via our partner link · check current pricing</span></div>' +
               '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="background:'+__AIBM_GROEN+';color:#fff;padding:11px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;white-space:nowrap">' + btnTxt + '</a>' +
-              '<button id="aibm-cta-x" aria-label="Close" style="background:none;border:none;color:#94a3b8;font-size:24px;line-height:1;min-width:44px;min-height:44px;padding:0;margin-right:-8px;cursor:pointer">×</button>';
+              '<button id="aibm-cta-x" aria-label="Close" style="background:none;border:none;color:#33403C;font-size:24px;line-height:1;min-width:44px;min-height:44px;padding:0;margin-right:-8px;cursor:pointer">×</button>';
           } else {
-            bar.style.cssText = common + ';right:22px;bottom:22px;max-width:330px;background:#0b0f17;border:1px solid #2a2f3a;border-radius:14px;padding:14px 16px;transform:translateY(140%);transition:transform .4s ease';
+            bar.style.cssText = common + ';right:22px;bottom:22px;max-width:330px;background:#FFFFFF;border:1px solid #E4E6DF;border-radius:14px;padding:14px 16px;transform:translateY(140%);transition:transform .4s ease';
             bar.innerHTML =
-              '<button id="aibm-cta-x" aria-label="Dismiss" style="position:absolute;top:6px;right:9px;background:none;border:none;color:#64748b;font-size:18px;line-height:1;cursor:pointer">×</button>' +
-              '<div style="color:#e5e7eb;font-size:13px;line-height:1.4;margin-bottom:10px">' + (ALT ? '<strong>Not for you?</strong> See ' + tool + ' instead.' : '<strong>' + tool + '</strong> — ready to try it?') + '<br><span style="opacity:.6;font-size:12px">Our partner link · see current pricing</span></div>' +
+              '<button id="aibm-cta-x" aria-label="Dismiss" style="position:absolute;top:6px;right:9px;background:none;border:none;color:#56625E;font-size:18px;line-height:1;cursor:pointer">×</button>' +
+              '<div style="color:#0E1A17;font-size:13px;line-height:1.4;margin-bottom:10px">' + (ALT ? '<strong>Not for you?</strong> See ' + tool + ' instead.' : '<strong>' + tool + '</strong> — ready to try it?') + '<br><span style="opacity:.6;font-size:12px">Our partner link · see current pricing</span></div>' +
               '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="display:block;text-align:center;background:'+__AIBM_GROEN+';color:#fff;padding:11px 16px;border-radius:9px;text-decoration:none;font-weight:700;font-size:13.5px">' + btnTxt + '</a>';
           }
           document.body.appendChild(bar);
@@ -212,14 +212,14 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
             fired = true; mark('conv_exit_seen');
             var ov = document.createElement('div');
             ov.id = 'aibm-exit';
-            ov.style.cssText = 'position:fixed;inset:0;z-index:10000;background:rgba(2,6,15,.72);display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,sans-serif;padding:20px';
+            ov.style.cssText = 'position:fixed;inset:0;z-index:10000;background:#FFFEFAF0;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,sans-serif;padding:20px';
             ov.innerHTML =
-              '<div style="max-width:420px;background:#0b0f17;border:1px solid #2a2f3a;border-radius:16px;padding:28px 26px;text-align:center;position:relative">' +
-                '<button id="aibm-exit-x" aria-label="Close" style="position:absolute;top:10px;right:14px;background:none;border:none;color:#64748b;font-size:22px;line-height:1;cursor:pointer">×</button>' +
-                '<div style="font-size:1.25rem;font-weight:800;color:#f1f5f9;margin-bottom:10px">Before you go' + (tool ? ' — one look at ' + tool : '') + '</div>' +
-                '<p style="color:#94a3b8;font-size:.92rem;line-height:1.6;margin:0 0 18px">Check ' + (tool ? tool + "'s" : 'the') + ' current offer and pricing through our partner link — no extra cost to you, and it supports these honest reviews.</p>' +
+              '<div style="max-width:420px;background:#FFFFFF;border:1px solid #E4E6DF;border-radius:16px;padding:28px 26px;text-align:center;position:relative">' +
+                '<button id="aibm-exit-x" aria-label="Close" style="position:absolute;top:10px;right:14px;background:none;border:none;color:#56625E;font-size:22px;line-height:1;cursor:pointer">×</button>' +
+                '<div style="font-size:1.25rem;font-weight:800;color:#0E1A17;margin-bottom:10px">Before you go' + (tool ? ' — one look at ' + tool : '') + '</div>' +
+                '<p style="color:#33403C;font-size:.92rem;line-height:1.6;margin:0 0 18px">Check ' + (tool ? tool + "'s" : 'the') + ' current offer and pricing through our partner link — no extra cost to you, and it supports these honest reviews.</p>' +
                 '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-exit-btn" style="display:inline-block;background:'+__AIBM_GROEN+';color:#fff;padding:12px 26px;border-radius:9px;text-decoration:none;font-weight:700">' + btnTxt + '</a>' +
-                '<div style="margin-top:14px"><button id="aibm-exit-no" style="background:none;border:none;color:#64748b;font-size:.8rem;cursor:pointer;text-decoration:underline">No thanks, keep reading</button></div>' +
+                '<div style="margin-top:14px"><button id="aibm-exit-no" style="background:none;border:none;color:#56625E;font-size:.8rem;cursor:pointer;text-decoration:underline">No thanks, keep reading</button></div>' +
               '</div>';
             document.body.appendChild(ov);
             track('exit_intent_shown', tool || 'page');
@@ -255,25 +255,25 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
     var sec = el('section', 'margin:44px 0 20px;font-family:inherit');
     sec.id = 'reader-reviews';
     sec.innerHTML = '<h2 style="margin-bottom:4px">Reader reviews</h2>' +
-      '<p style="color:var(--muted,#94a3b8);font-size:.88rem;margin:0 0 14px">Real users, unedited — moderated for spam only. Critical takes get published just like glowing ones. <a href="/community/" style="color:#93c5fd">All reader reviews →</a></p>' +
+      '<p style="color:var(--muted,#94a3b8);font-size:.88rem;margin:0 0 14px">Real users, unedited — moderated for spam only. Critical takes get published just like glowing ones. <a href="/community/" style="color:#0E1A17">All reader reviews →</a></p>' +
       '<div id="rr-list"></div>' +
-      '<button id="rr-open" style="background:none;border:1px solid #2a2f3a;color:#93c5fd;border-radius:9px;padding:10px 18px;cursor:pointer;font-weight:700">✍️ Write your honest review (critical welcome)</button>' +
-      '<form id="rr-form" style="display:none;border:1px solid #2a2f3a;border-radius:12px;padding:16px;margin-top:12px;background:rgba(11,15,23,.6)">' +
+      '<button id="rr-open" style="background:none;border:1px solid #E4E6DF;color:#0E1A17;border-radius:9px;padding:10px 18px;cursor:pointer;font-weight:700">✍️ Write your honest review (critical welcome)</button>' +
+      '<form id="rr-form" style="display:none;border:1px solid #E4E6DF;border-radius:12px;padding:16px;margin-top:12px;background:#FFFEFAF0">' +
         '<input name="website" style="display:none" tabindex="-1" autocomplete="off">' +
-        '<label style="display:block;font-size:.85rem;color:#94a3b8;margin:8px 0 3px">What do you use it for?</label>' +
-        '<input name="use_case" maxlength="200" style="width:100%;background:#0b0f17;border:1px solid #2a2f3a;border-radius:7px;color:#e5e7eb;padding:9px">' +
+        '<label style="display:block;font-size:.85rem;color:#33403C;margin:8px 0 3px">What do you use it for?</label>' +
+        '<input name="use_case" maxlength="200" style="width:100%;background:#FFFFFF;border:1px solid #E4E6DF;border-radius:7px;color:#0E1A17;padding:9px">' +
         '<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">' +
-          '<label style="font-size:.85rem;color:#94a3b8">Ease of use<br><select name="ease" style="background:#0b0f17;border:1px solid #2a2f3a;border-radius:7px;color:#e5e7eb;padding:8px"><option>5</option><option selected>4</option><option>3</option><option>2</option><option>1</option></select></label>' +
-          '<label style="font-size:.85rem;color:#94a3b8">Plan<br><select name="plan" style="background:#0b0f17;border:1px solid #2a2f3a;border-radius:7px;color:#e5e7eb;padding:8px"><option value="free">Free</option><option value="paid">Paid</option><option value="trial">Trial</option></select></label>' +
-          '<label style="font-size:.85rem;color:#94a3b8">Satisfaction<br><select name="satisfied" style="background:#0b0f17;border:1px solid #2a2f3a;border-radius:7px;color:#e5e7eb;padding:8px"><option>5</option><option selected>4</option><option>3</option><option>2</option><option>1</option></select></label>' +
-          '<label style="font-size:.85rem;color:#94a3b8">Recommend?<br><select name="recommend" style="background:#0b0f17;border:1px solid #2a2f3a;border-radius:7px;color:#e5e7eb;padding:8px"><option value="1">Yes</option><option value="0">No</option></select></label>' +
+          '<label style="font-size:.85rem;color:#33403C">Ease of use<br><select name="ease" style="background:#FFFFFF;border:1px solid #E4E6DF;border-radius:7px;color:#0E1A17;padding:8px"><option>5</option><option selected>4</option><option>3</option><option>2</option><option>1</option></select></label>' +
+          '<label style="font-size:.85rem;color:#33403C">Plan<br><select name="plan" style="background:#FFFFFF;border:1px solid #E4E6DF;border-radius:7px;color:#0E1A17;padding:8px"><option value="free">Free</option><option value="paid">Paid</option><option value="trial">Trial</option></select></label>' +
+          '<label style="font-size:.85rem;color:#33403C">Satisfaction<br><select name="satisfied" style="background:#FFFFFF;border:1px solid #E4E6DF;border-radius:7px;color:#0E1A17;padding:8px"><option>5</option><option selected>4</option><option>3</option><option>2</option><option>1</option></select></label>' +
+          '<label style="font-size:.85rem;color:#33403C">Recommend?<br><select name="recommend" style="background:#FFFFFF;border:1px solid #E4E6DF;border-radius:7px;color:#0E1A17;padding:8px"><option value="1">Yes</option><option value="0">No</option></select></label>' +
         '</div>' +
-        '<label style="display:block;font-size:.85rem;color:#94a3b8;margin:10px 0 3px">Why? (the honest part — min. 15 characters)</label>' +
-        '<textarea name="why" maxlength="900" rows="4" style="width:100%;background:#0b0f17;border:1px solid #2a2f3a;border-radius:7px;color:#e5e7eb;padding:9px"></textarea>' +
-        '<label style="display:block;font-size:.85rem;color:#94a3b8;margin:10px 0 3px">Name (optional)</label>' +
-        '<input name="name" maxlength="40" style="width:220px;background:#0b0f17;border:1px solid #2a2f3a;border-radius:7px;color:#e5e7eb;padding:9px">' +
+        '<label style="display:block;font-size:.85rem;color:#33403C;margin:10px 0 3px">Why? (the honest part — min. 15 characters)</label>' +
+        '<textarea name="why" maxlength="900" rows="4" style="width:100%;background:#FFFFFF;border:1px solid #E4E6DF;border-radius:7px;color:#0E1A17;padding:9px"></textarea>' +
+        '<label style="display:block;font-size:.85rem;color:#33403C;margin:10px 0 3px">Name (optional)</label>' +
+        '<input name="name" maxlength="40" style="width:220px;background:#FFFFFF;border:1px solid #E4E6DF;border-radius:7px;color:#0E1A17;padding:9px">' +
         '<div style="margin-top:14px"><button type="submit" style="background:'+__AIBM_GROEN+';color:#fff;border:none;border-radius:9px;padding:11px 22px;font-weight:700;cursor:pointer">Submit review</button>' +
-        '<span id="rr-msg" style="margin-left:12px;font-size:.85rem;color:#94a3b8"></span></div>' +
+        '<span id="rr-msg" style="margin-left:12px;font-size:.85rem;color:#33403C"></span></div>' +
       '</form>';
     host.appendChild(sec);
     /* Elke videobeschrijving linkt naar .../#reader-reviews. De browser lost die
@@ -298,12 +298,12 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
     fetch(API + '/reviews/' + slug + '.json').then(function(r){ return r.json(); }).then(function(d){
       var list = document.getElementById('rr-list');
       (d.reviews || []).slice(0, 8).forEach(function(r){
-        var rec = r.recommend ? '<span style="color:#22c55e;font-weight:700">✓ would recommend</span>' : '<span style="color:#f43f5e;font-weight:700">✗ would not recommend</span>';
-        var c = el('div', 'border:1px solid #2a2f3a;border-radius:12px;padding:14px 16px;margin:0 0 12px;background:rgba(11,15,23,.6)');
+        var rec = r.recommend ? '<span style="color:#105D2C;font-weight:700">✓ would recommend</span>' : '<span style="color:#A50924;font-weight:700">✗ would not recommend</span>';
+        var c = el('div', 'border:1px solid #E4E6DF;border-radius:12px;padding:14px 16px;margin:0 0 12px;background:#FFFEFAF0');
         function esc(t){ var d2 = document.createElement('div'); d2.textContent = t || ''; return d2.innerHTML; }
-        c.innerHTML = '<div style="font-size:.85rem;color:#94a3b8"><strong style="color:#e5e7eb">' + esc(r.name) + '</strong> · ' + esc((r.ts||'').slice(0,10)) + (r.use_case ? ' · uses it for: ' + esc(r.use_case) : '') + '</div>' +
-          '<div style="font-size:.83rem;color:#94a3b8;margin-top:4px">Ease ' + dots(r.ease) + ' · Satisfaction ' + dots(r.satisfied) + ' · ' + esc(r.plan) + ' plan · ' + rec + '</div>' +
-          '<p style="margin:8px 0 0;color:#e2e8f0">“' + esc(r.why) + '”</p>';
+        c.innerHTML = '<div style="font-size:.85rem;color:#33403C"><strong style="color:#0E1A17">' + esc(r.name) + '</strong> · ' + esc((r.ts||'').slice(0,10)) + (r.use_case ? ' · uses it for: ' + esc(r.use_case) : '') + '</div>' +
+          '<div style="font-size:.83rem;color:#33403C;margin-top:4px">Ease ' + dots(r.ease) + ' · Satisfaction ' + dots(r.satisfied) + ' · ' + esc(r.plan) + ' plan · ' + rec + '</div>' +
+          '<p style="margin:8px 0 0;color:#0E1A17">“' + esc(r.why) + '”</p>';
         list.appendChild(c);
       });
       naarBlok();
@@ -320,7 +320,7 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
       fetch(API + '/review', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body) })
         .then(function(r){ return r.json(); })
         .then(function(d){
-          if (d.ok) { f.style.display = 'none'; var ok = el('p', 'color:#22c55e;font-weight:700', '✓ ' + (d.msg || 'Thanks!')); f.parentNode.appendChild(ok);
+          if (d.ok) { f.style.display = 'none'; var ok = el('p', 'color:#105D2C;font-weight:700', '✓ ' + (d.msg || 'Thanks!')); f.parentNode.appendChild(ok);
             if (window.gtag) gtag('event', 'reader_review_submit', {transport_type:'beacon'}); }
           else { msg.textContent = d.error || 'Something went wrong — try again.'; }
         })
@@ -347,10 +347,10 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
     var b=document.createElement('div');
     b.id='aibm-consent';
     var bot=(window.innerWidth<=768&&!document.querySelector('.rv-kaart'))?'92px':'14px';
-    b.style.cssText='position:fixed;left:14px;bottom:'+bot+';z-index:10001;max-width:320px;background:#0b0f17;border:1px solid #2a2f3a;border-radius:12px;padding:14px 16px;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.45)';
-    b.innerHTML='<div style="color:#e5e7eb;font-size:12.5px;line-height:1.5;margin-bottom:10px">We use one analytics cookie to see what helps readers. No ads, no data resale.</div>'+
+    b.style.cssText='position:fixed;left:14px;bottom:'+bot+';z-index:10001;max-width:320px;background:#FFFFFF;border:1px solid #E4E6DF;border-radius:12px;padding:14px 16px;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 6px 24px #0E1A1728';
+    b.innerHTML='<div style="color:#0E1A17;font-size:12.5px;line-height:1.5;margin-bottom:10px">We use one analytics cookie to see what helps readers. No ads, no data resale.</div>'+
       '<div style="display:flex;gap:8px"><button id="aibm-c-ok" style="flex:1;background:'+__AIBM_GROEN+';color:#fff;border:none;border-radius:8px;padding:9px 0;font-weight:700;cursor:pointer">OK</button>'+
-      '<button id="aibm-c-no" style="flex:1;background:none;color:#94a3b8;border:1px solid #2a2f3a;border-radius:8px;padding:9px 0;cursor:pointer">Decline</button></div>';
+      '<button id="aibm-c-no" style="flex:1;background:none;color:#33403C;border:1px solid #E4E6DF;border-radius:8px;padding:9px 0;cursor:pointer">Decline</button></div>';
     /* 15 nov 2026 (review): op de telefoon lag de balk over de eerste koopknop. Daar nu bovenaan in de paginastroom
        (niets eronder verdwijnt); de keuze en de toestemmingslogica zijn ongewijzigd. */
     if(window.innerWidth<=768){ b.style.position='relative'; b.style.left='auto'; b.style.bottom='auto';

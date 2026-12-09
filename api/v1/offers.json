@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2026-12-09T09:54:10Z",
+ "built_at": "2026-12-09T17:11:04Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -1111,8 +1111,9 @@
    "claim_mechanism": "code",
    "claim_steps": "Enter the code LITEFRIDAY26 at checkout and use the partner link; the dashboard asks partners to share the code with the link.",
    "limits": [
-    "Annual plans only",
-    "Ends 18 December 2026 per the in-app banner",
+    "Annual Comfort or Power plans only; free and monthly plans must upgrade to annual",
+    "Ends 18 December 2026 at 16:00 UTC per MailerLite's official Black Friday terms (the sale period can be extended by MailerLite)",
+    "Cannot be combined with other discounts, promotions or referral credits; one use per account; the code is never applied automatically",
     "We have not run the code through the checkout ourselves"
    ],
    "eligibility": {
@@ -1130,19 +1131,19 @@
     "ongoing": false
    },
    "starts_at": null,
-   "expires_at": "2026-12-19T11:59:00Z",
-   "expires_as_stated": "18 Dec 2026 (the vendor gave no time or time zone)",
+   "expires_at": "2026-12-18T16:00:00Z",
+   "expires_as_stated": "18 Dec 2026, 16:00 UTC (16:00 UTC, 17:00 Amsterdam)",
    "evidence": {
     "kind": "vendor_public_page",
     "by": "MailerLite",
-    "via": "in-app banner and Black Friday page",
+    "via": "official Black Friday terms (mailerlite.com/legal/bfcm-terms, section 2.1 and 3), read 9 December 2026",
     "summary": "Stated on MailerLite's own offer page and confirmed in writing, 22 Nov 2026"
    },
    "confirmed_at": "2026-11-22",
-   "checked_at": "2026-11-22",
+   "checked_at": "2026-12-09",
    "verification_status": "vendor_confirmed",
    "checkout_tested_at": null,
-   "stacking": "unknown",
+   "stacking": "no",
    "exclusive_to_our_readers": false,
    "published_by_vendor": true,
    "post_offer_price": "Standard annual price at renewal",
@@ -1160,7 +1161,7 @@
     "https://aibuildermarketplace.com/deals/#q=mailerlite",
     "https://marketingandsalessoftware.com/deals.html#q=mailerlite"
    ],
-   "version": "181bc35ba3",
+   "version": "df56a2c3aa",
    "time_status_at_build": "active"
   },
   {

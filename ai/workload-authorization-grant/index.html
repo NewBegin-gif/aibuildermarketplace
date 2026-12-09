@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CW1KZ258ZV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}/*cmv2*/gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('js',new Date());var s=document.createElement('script');s.src='/ga4-gate.js';s.defer=true;document.head.appendChild(s);</script>
+<title>Workload Authorization Grant: What Anthropic Announced</title>
+<meta name="description" content="Anthropic&#x27;s Workload Authorization Grant gives each AI agent its own short lived credential instead of a shared API key.">
+<link rel="canonical" href="https://aibuildermarketplace.com/ai/workload-authorization-grant/">
+<meta property="og:title" content="Workload Authorization Grant: What Anthropic Announced"><meta property="og:description" content="Anthropic&#x27;s Workload Authorization Grant gives each AI agent its own short lived credential instead of a shared API key.">
+<meta property="og:url" content="https://aibuildermarketplace.com/ai/workload-authorization-grant/"><meta property="og:type" content="article">
+<meta property="og:image" content="https://aibuildermarketplace.com/og/aibm-default.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Workload Authorization Grant: What Anthropic Announced", "description": "Anthropic's Workload Authorization Grant gives each AI agent its own short lived credential instead of a shared API key. What it is, who supports it, and what is still open. Read on 8 December 2026.", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://aibuildermarketplace.com/ai/workload-authorization-grant/", "author": {"@type": "Person", "@id": "https://aibuildermarketplace.com/about/#daan", "name": "Daan Haket", "alternateName": "Daniel Haket"}, "publisher": {"@type": "Organization", "name": "AIBuilder Marketplace"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aibuildermarketplace.com"}, {"@type": "ListItem", "position": 2, "name": "AI", "item": "https://aibuildermarketplace.com/ai/"}, {"@type": "ListItem", "position": 3, "name": "Workload Authorization Grant", "item": "https://aibuildermarketplace.com/ai/workload-authorization-grant/"}]}</script><style>*,*::before,*::after{box-sizing:border-box}
+:root{--bg:#0a0a0a;--card:#141414;--card2:#1a1a1a;--border:#262626;--text:#fafafa;--text2:#a3a3a3;--muted:#838383;--accent:#3b82f6;--violet:#a78bfa;--green:#22c55e;--amber:#f59e0b}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.72;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.nav{border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(10,10,10,.92);backdrop-filter:blur(12px);z-index:60}
+.nav-in{max-width:1180px;margin:0 auto;height:56px;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.nav a{color:var(--text2);font-size:.85rem;font-weight:600;margin-left:16px}
+.logo-t{font-weight:800!important;font-size:.95rem!important;letter-spacing:-.01em;color:var(--text);white-space:nowrap;margin-left:0!important}
+.logo-t em{font-style:normal;background:linear-gradient(135deg,#3b82f6,#a78bfa);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.wrap{max-width:860px;margin:0 auto;padding:16px 24px 80px}
+.bc{font-size:.79rem;color:var(--muted);margin:14px 0 4px}
+.pill{display:inline-block;background:rgba(59,130,246,.12);color:#93c5fd;border:1px solid rgba(59,130,246,.28);padding:5px 14px;border-radius:20px;font-weight:700;font-size:.72rem;letter-spacing:.04em}
+h1{font-size:clamp(1.85rem,4.6vw,2.75rem);font-weight:900;letter-spacing:-.025em;line-height:1.13;margin:14px 0 12px}
+h1 .grad{background:linear-gradient(135deg,#3b82f6,#a78bfa);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:1.42rem;font-weight:800;letter-spacing:-.015em;margin:44px 0 12px;padding-bottom:9px;border-bottom:1px solid var(--border)}
+h3{font-size:1.06rem;font-weight:700;margin:26px 0 6px}
+p,li{color:var(--text2)}
+.lede{color:#d4d4d8;font-size:1.09rem;max-width:760px}
+.qa{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-left:4px solid var(--green);border-radius:14px;padding:16px 20px;margin:18px 0 8px}
+.qa b{color:var(--text)}
+.box{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:14px;padding:16px 20px;margin:18px 0}
+.figw{background:radial-gradient(120% 120% at 20% 0%,#16161c,#0f0f12);border:1px solid var(--border);border-radius:18px;padding:14px;margin:22px 0 8px;overflow:hidden}
+.fig{display:block;width:100%;height:auto}
+figcaption,.figc{color:var(--muted);font-size:.8rem;margin:0 0 22px;padding:0 4px}
+pre{background:#0c0c0f;border:1px solid var(--border);border-radius:12px;padding:14px 16px;font-size:.79rem;line-height:1.62;overflow-x:auto;color:#d4d4d8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+pre b{color:#93c5fd;font-weight:700}pre i{color:#6ee7b7;font-style:normal}
+code{background:#141414;border:1px solid var(--border);border-radius:6px;padding:1px 6px;font-size:.86em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+details.jar{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:0;margin:9px 0}
+details.jar summary{cursor:pointer;padding:11px 16px;font-weight:700;color:var(--text);font-size:.93rem;list-style:none;display:flex;align-items:center;gap:9px}
+details.jar summary::-webkit-details-marker{display:none}
+details.jar summary::before{content:"?";flex:none;width:19px;height:19px;border-radius:6px;background:rgba(59,130,246,.16);color:#93c5fd;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+details.jar[open] summary{border-bottom:1px solid var(--border)}
+details.jar .jb{padding:12px 16px 14px;color:var(--text2);font-size:.92rem}
+.tblw{overflow-x:auto;border:1px solid var(--border);border-radius:14px;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:660px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--muted);font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;font-weight:800;background:#101013;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+.lg{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:#fff;overflow:hidden;flex:none;vertical-align:middle;margin-right:9px}
+.lg img{max-width:74%;max-height:74%;object-fit:contain;display:block}
+.lg span{font-weight:800;color:#0f172a;font-size:.8rem}
+.tcell{display:flex;align-items:center;gap:2px;min-width:150px}
+.tcell .pn{display:block;line-height:1.3}
+a.dos{display:block;font-size:.76rem;font-weight:600;margin-top:1px}
+.pn{font-weight:800;color:var(--text);display:inline-block;vertical-align:middle}
+.tag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.04em;padding:2px 7px;border-radius:5px;text-transform:uppercase}
+.t-live{background:rgba(34,197,94,.14);color:#86efac}
+.t-beta{background:rgba(245,158,11,.14);color:#fcd34d}
+.t-gate{background:rgba(239,68,68,.13);color:#fca5a5}
+.t-tested{background:rgba(34,197,94,.16);color:#86efac}
+.t-none{background:#27272a;color:#a1a1aa}
+.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px;margin:18px 0}
+.pc{background:linear-gradient(180deg,#17171b,#121215);border:1px solid var(--border);border-radius:15px;padding:15px 16px;position:relative;overflow:hidden}
+.pc::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,#3b82f6,#a78bfa)}
+.pc-h{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.pc-w{font-size:.85rem;color:var(--text2);margin:0 0 10px}
+.pc-p{font-size:.79rem;color:#d4d4d8;background:#0e0e11;border:1px solid var(--border);border-radius:9px;padding:8px 10px;margin:0 0 10px}
+.pc-p b{color:var(--text)}
+.pc-l{display:flex;flex-wrap:wrap;gap:8px;font-size:.77rem;font-weight:700}
+.pc-l a{padding:5px 10px;border-radius:8px;border:1px solid var(--border);background:#0e0e11}
+.pc-l a.aff{background:linear-gradient(135deg,#3b82f6,#6366f1);color:#fff;border-color:transparent}
+.verd{background:linear-gradient(180deg,#16211a,#111814);border:1px solid rgba(34,197,94,.3);border-left:4px solid var(--green);border-radius:14px;padding:16px 20px;margin:16px 0}
+.verd h3{margin:0 0 4px;color:#86efac;font-size:.98rem}
+.verd p{margin:0 0 14px}
+.warn{background:linear-gradient(180deg,#221a12,#181410);border:1px solid rgba(245,158,11,.28);border-left:4px solid var(--amber);border-radius:14px;padding:16px 20px;margin:18px 0}
+.warn b{color:#fcd34d}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:13px;padding:14px 16px}
+.stat b{display:block;font-size:1.6rem;font-weight:900;color:var(--text);line-height:1.1;letter-spacing:-.02em}
+.stat span{font-size:.81rem;color:var(--muted)}
+.disc{color:var(--muted);font-size:.81rem;margin-top:30px;border-top:1px solid var(--border);padding-top:16px}
+footer{border-top:1px solid var(--border);padding:26px 24px;text-align:center;color:var(--muted);font-size:.81rem}
+.nl{background:linear-gradient(180deg,#1a1a1a,#141414);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:14px;padding:18px 20px;margin:30px 0 0}
+.nl b{color:var(--text)}
+.nl form{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.nl input{flex:1 1 200px;min-width:170px;padding:11px 14px;border-radius:9px;border:1px solid var(--border);background:#0a0a0a;color:var(--text);font-size:.92rem;font-family:inherit}
+.nl button{padding:11px 22px;border-radius:9px;border:0;background:linear-gradient(135deg,#3b82f6,#a78bfa);color:#fff;font-weight:800;font-size:.9rem;cursor:pointer;font-family:inherit}
+.toc{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 20px;margin:20px 0}
+.toc b{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.toc ol{margin:8px 0 0;padding-left:20px}.toc li{margin:3px 0;font-size:.9rem}
+.hero{background:radial-gradient(90% 130% at 12% 0%,rgba(59,130,246,.14),transparent 62%),radial-gradient(80% 120% at 92% 10%,rgba(167,139,250,.13),transparent 60%);border:1px solid var(--border);border-radius:20px;padding:26px 26px 22px;margin:16px 0 6px}
+.tcard{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(180deg,#17171b,#121215);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin:12px 0;position:relative;overflow:hidden;transition:transform .18s,border-color .18s}
+.tcard:hover{transform:translateY(-2px);border-color:#3b82f6}
+.tcard::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,#3b82f6,#a78bfa)}
+.tcard .ico{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(59,130,246,.13);border:1px solid rgba(59,130,246,.25);display:flex;align-items:center;justify-content:center}
+.tcard h3{margin:0 0 4px;font-size:1.08rem}
+.tcard h3 a{color:var(--text)}
+.tcard h3 a:hover{color:#93c5fd;text-decoration:none}
+.tcard p{margin:0;font-size:.9rem}
+.mini{font-size:.76rem;color:var(--muted);margin-top:7px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:11px}
+.tools a{display:inline-flex;width:28px;height:28px;border-radius:7px;background:#fff;align-items:center;justify-content:center;overflow:hidden;flex:none}
+.tools a:hover{outline:2px solid #3b82f6;outline-offset:1px}
+.tools a img{max-width:74%;max-height:74%;object-fit:contain}
+.tools .more{font-size:.75rem;color:var(--muted);font-weight:700;padding-left:2px}
+.tools-lbl{font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:800;width:100%;margin-bottom:-2px}
+a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid #93c5fd;outline-offset:3px;border-radius:6px}
+.upd{font-size:.78rem;color:var(--muted);margin:8px 0 0}
+ol.chk{margin:0;padding-left:22px}ol.chk li{margin:6px 0}ol.chk b{color:var(--text)}
+.rc-q{font-weight:800;color:var(--text);font-size:.92rem;margin:0 0 8px}
+.rc-dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:0 0 10px;font-size:.8rem}
+.rc-dl dt{color:var(--muted);font-weight:700;white-space:nowrap}.rc-dl dd{margin:0;color:#d4d4d8}.rc-dl dd.onb{color:var(--muted);font-style:italic}
+.pc-n{font-size:.8rem;color:var(--text2);border-left:2px solid var(--amber);padding-left:9px;margin:0 0 10px}
+.rc-d{font-size:.74rem;color:var(--muted);margin:0 0 9px}
+.frag{white-space:pre-wrap;word-break:break-word}
+details.tbl-d{margin:18px 0}details.tbl-d summary{cursor:pointer;font-weight:700;color:var(--text)}
+.flt{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 16px;margin:18px 0 0}
+.flt label{display:flex;flex-direction:column;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);gap:4px}
+.flt input,.flt select{background:#0a0a0a;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:8px 10px;font:inherit;font-size:.88rem;text-transform:none;letter-spacing:0;min-width:150px}
+.pc[hidden]{display:none}
+.wrap.wide{max-width:1120px}
+.hh{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:center;margin:18px 0 10px}
+.hh h1{font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1.04}
+.hh h1 .grad{display:block}
+.hh-a{background:radial-gradient(120% 120% at 100% 0%,rgba(167,139,250,.12),transparent 60%),linear-gradient(180deg,#17171b,#121215);border:1px solid var(--border);border-radius:20px;padding:20px 22px}
+.hh-a ol{list-style:none;margin:8px 0 10px;padding:0}
+.hh-a li{border-bottom:1px solid var(--border)}
+.hh-a li a{display:flex;gap:10px;align-items:baseline;padding:11px 0;color:var(--text);font-weight:600}
+.hh-a li a::after{content:"\2197";margin-left:auto;color:var(--muted)}
+.hh-a p{font-size:.84rem;margin:0}
+.num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.75rem;color:#b4ed87}
+.gk-k{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tone,#93c5fd)}
+.sect{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;border-bottom:1px solid var(--border);margin:44px 0 16px}
+.sect h2{border:0;margin:0;padding-bottom:9px}
+.gg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gk{background:linear-gradient(180deg,#17171b,#121215);border:1px solid var(--border);border-top:3px solid var(--tone);border-radius:16px;padding:20px 20px 18px;display:flex;flex-direction:column}
+.gk h3{font-size:1.3rem;line-height:1.2;margin:10px 0 8px;color:var(--text)}
+.gk p{margin:0 0 8px;font-size:.92rem}
+.gk ul{margin:0 0 10px;padding-left:18px;font-size:.88rem}
+.gk .mini{margin:auto 0 12px}
+.gk-cta{display:inline-block;align-self:flex-start;background:#0e0e11;border:1px solid var(--border);border-radius:10px;padding:9px 14px;font-weight:800;font-size:.88rem;color:var(--text)}
+.gk-cta:hover{border-color:var(--tone,#3b82f6);text-decoration:none}
+.hq-s{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;margin:46px 0 0}
+.hq-s h2{margin-top:0}
+details.hq{background:var(--card);border:1px solid var(--border);border-radius:12px;margin:0 0 10px}
+details.hq summary{cursor:pointer;padding:13px 16px;font-weight:700;color:var(--text)}
+details.hq p{padding:0 16px 14px;margin:0;font-size:.92rem}
+.ev{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:18px;padding:20px 22px;margin:40px 0 0}
+.ev h2{border:0;margin:0 0 6px;padding:0;font-size:1.2rem}.ev p{margin:0;max-width:640px;font-size:.92rem}
+@media(max-width:900px){.hh,.hq-s{grid-template-columns:1fr}.gg{grid-template-columns:1fr}}
+@media(max-width:640px){.wrap{padding:12px 16px 60px}.nav-in{padding:0 16px}h2{font-size:1.24rem}.hero{padding:20px 18px}.figw{padding:10px;border-radius:14px}.rc-dl{grid-template-columns:1fr}.rc-dl dt{margin-top:4px}}</style></head><body>
+<nav class="nav"><div class="nav-in"><a href="/" class="logo-t"><em>AIBuilder</em> Marketplace</a><div><a href="/ai/">AI</a><a href="/atlas/">Atlas</a><a href="/b2b/">Reviews</a><a href="/data/">Data</a><a href="/mcp/">Our MCP</a></div></div></nav><div class="wrap">
+<div class="bc"><a href="/">Home</a> &rsaquo; <a href="/ai/">AI</a> &rsaquo; Workload Authorization Grant</div>
+<div class="hero">
+<span class="pill">NEWS &middot; READ 8 DECEMBER 2026</span>
+<h1>Workload Authorization Grant: <span class="grad">one credential per agent</span></h1>
+<p class="lede">On 8 December 2026 Anthropic introduced support for the Workload Authorization Grant (WAG), a way for
+agents to reach tools with their own identity instead of a shared API key. We read the sources on 8 December 2026
+and have not tested it.</p>
+<p class="upd">Content last changed 9 December 2026.</p>
+</div>
+
+<div class="qa"><b>Short answer:</b> WAG lets an agent platform hand each agent its own short lived credential, which a
+system trades for an access token with that agent's permissions. Anthropic calls it an open standard built on OAuth. The
+paper behind it is a proposed IETF draft that the IETF has not endorsed, so treat the details as able to change.</div>
+
+<!--cs-strook--><section class="cs-sec" id="cs-ai" data-loc="ai" aria-label="Want AI to do the work, not just answer questions?"><style id="cs-css">
+.cs-sec{margin:26px auto 30px;color:inherit;max-width:1120px;padding:0 16px;box-sizing:border-box;container-type:inline-size}
+@container (min-width:600px) and (max-width:899px){.cs-sec .cs-grid:not(.cs-een){grid-template-columns:repeat(3,minmax(0,1fr))!important}.cs-sec .cs-k:nth-child(n+4){display:none}}
+@container (min-width:900px){.cs-sec .cs-grid:not(.cs-een){grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+.cs-sec .cs-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#34d399;border:1px solid rgba(52,211,153,.4);border-radius:99px;padding:3px 10px}
+.cs-sec .cs-h{font-size:clamp(1.25rem,2.6vw,1.65rem);line-height:1.25;margin:10px 0 6px;color:inherit}
+.cs-sec .cs-sub{margin:0 0 16px;opacity:.78;font-size:.98rem;max-width:760px}
+.cs-sec .cs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;align-items:stretch}
+.cs-sec .cs-k{display:flex;flex-direction:column;border:1px solid rgba(127,127,127,.28);border-radius:14px;background:rgba(127,127,127,.06);overflow:hidden;transition:transform .15s,border-color .15s;text-align:left}
+.cs-sec .cs-k:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.5)}
+.cs-sec .cs-k-top{border-color:rgba(52,211,153,.6);box-shadow:0 8px 28px rgba(52,211,153,.12)}
+.cs-sec .cs-shot{display:block;aspect-ratio:16/9;overflow:hidden;background:#0b0f17;border-bottom:1px solid rgba(127,127,127,.25)}
+.cs-sec .cs-shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.cs-sec .cs-mono{display:flex;align-items:center;justify-content:center;height:100%;font-size:2.4rem;font-weight:800;color:#a78bfa}
+.cs-sec .cs-body{display:flex;flex-direction:column;gap:7px;padding:13px 15px 15px;flex:1}
+.cs-sec .cs-kop{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs-sec .cs-naam{font-weight:800;font-size:1.03rem;color:inherit;text-decoration:none}
+.cs-sec .cs-naam:hover{text-decoration:underline}
+.cs-sec .cs-top{font-size:.64rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#03140d;background:#34d399;border-radius:99px;padding:2px 8px}
+.cs-sec .cs-deal{font-size:.64rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#e11d48;text-decoration:none;border:1px solid rgba(225,29,72,.45);border-radius:99px;padding:1px 8px;background:rgba(251,113,133,.1)}
+.cs-sec .cs-wie{margin:0;font-size:1rem;font-weight:700;color:inherit}
+.cs-sec .cs-quote{margin:0;padding:7px 10px;border-left:3px solid #a78bfa;background:rgba(167,139,250,.09);border-radius:0 8px 8px 0;font-size:.82rem;font-style:italic;opacity:.92}
+.cs-sec .cs-quote span{display:block;font-style:normal;font-weight:800;font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;color:#8b5cf6;margin-bottom:2px}
+.cs-sec .cs-plan{margin:0;font-size:1rem;opacity:.8}
+.cs-sec .cs-acties{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:auto;padding-top:6px}
+.cs-sec .cs-try{font-size:.9rem;font-weight:800;color:#03140d!important;background:#34d399;border-radius:10px;padding:9px 14px;text-decoration:none!important;box-shadow:0 6px 18px rgba(52,211,153,.25)}
+.cs-sec .cs-try:hover{background:#6ee7b7}
+.cs-sec .cs-lees{font-size:.85rem;font-weight:700;color:inherit;opacity:.8;text-decoration:none;border-bottom:1px dotted currentColor}
+.cs-sec .cs-noot{margin:12px 0 0;opacity:.62;font-size:.76rem}
+@media(max-width:640px){.cs-sec .cs-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}.cs-sec .cs-k{scroll-snap-align:start}.cs-sec .cs-k:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.cs-sec .cs-k{transition:none}.cs-sec .cs-k:hover{transform:none}}
+</style><span class="cs-tag">AI that does the job</span><h2 class="cs-h">Want AI to do the work, not just answer questions?</h2><p class="cs-sub">Tools that put AI on a real job: answering customers, following up leads, writing notes. Each card says who it suits.</p><div class="cs-grid"><article class="cs-k cs-k-top" data-loc="ai"><a class="cs-shot" href="https://officesoftwaremarketplace.com/airia-review.html" tabindex="-1" aria-hidden="true" rel="nofollow"><img src="/b2b/airia-review/product-shot.webp" alt="Airia product screenshot" loading="lazy" decoding="async" width="1100" height="616"></a><div class="cs-body"><div class="cs-kop"><a class="cs-naam" href="https://officesoftwaremarketplace.com/airia-review.html" rel="nofollow">Airia</a><span class="cs-top">Top pick</span></div><p class="cs-wie">Best for enterprises governing AI across the organisation</p><blockquote class="cs-quote"><span>Sounds like you?</span> &ldquo;I need to find every AI tool and agent already running here, including unapproved ones, and enforce policy on them.&rdquo;</blockquote><p class="cs-plan"><b>Plan that fits:</b> Enterprise, price on request: no amount is published and every deployment is quoted after a sales conversation</p><div class="cs-acties"><a class="cs-try" href="https://try.airia.com/63zm3k6oocba" target="_blank" rel="sponsored noopener nofollow" onclick="if(window.gtag&&!window.__affTrack)gtag('event','affiliate_click',{tool:'Airia',link_location:'ai',location:'ai',site:'aibm',link_url:this.href,transport_type:'beacon'})">Try Airia <span aria-hidden="true">&rarr;</span></a><a class="cs-lees" onclick="if(window.gtag)gtag('event','review_click',{tool:'Airia',link_location:'ai',link_url:this.href,transport_type:'beacon'})" href="https://officesoftwaremarketplace.com/airia-review.html" rel="nofollow">Read the review</a></div></div></article><article class="cs-k" data-loc="ai"><a class="cs-shot" href="https://marketingandsalessoftware.com/bot-it-ai-review.html" tabindex="-1" aria-hidden="true" rel="nofollow"><img src="/b2b/bot-it-ai-review/product-shot.webp" alt="Bot It AI product screenshot" loading="lazy" decoding="async" width="1100" height="616"></a><div class="cs-body"><div class="cs-kop"><a class="cs-naam" href="https://marketingandsalessoftware.com/bot-it-ai-review.html" rel="nofollow">Bot It AI</a></div><p class="cs-wie">Best for Shopify merchants curious about AI shopping agents</p><blockquote class="cs-quote"><span>Sounds like you?</span> &ldquo;AI shopping agents may skip my products and I have no idea which fields are missing.&rdquo;</blockquote><p class="cs-plan"><b>Plan that fits:</b> Free plan, $0 a month, no card needed for the scan.</p><div class="cs-acties"><a class="cs-lees" onclick="if(window.gtag)gtag('event','review_click',{tool:'Bot It AI',link_location:'ai',link_url:this.href,transport_type:'beacon'})" href="https://marketingandsalessoftware.com/bot-it-ai-review.html" rel="nofollow">Read the review</a></div></div></article><article class="cs-k" data-loc="ai"><a class="cs-shot" href="https://zerotouchsupport.com/fireflies-ai-review.html" tabindex="-1" aria-hidden="true" rel="nofollow"><img src="/b2b/fireflies-ai-review/product-shot.webp" alt="Fireflies.ai product screenshot" loading="lazy" decoding="async" width="1100" height="616"></a><div class="cs-body"><div class="cs-kop"><a class="cs-naam" href="https://zerotouchsupport.com/fireflies-ai-review.html" rel="nofollow">Fireflies.ai</a></div><p class="cs-wie">Best for small teams wanting every call transcribed and searchable</p><blockquote class="cs-quote"><span>Sounds like you?</span> &ldquo;I want all our Zoom and Meet calls transcribed and searchable without anyone taking minutes.&rdquo;</blockquote><p class="cs-plan"><b>Plan that fits:</b> Free, $0, unlimited transcription (with Join-All and Share-All settings), limited AI summaries</p><div class="cs-acties"><a class="cs-try" href="https://www.awin1.com/cread.php?awinmid=118085&amp;awinaffid=2880219" target="_blank" rel="sponsored noopener nofollow" onclick="if(window.gtag&&!window.__affTrack)gtag('event','affiliate_click',{tool:'Fireflies.ai',link_location:'ai',location:'ai',site:'aibm',link_url:this.href,transport_type:'beacon'})">Try Fireflies.ai <span aria-hidden="true">&rarr;</span></a><a class="cs-lees" onclick="if(window.gtag)gtag('event','review_click',{tool:'Fireflies.ai',link_location:'ai',link_url:this.href,transport_type:'beacon'})" href="https://zerotouchsupport.com/fireflies-ai-review.html" rel="nofollow">Read the review</a></div></div></article><article class="cs-k" data-loc="ai"><a class="cs-shot" href="https://officesoftwaremarketplace.com/shortcut-chat-review.html" tabindex="-1" aria-hidden="true" rel="nofollow"><img src="/b2b/shortcut-chat-review/product-shot.webp" alt="Shortcut Chat product screenshot" loading="lazy" decoding="async" width="1100" height="616"></a><div class="cs-body"><div class="cs-kop"><a class="cs-naam" href="https://officesoftwaremarketplace.com/shortcut-chat-review.html" rel="nofollow">Shortcut Chat</a></div><p class="cs-wie">Best for people who compare several AI models&#x27; answers by hand</p><blockquote class="cs-quote"><span>Sounds like you?</span> &ldquo;I paste the same prompt into different AI models to compare answers and want that in one place.&rdquo;</blockquote><p class="cs-plan"><b>Plan that fits:</b> Pro, $20/mo ($216/yr); usage allowance shown only as a percentage</p><div class="cs-acties"><a class="cs-try" href="https://www.awin1.com/cread.php?awinmid=131137&amp;awinaffid=2880219" target="_blank" rel="sponsored noopener nofollow" onclick="if(window.gtag&&!window.__affTrack)gtag('event','affiliate_click',{tool:'Shortcut Chat',link_location:'ai',location:'ai',site:'aibm',link_url:this.href,transport_type:'beacon'})">Try Shortcut Chat <span aria-hidden="true">&rarr;</span></a><a class="cs-lees" onclick="if(window.gtag)gtag('event','review_click',{tool:'Shortcut Chat',link_location:'ai',link_url:this.href,transport_type:'beacon'})" href="https://officesoftwaremarketplace.com/shortcut-chat-review.html" rel="nofollow">Read the review</a></div></div></article></div><p class="cs-noot">Picked from our review dossiers: who each tool suits, their problem in their words, and the plan that fits. &ldquo;Try&rdquo; buttons are affiliate links: we may earn a commission if you sign up, at no extra cost to you. It never changes our verdict.</p></section><!--/cs-strook--><h2 id="what">What it is</h2>
+<p>Anthropic calls WAG an open standard built on OAuth, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI
+and Ping Identity. The text behind it is an individual IETF Internet-Draft (revision 02, 2 November 2026). The IETF has
+not endorsed it, and the draft calls itself early and exploratory. So we say proposed open standard.</p>
+
+<h2 id="why">Why it exists</h2>
+<p>Authorization often assumes a person behind every request. Agents that work for a team usually share an API key or
+a service account. Anthropic lists the results: systems cannot tell which agent is calling, agents often get more
+access than they need, and cutting off one agent means replacing the key for all of them.</p>
+
+<h2 id="how">How it works</h2>
+<ol>
+<li>The agent platform, such as Claude Tag or Claude Managed Agents, gives each agent its own short lived credential.</li>
+<li>The agent presents that credential to the authorization server of the system it wants to use.</li>
+<li>The server checks that the credential came from a platform it trusts. In the draft, the platform's identity provider
+signs a JWT grant (RFC 7523) and the server trusts that provider after one setup.</li>
+<li>The server returns an access token scoped to that agent's permissions.</li>
+<li>Access can be revoked for one agent without touching other deployments.</li>
+</ol>
+<p>The draft covers only agents acting for themselves, not on behalf of a user, with no refresh tokens.</p>
+
+<h2 id="support">Who supports it</h2>
+<div class="box"><ul>
+<li><b>Claude Tag:</b> public beta.</li>
+<li><b>Claude Managed Agents:</b> private beta, hosted and self hosted, access on request.</li>
+<li><b>Datadog and PostHog:</b> support WAG in their MCP servers. Datadog's agents run on Claude Managed Agents and use
+it to sign in to its MCP server.</li>
+<li><b>Defakto</b> (an agentic identity provider): supports it today.</li>
+<li><b>Okta:</b> building support, no date given.</li>
+<li><b>CVS Health:</b> uses it to connect agents on Claude Managed Agents to internal MCP servers.</li>
+</ul></div>
+<p>The article gives no beta status for Datadog, PostHog, Defakto or CVS Health. Anthropic's docs show the two products
+differ: a Managed Agents grant expires at most 45 seconds after issue (ES256), while a Claude Tag identity token lasts
+10 minutes, works only in agent sessions such as a Slack channel, and has a different token format.</p>
+
+<h2 id="builders">What it means if you run an MCP server</h2>
+<p>According to the Managed Agents docs, an MCP server that accepts WAGs needs MCP authorization over streamable HTTP on a
+public https URL. Anthropic encourages MCP server developers to look at it. Our
+<a href="/ai/model-context-protocol/">guide to MCP</a> covers what to check in a vendor's setup.</p>
+
+<h2 id="unknown">What we do not know</h2>
+<ul>
+<li>How it behaves in practice. We did not test WAG and have no experience of it.</li>
+<li>Whether the draft changes. Its open points: who owns an agent, whether proof of possession is needed (the
+assertion is a bearer token today), and whether replay rejection must be mandatory.</li>
+<li>When Okta ships support, and whether platforms outside this group will adopt it.</li>
+</ul>
+
+<h2 id="bronnen">Sources</h2>
+<ul><li><a href="https://claude.com/resources/articles/workload-authorization-grant" rel="noopener">Anthropic: Workload Authorization Grant, an open standard for secure agent access (8 December 2026)</a></li><li><a href="https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant" rel="noopener">IETF Internet-Draft draft-carleton-workload-authz-grant (individual draft, revision 02, 2 November 2026)</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants" rel="noopener">Claude Managed Agents docs: accept Workload Authorization Grants</a></li><li><a href="https://claude.com/docs/claude-tag/admins/federated-access/authorization-server" rel="noopener">Claude Tag admin docs: authorization server (federated access)</a></li><li><a href="https://claude.com/form/workload-authorization-grants" rel="noopener">Anthropic request form for Workload Authorization Grants</a></li></ul>
+
+<p class="disc">Written from the sources above, read on 8 December 2026. We did not test WAG. There are no affiliate links
+and no commission on this page. <a href="/how-we-review/">How we review &rarr;</a></p>
+<div class="nl"><b>One honest email, only when there is something worth sending</b><p style="font-size:1rem;margin:6px 0 2px">New dossiers, cost-traps we found, and what actually changed in AI tooling &mdash; no hype, no sponsored-disguised-as-advice. Unsubscribe anytime.</p><form action="https://aibuildermarketplace.beehiiv.com/subscribe" method="get" target="_blank"><label for="nb-email" style="display:block;flex-basis:100%;width:100%;margin:0 0 2px;font-size:.82rem;font-weight:600">Email address</label><input id="nb-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@company.com" aria-describedby="nb-email-hulp"><button type="submit">Subscribe &rarr;</button><p id="nb-email-hulp" style="flex-basis:100%;width:100%;margin:4px 0 0;font-size:1rem">Opens our newsletter sign-up on Beehiiv in a new tab, where you confirm.</p></form></div>
+</div><footer>&copy; 2025-2026 <a href="/">AIBuilder Marketplace</a> &middot; Written by <a href="/about/">Daniel Haket</a> &middot; <a href="/how-we-review/">How we review</a> &middot; <a href="/atlas/">The Honest Software Atlas</a><!--sister-net-start-->
+<nav aria-label="Sister sites" style="display:block;max-width:1100px;margin:28px auto 0;padding:12px 20px 4px;border-top:1px solid rgba(128,128,128,.22);font-size:.72rem;line-height:1.8;text-align:center">Six sites, one owner, built and run by <a href="/about/" style="color:inherit">Daan Haket</a>.<span style="display:block;margin-top:2px">Follow us: <a href="https://www.youtube.com/@aibuildermarketplace" target="_blank" rel="me noopener" style="color:inherit">YouTube</a> <span style="opacity:.4">&middot;</span> <a href="https://bsky.app/profile/aibuildermarketplace.com" target="_blank" rel="me noopener" style="color:inherit">Bluesky</a></span></nav>
+<!--sister-net-end-->
+</footer></body></html>

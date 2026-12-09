@@ -17,13 +17,13 @@
   "from_price_usd_month": 14.5,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 2026-09-02 on the vendor's own pricing page, amounts unchanged on 2026-09-29) Pro is $14.50/mo billed annually, up from $12 in our July and August 2026 captures ($45 for a one-off month); Team about $40/user/mo annual ($50 monthly) with brand controls and shared libraries; Enterprise custom for 20+ seats. A single one-off presentation can be bought for ~$45; 14-day trial. On 2026-09-29 the Team plan card itself read '$40 /MO (INCLUDES 3 USERS)' and 'Fixed pricing for up to three users', while the same page's summary and FAQ still say $40 per user per month for 2 to 20 seats, so confirm the seat price at checkout. Re-read 19 November 2026 on beautiful.ai/pricing: Pro $14.50 a month billed annually, Team card $50 struck to $40 a month \"includes 3 users\" with \"Fixed pricing for up to three users\", 14-day trial of Pro or Team; unchanged. Re-read 21 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck through to $40 a month \"includes 3 users\", a one-off month at $45, and the FAQ still saying $40 per user per month billed annually or $50 billed monthly for 2 to 20 seats; unchanged. Re-read 24 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck to $40 a month \"includes 3 users\", the one-off month at $45 and the FAQ at $40 per user billed annually or $50 monthly for 2 to 20 seats; unchanged. Re-read 30 November 2026: Pro, the Team card, the one-off month and the FAQ wording are unchanged. The pricing page now links an SMB plan for smaller companies; beautiful.ai/teams lists SMB 50 at $6,000 a year flat for up to 50 employees and SMB 100 at $12,000 a year flat for up to 100, both with full access for every user, dedicated onboarding and priority support, sold through a demo.",
-  "verified_at": "2026-11-30",
+  "notes": "(re-verified 2026-09-02 on the vendor's own pricing page, amounts unchanged on 2026-09-29) Pro is $14.50/mo billed annually, up from $12 in our July and August 2026 captures ($45 for a one-off month); Team about $40/user/mo annual ($50 monthly) with brand controls and shared libraries; Enterprise custom for 20+ seats. A single one-off presentation can be bought for ~$45; 14-day trial. On 2026-09-29 the Team plan card itself read '$40 /MO (INCLUDES 3 USERS)' and 'Fixed pricing for up to three users', while the same page's summary and FAQ still say $40 per user per month for 2 to 20 seats, so confirm the seat price at checkout. Re-read 19 November 2026 on beautiful.ai/pricing: Pro $14.50 a month billed annually, Team card $50 struck to $40 a month \"includes 3 users\" with \"Fixed pricing for up to three users\", 14-day trial of Pro or Team; unchanged. Re-read 21 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck through to $40 a month \"includes 3 users\", a one-off month at $45, and the FAQ still saying $40 per user per month billed annually or $50 billed monthly for 2 to 20 seats; unchanged. Re-read 24 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck to $40 a month \"includes 3 users\", the one-off month at $45 and the FAQ at $40 per user billed annually or $50 monthly for 2 to 20 seats; unchanged. Re-read 30 November 2026: Pro, the Team card, the one-off month and the FAQ wording are unchanged. The pricing page now links an SMB plan for smaller companies; beautiful.ai/teams lists SMB 50 at $6,000 a year flat for up to 50 employees and SMB 100 at $12,000 a year flat for up to 100, both with full access for every user, dedicated onboarding and priority support, sold through a demo. Re-read 8 December 2026 on beautiful.ai/pricing: Pro $14.50 a month billed annually and a one-off month at $45, unchanged. One wording change: the Team card now reads $50 struck to $40 a month per user, where our 19 to 30 November reads said it included 3 users, so the card and the FAQ ($40 per user billed annually or $50 monthly for 2 to 20 seats) now agree on a per-user price. SMB plans for smaller companies remain linked from the page.",
+  "verified_at": "2026-12-08",
   "source_url": null,
   "schema_offer": {
    "price": 14.5,
    "currency": "USD",
-   "description": "Pro, per month billed annually; a single one-off month is $45; Team about $40 per user/mo annual. Read on the vendor's own pricing page on 2026-11-30.",
+   "description": "Pro, per month billed annually; a single one-off month is $45; Team about $40 per user/mo annual. Read on the vendor's own pricing page on 2026-12-08.",
    "page": "https://officesoftwaremarketplace.com/beautiful-ai-review.html"
   },
   "source_quotes": null,
@@ -37,7 +37,7 @@
    "id": "per_seat",
    "label": "Per-seat pricing",
    "evidence": "(re-verified 2026-09-02 on the vendor's own pricing page, amounts unchanged on 2026-09-29) Pro is $14.50/mo billed annually, up from $12 in our July and August 2026 captures ($45 for a one-off month); Team about $40/user/mo annual ($50 monthly) with brand controls and shared libraries; Enterprise custom for 20+ seats.",
-   "verified_at": "2026-11-30",
+   "verified_at": "2026-12-08",
    "source_url": null
   }
  ],
@@ -85,12 +85,12 @@
     {
      "id": "team",
      "name": "Team",
-     "model": "flat",
-     "included_units": 3,
-     "max_units": 3,
+     "model": "per_unit",
      "annual_month": 40,
-     "monthly_status": "unknown",
-     "evidence": "'$40 /MO (INCLUDES 3 USERS)' and 'Fixed pricing for up to three users'"
+     "monthly": 50,
+     "min_units": 2,
+     "max_units": 20,
+     "evidence": "Team about $40/user/mo annual ($50 monthly)"
     },
     {
      "id": "enterprise",
@@ -99,21 +99,14 @@
      "evidence": "Enterprise custom for 20+ seats"
     }
    ],
-   "conflicts": [
-    {
-     "about": "Team per user or flat for three users",
-     "evidence": "the same page's summary and FAQ still say $40 per user per month for 2 to 20 seats, so confirm the seat price at checkout"
-    }
-   ],
    "not_computable": [
-    "Team above three users: the plan card prices three users at a fixed $40 a month, while the summary and FAQ quote $40 per user for 2 to 20 seats; no rate for a fourth seat is printed on the card.",
     "Month-to-month prices: the notes give $45 for a one-off month of Pro and a struck-through $50 on the Team card, neither stated as the monthly-billing rate.",
     "SMB 50 ($6,000 a year flat, up to 50 employees) and SMB 100 ($12,000 a year flat, up to 100) are sold through a demo and priced per company size, not per user."
    ],
    "notes": [
-    "Rule re-checked against the 30 November 2026 re-read of beautiful.ai/pricing: Pro, the Team card and the one-off month unchanged."
+    "Rule re-checked against the 8 December 2026 re-read of beautiful.ai/pricing: Pro unchanged; the Team card now reads $50 struck to $40 a month per user, in line with the FAQ's 2 to 20 seats, so Team is priced per user (earlier reads said it included 3 users)."
    ],
-   "rules_verified_at": "2026-11-30"
+   "rules_verified_at": "2026-12-08"
   },
   "growth": {
    "annual": {
@@ -135,7 +128,7 @@
       "ranges": [],
       "per_plan": {
        "pro": 14.5,
-       "team": 40.0,
+       "team": 80.0,
        "enterprise": "quote"
       }
      },
@@ -143,15 +136,15 @@
       "units": 2,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 40.0,
+      "total_month": 80.0,
       "billed": {
-       "amount": 480.0,
+       "amount": 960.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": 40.0,
+       "team": 80.0,
        "enterprise": "quote"
       }
      },
@@ -159,67 +152,79 @@
       "units": 3,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 40.0,
+      "total_month": 120.0,
       "billed": {
-       "amount": 480.0,
+       "amount": 1440.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": 40.0,
+       "team": 120.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 200.0,
+      "billed": {
+       "amount": 2400.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 200.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 400.0,
+      "billed": {
+       "amount": 4800.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 400.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 600.0,
+      "billed": {
+       "amount": 7200.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 600.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 800.0,
+      "billed": {
+       "amount": 9600.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 800.0,
        "enterprise": "quote"
       }
      },
@@ -273,22 +278,16 @@
       "to_plan_name": "Team"
      },
      {
-      "from_units": 3,
-      "to_units": 5,
+      "from_units": 20,
+      "to_units": 25,
       "from_plan": "team",
       "to_plan": null,
       "from_plan_name": "Team",
       "to_plan_name": null
      }
     ],
-    "conflicts": [
-     {
-      "about": "Team per user or flat for three users",
-      "evidence": "the same page's summary and FAQ still say $40 per user per month for 2 to 20 seats, so confirm the seat price at checkout"
-     }
-    ],
+    "conflicts": [],
     "unknowns": [
-     "Team above three users: the plan card prices three users at a fixed $40 a month, while the summary and FAQ quote $40 per user for 2 to 20 seats; no rate for a fourth seat is printed on the card.",
      "Month-to-month prices: the notes give $45 for a one-off month of Pro and a struck-through $50 on the Team card, neither stated as the monthly-billing rate.",
      "SMB 50 ($6,000 a year flat, up to 50 employees) and SMB 100 ($12,000 a year flat, up to 100) are sold through a demo and priced per company size, not per user."
     ],
@@ -361,92 +360,113 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 100.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "price_unknown_on_billing",
-       "team": "price_unknown_on_billing",
+       "team": 100.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 100.0,
+      "billed": {
+       "amount": 100.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "price_unknown_on_billing",
+       "team": 100.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 150.0,
+      "billed": {
+       "amount": 150.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "price_unknown_on_billing",
+       "team": 150.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 250.0,
+      "billed": {
+       "amount": 250.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 250.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 500.0,
+      "billed": {
+       "amount": 500.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 500.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 750.0,
+      "billed": {
+       "amount": 750.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 750.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "team",
+      "cheapest_plan_name": "Team",
+      "total_month": 1000.0,
+      "billed": {
+       "amount": 1000.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "pro": "not_eligible",
-       "team": "not_eligible",
+       "team": 1000.0,
        "enterprise": "quote"
       }
      },
@@ -490,15 +510,18 @@
       }
      }
     ],
-    "switch_points": [],
-    "conflicts": [
+    "switch_points": [
      {
-      "about": "Team per user or flat for three users",
-      "evidence": "the same page's summary and FAQ still say $40 per user per month for 2 to 20 seats, so confirm the seat price at checkout"
+      "from_units": 20,
+      "to_units": 25,
+      "from_plan": "team",
+      "to_plan": null,
+      "from_plan_name": "Team",
+      "to_plan_name": null
      }
     ],
+    "conflicts": [],
     "unknowns": [
-     "Team above three users: the plan card prices three users at a fixed $40 a month, while the summary and FAQ quote $40 per user for 2 to 20 seats; no rate for a fourth seat is printed on the card.",
      "Month-to-month prices: the notes give $45 for a one-off month of Pro and a struck-through $50 on the Team card, neither stated as the monthly-billing rate.",
      "SMB 50 ($6,000 a year flat, up to 50 employees) and SMB 100 ($12,000 a year flat, up to 100) are sold through a demo and priced per company size, not per user."
     ],
@@ -685,7 +708,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-06T02:18:03.258685Z",
+   "observed_at": "2026-12-09T02:18:02.755212Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 2,
@@ -701,7 +724,7 @@
     "window_days": 30,
     "time_basis": "event_date_midnight_Europe_Amsterdam",
     "status": "partial",
-    "observed_at": "2026-12-06T02:18:03.258685Z",
+    "observed_at": "2026-12-09T02:18:02.755212Z",
     "counts": {
      "transactional": 1,
      "marketing": 2,
@@ -820,13 +843,13 @@
   ],
   "exit_test": {
    "run_date": "2026-11-19",
-   "what": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English. No kit records were entered.",
+   "what": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English.",
    "first_import": null,
    "file_inspected": false,
    "reimport_tested": false,
    "awkward": "The trial defaults to annual billing. Switching a chart slide to another layout drops the chart data. The cancel dialog says the trial ends immediately, while Billing keeps access until Dec 03, 2026.",
    "friction": {
-    "export_route": "No export or reimport was performed; no file was downloaded or examined. The two categorised kit records were not entered; the objects tested were not kit records.",
+    "export_route": "No export or reimport was performed; no file was downloaded or examined.",
     "format": "No downloaded bytes examined.",
     "reimport": "No reimport performed.",
     "cancellation": "Cancelling takes 2 screens in Billing with no reason, offer or password; the first screen points to the ChatGPT app. The dialog says the trial ends immediately, but Billing then shows access until Dec 03, 2026."
@@ -836,7 +859,6 @@
     "Public sharing and inviting people.",
     "Editing chart figures.",
     "The Team plan and PowerPoint import.",
-    "Export of a file into a kit, and reimport.",
     "Session and source-reading date: 19 November 2026. Times are CET. The session started at about 17:46 CET. These are approximate tester observations, not benchmark timings. Midnight timestamps are required date anchors, not measured event times."
    ],
    "available_fields": [],
@@ -859,13 +881,13 @@
    },
    "export_file_inspected": {
     "value": false,
-    "basis": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English. No kit records were entered. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+    "basis": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
     "observed_on": "2026-11-19",
     "evidence_url": "https://officesoftwaremarketplace.com/beautiful-ai-review.html#exit-test"
    },
    "export_reimport_tested": {
     "value": false,
-    "basis": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English. No kit records were entered. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+    "basis": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
     "observed_on": "2026-11-19",
     "evidence_url": "https://officesoftwaremarketplace.com/beautiful-ai-review.html#exit-test"
    },
@@ -878,7 +900,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-06",
+    "observed_on": "2026-12-09",
     "evidence_url": null
    }
   }
@@ -1371,13 +1393,13 @@
     "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
     "exit_test": {
      "run_date": "2026-11-19",
-     "what": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English. No kit records were entered.",
+     "what": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Beautiful.ai in the 14-day Pro trial that we started with our card. The trial runs on annual billing, so the first bill is $174.00. One prompt gave a polished 8-slide deck in about 55 seconds, but with placeholders instead of figures, and a layout switch dropped the chart. Cancelling took 2 screens with no offer. Account and start: we created the account and started the 14-day Pro trial with his own card; the trial checkout defaults to annual billing. Our AI assistant ran the test in its own tab on 19 November 2026 from 17:46 CET. The account was in Dutch; we set the language to English in the preferences before the first screenshot. Billing at the start: Current Plan: Pro - You have 14 days remaining in your free trial, Billing Period: Annual, Your next bill of $174.00 will be due when your free trial ends on Dec 03, 2026, Seats: 1 total. Payment history has one line of $0. Core action, a deck from a prompt: Create with AI, the prompt Quarterly update for a small bakery, a few quick questions with the defaults kept, then an outline of 8 slides and the deck about 30 seconds after Generate presentation: about 55 seconds and 5 steps in all. The deck uses placeholders instead of figures, such as Quarterly Performance Review: [Bakery Name], $[Placeholder] and [X]%, with generated bakery photos and a chart slide. Smart Slides: switching the Revenue Drivers chart slide to a list layout took one click, but the chart and the 68% figure did not carry over; Undo brought them back. A template, Corporate Presentation Template, opened in the editor after about 10 seconds. The Brand Kit screen covers colours, typography, decoration, footer and import from PowerPoint; nothing was changed. Share and export, only viewed: Share Securely offers Password Protection and Viewer Authentication; export offers a view link, Offline Player, PDF, PowerPoint and Google Slides, with the note Exported presentations do not support animations or video at this time. Nothing was shared or downloaded. Plans: Pro $14.50 /mo billed annually, Team $40 /mo with 3 seats included billed annually, Enterprise custom. Checkout: the trial checkout was done by us before the session and was not seen; it defaulted to annual billing at $174 a year. Cancelling, done the same day: Billing, Manage plan, Cancel plan. Screen 1, Already working in ChatGPT?, with Continue to cancellation. Screen 2: Are you sure you want to cancel your plan? You will no longer be able to create or edit presentations. Your trial will be canceled immediately. Then Cancel plan. No reason form, no discount offer, no password and no support contact. After a reload Billing showed Your trial has been canceled, Pro - Trial Canceled, and Your workspace will be downgraded at the end of the current billing cycle, Dec 03, 2026. Not tested: Generate Ideas, the Offline Player, a real export to PowerPoint or PDF, public sharing, editing chart figures, the Team plan and PowerPoint import. Clean up: two presentations stay; the trial is cancelled and the account language is now English.",
      "first_import": null,
      "file_inspected": false,
      "reimport_tested": false,
      "awkward": "The trial defaults to annual billing. Switching a chart slide to another layout drops the chart data. The cancel dialog says the trial ends immediately, while Billing keeps access until Dec 03, 2026.",
      "friction": {
-      "export_route": "No export or reimport was performed; no file was downloaded or examined. The two categorised kit records were not entered; the objects tested were not kit records.",
+      "export_route": "No export or reimport was performed; no file was downloaded or examined.",
       "format": "No downloaded bytes examined.",
       "reimport": "No reimport performed.",
       "cancellation": "Cancelling takes 2 screens in Billing with no reason, offer or password; the first screen points to the ChatGPT app. The dialog says the trial ends immediately, but Billing then shows access until Dec 03, 2026."
@@ -1387,7 +1409,6 @@
       "Public sharing and inviting people.",
       "Editing chart figures.",
       "The Team plan and PowerPoint import.",
-      "Export of a file into a kit, and reimport.",
       "Session and source-reading date: 19 November 2026. Times are CET. The session started at about 17:46 CET. These are approximate tester observations, not benchmark timings. Midnight timestamps are required date anchors, not measured event times."
      ],
      "available_fields": [],
@@ -1426,18 +1447,12 @@
   {
    "question_id": "beautiful-ai:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Team above three users: the plan card prices three users at a fixed $40 a month, while the summary and FAQ quote $40 per user for 2 to 20 seats; no rate for a fourth seat is printed on the card. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Month-to-month prices: the notes give $45 for a one-off month of Pro and a struck-through $50 on the Team card, neither stated as the monthly-billing rate. Can you publish the price or the rule?",
    "status": "open"
   },
   {
    "question_id": "beautiful-ai:pricing_gap_2",
    "key": "pricing_gap_2",
-   "question": "Our price check could not put a number on this part of the cost: Month-to-month prices: the notes give $45 for a one-off month of Pro and a struck-through $50 on the Team card, neither stated as the monthly-billing rate. Can you publish the price or the rule?",
-   "status": "open"
-  },
-  {
-   "question_id": "beautiful-ai:pricing_gap_3",
-   "key": "pricing_gap_3",
    "question": "Our price check could not put a number on this part of the cost: SMB 50 ($6,000 a year flat, up to 50 employees) and SMB 100 ($12,000 a year flat, up to 100) are sold through a demo and priced per company size, not per user. Can you publish the price or the rule?",
    "status": "open"
   }

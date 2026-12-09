@@ -101,7 +101,7 @@
    "currency": "EUR",
    "unit": "user",
    "axis": "users",
-   "rules_verified_at": "2026-11-11",
+   "rules_verified_at": "2026-12-06",
    "plans": [
     {
      "id": "starter",
@@ -159,7 +159,14 @@
     }
    ],
    "notes": [
-    "CloudTalk holds the same number in EUR and USD rather than converting; confirm the currency at checkout."
+    "CloudTalk holds the same number in EUR and USD rather than converting; confirm the currency at checkout.",
+    "Billing address in the United States or Canada: CloudTalk adds an 11% Compliance and Administrative Cost Recovery Fee on the software portion of the fixed fees (terms of 2 December 2026; Canada from 2 December 2026). The base prices here exclude it; for Starter at 8 users the fee is about 22 EUR a month on top of 200."
+   ],
+   "not_computable": [
+    {
+     "text": "The 11% Compliance and Administrative Cost Recovery Fee for a billing address in the United States or Canada is not in the base price; it depends on the billing country.",
+     "affects_cost": true
+    }
    ]
   },
   "growth": {
@@ -333,7 +340,9 @@
     ],
     "switch_points": [],
     "conflicts": [],
-    "unknowns": [],
+    "unknowns": [
+     "The 11% Compliance and Administrative Cost Recovery Fee for a billing address in the United States or Canada is not in the base price; it depends on the billing country."
+    ],
     "measured": [
      {
       "claim": "\"$5 Credit\"",
@@ -545,7 +554,9 @@
     ],
     "switch_points": [],
     "conflicts": [],
-    "unknowns": [],
+    "unknowns": [
+     "The 11% Compliance and Administrative Cost Recovery Fee for a billing address in the United States or Canada is not in the base price; it depends on the billing country."
+    ],
     "measured": [
      {
       "claim": "\"$5 Credit\"",
@@ -603,11 +614,11 @@
   "source_url": "https://status.cloudtalk.io",
   "platform": "incident_io",
   "period": {
-   "from": "2026-09-07T05:40:06.006589Z",
-   "to": "2026-12-06T05:40:06.006589Z",
+   "from": "2026-09-10T05:40:09.298708Z",
+   "to": "2026-12-09T05:40:09.298708Z",
    "days": 90
   },
-  "read_at": "2026-12-06T05:40:06.006589Z",
+  "read_at": "2026-12-09T05:40:09.298708Z",
   "source_urls": [
    "https://status.cloudtalk.io/feed.rss"
   ],
@@ -736,7 +747,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-06T02:18:03.258685Z",
+   "observed_at": "2026-12-09T02:18:02.755212Z",
    "counts": {
     "transactional": 2,
     "onboarding_tips": 1,
@@ -886,7 +897,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-06",
+    "observed_on": "2026-12-09",
     "evidence_url": null
    }
   }
@@ -1013,6 +1024,12 @@
    "question_id": "cloudtalk:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
+   "status": "open"
+  },
+  {
+   "question_id": "cloudtalk:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: The 11% Compliance and Administrative Cost Recovery Fee for a billing address in the United States or Canada is not in the base price; it depends on the billing country. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

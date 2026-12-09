@@ -5,7 +5,7 @@
  "research_status": "researched",
  "vendor_domain": "squatio.com",
  "category": "E-commerce",
- "task": null,
+ "task": "E-commerce growth",
  "summary": "Amazon FBA research tools: keyword search, niche and product research, ASIN lookups and PPC optimisation, with a 7-day free trial.",
  "best_for": "new and growing Amazon FBA sellers who want keyword and product research, with PPC tools on the higher plans, and are willing to check the numbers themselves",
  "skip_if": "you need to know the data is accurate before you pay, because our test could not confirm it",
@@ -23,7 +23,7 @@
   "schema_offer": {
    "price": 24.0,
    "currency": "USD",
-   "description": "Starter (billed yearly), billed yearly, $29 billed monthly, 1 seat, 600 research credits; Pro $49 yearly or $59 monthly; Elite $99 yearly or $119 monthly; Agency $199 yearly or $249 monthly; 7-day free trial without a card. Read on the vendor's own pricing page on 2026-12-07.",
+   "description": "Starter (billed yearly), billed yearly, $29 billed monthly, 1 seat, 600 research credits; Pro $49 yearly or $59 monthly; Elite $99 yearly or $119 monthly; Agency $199 yearly or $249 monthly; 7-day free trial without a card. Read on the vendor's own pricing page on 2026-12-08.",
    "page": "https://marketingandsalessoftware.com/squatio-review.html"
   },
   "source_quotes": null,
@@ -66,16 +66,409 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "seat",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "monthly": 29,
+     "evidence": "Starter is $24 a month billed yearly or $29 monthly, with one seat",
+     "annual_month": 24,
+     "max_units": 1
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "monthly": 59,
+     "evidence": "Pro is $49 a month billed yearly or $59 monthly, with up to two extra seats at $19 each",
+     "annual_month": 49,
+     "included_units": 1,
+     "max_units": 3,
+     "extra_unit": {
+      "annual_status": "unknown",
+      "monthly_status": "unknown"
+     }
+    },
+    {
+     "id": "elite",
+     "name": "Elite",
+     "model": "flat",
+     "monthly": 119,
+     "evidence": "Elite is $99 billed yearly or $119 monthly, with up to four extra seats at $29",
+     "annual_month": 99,
+     "included_units": 1,
+     "max_units": 5,
+     "extra_unit": {
+      "annual_status": "unknown",
+      "monthly_status": "unknown"
+     }
+    },
+    {
+     "id": "agency",
+     "name": "Agency",
+     "model": "flat",
+     "monthly": 249,
+     "evidence": "Agency is $199 billed yearly or $249 monthly, with up to nine extra seats at $39",
+     "annual_month": 199,
+     "included_units": 1,
+     "max_units": 10,
+     "extra_unit": {
+      "annual_status": "unknown",
+      "monthly_status": "unknown"
+     }
+    }
+   ],
+   "not_computable": [
+    "Extra seat prices are published. The pricing FAQ does not specify their billing term."
+   ],
+   "rules_verified_at": "2026-12-08"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "squatio",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 24.0,
+      "billed": {
+       "amount": 288.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 24.0,
+       "pro": 49.0,
+       "elite": 99.0,
+       "agency": 199.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "price_unknown_on_billing",
+       "elite": "price_unknown_on_billing",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "price_unknown_on_billing",
+       "elite": "price_unknown_on_billing",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "price_unknown_on_billing",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "starter",
+      "to_plan": null,
+      "from_plan_name": "Starter",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extra seat prices are published. The pricing FAQ does not specify their billing term."
+    ]
+   },
+   "monthly": {
+    "product_id": "squatio",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "pro": 59.0,
+       "elite": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "price_unknown_on_billing",
+       "elite": "price_unknown_on_billing",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "price_unknown_on_billing",
+       "elite": "price_unknown_on_billing",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "price_unknown_on_billing",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": "not_eligible",
+       "elite": "not_eligible",
+       "agency": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "starter",
+      "to_plan": null,
+      "from_plan_name": "Starter",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extra seat prices are published. The pricing FAQ does not specify their billing term."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -202,9 +595,9 @@
    "status": "open"
   },
   {
-   "question_id": "squatio:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "squatio:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Extra seat prices are published. The pricing FAQ does not specify their billing term. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

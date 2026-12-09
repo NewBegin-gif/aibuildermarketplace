@@ -5,7 +5,7 @@
 <title>List your SaaS on AIBuilder Marketplace: plans for vendors</title>
 <meta name="description" content="Founding partner: a full product page with your logo, screenshots and demo, our independent pricing check beside it, a hands-on paid review and a…">
 <link rel="canonical" href="https://aibuildermarketplace.com/list-your-saas/">
-<link rel="stylesheet" href="/assets/vendor-plans.css?v=d27f3f15">
+<link rel="stylesheet" href="/assets/vendor-plans.css?v=b1209pay">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "List your SaaS", "description": "Plans for SaaS vendors on AIBuilder Marketplace: Founding partner ($100 for 12 months, paid once, no automatic renewal) or a Basic listing ($25 for 12 months).", "url": "https://aibuildermarketplace.com/list-your-saas/", "isPartOf": {"@type": "WebSite", "name": "AIBuilder Marketplace", "url": "https://aibuildermarketplace.com"}, "publisher": {"@type": "Organization", "name": "AIBuilder Marketplace", "url": "https://aibuildermarketplace.com"}}</script>
 <style id="licht-site">@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/bricolage-grotesque-latin-wght.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"BGH fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");size-adjust:100%;ascent-override:93%;descent-override:27%;line-gap-override:0%}
@@ -355,15 +355,17 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   <h2 class="vp-h2" id="listing-thanks-title" tabindex="-1">Thanks, we have your listing</h2>
   <div id="pay" class="vp-pay" hidden>
     <h2 class="vp-h2">Complete your payment</h2>
-    <p>Pay securely with PayPal (card or PayPal balance). PayPal asks for a note called &ldquo;Product name and order code&rdquo;: paste this line there so we can match your payment:</p>
-    <p class="vp-paynote"><code id="paynote"></code> <button type="button" class="vp-copy" id="paycopy">Copy</button></p>
-    <p class="vp-lead" id="pay-total" style="margin:10px 0 12px"></p>
+    <p class="vp-lead" id="pay-total" style="margin:0 0 12px"></p>
+    <p class="vp-paycard"><strong>Pay by card, no PayPal account needed.</strong> On the PayPal page choose &ldquo;Credit card&rdquo;, Apple Pay or your PayPal account.</p>
     <div class="vp-pay-btns">
-      <a class="vp-btn" id="pay-founding" href="https://www.paypal.com/ncp/payment/VP69MWAKRST5A" target="_blank" rel="noopener" hidden>Pay $100 with PayPal</a>
-      <a class="vp-btn" id="pay-basic" href="" target="_blank" rel="noopener" hidden>Pay $25 with PayPal</a>
+      <a class="vp-btn" id="pay-founding" href="https://www.paypal.com/ncp/payment/VP69MWAKRST5A" target="_blank" rel="noopener" hidden>Pay $100 by card or PayPal</a>
+      <a class="vp-btn" id="pay-basic" href="" target="_blank" rel="noopener" hidden>Pay $25 by card or PayPal</a>
       <a class="vp-btn" id="pay-audit" href="https://www.paypal.com/ncp/payment/VRYULNWVFX8CW" target="_blank" rel="noopener" hidden>Pay $50 for the audit report</a>
     </div>
-    <p class="vp-note">A Founding partner page goes live within one business day after we receive the payment, a Basic listing within 5 business days; we email you when it is up. Prefer an invoice? <a href="mailto:daniel@aibuildermarketplace.com?subject=Invoice%20request">Email us</a> and we send a PayPal invoice instead.</p>
+    <p class="vp-note" id="pay-copied" role="status"></p>
+    <p class="vp-paystep"><strong>One required box on the PayPal page.</strong> PayPal asks for <span id="pay-label">&ldquo;Product name + listing URL&rdquo;</span>. The pay button copies this line for you; paste it there (Ctrl+V, or long-press and Paste on a phone) so we can match your payment:</p>
+    <p class="vp-paynote"><code id="paynote"></code> <button type="button" class="vp-copy" id="paycopy">Copy</button></p>
+    <p class="vp-note">A Founding partner page goes live within one business day after we receive the payment, a Basic listing within 5 business days; we email you when it is up. <strong>Need an invoice for your accounts team?</strong> <a id="pay-invoice" href="mailto:daniel@aibuildermarketplace.com?subject=PayPal%20invoice%20request">Email us</a> and we send a PayPal invoice instead.</p>
   </div>
   <p id="listing-receipt" class="vp-lead"></p>
   <p class="vp-note" id="other-product" hidden><button type="button" class="vp-textlink" id="other-product-btn" style="background:none;border:0;cursor:pointer;font-family:inherit;text-decoration:underline">Submit a different product</button></p>
@@ -421,6 +423,11 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     if(pb){ if(basic && BASIC_PAY){ pb.href = BASIC_PAY; pb.hidden = false; } else { pb.hidden = true; } }
     var pt = document.getElementById('pay-total');
     if(pt){ pt.textContent = (founding || basic) ? samenvatting(founding ? 'partner' : 'basic', audit) : (audit ? 'Your order: product audit report. Total: $' + PRIJS.audit + '.' : ''); }
+    // 9 dec 2026: het verplichte PayPal-veld heet per betaallink anders (gemeten op de drie ncp-pagina's)
+    var lab = founding ? 'Product name + listing URL' : (basic ? 'Product name and order code' : 'Product name + website URL');
+    var pl = document.getElementById('pay-label'); if(pl){ pl.textContent = '\u201c' + lab + '\u201d' + ((founding || basic) && audit ? ' (on the audit page: \u201cProduct name + website URL\u201d)' : ''); }
+    var pi = document.getElementById('pay-invoice');
+    if(pi){ pi.href = 'mailto:daniel@aibuildermarketplace.com?subject=' + encodeURIComponent('PayPal invoice request' + (lastOrder ? ', order ' + lastOrder : '')); }
     document.getElementById('pay').hidden = false;
   }
   // 6 dec 2026 (CEO, Daan ja): open order onthouden; wie terugkomt ziet zijn betaalknop weer, zonder nieuw order
@@ -464,7 +471,15 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     if(navigator.clipboard){ navigator.clipboard.writeText(t).then(function(){ b.textContent = 'Copied'; }); }
   });
   Array.prototype.forEach.call(document.querySelectorAll('#pay a.vp-btn'), function(a){
-    a.addEventListener('click', function(){ if(window.gtag) gtag('event','pay_click',{product:a.id, transport_type:'beacon'}); });
+    a.addEventListener('click', function(){
+      if(window.gtag) gtag('event','pay_click',{product:a.id, transport_type:'beacon'});
+      // 9 dec 2026: de orderregel gaat mee op het klembord, en we tellen de klik zelf (meetpunt betaalpagina)
+      var t = document.getElementById('paynote').textContent;
+      if(navigator.clipboard && t){ navigator.clipboard.writeText(t).then(function(){
+        document.getElementById('paycopy').textContent = 'Copied';
+        document.getElementById('pay-copied').textContent = 'Your order line is copied. Paste it into the required box on the PayPal page.'; }).catch(function(){}); }
+      try{ if(navigator.sendBeacon && lastId) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/payklik', JSON.stringify({id:lastId, product:a.id})); }catch(e){}
+    });
   });
   function plan(){ var r = f.querySelector('input[name=plan]:checked'); return r ? r.value : 'partner'; }
   function sync(){

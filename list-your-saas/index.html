@@ -363,7 +363,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       <a class="vp-btn" id="pay-audit" href="https://www.paypal.com/ncp/payment/VRYULNWVFX8CW" target="_blank" rel="noopener" hidden>Pay $50 for the audit report</a>
     </div>
     <p class="vp-note" id="pay-copied" role="status"></p>
-    <p class="vp-paystep"><strong>One required box on the PayPal page.</strong> PayPal asks for <span id="pay-label">&ldquo;Product name + listing URL&rdquo;</span>. The pay button copies this line for you; paste it there (Ctrl+V, or long-press and Paste on a phone) so we can match your payment:</p>
+    <p class="vp-paystep"><strong>Optional:</strong> add your product name in the box <span id="pay-label">&ldquo;Product name + listing URL&rdquo;</span> on the PayPal page. The pay button copies this line for you, so you can paste it there:</p>
     <p class="vp-paynote"><code id="paynote"></code> <button type="button" class="vp-copy" id="paycopy">Copy</button></p>
     <p class="vp-note">A Founding partner page goes live within one business day after we receive the payment, a Basic listing within 5 business days; we email you when it is up. <strong>Need an invoice for your accounts team?</strong> <a id="pay-invoice" href="mailto:daniel@aibuildermarketplace.com?subject=PayPal%20invoice%20request">Email us</a> and we send a PayPal invoice instead.</p>
   </div>
@@ -477,7 +477,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       var t = document.getElementById('paynote').textContent;
       if(navigator.clipboard && t){ navigator.clipboard.writeText(t).then(function(){
         document.getElementById('paycopy').textContent = 'Copied';
-        document.getElementById('pay-copied').textContent = 'Your order line is copied. Paste it into the required box on the PayPal page.'; }).catch(function(){}); }
+        document.getElementById('pay-copied').textContent = 'Your order line is copied. You can paste it into the optional box on the PayPal page.'; }).catch(function(){}); }
       try{ if(navigator.sendBeacon && lastId) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/payklik', JSON.stringify({id:lastId, product:a.id})); }catch(e){}
     });
   });

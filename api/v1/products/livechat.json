@@ -538,7 +538,7 @@
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
-  "Data export tested on 2026-11-27; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
+  "Single-chat transcript download tested on 2026-12-09 (plain text, messages and times only); contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
   "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
@@ -737,26 +737,42 @@
   ],
   "exit_test": {
    "run_date": "2026-11-27",
-   "what": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen.",
+   "what": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen. Retest on 9 December 2026: from the chat archive we downloaded one single-chat transcript, a plain text file of 876 bytes with the 5 messages and their times.",
    "first_import": null,
-   "file_inspected": false,
+   "file_inspected": true,
    "reimport_tested": false,
    "awkward": "The trial runs on the $99 per user Growth plan, while Essential is $25. The AI answer named review section titles it could not know for sure, then asked for the visitor's name and email. We found no cancel button in the app; without a card the trial simply ends.",
    "friction": {
-    "export_route": "Not tested.",
-    "format": "No file was exported.",
-    "reimport": "Not tested.",
-    "cancellation": "No cancel route found in the app; no card on file, trial ends on 11 December 2026."
+    "export_route": "Inbox > Chats > Archive > open a chat > three-dot menu > Download transcript (retest 9 December 2026).",
+    "format": "One .txt file of 876 bytes, downloaded directly: the 5 messages and their times.",
+    "reimport": "Not tested: a single transcript is not an export we could import again.",
+    "cancellation": "No cancel route found in the app; no card on file, trial ends on 11 December 2026.",
+    "retention": "Essential keeps 60 days of history, Growth keeps it unlimited (pricing page, read 9 December 2026); that is not a proven deletion period."
    },
    "not_tested": [
+    "Report export",
+    "Re-importing the transcript",
+    "Send transcript (it emails the file)",
+    "Bulk or API export",
+    "Chat archive older than 30 days",
     "Placing the widget on a live site",
     "Email, WhatsApp and other channels",
-    "Ticketing and reports",
     "The Essential plan limits in practice"
    ],
-   "available_fields": [],
-   "not_offered": [],
-   "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+   "came_along": [
+    "The 5 chat messages with their times (customer, AI agent and human agent)"
+   ],
+   "lost": [
+    "The internal note (software review guidance) and the content of the rich card, which shows only as 'Sent rich message.'",
+    "Chat metadata: chat ID, duration and AI resolution"
+   ],
+   "export_evidence": {
+    "date": "2026-12-09",
+    "route": "Inbox > Chats > Archive > open a chat > three-dot menu > Download transcript (retest 9 December 2026).",
+    "file": "One .txt file of 876 bytes, downloaded directly: the 5 messages and their times.",
+    "sentence": "Single-chat transcript download tested on 2026-12-09 (plain text, messages and times only)"
+   },
+   "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product.",
    "evidence_url": "https://zerotouchsupport.com/livechat-review.html#exit-test"
   },
   "facts": {
@@ -773,14 +789,14 @@
     "evidence_url": "https://zerotouchsupport.com/livechat-review.html#claim-vs-measured"
    },
    "export_file_inspected": {
-    "value": false,
-    "basis": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+    "value": true,
+    "basis": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen. Retest on 9 December 2026: from the chat archive we downloaded one single-chat transcript, a plain text file of 876 bytes with the 5 messages and their times. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product.",
     "observed_on": "2026-11-27",
     "evidence_url": "https://zerotouchsupport.com/livechat-review.html#exit-test"
    },
    "export_reimport_tested": {
     "value": false,
-    "basis": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+    "basis": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen. Retest on 9 December 2026: from the chat archive we downloaded one single-chat transcript, a plain text file of 876 bytes with the 5 messages and their times. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product.",
     "observed_on": "2026-11-27",
     "evidence_url": "https://zerotouchsupport.com/livechat-review.html#exit-test"
    },
@@ -867,26 +883,42 @@
     "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
     "exit_test": {
      "run_date": "2026-11-27",
-     "what": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen.",
+     "what": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen. Retest on 9 December 2026: from the chat archive we downloaded one single-chat transcript, a plain text file of 876 bytes with the 5 messages and their times.",
      "first_import": null,
-     "file_inspected": false,
+     "file_inspected": true,
      "reimport_tested": false,
      "awkward": "The trial runs on the $99 per user Growth plan, while Essential is $25. The AI answer named review section titles it could not know for sure, then asked for the visitor's name and email. We found no cancel button in the app; without a card the trial simply ends.",
      "friction": {
-      "export_route": "Not tested.",
-      "format": "No file was exported.",
-      "reimport": "Not tested.",
-      "cancellation": "No cancel route found in the app; no card on file, trial ends on 11 December 2026."
+      "export_route": "Inbox > Chats > Archive > open a chat > three-dot menu > Download transcript (retest 9 December 2026).",
+      "format": "One .txt file of 876 bytes, downloaded directly: the 5 messages and their times.",
+      "reimport": "Not tested: a single transcript is not an export we could import again.",
+      "cancellation": "No cancel route found in the app; no card on file, trial ends on 11 December 2026.",
+      "retention": "Essential keeps 60 days of history, Growth keeps it unlimited (pricing page, read 9 December 2026); that is not a proven deletion period."
      },
      "not_tested": [
+      "Report export",
+      "Re-importing the transcript",
+      "Send transcript (it emails the file)",
+      "Bulk or API export",
+      "Chat archive older than 30 days",
       "Placing the widget on a live site",
       "Email, WhatsApp and other channels",
-      "Ticketing and reports",
       "The Essential plan limits in practice"
      ],
-     "available_fields": [],
-     "not_offered": [],
-     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+     "came_along": [
+      "The 5 chat messages with their times (customer, AI agent and human agent)"
+     ],
+     "lost": [
+      "The internal note (software review guidance) and the content of the rich card, which shows only as 'Sent rich message.'",
+      "Chat metadata: chat ID, duration and AI resolution"
+     ],
+     "export_evidence": {
+      "date": "2026-12-09",
+      "route": "Inbox > Chats > Archive > open a chat > three-dot menu > Download transcript (retest 9 December 2026).",
+      "file": "One .txt file of 876 bytes, downloaded directly: the 5 messages and their times.",
+      "sentence": "Single-chat transcript download tested on 2026-12-09 (plain text, messages and times only)"
+     },
+     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
     },
     "in_catalog": true
    }

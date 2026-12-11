@@ -83,7 +83,7 @@
  "purchase": {
   "seller": "the vendor",
   "how": "AIBuilder Marketplace does not sell this software. Sign up, start a trial or buy on the vendor's site.",
-  "handoff_url": "https://www.pippit.ai/",
+  "handoff_url": "https://pippit.ai",
   "affiliate": false,
   "disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links."
  },
@@ -95,16 +95,572 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "EUR",
+   "unit": "seat",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Free €0 with recurring daily credits and no card"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "max_units": 1,
+     "annual_year": 87,
+     "monthly": 8,
+     "evidence": "Yearly: Free €0 with recurring daily credits and no card; Starter €87 a year against a struck-through €145; Plus €213 against €355; Pro is a five-step ladder at €467, €948, €1,260, €1,901 and €3,117 against list prices of €779, €1,580, €2,100, €3,169 and €5,195, with the €1,901 step shown by default. Monthly: Starter €8 (list €13), Plus €19 (list €31), and the same five Pro steps at €41"
+    },
+    {
+     "id": "plus",
+     "name": "Plus",
+     "model": "flat",
+     "max_units": 3,
+     "annual_year": 213,
+     "monthly": 19,
+     "evidence": "Yearly: Free €0 with recurring daily credits and no card; Starter €87 a year against a struck-through €145; Plus €213 against €355; Pro is a five-step ladder at €467, €948, €1,260, €1,901 and €3,117 against list prices of €779, €1,580, €2,100, €3,169 and €5,195, with the €1,901 step shown by default. Monthly: Starter €8 (list €13), Plus €19 (list €31), and the same five Pro steps at €41"
+    },
+    {
+     "id": "pro-entry",
+     "name": "Pro (entry step, 8,645 credits)",
+     "model": "flat",
+     "max_units": 10,
+     "annual_year": 467,
+     "monthly": 41,
+     "evidence": "Yearly: Free €0 with recurring daily credits and no card; Starter €87 a year against a struck-through €145; Plus €213 against €355; Pro is a five-step ladder at €467, €948, €1,260, €1,901 and €3,117 against list prices of €779, €1,580, €2,100, €3,169 and €5,195, with the €1,901 step shown by default. Monthly: Starter €8 (list €13), Plus €19 (list €31), and the same five Pro steps at €41"
+    }
+   ],
+   "not_computable": [
+    "Pippit prices by credit allowance as well as seats: Starter has 1,575 credits a month, Plus 3,885, and Pro has five steps (8,645 to 59,000 credits) from €467 to €3,117 a year; only the entry step is computed here.",
+    "The amounts are the discounted prices shown to an EU visit; the struck-through list prices are higher (Starter €145 a year, Plus €355)."
+   ],
+   "notes": [
+    "Seat limits come from the page's SKU data: 1 seat on Starter, 3 on Plus, 10 on Pro."
+   ],
+   "rules_verified_at": "2026-12-10"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "pippit",
+    "currency": "EUR",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 7.25,
+       "plus": 17.75,
+       "pro-entry": 38.92
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 17.75,
+      "billed": {
+       "amount": 213.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": 17.75,
+       "pro-entry": 38.92
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 17.75,
+      "billed": {
+       "amount": 213.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": 17.75,
+       "pro-entry": 38.92
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro-entry",
+      "cheapest_plan_name": "Pro (entry step, 8,645 credits)",
+      "total_month": 38.92,
+      "billed": {
+       "amount": 467.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": 38.92
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro-entry",
+      "cheapest_plan_name": "Pro (entry step, 8,645 credits)",
+      "total_month": 38.92,
+      "billed": {
+       "amount": 467.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": 38.92
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "plus",
+      "from_plan_name": "Free",
+      "to_plan_name": "Plus"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "plus",
+      "to_plan": "pro-entry",
+      "from_plan_name": "Plus",
+      "to_plan_name": "Pro (entry step, 8,645 credits)"
+     },
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "pro-entry",
+      "to_plan": null,
+      "from_plan_name": "Pro (entry step, 8,645 credits)",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Pippit prices by credit allowance as well as seats: Starter has 1,575 credits a month, Plus 3,885, and Pro has five steps (8,645 to 59,000 credits) from €467 to €3,117 a year; only the entry step is computed here.",
+     "The amounts are the discounted prices shown to an EU visit; the struck-through list prices are higher (Starter €145 a year, Plus €355)."
+    ],
+    "measured": [
+     {
+      "claim": "Get free daily credits",
+      "claim_source": "https://www.pippit.ai/pricing",
+      "claim_read_on": "2026-10-31",
+      "observed": "Forty daily credits appeared after login; one image reduced the balance to thirty-eight, while old trial credits were expired.",
+      "observed_on": "2026-10-31",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/pippit-review.html#claim-vs-measured"
+      },
+      "plan": "Free, existing account",
+      "comparability": "Pippit daily-credit wording is compared only with the delayed forty-credit grant on the existing August account.",
+      "status": "confirmed",
+      "buying_consequence": "Daily credits worked in this existing account; they are separate from the expired trial allowance.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/pippit-review.html"
+     },
+     {
+      "claim": "No credit card required.",
+      "claim_source": "https://www.pippit.ai/pricing",
+      "claim_read_on": "2026-10-31",
+      "observed": "An existing Free account produced a test image without payment; new-account signup requirements were not tested.",
+      "observed_on": "2026-10-31",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/pippit-review.html#claim-vs-measured"
+      },
+      "plan": "Free, existing account",
+      "comparability": "Pippit no-card signup wording is outside this existing-account session, whose original registration took place in August.",
+      "status": "not_comparable",
+      "buying_consequence": "This existing-account observation cannot confirm a new-account signup claim.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/pippit-review.html"
+     },
+     {
+      "claim": "€13/Monthly",
+      "claim_source": "https://www.pippit.ai/",
+      "claim_read_on": "2026-10-31",
+      "observed": "Starter monthly is displayed at €13, while the modal initially defaults to yearly pricing; Subscribe was not opened, so final tax and total remain unknown.",
+      "observed_on": "2026-10-31",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/pippit-review.html#claim-vs-measured"
+      },
+      "plan": "Free, existing account",
+      "comparability": "Pippit price comparison uses Starter in EUR with month pricing; missing final tax or an unopened checkout and an unverified matching cost rule prevent an all-in comparison.",
+      "status": "not_testable",
+      "buying_consequence": "Use the displayed amount only within the observed selection; a matching cost-rule total has not been verified.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-10-31",
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/pippit-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "pippit",
+    "currency": "EUR",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 8.0,
+       "plus": 19.0,
+       "pro-entry": 41.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 19.0,
+      "billed": {
+       "amount": 19.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": 19.0,
+       "pro-entry": 41.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 19.0,
+      "billed": {
+       "amount": 19.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": 19.0,
+       "pro-entry": 41.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro-entry",
+      "cheapest_plan_name": "Pro (entry step, 8,645 credits)",
+      "total_month": 41.0,
+      "billed": {
+       "amount": 41.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": 41.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro-entry",
+      "cheapest_plan_name": "Pro (entry step, 8,645 credits)",
+      "total_month": 41.0,
+      "billed": {
+       "amount": 41.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": 41.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "plus": "not_eligible",
+       "pro-entry": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "plus",
+      "from_plan_name": "Free",
+      "to_plan_name": "Plus"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "plus",
+      "to_plan": "pro-entry",
+      "from_plan_name": "Plus",
+      "to_plan_name": "Pro (entry step, 8,645 credits)"
+     },
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "pro-entry",
+      "to_plan": null,
+      "from_plan_name": "Pro (entry step, 8,645 credits)",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Pippit prices by credit allowance as well as seats: Starter has 1,575 credits a month, Plus 3,885, and Pro has five steps (8,645 to 59,000 credits) from €467 to €3,117 a year; only the entry step is computed here.",
+     "The amounts are the discounted prices shown to an EU visit; the struck-through list prices are higher (Starter €145 a year, Plus €355)."
+    ],
+    "measured": [
+     {
+      "claim": "Get free daily credits",
+      "claim_source": "https://www.pippit.ai/pricing",
+      "claim_read_on": "2026-10-31",
+      "observed": "Forty daily credits appeared after login; one image reduced the balance to thirty-eight, while old trial credits were expired.",
+      "observed_on": "2026-10-31",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/pippit-review.html#claim-vs-measured"
+      },
+      "plan": "Free, existing account",
+      "comparability": "Pippit daily-credit wording is compared only with the delayed forty-credit grant on the existing August account.",
+      "status": "confirmed",
+      "buying_consequence": "Daily credits worked in this existing account; they are separate from the expired trial allowance.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/pippit-review.html"
+     },
+     {
+      "claim": "No credit card required.",
+      "claim_source": "https://www.pippit.ai/pricing",
+      "claim_read_on": "2026-10-31",
+      "observed": "An existing Free account produced a test image without payment; new-account signup requirements were not tested.",
+      "observed_on": "2026-10-31",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/pippit-review.html#claim-vs-measured"
+      },
+      "plan": "Free, existing account",
+      "comparability": "Pippit no-card signup wording is outside this existing-account session, whose original registration took place in August.",
+      "status": "not_comparable",
+      "buying_consequence": "This existing-account observation cannot confirm a new-account signup claim.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/pippit-review.html"
+     },
+     {
+      "claim": "€13/Monthly",
+      "claim_source": "https://www.pippit.ai/",
+      "claim_read_on": "2026-10-31",
+      "observed": "Starter monthly is displayed at €13, while the modal initially defaults to yearly pricing; Subscribe was not opened, so final tax and total remain unknown.",
+      "observed_on": "2026-10-31",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/pippit-review.html#claim-vs-measured"
+      },
+      "plan": "Free, existing account",
+      "comparability": "Pippit price comparison uses Starter in EUR with month pricing; missing final tax or an unopened checkout and an unverified matching cost rule prevent an all-in comparison.",
+      "status": "not_testable",
+      "buying_consequence": "Use the displayed amount only within the observed selection; a matching cost-rule total has not been verified.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-10-31",
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/pippit-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-10-31; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -125,7 +681,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-09T02:18:02.755212Z",
+   "observed_at": "2026-12-10T02:18:02.317258Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -294,7 +850,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-09",
+    "observed_on": "2026-12-10",
     "evidence_url": "https://marketingandsalessoftware.com/pippit-review.html#inbox-timeline"
    }
   }
@@ -435,9 +991,15 @@
    "status": "open"
   },
   {
-   "question_id": "pippit:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "pippit:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Pippit prices by credit allowance as well as seats: Starter has 1,575 credits a month, Plus 3,885, and Pro has five steps (8,645 to 59,000 credits) from €467 to €3,117 a year; only the entry step is computed here. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "pippit:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: The amounts are the discounted prices shown to an EU visit; the struck-through list prices are higher (Starter €145 a year, Plus €355). Can you publish the price or the rule?",
    "status": "open"
   }
  ],

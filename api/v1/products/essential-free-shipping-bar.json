@@ -44,7 +44,7 @@
   "schema_offer": {
    "price": 9.99,
    "currency": "USD",
-   "description": "Starter, per month for up to 10,000 booster views; free plan up to 1,000 views on top bar and product page only; Essential is $14.99 for 50,000 views and the cart page, Professional $29.99 for unlimited views; billed through Shopify every 30 days. Read on the vendor's own pricing page on 2026-11-17.",
+   "description": "Starter, per month for up to 10,000 booster views; free plan up to 1,000 views on top bar and product page only; Essential is $14.99 for 50,000 views and the cart page, Professional $29.99 for unlimited views; billed through Shopify every 30 days. Read on the vendor's own pricing page on 2026-12-10.",
    "page": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html"
   },
   "source_quotes": null,
@@ -80,8 +80,8 @@
  "purchase": {
   "seller": "the vendor",
   "how": "AIBuilder Marketplace does not sell this software. Sign up, start a trial or buy on the vendor's site.",
-  "handoff_url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html",
-  "affiliate": true,
+  "handoff_url": "https://essential-apps.com",
+  "affiliate": false,
   "disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links."
  },
  "provenance": {
@@ -92,15 +92,374 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "evidence": "Free covers up to 1,000 views a month"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "per_unit",
+     "monthly": 9.99,
+     "annual_status": "unknown",
+     "evidence": "Starter is $9.99 a month for up to 10,000 views"
+    },
+    {
+     "id": "essential",
+     "name": "Essential",
+     "model": "per_unit",
+     "monthly": 14.99,
+     "annual_status": "unknown",
+     "evidence": "Essential is $14.99 a month for up to 50,000 views"
+    },
+    {
+     "id": "professional",
+     "name": "Professional",
+     "model": "per_unit",
+     "monthly": 29.99,
+     "annual_status": "unknown",
+     "evidence": "Professional is $29.99 a month for unlimited views"
+    }
+   ],
+   "notes": [
+    "Rates are in US dollars per Shopify store. Select the plan by views and placements before comparing costs."
+   ],
+   "not_computable": [
+    "Annual billing is available in the app. The public pricing table gives monthly rates only."
+   ],
+   "rules_verified_at": "2026-12-10"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "essential-free-shipping-bar",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Annual billing is available in the app. The public pricing table gives monthly rates only."
+    ],
+    "measured": [
+     {
+      "claim": "Up to 1000 monthly views; Unlimited Top-bar boosters; Unlimited Product page boosters",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Pricing plans page shows the Free Plan with Up to 1000 monthly views, Unlimited Top-bar boosters and Unlimited Product page boosters, and the line You're currently on Free (0 / 1000 monthly views). The app opened on this plan without a card, and a top bar booster was made and published on it. The limit was not used up and unlimited was not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The free plan of the review against the Pricing plans page; the limit in use was not tried.",
+      "status": "confirmed",
+      "buying_consequence": "A small store can start on the free plan without a card, with a cap of 1,000 views a month.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html"
+     },
+     {
+      "claim": "Starter $9.99 /month: Up to 10000 monthly views",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Starter column shows $9.99 a month with up to 10000 monthly views, Everything in Free, Geolocation targeting and Exclude products, and the editor said Advanced product and country targeting available on Starter plan. The Starter features were not used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The Starter price and limit of the review against the plan column and the label in the editor; the Starter features were not used.",
+      "status": "confirmed",
+      "buying_consequence": "Starter costs $9.99 a month for 10,000 views and adds targeting by country and excluding products.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html"
+     },
+     {
+      "claim": "Essential (Popular) $14.99 /month: Up to 50000 monthly views",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Essential column shows $14.99 a month with up to 50000 monthly views, Unlimited cart page boosters, Add upsell products, Translations, Adding booster using product tags and Analytics, and the type Cart page said Available with Essential plan when choosing the booster. No Essential feature was used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The Essential price and limit of the review against the plan column and the label on the type chooser; no approval screen of Essential was opened.",
+      "status": "confirmed",
+      "buying_consequence": "Essential costs $14.99 a month for 50,000 views and adds cart page boosters, upsells and analytics.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "essential-free-shipping-bar",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 9.99,
+       "essential": 14.99,
+       "professional": 29.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 19.98,
+       "essential": 29.98,
+       "professional": 59.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 29.97,
+       "essential": 44.97,
+       "professional": 89.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 49.95,
+       "essential": 74.95,
+       "professional": 149.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 99.9,
+       "essential": 149.9,
+       "professional": 299.9
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Annual billing is available in the app. The public pricing table gives monthly rates only."
+    ],
+    "measured": [
+     {
+      "claim": "Up to 1000 monthly views; Unlimited Top-bar boosters; Unlimited Product page boosters",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Pricing plans page shows the Free Plan with Up to 1000 monthly views, Unlimited Top-bar boosters and Unlimited Product page boosters, and the line You're currently on Free (0 / 1000 monthly views). The app opened on this plan without a card, and a top bar booster was made and published on it. The limit was not used up and unlimited was not tried.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The free plan of the review against the Pricing plans page; the limit in use was not tried.",
+      "status": "confirmed",
+      "buying_consequence": "A small store can start on the free plan without a card, with a cap of 1,000 views a month.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html"
+     },
+     {
+      "claim": "Starter $9.99 /month: Up to 10000 monthly views",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Starter column shows $9.99 a month with up to 10000 monthly views, Everything in Free, Geolocation targeting and Exclude products, and the editor said Advanced product and country targeting available on Starter plan. The Starter features were not used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The Starter price and limit of the review against the plan column and the label in the editor; the Starter features were not used.",
+      "status": "confirmed",
+      "buying_consequence": "Starter costs $9.99 a month for 10,000 views and adds targeting by country and excluding products.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html"
+     },
+     {
+      "claim": "Essential (Popular) $14.99 /month: Up to 50000 monthly views",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Essential column shows $14.99 a month with up to 50000 monthly views, Unlimited cart page boosters, Add upsell products, Translations, Adding booster using product tags and Analytics, and the type Cart page said Available with Essential plan when choosing the booster. No Essential feature was used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The Essential price and limit of the review against the plan column and the label on the type chooser; no approval screen of Essential was opened.",
+      "status": "confirmed",
+      "buying_consequence": "Essential costs $14.99 a month for 50,000 views and adds cart page boosters, upsells and analytics.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -121,7 +480,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-09T02:18:02.755212Z",
+   "observed_at": "2026-12-10T02:18:02.317258Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -354,7 +713,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-09",
+    "observed_on": "2026-12-10",
     "evidence_url": null
    }
   }
@@ -563,9 +922,9 @@
    "status": "open"
   },
   {
-   "question_id": "essential-free-shipping-bar:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "essential-free-shipping-bar:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Annual billing is available in the app. The public pricing table gives monthly rates only. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

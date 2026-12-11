@@ -3263,6 +3263,38 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "DataForSEO",
+   "product_id": "dataforseo",
+   "run_date": "9 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 9 December 2026 in a browser, with the interface in English. We signed up with a business email address, which gave a $1 trial balance without a card or phone number. We then ran one real Google Organic SERP request in the API Playground for the keyword 'best invoicing software' (United States, English, desktop, depth 10). We paid nothing and used no partner link on the test account.",
+   "findings": [
+    "Sign-up: choosing a business email gave $1.00 of trial credit. No card and no phone verification were asked. A personal email also gets $1, according to the sign-up page, but without a dedicated manager.",
+    "Survey: two short steps asked what we would use it for (SERP, Backlinks, Keyword Research), how (REST API) and our integration plan. The role field was left empty and was not required.",
+    "Verification: the account opened at once with a $1.00 balance and a banner saying 'Verify your account to start fetching data'. The activation page asked for a code, while the button link in the same email verified the account without one ('Your account was verified'). That is confusing for a first-time user.",
+    "Live SERP call: Google Organic Live Advanced returned status_code 20000 'Ok.', cost 0.002 USD and time 13.5181 sec, with 12 items in the result, among them an AI overview, organic results and People also ask.",
+    "Balance: after that one call the dashboard showed $0.998, so the cost on the response matched the balance.",
+    "Speed: the pricing page says Live results come back in up to 6 seconds. Our one call took 13.5 seconds. One call is not a benchmark, so we cannot say whether that was typical.",
+    "Keyword Data playground: we opened the Google Ads search volume endpoint and the Location and Language lists stayed on Loading for about 30 seconds. We tried once and moved on, so we have no search volume result.",
+    "Interface: the support chat bubble stays in the corner of every screen and covers part of the response panel."
+   ],
+   "not_tested": [
+    "the MCP server: we read its documentation page but did not connect or call it",
+    "the Keyword Data playground: the Location and Language lists stayed on Loading after about 30 seconds, we tried once, so we have no keyword result",
+    "Backlinks, OnPage, DataForSEO Labs and the Sandbox",
+    "the cheaper Standard queue and the Priority queue, so only the Live method was timed",
+    "calling the API from our own code, rate limits, and what happens when the balance runs out",
+    "topping up, the $50 minimum purchase and the refund policy: we paid nothing"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Fax.Plus",
    "product_id": "fax-plus",
    "run_date": "2026-11-19",
@@ -3416,9 +3448,38 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
-   "in_catalog": false
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Sign.Plus",
+   "product_id": "sign-plus",
+   "run_date": "2026-12-10",
+   "session_type": "hands_on",
+   "what": "We created the account and our AI assistant ran the test in our browser. On 10 December 2026 the session tested Sign.Plus, the e-signature product of Alohi, on the Free plan of the account we already had for Fax.Plus. It uploaded a fictional one page PDF, sent it as a signature request to a test address of ours, signed it on the recipient page and checked the counters. No card was asked and no paid plan was bought.",
+   "findings": [
+    "Text we checked: \"Free: 3 signature requests in total\". What we saw: Home showed 3 documents remaining before the test and 2 after we sent one request. The counter stayed at 2 after the document was signed, so a request is used when you send it, not when it is signed. The pricing page lists the Free plan as 3 requests in total, with no monthly reset.",
+    "Speed: from the upload (08:03 on 10 December 2026) to a sent request took about 4 minutes: upload, add the recipient, drag a Signature field, review the subject, message, daily reminders and 30 day expiry, then Send. The first signed document took about 8.5 minutes, most of it waiting at the consent step below. After we confirmed the signature, processing took about 10 to 15 seconds and the page said we were done.",
+    "Signing: the recipient page first asks to agree to use electronic records and signatures before anything can be confirmed; we agreed to it ourselves. The app then put an automatic signature based on the account name on the page; we replaced it with a typed one in one of four styles and confirmed. A second consent question did not come back when we continued from Home.",
+    "Audit trail: the document menu opens an audit trail that listed Created, Request Sent, Opened (4 times), Viewed (3 times), Signed and Document Completed. Each line shows a date, a name, an IP address and a device icon, so treat the trail as personal data when you share it. The same menu offers View, Move to Folder, Duplicate, Delete, Download, Print, Send a Copy, Fax your document, Rename and Add Note.",
+    "Plans: the pricing page read on 10 December 2026 shows Personal $9.99, Professional $19.99 per user, Business $29.99 per user and Enterprise $49.99 per user a month billed annually, and every paid card says Start free trial. We did not start a trial."
+   ],
+   "not_tested": [
+    "What happens after the third request; we used one request and kept the other two.",
+    "Sign Myself, templates and sending a copy.",
+    "Downloading the signed document.",
+    "Starting a trial or buying a paid plan, and cancelling or deleting the account.",
+    "Qualified signatures, SMS or WhatsApp requests, ID verification, the API and the MCP route."
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
   },
   {
    "source": "session",
@@ -3604,6 +3665,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -3678,6 +3740,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -3749,6 +3812,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -3823,6 +3887,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -3892,6 +3957,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -3963,6 +4029,7 @@
      "Keyword list of 25 related keywords with volume, CPC and difficulty"
     ],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4034,6 +4101,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4126,6 +4194,12 @@
      "Three mp4 files (720p)"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-12-01",
+     "route": "Share page, Download, mp4.",
+     "file": "mp4 h264 with aac audio.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4198,6 +4272,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4288,6 +4363,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4379,6 +4455,7 @@
      "The rendered PDF (2 pages, A4)"
     ],
     "lost": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4449,26 +4526,42 @@
    "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
    "exit_test": {
     "run_date": "2026-11-27",
-    "what": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen.",
+    "what": "A LiveChat trial on 27 November 2026. Signing up for LiveChat now lands in Text, the company's new app. We let it scan our site to train its AI agent and used the preview page, which shows the widget on your site without making it public. A test visitor question got an AI answer in about ten seconds; asking for a human moved the chat to the agent inbox, and the agent reply showed up in the widget, about three minutes after the first setup screen. Single-chat transcript download tested on 2026-12-09 (plain text, messages and times only): from the chat archive we downloaded one transcript, a .txt file of 876 bytes with the 5 messages and their times. Not tested: report export, re-import, Send transcript.",
     "first_import": null,
-    "file_inspected": false,
+    "file_inspected": true,
     "reimport_tested": false,
     "awkward": "The trial runs on the $99 per user Growth plan, while Essential is $25. The AI answer named review section titles it could not know for sure, then asked for the visitor's name and email. We found no cancel button in the app; without a card the trial simply ends.",
     "friction": {
-     "export_route": "Not tested.",
-     "format": "No file was exported.",
-     "reimport": "Not tested.",
-     "cancellation": "No cancel route found in the app; no card on file, trial ends on 11 December 2026."
+     "export_route": "Inbox > Chats > Archive > open a chat > three-dot menu > Download transcript (retest 9 December 2026).",
+     "format": "One .txt file of 876 bytes, downloaded directly: the 5 messages and their times.",
+     "reimport": "Not tested: a single transcript is not an export we could import again.",
+     "cancellation": "No cancel route found in the app; no card on file, trial ends on 11 December 2026.",
+     "retention": "Essential keeps 60 days of history, Growth keeps it unlimited (pricing page, read 9 December 2026); that is not a proven deletion period."
     },
     "not_tested": [
+     "Report export",
+     "Re-importing the transcript",
+     "Send transcript (it emails the file)",
+     "Bulk or API export",
+     "Chat archive older than 30 days",
      "Placing the widget on a live site",
      "Email, WhatsApp and other channels",
-     "Ticketing and reports",
      "The Essential plan limits in practice"
     ],
-    "available_fields": [],
-    "not_offered": [],
-    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+    "came_along": [
+     "The 5 chat messages with their times (customer, AI agent and human agent)"
+    ],
+    "lost": [
+     "The internal note (software review guidance) and the content of the rich card, which shows only as 'Sent rich message.'",
+     "Chat metadata: chat ID, duration and AI resolution"
+    ],
+    "export_evidence": {
+     "date": "2026-12-09",
+     "route": "Inbox > Chats > Archive > open a chat > three-dot menu > Download transcript (retest 9 December 2026).",
+     "file": "One .txt file of 876 bytes, downloaded directly: the 5 messages and their times.",
+     "sentence": "Single-chat transcript download tested on 2026-12-09 (plain text, messages and times only)"
+    },
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
   },
@@ -4542,6 +4635,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4643,6 +4737,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -4876,6 +4971,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -5560,6 +5656,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -5841,6 +5938,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -5966,6 +6064,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -6135,6 +6234,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -6309,6 +6409,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -6587,6 +6688,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -6865,6 +6967,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -7021,6 +7124,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -7231,6 +7335,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -7460,6 +7565,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -7595,6 +7701,12 @@
     "lost": [
      "No separate SRT, transcript or editable project export was offered in the download routes inspected."
     ],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Clip card > Download HD; editor download also renders MP4.",
+     "file": "MP4; source and download hashes and byte sizes checked. Video properties are recorded in the source notes.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -7822,6 +7934,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -8020,6 +8133,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -8317,6 +8431,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -8596,6 +8711,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -8737,6 +8853,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -8931,6 +9048,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -9089,6 +9207,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -9251,6 +9370,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -9394,6 +9514,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -9555,6 +9676,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -9696,6 +9818,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -9820,6 +9943,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -9975,6 +10099,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -10133,6 +10258,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -10276,6 +10402,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -10429,6 +10556,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -10642,6 +10770,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -10837,6 +10966,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -11113,6 +11243,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -11357,6 +11488,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -11482,6 +11614,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -11634,6 +11767,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -11820,6 +11954,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -11963,6 +12098,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -12115,6 +12251,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -12290,6 +12427,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -12431,6 +12569,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "One export and re-import of synthetic records, on the account and date stated. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -12554,6 +12693,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -12726,6 +12866,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -12922,6 +13063,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -13030,6 +13172,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -13212,6 +13355,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -13405,6 +13549,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -13717,6 +13862,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -13859,6 +14005,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -14053,6 +14200,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -14248,6 +14396,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -14412,6 +14561,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -14674,6 +14824,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -14763,6 +14914,12 @@
      "CSV file byte-identical"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-11-02",
+     "route": "Select all three files > Downloaden > Archief downloaden > Downloaden.",
+     "file": "ZIP, 59744 bytes; extracted CSV 434 bytes and PNGs 29314 and 29584 bytes match kit SHA-256 values.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -14867,6 +15024,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -14975,6 +15133,12 @@
     "lost": [
      "Contact Note text absent"
     ],
+    "export_evidence": {
+     "date": "2026-11-02",
+     "route": "Contacts > select two > More > Export > Fields to Export > Export to CSV.",
+     "file": "UTF-8 CSV, two test rows, 1893 original bytes; owner/actor and address cells withheld in a separate inspection derivative.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -15164,6 +15328,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -15359,6 +15524,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -15481,6 +15647,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -15596,6 +15763,7 @@
     "not_offered": [
      "No export file received"
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -15790,6 +15958,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -15875,6 +16044,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -16034,6 +16204,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -16157,6 +16328,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -16336,6 +16508,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -16443,6 +16616,12 @@
     "lost": [
      "UTF-8 decoding changes Zoë."
     ],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Project List > Export to CSV downloads a ZIP.",
+     "file": "ZIP containing Windows-1252 CSV with NUL values in some empty fields.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -16566,6 +16745,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -16734,6 +16914,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -16914,6 +17095,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -17092,6 +17274,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -17183,6 +17366,12 @@
     "lost": [
      "Copy Transcript omits the note title and tag."
     ],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Share Note > Copy Transcript; Publish was not used. The note menu offers Add tag, Move to folder and Delete.",
+     "file": "Locally saved clipboard text only; no account export file.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -17358,6 +17547,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -17448,6 +17638,12 @@
      "The workbook contains eight collected mentions and five worksheets, including sentiment and summary data."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Reports > Excel report; directly opening the same export URL produced the workbook after the sidebar click did not.",
+     "file": "XLSX with mentions, sentiment, categories, a daily series and analytics. No claim of complete public coverage or full post text.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -17553,6 +17749,7 @@
      "One MP4 derivative downloaded"
     ],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -17778,6 +17975,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -17850,6 +18048,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -18060,6 +18259,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -18145,6 +18345,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -18248,6 +18449,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -18489,6 +18691,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -18614,6 +18817,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -18742,6 +18946,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -18827,6 +19032,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -19002,6 +19208,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -19230,6 +19437,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -19500,6 +19708,12 @@
      "The values in the CSV were equal to what the screen showed"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-11-19",
+     "route": "Export Data on the parser opens a dialog with the formats XLSX, CSV, JSON and XML and the options All Fields, All Fields and Tables, All Fields and Tables (Flatten) and Table: Line Items. We chose CSV with All Fields and Tables (Flatten).",
+     "file": "CSV, 4,6 KB, 6 rows and 23 columns; the values were equal to the screen.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -19618,6 +19832,12 @@
      "Both PXZ manifests retain separate background and text layers. The entered strings AIBM-001 TEST Zoë Alpha één and AIBM-002 TEST Bèta Twee één are preserved exactly."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "File > Save > PXZ or PNG, using the legacy Download method.",
+     "file": "PXZ is a ZIP containing a manifest, background WebP, thumbnail and font; PNG is a flattened image.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -19842,6 +20062,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -20023,6 +20244,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -20129,6 +20351,7 @@
     "not_offered": [
      "The generated page omits both supplied section headings and their accompanying kit text, despite the assistant promising to use them as written."
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -20302,6 +20525,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -20533,6 +20757,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -20618,6 +20843,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -20789,6 +21015,12 @@
      "Both products, Unicode names, SKUs, quantities and slug IDs are present in both exports. Descriptions retain their text as HTML spans. Numeric prices are unchanged."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Your Store > Products > select the two test products > Export > Selected products > Plain CSV > Download CSV.",
+     "file": "UTF-8 CSV without BOM. Descriptions contain HTML, prices use a decimal point, and Visibility is no.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -21101,6 +21333,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -21328,6 +21561,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -21487,6 +21721,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -21713,6 +21948,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -21907,6 +22143,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -22118,6 +22355,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -22312,6 +22550,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -22438,6 +22677,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -22633,6 +22873,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -22810,6 +23051,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -22915,6 +23157,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -23076,6 +23319,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -23207,6 +23451,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -23418,6 +23663,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -23629,6 +23875,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -23844,6 +24091,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -24016,6 +24264,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -24189,6 +24438,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -24425,6 +24675,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -24583,6 +24834,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -24743,6 +24995,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -24902,6 +25155,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -25065,6 +25319,7 @@
     "not_offered": [
      "Two unmatched synthetic rows absent from in-app My Contacts; no export file inspected."
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -25241,6 +25496,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -25461,6 +25717,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -25673,6 +25930,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -25799,6 +26057,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -25996,6 +26255,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -26081,6 +26341,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -26292,6 +26553,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -26501,6 +26763,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -26660,6 +26923,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -26821,6 +27085,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -27016,6 +27281,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -27194,6 +27460,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -27401,6 +27668,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -27524,6 +27792,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -27738,6 +28007,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -27932,6 +28202,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -28118,6 +28389,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -28295,6 +28567,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -28454,6 +28727,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -28632,6 +28906,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -28792,6 +29067,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -29071,6 +29347,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -29247,6 +29524,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -29455,6 +29733,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -29683,6 +29962,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -29856,6 +30136,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -30033,6 +30314,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -30194,6 +30476,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -30421,6 +30704,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -30731,6 +31015,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31043,6 +31328,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31185,6 +31471,12 @@
      "Unicode kept with correct encoding."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "People > Employees > Tools > Export data > Employee details > Create report; immediate download.",
+     "file": "Saved ISO-8859-compatible Latin-1 and UTF-8 CSV files; no header, semicolons and CRLF; saved UTF-8 has no BOM.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31256,6 +31548,12 @@
      "The contact Aplos creates in a new account, as a third row"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "People & Groups > Contacts > arrow at the top right > Export Contacts; choose the columns; direct download.",
+     "file": "XLSX with a title row above the column headers; Contact ID as a number in scientific notation.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31380,6 +31678,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31470,6 +31769,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31720,6 +32020,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31888,6 +32189,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -31994,6 +32296,7 @@
     "not_offered": [
      "Customer creation changed Zoë to Zoe and Bèta to Beta before export. This is an input-stage change, not measured export loss."
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -32289,6 +32592,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -32412,6 +32716,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -32536,6 +32841,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -32752,6 +33058,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -32873,6 +33180,12 @@
      "Both companies, with their contacts (name and email) listed in one cell"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "CRM > Companies or Contacts tab > Export; direct download.",
+     "file": "One CSV per tab; for companies the contacts are merged into one cell.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33047,6 +33360,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33143,6 +33457,12 @@
     "lost": [
      "Start Date is stored as text rather than a date column."
     ],
+    "export_evidence": {
+     "date": "2026-10-28",
+     "route": "Board menu > More actions > export board to Excel.",
+     "file": "XLSX opened and compared with the custom fixture; due dates are Excel dates and Start Date is text.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33270,6 +33590,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33413,6 +33734,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33539,6 +33861,12 @@
     "lost": [
      "Bytes and dimensions change. An AAC audio track is added. No original-file download."
     ],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Media menu > Download > Video > mp4; resolutions shown are 540p, 360p and 288p.",
+     "file": "First download: H.264 video at 960 by 690 with AAC audio, versus a 1000 by 720 source with no audio. Both are ten seconds long.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33643,6 +33971,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33777,6 +34106,12 @@
      "Amount is text, not a number.",
      "Tags remain one text value."
     ],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Web Vault > Settings > Export; direct file download, without mail.",
+     "file": "CSV, JSON, PDF and KDBX offered. CSV and JSON inspected: unencrypted; CSV UTF-8 without BOM, LF, no header, Dutch label/value pairs. PDF and KDBX not downloaded.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33854,6 +34189,12 @@
     "lost": [
      "The base rates (20 and 25) we pasted in on the first import: empty in the export and no pay rate in People"
     ],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "People > Add People > Bulk import and update > Update team members > Download; a notification says when it is ready ('can take up to 5 minutes').",
+     "file": "CSV or XLSX in the import format, including the Deputy ID; no schedules, hours or leave.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -33985,6 +34326,12 @@
     "lost": [
      "Attachment absent from people CSV."
     ],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Select two people > Export to Spreadsheet > columns > Files & Exports > download.",
+     "file": "UTF-8 without BOM; comma delimiter; LF; header and two rows.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -34107,6 +34454,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -34368,6 +34716,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -34474,6 +34823,12 @@
      "Native IDs from the first export were preserved after the SQL update."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-25",
+     "route": "Launch Database Manager, select only the test table and export SQL structure and data.",
+     "file": "SQL with separate native and external IDs; empty string is distinct from NULL; boolean stored as tinyint.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -34559,6 +34914,7 @@
     "not_offered": [
      "Notes, tasks and documents: none of them is among the fields you can select for the export"
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -34818,6 +35174,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -35113,6 +35470,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -35393,6 +35751,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -35486,6 +35845,12 @@
      "Line items absent from CSV",
      "Tax and net absent from CSV"
     ],
+    "export_evidence": {
+     "date": "2026-11-02",
+     "route": "Invoices > Export > Export as CSV; row menu > Download PDF.",
+     "file": "UTF-8 CSV, 166 bytes; PDF, 16598 bytes. PDF content not checked; original hashes verified. CSV 12.1 is numerically equal to 12.10, with formatting loss only.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -35589,6 +35954,12 @@
      "A byte-identical original: the PDF came back rewritten by 'MuPDF 1.28.2' (932 instead of 754 bytes, different hash)",
      "Amount, signing date and end date as data: they exist only in the document text, so the Excel shows #N/A for them"
     ],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Admin > Data management > Export account; tick the PDFs yourself; the link is emailed and downloading requires logging in.",
+     "file": "XLSX with document data plus PDFs per document in a ZIP.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -35696,6 +36067,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -35805,6 +36177,12 @@
      "Free text loses the space after the comma and replaces the newline with a space.",
      "The export contains no native member ID."
     ],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Members > Export to CSV; download ZIP through email link.",
+     "file": "ZIP containing CSV; imported records become Active although subscription_state was not mapped.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -35933,6 +36311,12 @@
      "Email absent from member export.",
      "Entered hire dates absent."
     ],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Members > download icon > Export CSV; no active filter.",
+     "file": "UTF-8 CSV with BOM; owner row separate from two test members.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -36198,6 +36582,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -36335,6 +36720,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -36521,6 +36907,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -36681,6 +37068,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -36809,6 +37197,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -36954,6 +37343,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37054,6 +37444,12 @@
      "Extracted text and page counts match the originals."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Files, row menu, Download; email verification required.",
+     "file": "PDF.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37197,6 +37593,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37269,6 +37666,12 @@
      "Both Unicode company names are retained. Cash debit and revenue credit each total EUR 36.30, with a difference of EUR 0.00."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Financials, Trial Balance, both companies, Euro, October, Export, Excel.",
+     "file": "Excel; totals have SUM formulas and cached results.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37394,6 +37797,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37552,6 +37956,12 @@
     "lost": [
      "Contact IDs absent from CSV."
     ],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Select both contacts > more actions > Export to CSV.",
+     "file": "UTF-8 CSV without BOM.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37706,6 +38116,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37796,6 +38207,12 @@
      "Both responses retain response UUIDs, answer choices, Unicode, quotes and multiline free text exactly."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Analyze > Export > CSV > Request file; email link > logged-in Exports panel.",
+     "file": "CSV contains two header rows, UTC timestamps and two response rows. IP address was not included.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -37899,6 +38316,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -38237,6 +38655,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -38312,6 +38731,12 @@
      "The full conversation messages: the export has only the summary per ticket",
      "The knowledge sources and settings"
     ],
+    "export_evidence": {
+     "date": "2026-10-23",
+     "route": "All tickets > Export all gives an Excel file straight away.",
+     "file": "XLSX with one row per ticket and a summary; no conversation text.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -38560,6 +38985,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -38667,6 +39093,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -38911,6 +39338,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -38983,6 +39411,12 @@
      "Both Item Numbers and Unicode names are retained; numeric prices are unchanged."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Products list, download icon, Export Products.",
+     "file": "CSV.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39108,6 +39542,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39201,6 +39636,12 @@
     "lost": [
      "The Summary CSV is correct when the report is set to Breakdown by Project (3:48 without project, 15:00 on Testproject, together 0:18:48). In the default Breakdown by Member it puts all 0:18:48 on the project of the member's first entry (Testproject), while the screen leaves the project column empty. Our retest: 19 Nov 2026."
     ],
+    "export_evidence": {
+     "date": "2026-10-28",
+     "route": "Reports > Export; Summary and Time logs were exported separately.",
+     "file": "CSV files opened and checked. PDF and XLSX options were visible but not inspected.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39309,6 +39750,12 @@
      "Accented names intact in UTF-8 BOM."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Results > All results > Download; original columns retained by default.",
+     "file": "UTF-8 CSV with BOM.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39453,6 +39900,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39548,6 +39996,12 @@
      "System response dates and answers B and A."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Analyze > Export Data > Full Export, then Previous Reports and email delivery. The report appeared after about 30 seconds following live submissions.",
+     "file": "XLSX: one worksheet, 30 columns and two response records. No standalone native ID column; a uid appears only in Unique Results URL. Tag values remain one text field.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39670,6 +40124,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39796,6 +40251,12 @@
      "Download all contacts omits group membership: neither of the two assigned groups per contact is exported.",
      "Reimporting the modified vCard creates two duplicates with new UIDs. The original second contact retains its old note; an additional copy carries the updated note."
     ],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Settings > Migration > Export > Download all contacts.",
+     "file": "vCard 3.0 with embedded base64 PNG photos; two cards before and four after reimport.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -39924,6 +40385,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -40188,6 +40650,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -40242,6 +40705,12 @@
     "lost": [
      "Broadcasts, sequences and forms are not part of the subscriber export"
     ],
+    "export_evidence": {
+     "date": "2026-10-23",
+     "route": "Select subscribers > ... > Export; the download link appears in the Notifications menu within a few seconds.",
+     "file": "CSV with subscriber fields, tags and UTM fields; no broadcasts, sequences or forms.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -40355,6 +40824,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -40537,6 +41007,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -40618,6 +41089,7 @@
      "Which task blocks the dependent one: the export only says 'Blocked'",
      "The attachment itself: the export only says 'Attachments present: true'"
     ],
+    "export_evidence": null,
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -40940,6 +41412,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -40957,7 +41430,7 @@
     "The mail timeline further down lists two vendor emails from 21 and 24 November 2026. Salesmsg told us on 25 November 2026 that the 21 November email, 'Your Salesmsg account is almost ready', is a follow-up it sends to incomplete sign-ups. Read the timeline that way: it is not evidence that an account was opened, because none was."
    ],
    "not_tested": [
-    "Everything after the registration page: the text message inbox, sending a message and the credit use per message.",
+    "On 18 November 2026, everything after the registration page. The 9 December 2026 section above covers what we saw later, and lists what it did not test.",
     "The trial itself, a paid plan, checkout, tax and the final price.",
     "Whether the registration page can be passed without a card or a US mobile number; nothing was tried.",
     "Export of a file into a kit, and reimport."
@@ -41025,6 +41498,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -41147,6 +41621,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -41306,6 +41781,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -41465,6 +41941,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -41606,6 +42083,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -41747,6 +42225,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -41854,6 +42333,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -42099,6 +42579,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -42259,6 +42740,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -42413,6 +42895,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -42564,6 +43047,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -42700,6 +43184,12 @@
     "lost": [
      "Uploaded CV absent from CSV."
     ],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Candidates > menu > Export to CSV; direct download.",
+     "file": "UTF-8 without BOM; semicolon delimiter; CRLF; header and two rows.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -42823,6 +43313,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -42949,6 +43440,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43106,6 +43598,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43176,6 +43669,12 @@
      "All 4 files, with the same names and identical SHA-256 hashes as before the upload"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-11-27",
+     "route": "Select the files, then Download; several files come as one ZIP within seconds.",
+     "file": "The original files inside a ZIP.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43298,6 +43797,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43372,6 +43872,12 @@
     "lost": [
      "On re-import: the original join date and status (both subscribers came back as Active, dated today)"
     ],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "List > menu > Export list; choose status, fields and format; direct download.",
+     "file": "CSV or tab-delimited text; by default only name and email, the rest selected by hand.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43527,6 +44033,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43685,6 +44192,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43763,6 +44271,12 @@
      "The changed title of task 2: the export has no title column; only the updated time moved",
      "The uploaded design itself: the export only links to a screenshot"
     ],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Project > Settings > Export Bugs > CSV, XML or JSON; the file arrives as an email attachment (within about 15 seconds for us); archived tasks are not included by default.",
+     "file": "CSV (22 columns) or JSON/XML with one row per task; screenshots as links, no attachments or design files.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -43886,6 +44400,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -44078,6 +44593,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -44177,6 +44693,12 @@
     "lost": [
      "Brand profile, product profile and prompts: we saw no export button for them"
     ],
+    "export_evidence": {
+     "date": "2026-10-23",
+     "route": "Open an image > Download image; a PNG comes straight away.",
+     "file": "One PNG per image; we found no bulk export or brand export.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -44443,6 +44965,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -44532,6 +45055,12 @@
      "The customer export contains Tradify Id."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Contacts > Customers > Options > Export Customers to File.",
+     "file": "UTF-8 CSV without BOM; customer template fields plus Tradify Id and Created On.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -44605,6 +45134,12 @@
      "The updated export retained both native IDs; only the intended note changed."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Settings, Data import, Products, Download current data.",
+     "file": "XLSX.",
+     "sentence": null
+    },
     "note": "One export and re-import of synthetic records, on the account and date stated. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -44615,7 +45150,7 @@
    "product_id": "alohi",
    "run_date": "2026-11-19",
    "session_type": "hands_on",
-   "what": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Fax.Plus, one of the Alohi products, on the Free plan. Fax.Plus has its own review with the full test. This page keeps the one thing the test showed about the suite: how the products sit in one account. We did not test Sign.Plus, Scan.Plus or Dial.Plus.",
+   "what": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Fax.Plus, one of the Alohi products, on the Free plan. Fax.Plus has its own review with the full test. This page keeps the one thing the test showed about the suite: how the products sit in one account. Sign.Plus, Scan.Plus and Dial.Plus were outside the scope of the test.",
    "findings": [
     "Text we checked: \"Alohi Suite\". What we saw: Settings, Plan & Billing in the Fax.Plus account showed Fax.Plus on Plan Type Free with its own Upgrade button, and below it a list called Alohi Suite with Sign.Plus, Dial.Plus and Scan.Plus. So the products share an account but each keeps its own plan."
    ],
@@ -44757,6 +45292,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -45054,6 +45590,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -45194,6 +45731,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -45317,6 +45855,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -45576,6 +46115,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -45868,6 +46408,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -45974,6 +46515,12 @@
      "Both learner IDs, names with accents, emails and the single entered aibm-test tag appear in the CSV."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Users > All users > Export users report > Export as csv.",
+     "file": "UTF-8 CSV with BOM, forty-seven columns and three rows: the owner plus the two test learners.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46219,6 +46766,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46342,6 +46890,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46499,6 +47048,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46574,6 +47124,12 @@
      "In CSV: 274 columns per lead, including activity counts and opportunity values"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-23",
+     "route": "List view > ... > Export; the file arrives as an emailed link (within about 10 seconds for us), and downloading it requires logging in.",
+     "file": "CSV (one row per lead, primary contact in columns) or JSON (nested contacts, custom fields as an object).",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46651,6 +47207,12 @@
     "lost": [
      "The UI blocklist status is absent from the contact export."
     ],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Select test contacts, choose Export, then download through Notifications; export email delivery was switched off.",
+     "file": "CSV contact attributes; no contact attachment archive or native tags in the observed path.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46746,6 +47308,12 @@
      "Original per-row tags were skipped during import and replaced by one shared tag.",
      "No consent columns appear in the export despite selecting Consent fields."
     ],
+    "export_evidence": {
+     "date": "2026-10-28",
+     "route": "List > Show contacts > menu > Export > Export new file > Download.",
+     "file": "CSV opened and compared with the custom fixture.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46834,6 +47402,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -46921,6 +47490,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47042,6 +47612,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47098,6 +47669,12 @@
     "lost": [
      "Nothing we entered was missing for our three tasks"
     ],
+    "export_evidence": {
+     "date": "2026-10-23",
+     "route": "Settings > Imports / Exports > Export items, choose a location, Start export; the CSV downloads directly in the page within seconds.",
+     "file": "CSV with 34 columns per task; attachments, comments and checklists as JSON-like text in a column.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47280,6 +47857,7 @@
      "The form values we entered, such as the purchase ID and the amounts 10 and 20",
      "Task content, comments and attachments"
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47366,6 +47944,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47458,6 +48037,7 @@
     "not_offered": [
      "An export of contacts: the Contacts screen had no export or download button (only Bulk Delete, Bulk Import and Add Contact)"
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47719,6 +48299,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47804,6 +48385,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -47984,6 +48566,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48160,6 +48743,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48244,6 +48828,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48399,6 +48984,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48490,6 +49076,12 @@
      "No attachment bytes, filenames or native task IDs are present in the export. Key is a row number.",
      "Descriptions have an additional trailing newline, so they are not byte-for-byte identical."
     ],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Table menu > Export project to Excel > all tasks.",
+     "file": "XLSX, Tasks worksheet, with both test tasks.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48582,6 +49174,12 @@
      "The summary/free-text field is absent from the export and from the available column list.",
      "reqId is empty; no native candidate ID is exported."
     ],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Candidates > select both > menu > Export Candidates; repeated after enabling extra columns.",
+     "file": "UTF-8 CSV; both files inspected.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48674,6 +49272,12 @@
     "lost": [
      "Descriptions lose their newline without a replacement space. No native task ID is exported."
     ],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Quick Tasks > export icon; drafts are included.",
+     "file": "XLSX with the two test drafts plus two example drafts.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48770,6 +49374,12 @@
     "lost": [
      "The standard hours CSV omits employee free text, hire date, email and shift start/end timestamps."
     ],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Time Cards > Export > Payroll Export > Export to Excel.",
+     "file": "UTF-8 CSV without BOM, with a pay-period line before the column headers.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -48911,6 +49521,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49035,6 +49646,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49261,6 +49873,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49332,6 +49945,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49472,6 +50086,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49641,6 +50256,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49753,6 +50369,12 @@
      "19 columns in total, including empty standard fields such as phone, LinkedIn URL and job title"
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-24",
+     "route": "Leads list > select > Export as .CSV; direct download.",
+     "file": "CSV per campaign with standard and campaign variables; the sequence messages are not included.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49873,6 +50495,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -49995,6 +50618,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -50104,6 +50728,12 @@
     "lost": [
      "The first export omits Description because that list column was hidden; enabling it includes the field in the second export."
     ],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "People > select the two test people > Export > Download ready. Enable Description through Change columns before repeating the export.",
+     "file": "UTF-8 CSV with BOM and LF endings: twenty columns initially, twenty-one after enabling Description. Both exports contain only the selected two people.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -50191,6 +50821,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -50296,6 +50927,12 @@
      "First test image downloaded."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-31",
+     "route": "Download the image from the agent chat.",
+     "file": "JPEG image; project export not investigated.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -50419,6 +51056,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -50606,6 +51244,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -50753,6 +51392,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -50876,6 +51516,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51000,6 +51641,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51091,6 +51733,12 @@
     "lost": [
      "Notes/free text, custom fields, tags and record date have no destination in the inspected item-import mapping and were not imported."
     ],
+    "export_evidence": {
+     "date": "2026-10-29",
+     "route": "Stock > Items > CSV; a database backup was downloaded before import.",
+     "file": "Items CSV opened and checked against the working copy and category fixture; .mrp backup separately hashed.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51195,6 +51843,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51302,6 +51951,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51410,6 +52060,12 @@
     "lost": [
      "Note text absent from CSV"
     ],
+    "export_evidence": {
+     "date": "2026-11-02",
+     "route": "QR Codes > select two > menu > Export; PNG downloaded in creation flow.",
+     "file": "UTF-8 CSV metadata and separate PNG. Owner addresses withheld only in the inspection derivative; original hash pinned.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51546,6 +52202,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51626,6 +52283,7 @@
      "The Deals column in the people export: it was in the view, but not in people.csv",
      "The currency of Deal value: the app shows '$', the export has the number only"
     ],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51733,6 +52391,12 @@
      "Both rows and all eleven source columns return. Accents, multiline text, custom code, dates, currency, tag strings, nullable text, active and attachment filenames match exactly. Amount strings lose a trailing zero but retain their decimal values."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Tools > Export > Download CSV.",
+     "file": "UTF-8 CSV without BOM, LF endings, two rows and eleven columns in original order. Amounts normalize from 12.10 to 12.1 and from 24.20 to 24.2.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -51885,6 +52549,7 @@
      "Both supplied section headings and prompt text appear literally on the page, including accents and quotation marks. The code editor also shows that text."
     ],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -52026,6 +52691,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -52285,6 +52951,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -52388,6 +53055,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -52579,6 +53247,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -52744,6 +53413,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -52952,6 +53622,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -53059,6 +53730,12 @@
      "Both Unicode client names and unique IDs appear in the report alongside one demo client."
     ],
     "lost": [],
+    "export_evidence": {
+     "date": "2026-10-30",
+     "route": "Visualize > CLIENTS > Client List > Download Report; retrieve the generated CSV from Documents > Generated Reports.",
+     "file": "CSV with thirty-nine columns and three rows: one supplier demo plus the two test clients.",
+     "sentence": null
+    },
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -53182,6 +53859,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -53338,6 +54016,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -53498,6 +54177,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -53759,6 +54439,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -53920,6 +54601,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -54046,6 +54728,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -54212,6 +54895,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -54334,6 +55018,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -54511,6 +55196,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -54740,6 +55426,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -54986,6 +55673,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -55214,6 +55902,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -55356,6 +56045,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -55498,6 +56188,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -55744,6 +56435,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -55973,6 +56665,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -56251,6 +56944,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -56450,6 +57144,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -56687,6 +57382,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -56865,6 +57561,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -57043,6 +57740,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -57216,6 +57914,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -57394,6 +58093,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -57607,6 +58307,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -57718,6 +58419,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -57878,6 +58580,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -58039,6 +58742,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -58351,6 +59055,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -58529,6 +59234,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -58687,6 +59393,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -58935,6 +59642,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -59078,6 +59786,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true
@@ -59233,6 +59942,7 @@
     ],
     "available_fields": [],
     "not_offered": [],
+    "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
    "in_catalog": true

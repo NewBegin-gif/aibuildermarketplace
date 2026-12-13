@@ -3494,14 +3494,15 @@
     "Pinterest fields: after Schedule a second screen asked for a pin title and a board. The board is required and has to be one that already exists on the account. We chose an existing board and created none.",
     "Clean-up: Cancel set the post to Cancelled, and the bin icon then deleted it. We checked that the calendar and the Drafts page were empty again.",
     "Analytics: with TikTok connected, the 7-day view showed 2 followers, 626 views, 5 interactions and a 0.8% engagement rate for our small account. The trend charts said they appear after 24 hours of data, because the account was new.",
-    "TikTok Grid Preview showed our real profile grid with views and likes per video. In the app, our Pinterest account is named by a long ID code instead of the profile name.",
-    "YouTube: on 8 December, connecting our channel stopped at 'Error: No channels found.' We do not know why. Our channel may sit under a Brand Account, but we did not confirm that, so we cannot say YouTube works. On 11 December 2026 Connect opened Google's account chooser; we did not pick an account or grant access, so the channel result is still untested.",
+    "TikTok Grid Preview showed our real profile grid with views and likes per video. On 8 December the app named our Pinterest account by a long ID code instead of the profile name; after a Refresh on 11 December 2026 the row showed the name \"AI Builder Marketplace\".",
+    "YouTube: on 8 December, connecting our channel stopped at 'Error: No channels found.' We do not know why. Our channel may sit under a Brand Account, but we did not confirm that, so we cannot say YouTube works. Fixed after our test: on 11 December 2026 Connect opened Google's account chooser, and once the account was chosen our channel showed in Connected Accounts as \"AIBuilder Marketplace\". We did not post to it.",
     "Media library: every photo we imported landed there automatically. On 8 December, Select offered only Move to Folder, with Download and Open, and the interface had no delete option. That was fixed after our test: on 11 December 2026 we retested, and each file had a bin icon that opened the dialog \"Delete this file?\", after which a toast said \"File deleted\". Select now also showed a bar with \"1 selected\", Move to Folder and Delete. We deleted one test file of our own; we did not run a bulk delete.",
     "Bulk Schedule: with accounts connected it takes up to 20 MP4, MOV, JPG or PNG files of up to 100 MB each, plus a start date, a time and posts per day. White Label showed as locked, included in Scale at $399.",
     "Prices: the pricing page listed Growth at $99, Premium at $199 and Scale at $399 a month, and the yearly view showed $79, $159 and $319 a month. In the app, Growth with 5 workspaces showed $157 a month."
    ],
    "not_tested": [
     "posting to TikTok: we scheduled a pin on Pinterest only, and nothing was published to any channel",
+    "the new explanation message for a channel that is not found",
     "bulk deleting in the media library, and whether a file used in a post is protected from deletion",
     "bulk scheduling with real files: uploading files from our test browser did not work, so the bulk preview never ran",
     "YouTube, Instagram, Facebook, LinkedIn, X, Threads, Bluesky, Google Business and Telegram, none of which we connected",
@@ -23133,7 +23134,7 @@
      "status": "not_testable",
      "buying_consequence": "Budget for possible tax; the final amount is not established before card entry.",
      "buyer_direction": null,
-     "claim_changed_on": null
+     "claim_changed_on": "2026-12-12"
     }
    ],
    "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
@@ -50270,7 +50271,7 @@
    "session_type": "hands_on",
    "what": "We did not just read the docs: we ran 40 pricing queries across 20 tools and two engines through the async batch endpoint for a research report of our own, then spent a further handful of credits measuring what individual requests actually cost. cloro is an affiliate partner of ours, which is why we checked their credit table against the meter instead of quoting it.",
    "findings": [
-    "A plain async ChatGPT task billed 5 credits, not the 7 the pricing table lists for a full ChatGPT response: that is the web-search rate. It held over 20 requests in a batch and again on a single measured call. Budget from 5 and the free tier is 100 ChatGPT answers, not 71.",
+    "In our 19 August 2026 test, a plain async ChatGPT task billed 5 credits. The table we read then listed 7 for a full response. We observed the 5-credit charge across 20 batch requests and one standalone async request.",
     "The credit meter lags. Straight after a completed ChatGPT task the balance was unchanged; the charge landed about 90 seconds later. If you gate your own spending on a balance read immediately after a call, you will overshoot.",
     "The harvest does not echo your request back: task.payload comes back null. Submit a batch of 40 and nothing in the response tells you which answer belongs to which query: you have to keep your own map of task id to question. This cost us a wrong result on the first pass.",
     "The response shape differs per engine, so there is no single schema to code against. ChatGPT returned text, sources, citationPills and model; Perplexity returned no model but added related_queries, search_model_queries and shopping_cards.",

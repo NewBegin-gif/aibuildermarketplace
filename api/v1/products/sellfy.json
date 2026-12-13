@@ -66,16 +66,523 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "monthly": 29,
+     "annual_month": 22,
+     "evidence": "Starter is $29 a month or $22 a month billed yearly, Business $79 or $59, and Premium $159 or $119"
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "flat",
+     "monthly": 79,
+     "annual_month": 59,
+     "evidence": "Starter is $29 a month or $22 a month billed yearly, Business $79 or $59, and Premium $159 or $119"
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "flat",
+     "monthly": 159,
+     "annual_month": 119,
+     "evidence": "Starter is $29 a month or $22 a month billed yearly, Business $79 or $59, and Premium $159 or $119"
+    }
+   ],
+   "notes": "One store per plan, priced per store, not per user. The plan you need is set by your annual sales (limits of $10,000, $50,000 and $200,000 on Starter, Business and Premium), which the motor has no axis for: pick the plan by revenue first.",
+   "not_computable": [
+    "Plan choice by annual sales ($10,000, $50,000, $200,000 limits); above $200,000 Sellfy quotes.",
+    "The 2% overage fee on sales above the limit if you stay on the same plan.",
+    "Stripe or PayPal processing fees, which vary by processor and country."
+   ],
+   "rules_verified_at": "2026-12-11"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "sellfy",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 22.0,
+       "business": 59.0,
+       "premium": 119.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Plan choice by annual sales ($10,000, $50,000, $200,000 limits); above $200,000 Sellfy quotes.",
+     "The 2% overage fee on sales above the limit if you stay on the same plan.",
+     "Stripe or PayPal processing fees, which vary by processor and country."
+    ],
+    "measured": [
+     {
+      "claim": "Creators selling digital products steadily",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "A digital product at $5 with a test file was made and published, but nobody could buy it, because the store is not public during the trial and no payment provider was connected. A steady sale was never seen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/sellfy-review.html#claim-vs-measured"
+      },
+      "plan": "Free 14 day trial without a card; the Starter checkout was opened up to the payment screen, nothing was paid",
+      "comparability": "The dossier audience against a test that made a product and published it but sold nothing.",
+      "status": "not_testable",
+      "buying_consequence": "Whether the store fits a creator who sells steadily could not be judged; only the set-up was seen.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/sellfy-review.html"
+     },
+     {
+      "claim": "Creators whose sales pass the plan limit",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "Inside the app the plan pages only say Up to $10k in sales per year for Starter, Up to $50k for Business and Up to $200k for Premium. No sales were made, so the limit was never reached and no overage was seen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/sellfy-review.html#claim-vs-measured"
+      },
+      "plan": "Free 14 day trial without a card; the Starter checkout was opened up to the payment screen, nothing was paid",
+      "comparability": "The dossier audience against the plan pages; the limit was not tested.",
+      "status": "not_testable",
+      "buying_consequence": "What happens at the limit could not be seen; the 2% overage of the dossier is not in the app texts.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/sellfy-review.html"
+     },
+     {
+      "claim": "Congrats on your first product!",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "From the start at 15:07 the product was published at about 15:09, about 2 minutes and 9 steps, including the onboarding.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/sellfy-review.html#claim-vs-measured"
+      },
+      "plan": "Free 14 day trial without a card; the Starter checkout was opened up to the payment screen, nothing was paid",
+      "comparability": "Our own clock times against a dossier that gives no set-up time.",
+      "status": "not_comparable",
+      "buying_consequence": "A first product is online within a few minutes when you know the steps; the time includes our own onboarding.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/sellfy-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "sellfy",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "business": 79.0,
+       "premium": 159.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Plan choice by annual sales ($10,000, $50,000, $200,000 limits); above $200,000 Sellfy quotes.",
+     "The 2% overage fee on sales above the limit if you stay on the same plan.",
+     "Stripe or PayPal processing fees, which vary by processor and country."
+    ],
+    "measured": [
+     {
+      "claim": "Creators selling digital products steadily",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "A digital product at $5 with a test file was made and published, but nobody could buy it, because the store is not public during the trial and no payment provider was connected. A steady sale was never seen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/sellfy-review.html#claim-vs-measured"
+      },
+      "plan": "Free 14 day trial without a card; the Starter checkout was opened up to the payment screen, nothing was paid",
+      "comparability": "The dossier audience against a test that made a product and published it but sold nothing.",
+      "status": "not_testable",
+      "buying_consequence": "Whether the store fits a creator who sells steadily could not be judged; only the set-up was seen.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/sellfy-review.html"
+     },
+     {
+      "claim": "Creators whose sales pass the plan limit",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "Inside the app the plan pages only say Up to $10k in sales per year for Starter, Up to $50k for Business and Up to $200k for Premium. No sales were made, so the limit was never reached and no overage was seen.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/sellfy-review.html#claim-vs-measured"
+      },
+      "plan": "Free 14 day trial without a card; the Starter checkout was opened up to the payment screen, nothing was paid",
+      "comparability": "The dossier audience against the plan pages; the limit was not tested.",
+      "status": "not_testable",
+      "buying_consequence": "What happens at the limit could not be seen; the 2% overage of the dossier is not in the app texts.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/sellfy-review.html"
+     },
+     {
+      "claim": "Congrats on your first product!",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "From the start at 15:07 the product was published at about 15:09, about 2 minutes and 9 steps, including the onboarding.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/sellfy-review.html#claim-vs-measured"
+      },
+      "plan": "Free 14 day trial without a card; the Starter checkout was opened up to the payment screen, nothing was paid",
+      "comparability": "Our own clock times against a dossier that gives no set-up time.",
+      "status": "not_comparable",
+      "buying_consequence": "A first product is online within a few minutes when you know the steps; the time includes our own onboarding.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/sellfy-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-18; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -194,7 +701,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-10T02:18:02.317258Z",
+   "observed_at": "2026-12-12T02:18:04.786297Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 1,
@@ -544,7 +1051,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-10",
+    "observed_on": "2026-12-12",
     "evidence_url": null
    }
   }
@@ -868,9 +1375,21 @@
    "status": "open"
   },
   {
-   "question_id": "sellfy:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "sellfy:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Plan choice by annual sales ($10,000, $50,000, $200,000 limits); above $200,000 Sellfy quotes. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "sellfy:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: The 2% overage fee on sales above the limit if you stay on the same plan. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "sellfy:pricing_gap_3",
+   "key": "pricing_gap_3",
+   "question": "Our price check could not put a number on this part of the cost: Stripe or PayPal processing fees, which vary by processor and country. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

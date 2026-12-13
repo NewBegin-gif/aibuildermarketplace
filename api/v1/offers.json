@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2026-12-11T02:40:21Z",
+ "built_at": "2026-12-13T00:38:54Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -1820,6 +1820,68 @@
    ],
    "version": "3fb7fc0ecd",
    "time_status_at_build": "no_deadline_known"
+  },
+  {
+   "offer_id": "reply-io-reader-offer",
+   "product_id": "reply-io",
+   "product": "Reply.io",
+   "offer_type": "price_discount",
+   "type_label": "Price discount",
+   "benefit": "30% off the first year of an annual Reply plan",
+   "duration": "First year",
+   "code": "MERRY30",
+   "claim_mechanism": "code",
+   "claim_steps": "Choose an annual plan and enter MERRY30 under Settings, Plans & Billing, Change Plan.",
+   "limits": [
+    "New customers only",
+    "Annual Reply plans only",
+    "Ends 25 December 2026"
+   ],
+   "eligibility": {
+    "customer": "new",
+    "plans": null,
+    "billing": [
+     "annual"
+    ],
+    "regions": null
+   },
+   "structure": {
+    "kind": "first_billing",
+    "percent": 30
+   },
+   "starts_at": null,
+   "expires_at": "2026-12-26T11:59:59Z",
+   "expires_as_stated": "25 Dec 2026 (the vendor gave no time or time zone)",
+   "evidence": {
+    "kind": "vendor_public_page",
+    "by": "Reply.io",
+    "via": "https://reply.io/christmas (read 11 December 2026) and partner email 10 December 2026",
+    "summary": "Stated on Reply.io's own offer page and confirmed in writing, 10 Dec 2026"
+   },
+   "confirmed_at": "2026-12-10",
+   "checked_at": "2026-12-11",
+   "verification_status": "vendor_confirmed",
+   "checkout_tested_at": null,
+   "stacking": null,
+   "exclusive_to_our_readers": false,
+   "published_by_vendor": true,
+   "post_offer_price": null,
+   "terms": "30% off the first year of an annual Reply plan, for new customers. Ends 25 December 2026.",
+   "handoff_url": "https://reply.io",
+   "affiliate": false,
+   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
+   "test_before_you_pay": "Check that the annual plan shows the 30% discount before paying.",
+   "trial_kit": null,
+   "site_membership": [
+    "aibm",
+    "mss"
+   ],
+   "shown_on": [
+    "https://aibuildermarketplace.com/deals/#q=reply.io",
+    "https://marketingandsalessoftware.com/deals.html#q=reply.io"
+   ],
+   "version": "ed75218d34",
+   "time_status_at_build": "active"
   },
   {
    "offer_id": "retouch4me-reader-offer",

@@ -75,16 +75,378 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "per_unit",
+     "monthly": 29,
+     "annual_year": 278,
+     "evidence": "Starter is $29 a month ($278 a year)"
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "per_unit",
+     "monthly": 49,
+     "annual_year": 470,
+     "evidence": "Premium is $49 a month ($470 a year)"
+    },
+    {
+     "id": "advanced",
+     "name": "Advanced",
+     "model": "per_unit",
+     "monthly": 99,
+     "annual_year": 950,
+     "evidence": "Advanced is $99 a month ($950 a year)"
+    },
+    {
+     "id": "ultimate",
+     "name": "Ultimate",
+     "model": "per_unit",
+     "monthly": 399,
+     "annual_year": 3830,
+     "evidence": "Ultimate is $399 a month ($3,830 a year) on the vendor's own pricing page and is not on the listing"
+    }
+   ],
+   "notes": [
+    "A Shopify app is billed per store that installs it. The AI Functions Generator starts at Advanced, so using the AI on a live store realistically starts at $99 a month.",
+    "The listing's free development-store plan was not offered inside the app in our own test on 17 November 2026, so it is not modelled as a plan."
+   ],
+   "not_computable": [
+    "AI credits for the Functions Generator are priced separately on the listing: $25 per 50, $40 per 100 or $149 per 500, so the monthly price is a floor for AI use."
+   ],
+   "rules_verified_at": "2026-12-11"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "supaeasy",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 23.17,
+      "billed": {
+       "amount": 278.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 23.17,
+       "premium": 39.17,
+       "advanced": 79.17,
+       "ultimate": 319.17
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 46.33,
+      "billed": {
+       "amount": 556.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 46.33,
+       "premium": 78.33,
+       "advanced": 158.33,
+       "ultimate": 638.33
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 69.5,
+      "billed": {
+       "amount": 834.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 69.5,
+       "premium": 117.5,
+       "advanced": 237.5,
+       "ultimate": 957.5
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 115.83,
+      "billed": {
+       "amount": 1390.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 115.83,
+       "premium": 195.83,
+       "advanced": 395.83,
+       "ultimate": 1595.83
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 231.67,
+      "billed": {
+       "amount": 2780.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 231.67,
+       "premium": 391.67,
+       "advanced": 791.67,
+       "ultimate": 3191.67
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "AI credits for the Functions Generator are priced separately on the listing: $25 per 50, $40 per 100 or $149 per 500, so the monthly price is a floor for AI use."
+    ],
+    "measured": [
+     {
+      "claim": "FREE DEV STORE",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing of 18 Nov shows a FREE DEV STORE plan, Free, with unlimited payment, delivery and discount customizations and free testing for development. In our test (17 Nov 2026) the billing page in the app on our development store showed only Starter, Premium and Advanced, each with a 7 day trial.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/supaeasy-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The dev store plan card on the listing against the billing page in the app on a development store.",
+      "status": "contradicted",
+      "buying_consequence": "A development store cannot count on the free plan the listing names; in our test the app asked for a paid plan first.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/supaeasy-review.html"
+     },
+     {
+      "claim": "Explore functions",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "Explore functions opened Choose how to create your function with Flow, Wizard, Editor and API; a click on Flow or Wizard did nothing while Current plan said No active plan.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/supaeasy-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The onboarding step in the app against builders that did not open without a plan.",
+      "status": "not_testable",
+      "buying_consequence": "The function builders could not be opened without a plan, so how easy they are is unknown.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/supaeasy-review.html"
+     },
+     {
+      "claim": "AI credits $25/50, $40/100, $149/500",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing of 18 Nov shows $25 per 50, $40 per 100 and $149 per 500 AI Credits on the Advanced plan, as the dossier says; no credit was bought or used and the AI generator was not reached.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/supaeasy-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The dossier credit prices against the Advanced card on the listing; the AI Functions Generator was not opened.",
+      "status": "confirmed",
+      "buying_consequence": "The AI credit packs cost the same as in the dossier.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/supaeasy-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "supaeasy",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "premium": 49.0,
+       "advanced": 99.0,
+       "ultimate": 399.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 58.0,
+      "billed": {
+       "amount": 58.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 58.0,
+       "premium": 98.0,
+       "advanced": 198.0,
+       "ultimate": 798.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 87.0,
+      "billed": {
+       "amount": 87.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 87.0,
+       "premium": 147.0,
+       "advanced": 297.0,
+       "ultimate": 1197.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 145.0,
+      "billed": {
+       "amount": 145.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 145.0,
+       "premium": 245.0,
+       "advanced": 495.0,
+       "ultimate": 1995.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 290.0,
+      "billed": {
+       "amount": 290.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 290.0,
+       "premium": 490.0,
+       "advanced": 990.0,
+       "ultimate": 3990.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "AI credits for the Functions Generator are priced separately on the listing: $25 per 50, $40 per 100 or $149 per 500, so the monthly price is a floor for AI use."
+    ],
+    "measured": [
+     {
+      "claim": "FREE DEV STORE",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing of 18 Nov shows a FREE DEV STORE plan, Free, with unlimited payment, delivery and discount customizations and free testing for development. In our test (17 Nov 2026) the billing page in the app on our development store showed only Starter, Premium and Advanced, each with a 7 day trial.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/supaeasy-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The dev store plan card on the listing against the billing page in the app on a development store.",
+      "status": "contradicted",
+      "buying_consequence": "A development store cannot count on the free plan the listing names; in our test the app asked for a paid plan first.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/supaeasy-review.html"
+     },
+     {
+      "claim": "Explore functions",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "Explore functions opened Choose how to create your function with Flow, Wizard, Editor and API; a click on Flow or Wizard did nothing while Current plan said No active plan.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/supaeasy-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The onboarding step in the app against builders that did not open without a plan.",
+      "status": "not_testable",
+      "buying_consequence": "The function builders could not be opened without a plan, so how easy they are is unknown.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/supaeasy-review.html"
+     },
+     {
+      "claim": "AI credits $25/50, $40/100, $149/500",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing of 18 Nov shows $25 per 50, $40 per 100 and $149 per 500 AI Credits on the Advanced plan, as the dossier says; no credit was bought or used and the AI generator was not reached.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/supaeasy-review.html#claim-vs-measured"
+      },
+      "plan": "Starter approval screen, not approved, development store",
+      "comparability": "The dossier credit prices against the Advanced card on the listing; the AI Functions Generator was not opened.",
+      "status": "confirmed",
+      "buying_consequence": "The AI credit packs cost the same as in the dossier.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/supaeasy-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -105,7 +467,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-10T02:18:02.317258Z",
+   "observed_at": "2026-12-12T02:18:04.786297Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -290,7 +652,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-10",
+    "observed_on": "2026-12-12",
     "evidence_url": "https://marketingandsalessoftware.com/supaeasy-review.html#inbox-timeline"
    }
   }
@@ -447,9 +809,9 @@
    "status": "open"
   },
   {
-   "question_id": "supaeasy:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "supaeasy:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: AI credits for the Functions Generator are priced separately on the listing: $25 per 50, $40 per 100 or $149 per 500, so the monthly price is a floor for AI use. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

@@ -61,16 +61,573 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "member",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Genuinely free tier: $0/mo for 1 member, 2 projects"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "included_units": 1,
+     "max_units": 1,
+     "monthly": 39,
+     "annual_month": 29,
+     "annual_year": 348,
+     "evidence": "Starter $39/mo monthly or $29/mo annually ($348/yr) — 1 member"
+    },
+    {
+     "id": "growth",
+     "name": "Growth",
+     "model": "flat",
+     "included_units": 3,
+     "max_units": 3,
+     "monthly": 99,
+     "annual_month": 79,
+     "annual_year": 948,
+     "evidence": "Growth $99 or $79 ($948/yr) — 3 members"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "included_units": 10,
+     "max_units": 10,
+     "monthly": 199,
+     "annual_month": 159,
+     "annual_year": 1908,
+     "evidence": "Pro $199 or $159 ($1,908/yr) — 10 members"
+    }
+   ],
+   "notes": "Collaborators are unlimited on every tier and do not count as members. Plans also cap projects (2, 5, 10, 20) and pipelines (none on Starter, 1 on Growth, 2 on Pro).",
+   "not_computable": [
+    "Scale ($379 monthly or $299 annually, $3,588/yr) publishes no member count, so it cannot be priced for a team size."
+   ],
+   "rules_verified_at": "2026-12-14"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "team-pulse",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "member",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 29.0,
+       "growth": 79.0,
+       "pro": 159.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 79.0,
+      "billed": {
+       "amount": 948.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 79.0,
+       "pro": 159.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 79.0,
+      "billed": {
+       "amount": 948.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 79.0,
+       "pro": 159.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 159.0,
+      "billed": {
+       "amount": 1908.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": 159.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 159.0,
+      "billed": {
+       "amount": 1908.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": 159.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "growth",
+      "from_plan_name": "Free",
+      "to_plan_name": "Growth"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "growth",
+      "to_plan": "pro",
+      "from_plan_name": "Growth",
+      "to_plan_name": "Pro"
+     },
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "pro",
+      "to_plan": null,
+      "from_plan_name": "Pro",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Scale ($379 monthly or $299 annually, $3,588/yr) publishes no member count, so it cannot be priced for a team size."
+    ],
+    "measured": [
+     {
+      "claim": "1 pipeline",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-13",
+      "observed": "The Growth trial window lists 1 pipeline for Growth and also lists Pipelines under Available in Pro. The Pipeline tab was locked on Free and the Growth trial was not continued, so whether Growth includes a working pipeline was not tested.",
+      "observed_on": "2026-11-13",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/team-pulse-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Growth trial window viewed, not continued",
+      "comparability": "One trial window, two statements; blocked by a Stripe step, so no pipeline was opened.",
+      "status": "not_testable",
+      "buying_consequence": "Confirm whether Growth includes a working pipeline before buying it for client tracking; the window contradicts itself.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/team-pulse-review.html"
+     },
+     {
+      "claim": "Founder Launch Offer",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-13",
+      "observed": "The trial window shows a Founder Launch Offer to lock in the current pricing for life, as long as the subscription remains active. Nothing was bought, so the lock in was not tested.",
+      "observed_on": "2026-11-13",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/team-pulse-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Growth trial window viewed, not continued",
+      "comparability": "Vendor offer text only; no purchase and no later price observation.",
+      "status": "not_testable",
+      "buying_consequence": "The offer applies to a paid subscription; it was not checked against a later price change.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/team-pulse-review.html"
+     },
+     {
+      "claim": "$79 /mo Billed annually ($948/year)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-13",
+      "observed": "The trial window shows Growth at 79 dollars a month billed annually (948 dollars a year). Monthly billing, tax and the Pro price were not seen and the Stripe checkout was not opened, so the payable total is unknown.",
+      "observed_on": "2026-11-13",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/team-pulse-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Growth trial window viewed, not continued",
+      "comparability": "Trial window price versus an unopened Stripe checkout; the stored cost rule has no matching checkout basis.",
+      "status": "not_testable",
+      "buying_consequence": "Check the billing basis, tax and renewal terms at checkout before buying; the window shows a yearly total, not a payable total.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/team-pulse-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "team-pulse",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "member",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 39.0,
+       "growth": 99.0,
+       "pro": 199.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 99.0,
+      "billed": {
+       "amount": 99.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 99.0,
+       "pro": 199.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 99.0,
+      "billed": {
+       "amount": 99.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 99.0,
+       "pro": 199.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": 199.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": 199.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "pro": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "growth",
+      "from_plan_name": "Free",
+      "to_plan_name": "Growth"
+     },
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "growth",
+      "to_plan": "pro",
+      "from_plan_name": "Growth",
+      "to_plan_name": "Pro"
+     },
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "pro",
+      "to_plan": null,
+      "from_plan_name": "Pro",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Scale ($379 monthly or $299 annually, $3,588/yr) publishes no member count, so it cannot be priced for a team size."
+    ],
+    "measured": [
+     {
+      "claim": "1 pipeline",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-13",
+      "observed": "The Growth trial window lists 1 pipeline for Growth and also lists Pipelines under Available in Pro. The Pipeline tab was locked on Free and the Growth trial was not continued, so whether Growth includes a working pipeline was not tested.",
+      "observed_on": "2026-11-13",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/team-pulse-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Growth trial window viewed, not continued",
+      "comparability": "One trial window, two statements; blocked by a Stripe step, so no pipeline was opened.",
+      "status": "not_testable",
+      "buying_consequence": "Confirm whether Growth includes a working pipeline before buying it for client tracking; the window contradicts itself.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/team-pulse-review.html"
+     },
+     {
+      "claim": "Founder Launch Offer",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-13",
+      "observed": "The trial window shows a Founder Launch Offer to lock in the current pricing for life, as long as the subscription remains active. Nothing was bought, so the lock in was not tested.",
+      "observed_on": "2026-11-13",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/team-pulse-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Growth trial window viewed, not continued",
+      "comparability": "Vendor offer text only; no purchase and no later price observation.",
+      "status": "not_testable",
+      "buying_consequence": "The offer applies to a paid subscription; it was not checked against a later price change.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/team-pulse-review.html"
+     },
+     {
+      "claim": "$79 /mo Billed annually ($948/year)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-13",
+      "observed": "The trial window shows Growth at 79 dollars a month billed annually (948 dollars a year). Monthly billing, tax and the Pro price were not seen and the Stripe checkout was not opened, so the payable total is unknown.",
+      "observed_on": "2026-11-13",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/team-pulse-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Growth trial window viewed, not continued",
+      "comparability": "Trial window price versus an unopened Stripe checkout; the stored cost rule has no matching checkout basis.",
+      "status": "not_testable",
+      "buying_consequence": "Check the billing basis, tax and renewal terms at checkout before buying; the window shows a yearly total, not a payable total.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/team-pulse-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-13; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -156,7 +713,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-12T02:18:04.786297Z",
+   "observed_at": "2026-12-14T02:18:04.053464Z",
    "counts": {
     "transactional": 2,
     "onboarding_tips": 0,
@@ -322,7 +879,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-12",
+    "observed_on": "2026-12-14",
     "evidence_url": null
    }
   }
@@ -460,9 +1017,9 @@
    "status": "open"
   },
   {
-   "question_id": "team-pulse:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "team-pulse:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Scale ($379 monthly or $299 annually, $3,588/yr) publishes no member count, so it cannot be priced for a team size. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

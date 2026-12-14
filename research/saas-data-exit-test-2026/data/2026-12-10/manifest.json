@@ -6,19 +6,37 @@
  "edition": "2026-12-10",
  "first_published": "2026-11-12",
  "population": "Business software tools we tested hands-on in our own accounts and ran an exit test on: 350 tools, 2026-10-23 to 2026-12-10.",
- "population_short": "350 tools, one exit test each",
- "selection": "Not a sample of the market: tools from our review corpus that we tested hands-on with a free plan or trial, on the plan that test used. Each tool counts once, with its most recent exit test.",
+ "population_short": "350 tools in exit-test sessions; export tried or inspected on 97",
+ "selection": "Not a sample of the market: tools from our review corpus that we tested hands-on with a free plan or trial, on the plan that test used. Each tool counts once, with its most recent exit-test session; in many sessions no export was tried (see the groups below).",
  "measurement_period": {
   "start": "2026-10-23",
   "end": "2026-12-10"
  },
  "headline": {
-  "text": "tools that gave us an export file of the data we put in",
+  "text": "tools where we tried or inspected the export and got a file of the data we put in",
   "numerator": 63,
-  "denominator": 350,
-  "metric": "export_file_obtained"
+  "denominator": 97,
+  "metric": "export_file_obtained_where_tried"
  },
  "metrics": [
+  {
+   "id": "export_not_tested",
+   "label": "tools where no export was tried in the test session",
+   "numerator": 253,
+   "denominator": 350
+  },
+  {
+   "id": "export_route_only",
+   "label": "tools where we only looked at the export route",
+   "numerator": 23,
+   "denominator": 350
+  },
+  {
+   "id": "export_tried_no_file",
+   "label": "tools where we tried but got no usable file of the test data",
+   "numerator": 8,
+   "denominator": 350
+  },
   {
    "id": "no_self_serve_export",
    "label": "tools with no self-serve export of the test data",
@@ -85,8 +103,8 @@
   {
    "name": "exit_tests.csv",
    "url": "/research/saas-data-exit-test-2026/data/2026-12-10/exit_tests.csv",
-   "bytes": 87423,
-   "sha256": "4016fd69f30d6bfd543083038cba523f15566228858ef4bef0e6a97fd527b3f8"
+   "bytes": 93749,
+   "sha256": "5f5aad33a2db63c682144d6d6016502e18da6b74b2f59bb7e2f9982a9ec5cc1c"
   }
  ],
  "author": {
@@ -102,7 +120,15 @@
   "scope": "Our own data, analysis, tables and charts. Quoted vendor text and screenshots of vendor pages remain the vendor's; we reproduce them as evidence."
  },
  "contact": "daniel@aibuildermarketplace.com",
- "corrections": [],
- "fingerprint": "eb489b58e596cd43",
- "edition_published": "2026-12-10"
+ "corrections": [
+  {
+   "date": "2026-12-13",
+   "what": "Correction 13 December 2026: the first edition described the data as 350 exit tests, one per tool, and reported 63 of 350 tools as giving us an export file. A record-by-record recount shows that no export was tried in 253 of the 350 test sessions, the export route was only looked at in 23, an export was tried without a usable file of the test data in 8, and a file was received in 66 (63 coded as obtained plus 3 downloads coded otherwise). Opening the file and re-importing it are counted separately. The exit_tests.csv rows are unchanged apart from a new export_step column; the headline now sets the 63 files against the 97 tools where the export was tried or inspected. The earlier edition remains available.",
+   "previous_fingerprint": "eb489b58e596cd43",
+   "previous_version": "/research/saas-data-exit-test-2026/data/2026-12-10/previous-2026-12-13/manifest.json"
+  }
+ ],
+ "fingerprint": "d6e1f4d39ad0b25d",
+ "edition_published": "2026-12-10",
+ "status_note": "Corrected 2026-12-13"
 }

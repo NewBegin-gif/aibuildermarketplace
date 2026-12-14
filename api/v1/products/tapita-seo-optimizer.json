@@ -101,15 +101,363 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Three tiers on the Shopify Basic plan: Free, Business at $9.99 a month and Premium at $49.99 a month."
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "flat",
+     "monthly": 9.99,
+     "annual_year": 101.88,
+     "max_units": 1,
+     "evidence": "Business $9.99 a month or $101.88 a year"
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "flat",
+     "monthly": 49.99,
+     "annual_year": 509.88,
+     "max_units": 1,
+     "evidence": "Premium $49.99 a month or $509.88 a year"
+    }
+   ],
+   "notes": [
+    "Prices are for a store on the Shopify Basic plan; a Shopify app is billed per store that installs it."
+   ],
+   "extra_evidence": "Both paid tiers carry the same surcharge line, and it is the number that decides what this costs: +$5 a month on the Shopify Grow plan, +$30 on Advanced and +$60 on Shopify Plus.",
+   "not_computable": [
+    {
+     "text": "The paid tiers add +$5 a month on Shopify Grow, +$30 on Advanced and +$60 on Shopify Plus; the engine computes the Shopify Basic price only.",
+     "affects_cost": true
+    },
+    {
+     "text": "Extra audit pages and extra AI credits are billed on top and the listing does not print a per-credit rate.",
+     "affects_cost": true
+    }
+   ],
+   "rules_verified_at": "2026-12-14"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "tapita-seo-optimizer",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "business": 8.49,
+       "premium": 42.49
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "The paid tiers add +$5 a month on Shopify Grow, +$30 on Advanced and +$60 on Shopify Plus; the engine computes the Shopify Basic price only.",
+     "Extra audit pages and extra AI credits are billed on top and the listing does not print a per-credit rate."
+    ],
+    "measured": [
+     {
+      "claim": "Onpage SEO audit: unlimited",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Content Optimization list showed a score for each product on the Free plan (for example 30, 34 and 38) and one product screen listed Critical, Need improvement and Good items; whether the on-page audit is really unlimited was not tested.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Business purchase window seen and cancelled",
+      "comparability": "Dossier unlimited on-page SEO audit versus the plan card and one product score; no limit was tried.",
+      "status": "not_testable",
+      "buying_consequence": "The Free plan gives product scores at once, but the unlimited claim was not put under load.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html"
+     },
+     {
+      "claim": "Please enable Tapita app embed first",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The site audit (Site Audit, Scan) gave no result after about 25 seconds; the page asked to enable the app embed and the store is password-protected, so the audit of basic pages on Free was not seen working.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Business purchase window seen and cancelled",
+      "comparability": "Dossier SEO audit on basic pages versus a scan that could not read a password-protected store.",
+      "status": "not_testable",
+      "buying_consequence": "The scan of the whole store did not run on a store with a password and the embed off; the test says nothing about its result on a live store.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html"
+     },
+     {
+      "claim": "Alt updated!",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "Optimize on one image gave an AI alt text in the window Alt updated! with 5 AI credits available, written to the store at once for that one image; the alt text matched the picture of two snowboards; how many credits it used was not read off the screen.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Business purchase window seen and cancelled",
+      "comparability": "Dossier bulk and AI alt text on Free versus one image optimized; no bulk run was made.",
+      "status": "confirmed",
+      "buying_consequence": "AI alt text works on the Free plan for a single image and changes the store at once, so check it before you click.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "tapita-seo-optimizer",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "business": 9.99,
+       "premium": 49.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "The paid tiers add +$5 a month on Shopify Grow, +$30 on Advanced and +$60 on Shopify Plus; the engine computes the Shopify Basic price only.",
+     "Extra audit pages and extra AI credits are billed on top and the listing does not print a per-credit rate."
+    ],
+    "measured": [
+     {
+      "claim": "Onpage SEO audit: unlimited",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Content Optimization list showed a score for each product on the Free plan (for example 30, 34 and 38) and one product screen listed Critical, Need improvement and Good items; whether the on-page audit is really unlimited was not tested.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Business purchase window seen and cancelled",
+      "comparability": "Dossier unlimited on-page SEO audit versus the plan card and one product score; no limit was tried.",
+      "status": "not_testable",
+      "buying_consequence": "The Free plan gives product scores at once, but the unlimited claim was not put under load.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html"
+     },
+     {
+      "claim": "Please enable Tapita app embed first",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The site audit (Site Audit, Scan) gave no result after about 25 seconds; the page asked to enable the app embed and the store is password-protected, so the audit of basic pages on Free was not seen working.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Business purchase window seen and cancelled",
+      "comparability": "Dossier SEO audit on basic pages versus a scan that could not read a password-protected store.",
+      "status": "not_testable",
+      "buying_consequence": "The scan of the whole store did not run on a store with a password and the embed off; the test says nothing about its result on a live store.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html"
+     },
+     {
+      "claim": "Alt updated!",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "Optimize on one image gave an AI alt text in the window Alt updated! with 5 AI credits available, written to the store at once for that one image; the alt text matched the picture of two snowboards; how many credits it used was not read off the screen.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html#claim-vs-measured"
+      },
+      "plan": "Free plan; Business purchase window seen and cancelled",
+      "comparability": "Dossier bulk and AI alt text on Free versus one image optimized; no bulk run was made.",
+      "status": "confirmed",
+      "buying_consequence": "AI alt text works on the Free plan for a single image and changes the store at once, so check it before you click.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/tapita-seo-optimizer-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -130,7 +478,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-12T02:18:04.786297Z",
+   "observed_at": "2026-12-14T02:18:04.053464Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -380,7 +728,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-12",
+    "observed_on": "2026-12-14",
     "evidence_url": null
    }
   }
@@ -611,9 +959,15 @@
    "status": "open"
   },
   {
-   "question_id": "tapita-seo-optimizer:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "tapita-seo-optimizer:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: The paid tiers add +$5 a month on Shopify Grow, +$30 on Advanced and +$60 on Shopify Plus; the engine computes the Shopify Basic price only. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "tapita-seo-optimizer:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Extra audit pages and extra AI credits are billed on top and the listing does not print a per-credit rate. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

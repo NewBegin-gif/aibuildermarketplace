@@ -11,17 +11,30 @@
  "skip_if": "you're an SMB or want flexible month-to-month pricing: the cost, credit burn and lock-in rarely pay off below enterprise scale",
  "honest_knock": "The contract is the most-cited frustration: annual lock-in; buyers report a 60 to 90 day cancellation window and 10 to 20% renewal increases, which we could not confirm from ZoomInfo's own terms. Credits burn fast, data can be stale (prospects who left years ago), and it's built for enterprise: overkill and overpriced for SMBs, with weaker accuracy outside the US.",
  "pricing": {
-  "status": "quote_only",
-  "entry_price": null,
-  "entry_price_terms": null,
+  "status": "public",
+  "entry_price": "$3,000",
+  "entry_price_terms": "Teams · “Starting at $3K per year” for the GTM One Teams package, unlimited users, paid as a credit package or unmetered",
   "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "Sales-gated, re-verified on 2026-10-08: the pricing page now loads and names the packages (Sales: Professional, Copilot Advanced and Copilot Enterprise; Marketing: Demand with 75K included credits, ABM Lite, and ABM Enterprise with 150K included credits) but prints no amount, only a form to request pricing. There is no free plan; the Sales tiers carry a free-trial sign-up, the Marketing packages a demo. ZoomInfo's licence terms say the agreement is not cancellable and runs until it expires; the term itself is set in your order form. Contracts typically start around $15k and the median runs near $32k a year, climbing once seats, credits and add-ons (intent data, international coverage) stack up — but those are third-party figures, not ZoomInfo's, and every deal is negotiated annually. Expect a multi-year push and price the credits, not just the seats.",
-  "verified_at": "2026-10-08",
+  "notes": "Re-verified on 2026-12-14 on zoominfo.com/pricing and zoominfo.com/llms.txt: ZoomInfo now prints a starting price. The pricing page sells GTM One in two packages. Teams is “Starting at $3K per year”, so $3,000 a year is the published floor. Enterprise is “Talk to sales” and adds auto-provisioning (SCIM), Data Passport Control, a security review, priority onboarding, 3 custom intent topics and a higher API rate limit. Both packages have unlimited users; the FAQ says “GTM One has unlimited users, so seats aren’t what you buy.” You choose how you pay: a credit package (ZoomInfo credits for the data you add, Workflow credits for agents and automation, one shared pool, and “If credits run out, tasks pause”) or unmetered, “Sized to your team” under a fair use policy. A contact or company is paid for once and stays free to view, update and sync for 12 months. The $3K is a floor: the page does not say how many credits it includes, and your actual quote still comes from sales. Teams carries a free trial, Enterprise a demo, and there is no free plan for GTM One. GTM.ai, the API, MCP and CLI layer for developers, is free to start with 1,000 data credits and 1,000 AI credits (llms.txt). The llms.txt also says existing customers stay on their current contract and that ZoomInfo Sales, Marketing, Operations and Chorus are still sold. ZoomInfo's licence terms say the agreement is not cancellable and runs until it expires; the term itself is set in your order form. Historical: on 8 October 2026 the page named Professional, Copilot Advanced and Copilot Enterprise plus the Demand, ABM Lite and ABM Enterprise packages without any amount, and Vendr buyer data from August 2026 put entry contracts under that packaging near $14,995 a year.",
+  "verified_at": "2026-12-14",
   "source_url": null,
-  "schema_offer": null,
-  "source_quotes": null,
+  "schema_offer": {
+   "price": 3000.0,
+   "currency": "USD",
+   "description": "Teams, “Starting at $3K per year” for the GTM One Teams package, unlimited users, paid as a credit package or unmetered; the credit allowance at that floor is not published and the quote comes from sales; Enterprise is talk to sales (read 14 Dec 2026). Read on the vendor's own pricing page on 2026-12-14.",
+   "page": "https://marketingandsalessoftware.com/zoominfo-review.html"
+  },
+  "source_quotes": [
+   {
+    "field": "price",
+    "plan": "Teams vanaf",
+    "quote": "Teams packages start at $3K per year.",
+    "source_url": "https://www.zoominfo.com/pricing",
+    "read_on": "2026-12-11"
+   }
+  ],
   "recent_change": null,
   "price_history": null
  },
@@ -29,24 +42,10 @@
  "free_plan_evidence": null,
  "cost_traps": [
   {
-   "id": "quote_only",
-   "label": "Quote-only pricing",
-   "evidence": "No published price: sales-gated; the pricing page lists packages without amounts and has no free plan (read 8 Oct 2026)",
-   "verified_at": "2026-10-08",
-   "source_url": null
-  },
-  {
    "id": "usage_metered",
    "label": "Usage-metered",
-   "evidence": "Sales-gated, re-verified on 2026-10-08: the pricing page now loads and names the packages (Sales: Professional, Copilot Advanced and Copilot Enterprise; Marketing: Demand with 75K included credits, ABM Lite, and ABM Enterprise with 150K included credits) but prints no amount, only a form to request pricing.",
-   "verified_at": "2026-10-08",
-   "source_url": null
-  },
-  {
-   "id": "addons_extra",
-   "label": "Key features are paid add-ons",
-   "evidence": "Contracts typically start around $15k and the median runs near $32k a year, climbing once seats, credits and add-ons (intent data, international coverage) stack up — but those are third-party figures, not ZoomInfo's, and every deal is negotiated annually.",
-   "verified_at": "2026-10-08",
+   "evidence": "Both packages have unlimited users; the FAQ says “GTM One has unlimited users, so seats aren’t what you buy.” You choose how you pay: a credit package (ZoomInfo credits for the data you add, Workflow credits for agents and automation, one shared pool, and “If credits run out, tasks pause”) or unmetered, “Sized to your team” under a fair use policy.",
+   "verified_at": "2026-12-14",
    "source_url": null
   }
  ],
@@ -81,7 +80,6 @@
   "growth": null
  },
  "unknowns": [
-  "Pricing status is 'quote_only': no single public entry price.",
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
@@ -89,19 +87,13 @@
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
-  "price": "read",
+  "price": "quoted",
   "free_trial": "being_verified",
   "refund": "being_verified"
  },
  "status_page": null,
  "task_evidence": null,
  "open_questions": [
-  {
-   "question_id": "zoominfo:public_price",
-   "key": "public_price",
-   "question": "Can you publish a price, or a starting price, for the plans that are quote-only?",
-   "status": "open"
-  },
   {
    "question_id": "zoominfo:cancellation_terms",
    "key": "cancellation_terms",

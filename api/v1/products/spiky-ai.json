@@ -313,7 +313,28 @@
     ],
     "switch_points": [],
     "conflicts": [],
-    "unknowns": []
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Billing page: CURRENT PLAN Trial, Renewal Date Not Available; Pro and the other paid plans each have a Select Plan button.",
+      "claim_source": "https://app.spiky.ai/",
+      "claim_read_on": "2026-12-14",
+      "observed": "Selecting Pro during the trial opened a checkout with Total due today $29.00/month, so the trial does not roll into a paid plan: upgrading asks for payment at once.",
+      "observed_on": "2026-12-14",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/spiky-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Trial, then Pro monthly",
+      "comparability": "Same account and same session as the billing page reading.",
+      "status": "confirmed",
+      "buying_consequence": "You can test the trial without a card, but moving to Pro means paying $29.00 per month straight away.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": "2026-12-15",
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/spiky-ai-review.html"
+     }
+    ]
    },
    "monthly": {
     "product_id": "spiky-ai",
@@ -505,15 +526,35 @@
     ],
     "switch_points": [],
     "conflicts": [],
-    "unknowns": []
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Billing page: CURRENT PLAN Trial, Renewal Date Not Available; Pro and the other paid plans each have a Select Plan button.",
+      "claim_source": "https://app.spiky.ai/",
+      "claim_read_on": "2026-12-14",
+      "observed": "Selecting Pro during the trial opened a checkout with Total due today $29.00/month, so the trial does not roll into a paid plan: upgrading asks for payment at once.",
+      "observed_on": "2026-12-14",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/spiky-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Trial, then Pro monthly",
+      "comparability": "Same account and same session as the billing page reading.",
+      "status": "confirmed",
+      "buying_consequence": "You can test the trial without a card, but moving to Pro means paying $29.00 per month straight away.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": "2026-12-15",
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/spiky-ai-review.html"
+     }
+    ]
    }
   }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
-  "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
+  "Tested on 2026-12-14; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -521,6 +562,114 @@
   "refund": "being_verified"
  },
  "status_page": null,
+ "measured": {
+  "support": null,
+  "onboarding": null,
+  "inbox": null,
+  "invites": null,
+  "entry_exit": {
+   "signup": {
+    "screens": "not_tested",
+    "card_required": "not_tested",
+    "call_required": "not_tested",
+    "observed_on": null,
+    "evidence_url": null
+   },
+   "cancel": {
+    "screens": "not_tested",
+    "call_required": "not_tested",
+    "observed_on": null,
+    "evidence_url": null
+   }
+  },
+  "tested_on": "2026-12-14",
+  "tested_by": "Our team; actor, account and scope are documented in the review.",
+  "review_url": "https://marketingandsalessoftware.com/spiky-ai-review.html",
+  "method": [],
+  "claims": [
+   {
+    "claim": "Billing page: CURRENT PLAN Trial, Renewal Date Not Available; Pro and the other paid plans each have a Select Plan button.",
+    "claim_source": "https://app.spiky.ai/",
+    "claim_read_on": "2026-12-14",
+    "observed": "Selecting Pro during the trial opened a checkout with Total due today $29.00/month, so the trial does not roll into a paid plan: upgrading asks for payment at once.",
+    "observed_on": "2026-12-14",
+    "evidence": {
+     "label": "Our test observations",
+     "url": "https://marketingandsalessoftware.com/spiky-ai-review.html#claim-vs-measured"
+    },
+    "plan": "Trial, then Pro monthly",
+    "comparability": "Same account and same session as the billing page reading.",
+    "status": "confirmed",
+    "buying_consequence": "You can test the trial without a card, but moving to Pro means paying $29.00 per month straight away.",
+    "buyer_direction": "neutral",
+    "claim_changed_on": "2026-12-15"
+   }
+  ],
+  "exit_test": {
+   "run_date": "2026-12-14",
+   "what": "A Spiky.ai trial on 14 December 2026, used in the web app only. We uploaded our own made up English sales call (5 minutes 5 seconds, m4a) through Manual Upload, without connecting a calendar or meeting app. The analysis was ready about 3 to 4 minutes after Submit. It gave a summary, four action items with time codes, a transcript with speaker labels, coaching scores for the rep, and an Ask Scribe box that answered a coaching question. The summary and action items carried every key fact we planted, and Ask Scribe gave usable coaching advice.",
+   "first_import": null,
+   "file_inspected": false,
+   "reimport_tested": false,
+   "awkward": "Uploads under four minutes are refused with 'Invalid file: Video duration is too short' (image 02); the upload window does not state the minimum and says Video for audio files. Cancel Plan during the trial only gave 'Something went wrong' (image 07). In the transcript, a competitor name and two other names were misheard, a few short answers sat under the wrong speaker, and two voices became three speakers named Member 1 to 3.",
+   "friction": {
+    "export_route": "A Download Transcript button is offered; we did not use it.",
+    "format": "No file was downloaded.",
+    "reimport": "Not applicable.",
+    "cancellation": "Cancel Plan gave 'Something went wrong' on one attempt; no card is on file and the trial end date is not shown."
+   },
+   "not_tested": [
+    "Calendar, Zoom and Google Meet links and the Scribe meeting bot",
+    "Live coaching during a call, and the CRM and Slack integrations",
+    "Downloading or exporting the transcript",
+    "Paying, and a working cancel route",
+    "Support and team invites"
+   ],
+   "available_fields": [],
+   "not_offered": [],
+   "export_evidence": null,
+   "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+   "evidence_url": "https://marketingandsalessoftware.com/spiky-ai-review.html#exit-test"
+  },
+  "facts": {
+   "trial_requires_card": {
+    "value": "not_tested",
+    "basis": "No explicit observation in the public evidence.",
+    "observed_on": "2026-12-14",
+    "evidence_url": "https://marketingandsalessoftware.com/spiky-ai-review.html#hands-on"
+   },
+   "trial_duration_confirmed": {
+    "value": "not_tested",
+    "basis": "No explicit observation in the public evidence.",
+    "observed_on": "2026-12-14",
+    "evidence_url": "https://marketingandsalessoftware.com/spiky-ai-review.html#hands-on"
+   },
+   "export_file_inspected": {
+    "value": false,
+    "basis": "A Spiky.ai trial on 14 December 2026, used in the web app only. We uploaded our own made up English sales call (5 minutes 5 seconds, m4a) through Manual Upload, without connecting a calendar or meeting app. The analysis was ready about 3 to 4 minutes after Submit. It gave a summary, four action items with time codes, a transcript with speaker labels, coaching scores for the rep, and an Ask Scribe box that answered a coaching question. The summary and action items carried every key fact we planted, and Ask Scribe gave usable coaching advice. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+    "observed_on": "2026-12-14",
+    "evidence_url": "https://marketingandsalessoftware.com/spiky-ai-review.html#exit-test"
+   },
+   "export_reimport_tested": {
+    "value": false,
+    "basis": "A Spiky.ai trial on 14 December 2026, used in the web app only. We uploaded our own made up English sales call (5 minutes 5 seconds, m4a) through Manual Upload, without connecting a calendar or meeting app. The analysis was ready about 3 to 4 minutes after Submit. It gave a summary, four action items with time codes, a transcript with speaker labels, coaching scores for the rep, and an Ask Scribe box that answered a coaching question. The summary and action items carried every key fact we planted, and Ask Scribe gave usable coaching advice. A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product.",
+    "observed_on": "2026-12-14",
+    "evidence_url": "https://marketingandsalessoftware.com/spiky-ai-review.html#exit-test"
+   },
+   "export_direct_download": {
+    "value": "not_tested",
+    "basis": "No explicit observation in the public evidence.",
+    "observed_on": "2026-12-14",
+    "evidence_url": "https://marketingandsalessoftware.com/spiky-ai-review.html#hands-on"
+   },
+   "marketing_emails_14d": {
+    "value": "not_tested",
+    "basis": "No complete unambiguous 14-day inbox observation available.",
+    "observed_on": "2026-12-14",
+    "evidence_url": null
+   }
+  }
+ },
  "task_evidence": null,
  "open_questions": [
   {

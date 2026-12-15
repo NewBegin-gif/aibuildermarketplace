@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2026-12-13T00:38:54Z",
+ "built_at": "2026-12-15T07:17:01Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -1529,6 +1529,68 @@
    "time_status_at_build": "no_deadline_known"
   },
   {
+   "offer_id": "payrewards-reader-offer",
+   "product_id": "payrewards",
+   "product": "PayRewards",
+   "offer_type": "extra_credits",
+   "type_label": "Extra credits",
+   "benefit": "10,000 bonus KrisFlyer miles for $5,000 in bills paid within 30 days",
+   "duration": "One-time bonus",
+   "code": "KF10",
+   "claim_mechanism": "code",
+   "claim_steps": "Enter KF10 under \"Have an offer or referral code?\" when you register; it cannot be added after sign-up. Link a KrisFlyer account and pay $5,000 in business bills within 30 days.",
+   "limits": [
+    "New US businesses only, one per business",
+    "Sign-up between 1 December 2026 and 31 January 2027",
+    "Fees count toward the $5,000; miles arrive within six weeks of the 30 days ending",
+    "Cannot be combined with other offers, per PayRewards"
+   ],
+   "eligibility": {
+    "customer": "new",
+    "plans": null,
+    "billing": null,
+    "regions": [
+     "US"
+    ]
+   },
+   "structure": {
+    "kind": "credits",
+    "note": "Airline miles, not a cash saving"
+   },
+   "starts_at": null,
+   "expires_at": "2027-02-01T11:59:59Z",
+   "expires_as_stated": "31 Jan 2027 (the vendor gave no time or time zone)",
+   "evidence": {
+    "kind": "vendor_in_writing",
+    "by": "Devon Cameron, PayRewards (PartnerStack message of 14 December 2026; matches payrewards.com/earn-krisflyer-miles/)",
+    "summary": "Confirmed in writing by Devon Cameron, PayRewards (PartnerStack message of 14 December 2026; matches payrewards.com/earn-krisflyer-miles/), 14 Dec 2026"
+   },
+   "confirmed_at": "2026-12-14",
+   "checked_at": "2026-12-14",
+   "verification_status": "vendor_confirmed",
+   "checkout_tested_at": null,
+   "stacking": "no",
+   "exclusive_to_our_readers": false,
+   "published_by_vendor": true,
+   "post_offer_price": null,
+   "terms": "10,000 bonus Singapore Airlines KrisFlyer miles with the code KF10, for new US businesses that sign up between 1 December 2026 and 31 January 2027, link a KrisFlyer account and pay $5,000 in business bills through PayRewards within 30 days of signing up (fees count). Enter the code under \"Have an offer or referral code?\" when you register; it cannot be added afterwards. One offer per business, and PayRewards says it cannot be combined with other offers. PayRewards sent us this offer in writing on 14 December 2026 and its offer page shows the same terms. We have not claimed the miles ourselves.",
+   "handoff_url": "https://payrewards.com",
+   "affiliate": false,
+   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
+   "test_before_you_pay": "Check that KF10 is in the registration form and that your KrisFlyer account is linked before you pay.",
+   "trial_kit": null,
+   "site_membership": [
+    "aibm",
+    "osm"
+   ],
+   "shown_on": [
+    "https://aibuildermarketplace.com/deals/#q=payrewards",
+    "https://officesoftwaremarketplace.com/deals.html#q=payrewards"
+   ],
+   "version": "c902c4e582",
+   "time_status_at_build": "active"
+  },
+  {
    "offer_id": "pepys-reader-offer",
    "product_id": "pepys",
    "product": "Pepys",
@@ -1702,64 +1764,6 @@
     "https://aibuildermarketplace.com/deals/#q=playout"
    ],
    "version": "c5848d51c8",
-   "time_status_at_build": "active"
-  },
-  {
-   "offer_id": "quicksigner-reader-offer",
-   "product_id": "quicksigner",
-   "product": "QuickSigner",
-   "offer_type": "price_discount",
-   "type_label": "Price discount",
-   "benefit": "5% off the first payment",
-   "duration": "First payment only",
-   "code": "AIBUILDER5",
-   "claim_mechanism": "code",
-   "claim_steps": "Enter AIBUILDER5 in the promo code field at checkout.",
-   "limits": [
-    "New customers only, one use per customer",
-    "Any QuickSigner plan, first order only"
-   ],
-   "eligibility": {
-    "customer": "new",
-    "plans": null,
-    "billing": null,
-    "regions": null
-   },
-   "structure": {
-    "kind": "first_billing",
-    "percent": 5
-   },
-   "starts_at": null,
-   "expires_at": "2027-07-01T04:59:00Z",
-   "expires_as_stated": "30 Jun 2027, 23:59 -05 (04:59 UTC, 06:59 Amsterdam)",
-   "evidence": {
-    "kind": "vendor_in_writing",
-    "by": "Adrian Ionescu, QuickSigner",
-    "summary": "Confirmed in writing by Adrian Ionescu, QuickSigner, 13 Nov 2026"
-   },
-   "confirmed_at": "2026-11-13",
-   "checked_at": "2026-11-13",
-   "verification_status": "vendor_confirmed",
-   "checkout_tested_at": null,
-   "stacking": "unknown",
-   "exclusive_to_our_readers": true,
-   "published_by_vendor": false,
-   "post_offer_price": "Standard rate afterwards",
-   "terms": "5% off the first payment on any QuickSigner plan with the code AIBUILDER5, for new customers on their first order (one use per customer), entered in the promo code field at checkout. Valid until 30 June 2027, 23:59 UTC-5. QuickSigner sent us this code in writing on 13 November 2026.",
-   "handoff_url": "https://quicksigner.com",
-   "affiliate": false,
-   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
-   "test_before_you_pay": "Check at checkout that the total drops by 5% on the first payment, and that your plan and team size fit before the standard rate applies.",
-   "trial_kit": null,
-   "site_membership": [
-    "aibm",
-    "osm"
-   ],
-   "shown_on": [
-    "https://aibuildermarketplace.com/deals/#q=quicksigner",
-    "https://officesoftwaremarketplace.com/deals.html#q=quicksigner"
-   ],
-   "version": "3e0ffa0a9b",
    "time_status_at_build": "active"
   },
   {

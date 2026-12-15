@@ -80,16 +80,519 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "Sourcing seat",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "sourcing-free",
+     "name": "Gorilla Sourcing Free",
+     "model": "free",
+     "evidence": "Free $0 (browse and preview only, no invites)"
+    },
+    {
+     "id": "sourcing-core",
+     "name": "Gorilla Sourcing Core",
+     "model": "per_unit",
+     "annual_month": 74,
+     "monthly_status": "unknown",
+     "max_units": 1,
+     "evidence": "Core $74 a month per seat billed annually, with 500 invites per seat a month and 1 seat"
+    },
+    {
+     "id": "sourcing-plus",
+     "name": "Gorilla Sourcing Plus",
+     "model": "per_unit",
+     "annual_month": 134,
+     "monthly_status": "unknown",
+     "max_units": 5,
+     "evidence": "Plus $134 a month per seat billed annually, with 1,500 invites per seat a month and up to 5 seats"
+    }
+   ],
+   "not_computable": [
+    "Gorilla Assessments, the skills-testing product, is priced per account and by region (Core from $215 a month billed annually in the US and Canada, from $77 elsewhere; Plus from $520), with credits per candidate; those are from-prices and do not scale with seats, so this rule covers Gorilla Sourcing only."
+   ],
+   "notes": [
+    "The page says annual billing saves 25%, but its page text printed no monthly amounts on 12 December 2026, so the monthly rates are unknown."
+   ],
+   "rules_verified_at": "2026-12-15"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "testgorilla",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "Sourcing seat",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": 74.0,
+       "sourcing-plus": 134.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": 268.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": 402.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": 670.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Gorilla Assessments, the skills-testing product, is priced per account and by region (Core from $215 a month billed annually in the US and Canada, from $77 elsewhere; Plus from $520), with credits per candidate; those are from-prices and do not scale with seats, so this rule covers Gorilla Sourcing only."
+    ],
+    "measured": [
+     {
+      "claim": "from $215 /mo",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The text of the public pricing page, read while it loaded, gave Assessments Core from $215 per month and Plus from $520, billed annually. The dossier has Core from $77 a month billed annually and from $287 billed monthly. Neither amount was seen now; when the same page was shown in the browser it gave Core from EUR 66 and Plus from EUR 345.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/testgorilla-review.html#claim-vs-measured"
+      },
+      "plan": "Assessment Free and Sourcing Free; the plans were read in the app and on the pricing page; the payment details of Core were seen and closed",
+      "comparability": "The pricing page text in USD against the dossier line of $77 and $287; recorded as a vendor update dated 19 Nov 2026, not as a correction of the dossier.",
+      "status": "out_of_date",
+      "buying_consequence": "The dossier amounts do not match what we saw now, and the from price depends on the view; get the credit allowance and the price in writing before you buy.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Out of date",
+      "review_url": "https://officesoftwaremarketplace.com/testgorilla-review.html"
+     },
+     {
+      "claim": "from EUR 66 /mo",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The rendered pricing page and the plan window in the app both give Assessments Core at EUR 66 per month, per account, billed annually; in the app this is the 250 credits a year choice, EUR 792 billed annually.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/testgorilla-review.html#claim-vs-measured"
+      },
+      "plan": "Assessment Free and Sourcing Free; the plans were read in the app and on the pricing page; the payment details of Core were seen and closed",
+      "comparability": "Two euro views of the plan, the rendered page and the app, against each other; the USD text of the page was not the same.",
+      "status": "confirmed",
+      "buying_consequence": "The cheapest Core price is EUR 66 a month in euros, for 250 credits a year and a yearly contract.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/testgorilla-review.html"
+     },
+     {
+      "claim": "Switch to Pay annually to see our offering",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "With the switch on Pay monthly, Gorilla Assessments shows no price, only the 10 free credits a month and the line to switch to Pay annually to see the offering. A monthly price for Assessments, such as the $287 of the dossier, was not shown.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/testgorilla-review.html#claim-vs-measured"
+      },
+      "plan": "Assessment Free and Sourcing Free; the plans were read in the app and on the pricing page; the payment details of Core were seen and closed",
+      "comparability": "The monthly view of the plan window against the dossier amount for a monthly bill; the monthly offer may be gone or hidden, which was not tried further.",
+      "status": "out_of_date",
+      "buying_consequence": "You cannot see a monthly Assessments price in the app; Core is bought per year.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Out of date",
+      "review_url": "https://officesoftwaremarketplace.com/testgorilla-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "testgorilla",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "Sourcing seat",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "price_unknown_on_billing",
+       "sourcing-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "sourcing-free",
+      "cheapest_plan_name": "Gorilla Sourcing Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "sourcing-free": 0.0,
+       "sourcing-core": "not_eligible",
+       "sourcing-plus": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Gorilla Assessments, the skills-testing product, is priced per account and by region (Core from $215 a month billed annually in the US and Canada, from $77 elsewhere; Plus from $520), with credits per candidate; those are from-prices and do not scale with seats, so this rule covers Gorilla Sourcing only."
+    ],
+    "measured": [
+     {
+      "claim": "from $215 /mo",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The text of the public pricing page, read while it loaded, gave Assessments Core from $215 per month and Plus from $520, billed annually. The dossier has Core from $77 a month billed annually and from $287 billed monthly. Neither amount was seen now; when the same page was shown in the browser it gave Core from EUR 66 and Plus from EUR 345.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/testgorilla-review.html#claim-vs-measured"
+      },
+      "plan": "Assessment Free and Sourcing Free; the plans were read in the app and on the pricing page; the payment details of Core were seen and closed",
+      "comparability": "The pricing page text in USD against the dossier line of $77 and $287; recorded as a vendor update dated 19 Nov 2026, not as a correction of the dossier.",
+      "status": "out_of_date",
+      "buying_consequence": "The dossier amounts do not match what we saw now, and the from price depends on the view; get the credit allowance and the price in writing before you buy.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Out of date",
+      "review_url": "https://officesoftwaremarketplace.com/testgorilla-review.html"
+     },
+     {
+      "claim": "from EUR 66 /mo",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The rendered pricing page and the plan window in the app both give Assessments Core at EUR 66 per month, per account, billed annually; in the app this is the 250 credits a year choice, EUR 792 billed annually.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/testgorilla-review.html#claim-vs-measured"
+      },
+      "plan": "Assessment Free and Sourcing Free; the plans were read in the app and on the pricing page; the payment details of Core were seen and closed",
+      "comparability": "Two euro views of the plan, the rendered page and the app, against each other; the USD text of the page was not the same.",
+      "status": "confirmed",
+      "buying_consequence": "The cheapest Core price is EUR 66 a month in euros, for 250 credits a year and a yearly contract.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/testgorilla-review.html"
+     },
+     {
+      "claim": "Switch to Pay annually to see our offering",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "With the switch on Pay monthly, Gorilla Assessments shows no price, only the 10 free credits a month and the line to switch to Pay annually to see the offering. A monthly price for Assessments, such as the $287 of the dossier, was not shown.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/testgorilla-review.html#claim-vs-measured"
+      },
+      "plan": "Assessment Free and Sourcing Free; the plans were read in the app and on the pricing page; the payment details of Core were seen and closed",
+      "comparability": "The monthly view of the plan window against the dossier amount for a monthly bill; the monthly offer may be gone or hidden, which was not tried further.",
+      "status": "out_of_date",
+      "buying_consequence": "You cannot see a monthly Assessments price in the app; Core is bought per year.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Out of date",
+      "review_url": "https://officesoftwaremarketplace.com/testgorilla-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-19; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -665,9 +1168,15 @@
    "status": "open"
   },
   {
-   "question_id": "testgorilla:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "testgorilla:monthly_billing",
+   "key": "monthly_billing",
+   "question": "Which plans can be bought month to month, and at what price?",
+   "status": "open"
+  },
+  {
+   "question_id": "testgorilla:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Gorilla Assessments, the skills-testing product, is priced per account and by region (Core from $215 a month billed annually in the US and Canada, from $77 elsewhere; Plus from $520), with credits per candidate; those are from-prices and do not scale with seats, so this rule covers Gorilla Sourcing only. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

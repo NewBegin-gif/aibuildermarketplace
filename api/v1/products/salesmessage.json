@@ -18,12 +18,12 @@
   "plans": null,
   "plans_source": null,
   "notes": "(read 2026-11-23 on www.salesmessage.com/pricing, both billing modes, from the page's own tier data; earlier reads 8 August, 10 September, 13 October and 13 November 2026) Repriced since our 13 November reading. The Basic plan is gone: the page's own code says Basic is merged into Pro, so there is one self-serve plan, Pro, plus Enterprise, metered in message credits. A credits dropdown sets the price of Pro. Billed monthly: 500 credits a month $33, 1,000 $61, 2,500 $122, 5,000 $233, 7,500 $339 and 10,000 $450, then in 5,000-credit steps $650, $844, $1,028, $1,194, $1,356, $1,500, $1,633 and $1,756 for 50,000 credits a month. Annual billing is two months free: each tier costs ten times its monthly price for the year, so $330 for 500 credits a month (shown as $28 a month), $4,500 for 10,000 and $17,560 for 50,000. Against 13 November every step we can compare rose: 500 credits from $25 to $33 (+32%), 5,000 from $179 to $233 (+30%), 10,000 from $329 to $450 (+37%) and 50,000 from $1,499 to $1,756 (+17%). Enterprise is contact-for-pricing with custom credits, seats and numbers. Seats and numbers are still priced apart from the plan: the first seat is free and each additional seat is $10.00 a month or $100.00 a year; the first number is free and each additional number is $5.00 a month or $50.00 a year. The page defines the meter itself: SMS is 1 credit per 160 characters, MMS is 2 credits, calling is 1 credit a minute and call forwarding is 2 credits a minute. A 14-day free trial runs, and a 30-day money-back guarantee is offered, refunded less the message credits used. When we tried to sign up on 18 November 2026, the registration page required a credit card and a US mobile number before the account opened, under the line 'Try 14 days free, then just $61 per month'; on the 23 November ladder $61 is the monthly price of the 1,000-credit tier. We entered nothing and stopped there. The page publishes no per-credit overage rate, nor terms for taxes or country availability, so we quote none. Re-read 2026-12-09 on https://www.salesmessage.com/pricing. The pricing page still lists Pro from $33 monthly or $330 yearly for 500 credits a month. The 14 price steps in its tier data and the extra seat and number charges are unchanged. The November pricing update says carrier fees are passed through at cost.",
-  "verified_at": "2026-12-09",
+  "verified_at": "2026-12-16",
   "source_url": "https://www.salesmessage.com/pricing",
   "schema_offer": {
    "price": 33.0,
    "currency": "USD",
-   "description": "Pro (500 message credits a month), billed monthly; $330 a year billed annually (shown as $28 a month); Basic was merged into Pro in November 2026 and the credit tiers run to $1,756 a month for 50,000 credits. Read on the vendor's own pricing page on 2026-12-09.",
+   "description": "Pro (500 message credits a month), billed monthly; $330 a year billed annually (shown as $28 a month); Basic was merged into Pro in November 2026 and the credit tiers run to $1,756 a month for 50,000 credits. Read on the vendor's own pricing page on 2026-12-16.",
    "page": "https://zerotouchsupport.com/salesmessage-review.html"
   },
   "source_quotes": null,
@@ -37,14 +37,14 @@
    "id": "usage_metered",
    "label": "Usage-metered",
    "evidence": "The Basic plan is gone: the page's own code says Basic is merged into Pro, so there is one self-serve plan, Pro, plus Enterprise, metered in message credits.",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-16",
    "source_url": "https://www.salesmessage.com/pricing"
   },
   {
    "id": "annual_lock",
    "label": "Annual commitment",
    "evidence": "Annual billing is two months free: each tier costs ten times its monthly price for the year, so $330 for 500 credits a month (shown as $28 a month), $4,500 for 10,000 and $17,560 for 50,000.",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-16",
    "source_url": "https://www.salesmessage.com/pricing"
   }
  ],
@@ -73,16 +73,474 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "seat",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "pro-500",
+     "name": "Pro (500 message credits a month)",
+     "model": "flat",
+     "included_units": 1,
+     "monthly": 33,
+     "annual_year": 330,
+     "extra_unit": {
+      "monthly": 10,
+      "annual_year": 100
+     },
+     "evidence": "Billed monthly: 500 credits a month $33, 1,000 $61, 2,500 $122, 5,000 $233, 7,500 $339 and 10,000 $450, then in 5,000-credit steps $650, $844, $1,028, $1,194, $1,356, $1,500, $1,633 and $1,756 for 50,000 credits a month. Annual billing is two months free: each tier costs ten times its monthly price for the year, so $330 for 500 credits a month"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise is contact-for-pricing with custom credits, seats and numbers"
+    }
+   ],
+   "extra_evidence": "the first seat is free and each additional seat is $10.00 a month or $100.00 a year",
+   "notes": [
+    "The plan price is set by a credits dropdown, not by seats; this rule prices the smallest tier of 500 credits a month, shared by the whole account. Credits are used up by SMS (1 per 160 characters), MMS (2) and calling (1 a minute).",
+    "The first seat and first number are free; seats beyond the first add $10 a month or $100 a year each.",
+    "Re-read on salesmessage.com/pricing on 16 December 2026: the 14 tiers and the seat and number charges are unchanged."
+   ],
+   "not_computable": [
+    {
+     "text": "Larger credit tiers (1,000 to 50,000 credits a month, $61 to $1,756 billed monthly) depend on message and call volume, not on seats.",
+     "affects_cost": true
+    },
+    {
+     "text": "Each additional phone number costs $5 a month or $50 a year; numbers are not tied to seats.",
+     "affects_cost": true
+    },
+    {
+     "text": "Carrier fees are passed through at cost and the page publishes no per-credit overage rate.",
+     "affects_cost": true
+    }
+   ],
+   "rules_verified_at": "2026-12-16"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "salesmessage",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 27.5,
+      "billed": {
+       "amount": 330.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 27.5,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 35.83,
+      "billed": {
+       "amount": 430.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 35.83,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 44.17,
+      "billed": {
+       "amount": 530.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 44.17,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 60.83,
+      "billed": {
+       "amount": 730.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 60.83,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 102.5,
+      "billed": {
+       "amount": 1230.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 102.5,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 144.17,
+      "billed": {
+       "amount": 1730.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 144.17,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 185.83,
+      "billed": {
+       "amount": 2230.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 185.83,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 227.5,
+      "billed": {
+       "amount": 2730.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 227.5,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 435.83,
+      "billed": {
+       "amount": 5230.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 435.83,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 852.5,
+      "billed": {
+       "amount": 10230.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 852.5,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Larger credit tiers (1,000 to 50,000 credits a month, $61 to $1,756 billed monthly) depend on message and call volume, not on seats.",
+     "Each additional phone number costs $5 a month or $50 a year; numbers are not tied to seats.",
+     "Carrier fees are passed through at cost and the page publishes no per-credit overage rate."
+    ],
+    "measured": [
+     {
+      "claim": "Start my free trial",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The button on the registration page read Start my free trial, but the page required a credit card and a US mobile number before an account opened. Nothing was filled in, so the trial did not start.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/salesmessage-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was started; the registration page required a credit card and a US mobile number and nothing was entered",
+      "comparability": "One registration page seen once against the dossier line that a 14 day free trial runs; the dossier does not say whether a card or phone number is needed to start it.",
+      "status": "not_comparable",
+      "buying_consequence": "A card and a US mobile number are asked for before the trial starts. The 14-day trial is free and nothing is charged until it ends; Salesmsg says the checks are intentional, to keep spam and fraud signups off US carrier networks (told to us 25 Nov 2026).",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://zerotouchsupport.com/salesmessage-review.html"
+     },
+     {
+      "claim": "Try 14 days free, then just $61 per month",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The line above the button promised 14 days free and then $61 per month. We did not record which plan or how many credits the $61 belongs to, and no checkout screen was reached, so the amount could not be set against the plan prices.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/salesmessage-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was started; the registration page required a credit card and a US mobile number and nothing was entered",
+      "comparability": "A line on the registration page against a test that stopped before the account opened; no total, tax or stored cost rule was compared.",
+      "status": "not_testable",
+      "buying_consequence": "You cannot tell from our test what plan the $61 a month buys.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://zerotouchsupport.com/salesmessage-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "salesmessage",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "seat",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 33.0,
+      "billed": {
+       "amount": 33.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 33.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 43.0,
+      "billed": {
+       "amount": 43.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 43.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 53.0,
+      "billed": {
+       "amount": 53.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 53.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 73.0,
+      "billed": {
+       "amount": 73.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 73.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 123.0,
+      "billed": {
+       "amount": 123.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 123.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 173.0,
+      "billed": {
+       "amount": 173.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 173.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 223.0,
+      "billed": {
+       "amount": 223.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 223.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 273.0,
+      "billed": {
+       "amount": 273.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 273.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 523.0,
+      "billed": {
+       "amount": 523.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 523.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "pro-500",
+      "cheapest_plan_name": "Pro (500 message credits a month)",
+      "total_month": 1023.0,
+      "billed": {
+       "amount": 1023.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "pro-500": 1023.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Larger credit tiers (1,000 to 50,000 credits a month, $61 to $1,756 billed monthly) depend on message and call volume, not on seats.",
+     "Each additional phone number costs $5 a month or $50 a year; numbers are not tied to seats.",
+     "Carrier fees are passed through at cost and the page publishes no per-credit overage rate."
+    ],
+    "measured": [
+     {
+      "claim": "Start my free trial",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The button on the registration page read Start my free trial, but the page required a credit card and a US mobile number before an account opened. Nothing was filled in, so the trial did not start.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/salesmessage-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was started; the registration page required a credit card and a US mobile number and nothing was entered",
+      "comparability": "One registration page seen once against the dossier line that a 14 day free trial runs; the dossier does not say whether a card or phone number is needed to start it.",
+      "status": "not_comparable",
+      "buying_consequence": "A card and a US mobile number are asked for before the trial starts. The 14-day trial is free and nothing is charged until it ends; Salesmsg says the checks are intentional, to keep spam and fraud signups off US carrier networks (told to us 25 Nov 2026).",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://zerotouchsupport.com/salesmessage-review.html"
+     },
+     {
+      "claim": "Try 14 days free, then just $61 per month",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The line above the button promised 14 days free and then $61 per month. We did not record which plan or how many credits the $61 belongs to, and no checkout screen was reached, so the amount could not be set against the plan prices.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://zerotouchsupport.com/salesmessage-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was started; the registration page required a credit card and a US mobile number and nothing was entered",
+      "comparability": "A line on the registration page against a test that stopped before the account opened; no total, tax or stored cost rule was compared.",
+      "status": "not_testable",
+      "buying_consequence": "You cannot tell from our test what plan the $61 a month buys.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://zerotouchsupport.com/salesmessage-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-18; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -136,7 +594,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-15T02:18:04.083658Z",
+   "observed_at": "2026-12-16T02:18:03.383675Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -281,7 +739,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-15",
+    "observed_on": "2026-12-16",
     "evidence_url": null
    }
   }
@@ -397,9 +855,21 @@
    "status": "open"
   },
   {
-   "question_id": "salesmessage:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "salesmessage:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Larger credit tiers (1,000 to 50,000 credits a month, $61 to $1,756 billed monthly) depend on message and call volume, not on seats. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "salesmessage:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Each additional phone number costs $5 a month or $50 a year; numbers are not tied to seats. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "salesmessage:pricing_gap_3",
+   "key": "pricing_gap_3",
+   "question": "Our price check could not put a number on this part of the cost: Carrier fees are passed through at cost and the page publishes no per-credit overage rate. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

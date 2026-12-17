@@ -70,16 +70,319 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "unlimited",
+     "name": "Unlimited Plan",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 19.99,
+     "annual_year": 119.94,
+     "evidence": "Unlimited Plan is $19.99 a month, or $119.94 a year at a stated 50% saving"
+    }
+   ],
+   "notes": [
+    "A Shopify app billed per store; charges are in USD and recur every 30 days. The free trial is one day.",
+    "The free Development Stores tier is only for development and partner stores and is not modelled."
+   ],
+   "not_computable": [
+    "Development Stores (free) applies only to development and partner stores, with billing activated on upgrade."
+   ],
+   "rules_verified_at": "2026-12-17"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "tixel",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited Plan",
+      "total_month": 10.0,
+      "billed": {
+       "amount": 119.94,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "unlimited": 10.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "unlimited",
+      "to_plan": null,
+      "from_plan_name": "Unlimited Plan",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Development Stores (free) applies only to development and partner stores, with billing activated on upgrade."
+    ],
+    "measured": [
+     {
+      "claim": "Free plan available. Free trial available.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing says Free plan available and shows a Development Stores plan, Free, for development and partner stores. In our test (17 Nov 2026) the app on our development store offered only the Yearly and the Monthly Plan, and both needed a payment method.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tixel-review.html#claim-vs-measured"
+      },
+      "plan": "Annual Unlimited Plan approval screen, not approved, development store",
+      "comparability": "The free plan label on the listing against the plan screen in the app on a development store.",
+      "status": "contradicted",
+      "buying_consequence": "A development store cannot count on the free plan the listing names; in our test the app asked for a paid plan first.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/tixel-review.html"
+     },
+     {
+      "claim": "*Each store is entitled to a maximum of 1 trial days altogether.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The plan screen and both approval screens show a trial of one day, ending on 18 Nov.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tixel-review.html#claim-vs-measured"
+      },
+      "plan": "Annual Unlimited Plan approval screen, not approved, development store",
+      "comparability": "The trial line in the app against the trial end date on the Shopify screens.",
+      "status": "confirmed",
+      "buying_consequence": "The trial lasts one day, so there is little time to check the tracking before the first charge.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/tixel-review.html"
+     },
+     {
+      "claim": "$9.99/month (billed annually)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The yearly card in the app shows $9.99/month billed annually; Shopify charges $119,94 every year for it and the listing says $119.94/year, about $10 a month.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tixel-review.html#claim-vs-measured"
+      },
+      "plan": "Annual Unlimited Plan approval screen, not approved, development store",
+      "comparability": "The yearly card in the app against the yearly price on the listing.",
+      "status": "confirmed",
+      "buying_consequence": "The yearly plan costs $119.94 at once; the app shows it as $9.99 a month.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/tixel-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "tixel",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited Plan",
+      "total_month": 19.99,
+      "billed": {
+       "amount": 19.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "unlimited": 19.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "unlimited": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "unlimited",
+      "to_plan": null,
+      "from_plan_name": "Unlimited Plan",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Development Stores (free) applies only to development and partner stores, with billing activated on upgrade."
+    ],
+    "measured": [
+     {
+      "claim": "Free plan available. Free trial available.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The listing says Free plan available and shows a Development Stores plan, Free, for development and partner stores. In our test (17 Nov 2026) the app on our development store offered only the Yearly and the Monthly Plan, and both needed a payment method.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tixel-review.html#claim-vs-measured"
+      },
+      "plan": "Annual Unlimited Plan approval screen, not approved, development store",
+      "comparability": "The free plan label on the listing against the plan screen in the app on a development store.",
+      "status": "contradicted",
+      "buying_consequence": "A development store cannot count on the free plan the listing names; in our test the app asked for a paid plan first.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/tixel-review.html"
+     },
+     {
+      "claim": "*Each store is entitled to a maximum of 1 trial days altogether.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The plan screen and both approval screens show a trial of one day, ending on 18 Nov.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tixel-review.html#claim-vs-measured"
+      },
+      "plan": "Annual Unlimited Plan approval screen, not approved, development store",
+      "comparability": "The trial line in the app against the trial end date on the Shopify screens.",
+      "status": "confirmed",
+      "buying_consequence": "The trial lasts one day, so there is little time to check the tracking before the first charge.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/tixel-review.html"
+     },
+     {
+      "claim": "$9.99/month (billed annually)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The yearly card in the app shows $9.99/month billed annually; Shopify charges $119,94 every year for it and the listing says $119.94/year, about $10 a month.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/tixel-review.html#claim-vs-measured"
+      },
+      "plan": "Annual Unlimited Plan approval screen, not approved, development store",
+      "comparability": "The yearly card in the app against the yearly price on the listing.",
+      "status": "confirmed",
+      "buying_consequence": "The yearly plan costs $119.94 at once; the app shows it as $9.99 a month.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/tixel-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -100,7 +403,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-16T02:18:03.383675Z",
+   "observed_at": "2026-12-17T02:18:03.191792Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -281,7 +584,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-16",
+    "observed_on": "2026-12-17",
     "evidence_url": "https://marketingandsalessoftware.com/tixel-review.html#inbox-timeline"
    }
   }
@@ -435,9 +738,9 @@
    "status": "open"
   },
   {
-   "question_id": "tixel:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "tixel:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Development Stores (free) applies only to development and partner stores, with billing activated on upgrade. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

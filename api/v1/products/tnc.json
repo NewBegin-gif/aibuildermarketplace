@@ -110,15 +110,242 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 4.99,
+     "annual_year": 47.9,
+     "evidence": "Basic is $4.99 a month ($47.90 a year), Advanced $9.99 ($83.92) and Pro $14.99 ($89.94)"
+    },
+    {
+     "id": "advanced",
+     "name": "Advanced",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 9.99,
+     "annual_year": 83.92,
+     "evidence": "Basic is $4.99 a month ($47.90 a year), Advanced $9.99 ($83.92) and Pro $14.99 ($89.94)"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 14.99,
+     "annual_year": 89.94,
+     "evidence": "Basic is $4.99 a month ($47.90 a year), Advanced $9.99 ($83.92) and Pro $14.99 ($89.94)"
+    }
+   ],
+   "notes": [
+    "A Shopify app billed per store in USD, recurring every 30 days, with a 7 day free trial on each paid plan.",
+    "The ladder changed four times between August and November 2026; treat the amounts as the price on the read date.",
+    "The free Development Stores plan is for development and partner stores only and is not modelled."
+   ],
+   "not_computable": [
+    "Plus Plan for Shopify Plus merchants only ($19.99 a month or $167.92 a year in the vendor's own pricing article, not on the Shopify listing).",
+    "Development Stores (free) applies only to development and partner stores, with payment activated on upgrade."
+   ],
+   "rules_verified_at": "2026-12-17"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "tnc",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 3.99,
+      "billed": {
+       "amount": 47.9,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "basic": 3.99,
+       "advanced": 6.99,
+       "pro": 7.5
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "basic",
+      "to_plan": null,
+      "from_plan_name": "Basic",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Plus Plan for Shopify Plus merchants only ($19.99 a month or $167.92 a year in the vendor's own pricing article, not on the Shopify listing).",
+     "Development Stores (free) applies only to development and partner stores, with payment activated on upgrade."
+    ]
+   },
+   "monthly": {
+    "product_id": "tnc",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 4.99,
+      "billed": {
+       "amount": 4.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "basic": 4.99,
+       "advanced": 9.99,
+       "pro": 14.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "basic": "not_eligible",
+       "advanced": "not_eligible",
+       "pro": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "basic",
+      "to_plan": null,
+      "from_plan_name": "Basic",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Plus Plan for Shopify Plus merchants only ($19.99 a month or $167.92 a year in the vendor's own pricing article, not on the Shopify listing).",
+     "Development Stores (free) applies only to development and partner stores, with payment activated on upgrade."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -148,9 +375,15 @@
    "status": "open"
   },
   {
-   "question_id": "tnc:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "tnc:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Plus Plan for Shopify Plus merchants only ($19.99 a month or $167.92 a year in the vendor's own pricing article, not on the Shopify listing). Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "tnc:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Development Stores (free) applies only to development and partner stores, with payment activated on upgrade. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

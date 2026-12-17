@@ -68,16 +68,380 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "shipment a month",
+   "axis": "orders_per_month",
+   "plans": [
+    {
+     "id": "tiers",
+     "name": "Basic to Enterprise",
+     "model": "ladder",
+     "rungs": [
+      {
+       "units": 400,
+       "monthly": 10,
+       "annual_year": 96
+      },
+      {
+       "units": 2000,
+       "monthly": 45,
+       "annual_year": 432
+      },
+      {
+       "units": 9000,
+       "monthly": 150,
+       "annual_year": 1440
+      },
+      {
+       "units": 18000,
+       "monthly": 250,
+       "annual_year": 2400
+      }
+     ],
+     "evidence": "Basic $10 a month or $96 a year for 400 shipments a month, Standard $45 or $432 for 2,000, Advanced $150 or $1,440 for 9,000 and Enterprise $250 or $2,400 for 18,000"
+    }
+   ],
+   "overage": {
+    "monthly_per_unit": 0.05,
+    "evidence": "prints $0.05 per extra shipment on every tier"
+   },
+   "notes": [
+    "The axis counts shipments, not orders: one order can ship in more than one parcel.",
+    "The feature list is identical on all four tiers; the ladder sells shipment volume only.",
+    "Now listed on Shopify as Pinpath Order Tracking (Shark Byte, Inc). A limited-time 50% Mega Sale seen in the app on 18 November 2026 is not used here."
+   ],
+   "not_computable": [
+    "Overage on annual billing: the vendor prints $0.05 per extra shipment but does not say how it is billed on an annual plan.",
+    "Volume above 18,000 shipments a month: no published tier."
+   ],
+   "rules_verified_at": "2026-12-17"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "trackr",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "shipment a month",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 8.0,
+      "billed": {
+       "amount": 96.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 8.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 8.0,
+      "billed": {
+       "amount": 96.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 8.0
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 8.0,
+      "billed": {
+       "amount": 96.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 8.0
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 36.0,
+      "billed": {
+       "amount": 432.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 36.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 36.0,
+      "billed": {
+       "amount": 432.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 36.0
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 36.0,
+      "billed": {
+       "amount": 432.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 36.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 120.0,
+      "billed": {
+       "amount": 1440.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 120.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 200.0,
+      "billed": {
+       "amount": 2400.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 200.0
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "tiers": "not_eligible"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "tiers": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 10000,
+      "to_units": 20000,
+      "from_plan": "tiers",
+      "to_plan": null,
+      "from_plan_name": "Basic to Enterprise",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Overage on annual billing: the vendor prints $0.05 per extra shipment but does not say how it is billed on an annual plan.",
+     "Volume above 18,000 shipments a month: no published tier."
+    ]
+   },
+   "monthly": {
+    "product_id": "trackr",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "shipment a month",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 10.0,
+      "billed": {
+       "amount": 10.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 10.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 10.0,
+      "billed": {
+       "amount": 10.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 10.0
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 10.0,
+      "billed": {
+       "amount": 10.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 10.0
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 25.0,
+      "billed": {
+       "amount": 25.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 25.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 40.0
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 45.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 45.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 150.0,
+      "billed": {
+       "amount": 150.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 150.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "tiers",
+      "cheapest_plan_name": "Basic to Enterprise",
+      "total_month": 200.0,
+      "billed": {
+       "amount": 200.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "tiers": 200.0
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "tiers": "not_eligible"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "tiers": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 10000,
+      "to_units": 20000,
+      "from_plan": "tiers",
+      "to_plan": null,
+      "from_plan_name": "Basic to Enterprise",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Overage on annual billing: the vendor prints $0.05 per extra shipment but does not say how it is billed on an annual plan.",
+     "Volume above 18,000 shipments a month: no published tier."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -107,9 +471,15 @@
    "status": "open"
   },
   {
-   "question_id": "trackr:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "trackr:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Overage on annual billing: the vendor prints $0.05 per extra shipment but does not say how it is billed on an annual plan. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "trackr:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Volume above 18,000 shipments a month: no published tier. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

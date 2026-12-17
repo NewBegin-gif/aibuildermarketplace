@@ -13,7 +13,7 @@
  "pricing": {
   "status": "public",
   "entry_price": "$49",
-  "entry_price_terms": "per seat/mo billed annually ($65 monthly)",
+  "entry_price_terms": "per seat/mo billed annually ($65 monthly on our 1 Oct 2026 reading)",
   "from_price_usd_month": 49.0,
   "plans": [
    {
@@ -24,29 +24,24 @@
    {
     "name": "Basic",
     "price": "$49 per user/mo billed annually",
-    "includes": "$65 month to month; 30,000 credits per seat per year, granted upfront"
+    "includes": "$65 month to month (last read 1 October 2026); 30,000 credits per seat per year, granted upfront"
    },
    {
     "name": "Professional",
     "price": "$79 per user/mo billed annually",
-    "includes": "$99 month to month; 48,000 credits; the tier most teams land on"
+    "includes": "$99 month to month (last read 1 October 2026); 48,000 credits; the tier most teams land on"
    },
    {
     "name": "Organization",
-    "price": "$119 per user/mo billed annually",
-    "includes": "$149 month to month, three-seat minimum; 72,000 credits. Credit limits mean the effective cost often runs higher than the seat price"
+    "price": "Custom pricing, billed annually",
+    "includes": "Quote from sales with custom credits (read 17 December 2026); until our 1 October 2026 reading it was $119 per seat billed annually, $149 month to month, with a three-seat minimum"
    }
   ],
   "plans_source": "hand-curated from the vendor's pricing page",
-  "notes": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%. Organization carries a three-seat minimum, so it starts at $357/mo. Credit-based limits mean the effective cost often runs higher (re-verified 2026-10-01).",
-  "verified_at": "2026-10-01",
+  "notes": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing. Organization no longer has a list price: on 17 December 2026 its card read \"Custom Pricing billed annually\" with custom credits, where on 1 October it was $119 per seat ($149 monthly) with a three-seat minimum. Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119. Credit-based limits mean the effective cost often runs higher.",
+  "verified_at": "2026-12-17",
   "source_url": null,
-  "schema_offer": {
-   "price": 65.0,
-   "currency": "USD",
-   "description": "Basic per user, per month, billed month-to-month. From our pricing notes: “paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month” Read on the vendor's own pricing page on 2026-10-23.",
-   "page": "https://marketingandsalessoftware.com/apollo-review.html"
-  },
+  "schema_offer": null,
   "source_quotes": [
    {
     "field": "price",
@@ -60,20 +55,34 @@
   "price_history": null
  },
  "free_plan": true,
- "free_plan_evidence": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%.",
+ "free_plan_evidence": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat.",
  "cost_traps": [
   {
    "id": "per_seat",
    "label": "Per-seat pricing",
-   "evidence": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%.",
-   "verified_at": "2026-10-01",
+   "evidence": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat.",
+   "verified_at": "2026-12-17",
    "source_url": null
   },
   {
    "id": "usage_metered",
    "label": "Usage-metered",
-   "evidence": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%.",
-   "verified_at": "2026-10-01",
+   "evidence": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat.",
+   "verified_at": "2026-12-17",
+   "source_url": null
+  },
+  {
+   "id": "addons_extra",
+   "label": "Key features are paid add-ons",
+   "evidence": "Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119.",
+   "verified_at": "2026-12-17",
+   "source_url": null
+  },
+  {
+   "id": "annual_lock",
+   "label": "Annual commitment",
+   "evidence": "Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing.",
+   "verified_at": "2026-12-17",
    "source_url": null
   }
  ],
@@ -113,40 +122,40 @@
      "id": "free",
      "name": "Free",
      "model": "free",
-     "evidence": "A free plan (900 credits per seat per year, 2 sequences)"
+     "evidence": "A free plan (900 credits, 2 sequences)"
     },
     {
      "id": "basic",
      "name": "Basic",
      "model": "per_unit",
      "annual_month": 49,
-     "monthly": 65,
-     "evidence": "paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month"
+     "monthly_status": "unknown",
+     "evidence": "paid Basic $49 and Professional $79 per seat/mo billed annually"
     },
     {
      "id": "professional",
      "name": "Professional",
      "model": "per_unit",
      "annual_month": 79,
-     "monthly": 99,
-     "evidence": "paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month"
+     "monthly_status": "unknown",
+     "evidence": "paid Basic $49 and Professional $79 per seat/mo billed annually"
     },
     {
      "id": "organization",
      "name": "Organization",
-     "model": "per_unit",
-     "annual_month": 119,
-     "monthly": 149,
-     "min_units": 3,
-     "evidence": "paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month",
-     "min_evidence": "Organization carries a three-seat minimum, so it starts at $357/mo"
+     "model": "quote",
+     "evidence": "Organization no longer has a list price: on 17 December 2026 its card read \"Custom Pricing billed annually\" with custom credits"
     }
    ],
-   "notes": "Per-seat pricing; Organization bills at least three seats. The annual saving the page advertises is 24%.",
-   "not_computable": [
-    "Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes."
+   "notes": [
+    "Per-seat pricing billed annually, read 17 December 2026. Month-to-month rates were last read on 1 October 2026 and are not used here as a current price.",
+    "The page still advertises a 24% saving on annual billing."
    ],
-   "rules_verified_at": "2026-10-23"
+   "not_computable": [
+    "Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes.",
+    "Team add-ons (Inbound, Advanced Dialer) are priced per team, not per seat, and are not added here."
+   ],
+   "rules_verified_at": "2026-12-17"
   },
   "growth": {
    "annual": {
@@ -170,7 +179,7 @@
        "free": 0.0,
        "basic": 49.0,
        "professional": 79.0,
-       "organization": 357.0
+       "organization": "quote"
       }
      },
      {
@@ -187,7 +196,7 @@
        "free": 0.0,
        "basic": 98.0,
        "professional": 158.0,
-       "organization": 357.0
+       "organization": "quote"
       }
      },
      {
@@ -204,7 +213,7 @@
        "free": 0.0,
        "basic": 147.0,
        "professional": 237.0,
-       "organization": 357.0
+       "organization": "quote"
       }
      },
      {
@@ -221,7 +230,7 @@
        "free": 0.0,
        "basic": 245.0,
        "professional": 395.0,
-       "organization": 595.0
+       "organization": "quote"
       }
      },
      {
@@ -238,7 +247,7 @@
        "free": 0.0,
        "basic": 490.0,
        "professional": 790.0,
-       "organization": 1190.0
+       "organization": "quote"
       }
      },
      {
@@ -255,7 +264,7 @@
        "free": 0.0,
        "basic": 735.0,
        "professional": 1185.0,
-       "organization": 1785.0
+       "organization": "quote"
       }
      },
      {
@@ -272,7 +281,7 @@
        "free": 0.0,
        "basic": 980.0,
        "professional": 1580.0,
-       "organization": 2380.0
+       "organization": "quote"
       }
      },
      {
@@ -289,7 +298,7 @@
        "free": 0.0,
        "basic": 1225.0,
        "professional": 1975.0,
-       "organization": 2975.0
+       "organization": "quote"
       }
      },
      {
@@ -306,7 +315,7 @@
        "free": 0.0,
        "basic": 2450.0,
        "professional": 3950.0,
-       "organization": 5950.0
+       "organization": "quote"
       }
      },
      {
@@ -323,14 +332,15 @@
        "free": 0.0,
        "basic": 4900.0,
        "professional": 7900.0,
-       "organization": 11900.0
+       "organization": "quote"
       }
      }
     ],
     "switch_points": [],
     "conflicts": [],
     "unknowns": [
-     "Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes."
+     "Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes.",
+     "Team add-ons (Inbound, Advanced Dialer) are priced per team, not per seat, and are not added here."
     ],
     "measured": [
      {
@@ -411,9 +421,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 65.0,
-       "professional": 99.0,
-       "organization": 447.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -428,9 +438,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 130.0,
-       "professional": 198.0,
-       "organization": 447.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -445,9 +455,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 195.0,
-       "professional": 297.0,
-       "organization": 447.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -462,9 +472,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 325.0,
-       "professional": 495.0,
-       "organization": 745.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -479,9 +489,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 650.0,
-       "professional": 990.0,
-       "organization": 1490.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -496,9 +506,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 975.0,
-       "professional": 1485.0,
-       "organization": 2235.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -513,9 +523,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 1300.0,
-       "professional": 1980.0,
-       "organization": 2980.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -530,9 +540,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 1625.0,
-       "professional": 2475.0,
-       "organization": 3725.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -547,9 +557,9 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 3250.0,
-       "professional": 4950.0,
-       "organization": 7450.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      },
      {
@@ -564,16 +574,17 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": 6500.0,
-       "professional": 9900.0,
-       "organization": 14900.0
+       "basic": "price_unknown_on_billing",
+       "professional": "price_unknown_on_billing",
+       "organization": "quote"
       }
      }
     ],
     "switch_points": [],
     "conflicts": [],
     "unknowns": [
-     "Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes."
+     "Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes.",
+     "Team add-ons (Inbound, Advanced Dialer) are priced per team, not per seat, and are not added here."
     ],
     "measured": [
      {
@@ -806,7 +817,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-16T02:18:03.383675Z",
+   "observed_at": "2026-12-17T02:18:03.191792Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 2,
@@ -968,7 +979,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-16",
+    "observed_on": "2026-12-17",
     "evidence_url": null
    }
   }
@@ -1111,9 +1122,21 @@
    "status": "open"
   },
   {
+   "question_id": "apollo:monthly_billing",
+   "key": "monthly_billing",
+   "question": "Which plans can be bought month to month, and at what price?",
+   "status": "open"
+  },
+  {
    "question_id": "apollo:pricing_gap_1",
    "key": "pricing_gap_1",
    "question": "Our price check could not put a number on this part of the cost: Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "apollo:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Team add-ons (Inbound, Advanced Dialer) are priced per team, not per seat, and are not added here. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

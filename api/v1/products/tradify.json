@@ -20,7 +20,12 @@
   "notes": "Per user, per month, quoted in USD on tradifyhq.com/pricing and re-verified 2026-10-02: Lite $47, Pro $51 and Plus $61 per user, plus a Custom tier for large teams that is priced on request. The 14-day free trial includes all features. The Instant Website add-on is $12 a month. There is no free plan and no volume ladder published on the page — the per-user rate is flat within a plan. One thing to get right before you search: the product lives at tradifyhq.com. The shorter tradify.com is a parked holding page that reads \"Launching Soon\" and is not the vendor (checked 14 September 2026). Re-read on 28 November 2026 with a plain fetch of tradifyhq.com/pricing: Lite $47, Pro $51 and Plus $61 USD per user a month, Custom by request, Instant Website $12 a month on every plan, all unchanged.",
   "verified_at": "2026-11-28",
   "source_url": null,
-  "schema_offer": null,
+  "schema_offer": {
+   "price": 47.0,
+   "currency": "USD",
+   "description": "Lite per user, per month, billed month-to-month. From our pricing notes: “Lite $47, Pro $51 and Plus $61 per user” Read on the vendor's own pricing page on 2026-12-18.",
+   "page": "https://officesoftwaremarketplace.com/tradify-review.html"
+  },
   "source_quotes": [
    {
     "field": "free_trial",
@@ -89,16 +94,478 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "lite",
+     "name": "Lite",
+     "model": "per_unit",
+     "billing": "unspecified",
+     "monthly": 47,
+     "evidence": "Lite $47, Pro $51 and Plus $61 per user"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "per_unit",
+     "billing": "unspecified",
+     "monthly": 51,
+     "evidence": "Lite $47, Pro $51 and Plus $61 per user"
+    },
+    {
+     "id": "plus",
+     "name": "Plus",
+     "model": "per_unit",
+     "billing": "unspecified",
+     "monthly": 61,
+     "evidence": "Lite $47, Pro $51 and Plus $61 per user"
+    },
+    {
+     "id": "custom",
+     "name": "Custom",
+     "model": "quote",
+     "evidence": "plus a Custom tier for large teams that is priced on request"
+    }
+   ],
+   "addons": [
+    {
+     "id": "instant-website",
+     "label": "Instant Website",
+     "per": "account",
+     "price_month": 12,
+     "billing": "unspecified",
+     "evidence": "The Instant Website add-on is $12 a month"
+    }
+   ],
+   "notes": "The per-user rate is flat within a plan; the page names no billing term or volume ladder. 14-day free trial, no free plan.",
+   "rules_verified_at": "2026-12-18"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "tradify",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "lite": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "custom": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Free for 14 days",
+      "claim_source": "https://go.tradifyhq.com/signup",
+      "claim_read_on": "2026-10-29",
+      "observed": "Dashboard shows 14 Trial Days Left; checkout staff charges were inspected without confirming upgrade.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/tradify-review.html#claim-vs-measured"
+      },
+      "plan": "14-day trial",
+      "comparability": "Compared on the trial account on the signup day, with all features switched on.",
+      "status": "confirmed",
+      "buying_consequence": "Initial trial length matches; the final payment amount remains unknown.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/tradify-review.html"
+     },
+     {
+      "claim": "$47 USD per User/Month",
+      "claim_source": "https://www.tradifyhq.com/pricing",
+      "claim_read_on": "2026-10-29",
+      "observed": "Lite plan page shows $47 USD per User/Month; modal shows one login staff member at $47 and no-access staff at $10, quantity zero. Upgrade was not confirmed.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/tradify-review.html#claim-vs-measured"
+      },
+      "plan": "14-day trial",
+      "comparability": "Lite, one staff member with login, monthly in USD; we stopped before Upgrade, so tax and the final total were not shown.",
+      "status": "not_testable",
+      "buying_consequence": "Base staff charge matches; final tax-inclusive checkout total is unmeasured.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-10-30",
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/tradify-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "tradify",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 47.0,
+      "billed": {
+       "amount": 47.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 47.0,
+       "pro": 51.0,
+       "plus": 61.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 94.0,
+      "billed": {
+       "amount": 94.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 94.0,
+       "pro": 102.0,
+       "plus": 122.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 141.0,
+      "billed": {
+       "amount": 141.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 141.0,
+       "pro": 153.0,
+       "plus": 183.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 235.0,
+      "billed": {
+       "amount": 235.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 235.0,
+       "pro": 255.0,
+       "plus": 305.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 470.0,
+      "billed": {
+       "amount": 470.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 470.0,
+       "pro": 510.0,
+       "plus": 610.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 705.0,
+      "billed": {
+       "amount": 705.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 705.0,
+       "pro": 765.0,
+       "plus": 915.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 940.0,
+      "billed": {
+       "amount": 940.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 940.0,
+       "pro": 1020.0,
+       "plus": 1220.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 1175.0,
+      "billed": {
+       "amount": 1175.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 1175.0,
+       "pro": 1275.0,
+       "plus": 1525.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 2350.0,
+      "billed": {
+       "amount": 2350.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 2350.0,
+       "pro": 2550.0,
+       "plus": 3050.0,
+       "custom": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "lite",
+      "cheapest_plan_name": "Lite",
+      "total_month": 4700.0,
+      "billed": {
+       "amount": 4700.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "lite": 4700.0,
+       "pro": 5100.0,
+       "plus": 6100.0,
+       "custom": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Free for 14 days",
+      "claim_source": "https://go.tradifyhq.com/signup",
+      "claim_read_on": "2026-10-29",
+      "observed": "Dashboard shows 14 Trial Days Left; checkout staff charges were inspected without confirming upgrade.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/tradify-review.html#claim-vs-measured"
+      },
+      "plan": "14-day trial",
+      "comparability": "Compared on the trial account on the signup day, with all features switched on.",
+      "status": "confirmed",
+      "buying_consequence": "Initial trial length matches; the final payment amount remains unknown.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/tradify-review.html"
+     },
+     {
+      "claim": "$47 USD per User/Month",
+      "claim_source": "https://www.tradifyhq.com/pricing",
+      "claim_read_on": "2026-10-29",
+      "observed": "Lite plan page shows $47 USD per User/Month; modal shows one login staff member at $47 and no-access staff at $10, quantity zero. Upgrade was not confirmed.",
+      "observed_on": "2026-10-29",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/tradify-review.html#claim-vs-measured"
+      },
+      "plan": "14-day trial",
+      "comparability": "Lite, one staff member with login, monthly in USD; we stopped before Upgrade, so tax and the final total were not shown.",
+      "status": "not_testable",
+      "buying_consequence": "Base staff charge matches; final tax-inclusive checkout total is unmeasured.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-10-30",
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/tradify-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-10-29; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -248,7 +715,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-17T02:18:03.191792Z",
+   "observed_at": "2026-12-18T02:18:03.147728Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 0,
@@ -402,7 +869,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-17",
+    "observed_on": "2026-12-18",
     "evidence_url": null
    }
   }
@@ -524,12 +991,6 @@
    "question_id": "tradify:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "tradify:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

@@ -3263,6 +3263,170 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Insider Club",
+   "product_id": "insider-club",
+   "run_date": "15 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 15 December 2026 in a browser, on the Free plan, in a Shopify development store with the interface in English. We installed Insider Club from the Shopify App Store, followed its setup list until the forum showed on a store page, added the suggested categories, opened a new team post, looked at the plan comparison and the upgrade screen, and uninstalled the app.",
+   "findings": [
+    "Install: the Shopify install dialog asked for access to customer data (including sensitive data and device and activity data), staff and contributor data, and the right to view and edit store data such as customers, orders and the Online Store. It showed no plan screen, no card field and no terms box, and the app started on the Free plan.",
+    "Setup list: the app home opened with 'Set up your forum' and 7 tasks, from creating a community page template and adding the Forum block to publishing a welcome post. We did the theme template, the Forum block and the Community page, and we added the suggested categories.",
+    "Time to a visible forum: about 12 minutes from install to a forum on a store page, with three manual steps in the theme editor and the Pages screen. The page showed the heading Community twice, once as the page title and once as the forum title.",
+    "What the forum showed: a prompt to log in with a store account to post, like and reply, a search box, a sort order, and a category list with counts. Suggested categories were Announcements (team only), Questions, Product reviews and Help.",
+    "Plan limits we met: adding a subcategory is marked Growth only. In a new team post, photos, video, polls and products are Growth, and scheduling a post for later is Pro.",
+    "A team post: we opened New post and could not publish, because the category field is required and was a system list that our browser tool could not operate. The Publish button stayed grey. No post was published.",
+    "Prices in the app: Settings showed the plan as billed by Shopify on your Shopify invoice, and Compare plans listed Free at $0, Growth at $19.99 a month or $199 a year and Pro at $29.99 a month or $299 a year, with a 14 day trial on Growth and Pro.",
+    "Upgrade on a development store: Shopify's plan screen offered only Free, marked 'Free to test'. Growth and Pro were marked Not available, because plans cannot be selected while a store is in development, so we could not try the paid features.",
+    "Uninstall: Settings, Apps, Insider Club, Uninstall. The dialog said the app stops working, its data is deleted, and Shopify asks the developer within 48 hours to delete personal customer information. The forum block disappeared, but the empty Community page and the community template stayed in the store until we removed them."
+   ],
+   "not_tested": [
+    "customers posting and replying with a store account, because our store is password protected and we made no customer account",
+    "publishing a team post: the required category field was a system list that our browser tool could not operate, which is a limit of our tool and not a fault we found in the app",
+    "any paid plan or the 14 day trial, because Growth and Pro cannot be chosen on a development store",
+    "moderation of real posts, the appearance settings and the menu link, which are tasks 4 and 6 on the setup list",
+    "exporting forum data, support, and the deletion of personal customer data that the developer is asked to do within 48 hours of an uninstall"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "App Store listing: Growth and Pro have a 14-day free trial.",
+     "claim_source": "https://apps.shopify.com/insider-club-3",
+     "claim_read_on": "2026-12-15",
+     "observed": "On a development store Shopify's plan screen marks Growth and Pro as Not available; only Free can be chosen, so the paid features cannot be tried before the store goes live.",
+     "observed_on": "2026-12-15",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://marketingandsalessoftware.com/insider-club-review.html#claim-vs-measured"
+     },
+     "plan": "Free",
+     "comparability": "Same store and session as the listing reading.",
+     "status": "confirmed",
+     "buying_consequence": "Test the paid features during the 14-day trial on a live store, or ask the developer for access.",
+     "buyer_direction": "neutral",
+     "claim_changed_on": "2026-12-16"
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-12-15",
+    "what": "Insider Club on the Free plan in our Shopify development store on 15 December 2026. We followed the setup list until the forum showed on a store page, added the suggested categories, opened the upgrade screen and uninstalled the app.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "Setup is 7 tasks across the theme editor, pages and the app. The page showed the heading Community twice. After uninstall the empty Community page and its template stayed in the store.",
+    "friction": {
+     "export_route": "No export found.",
+     "format": "No file.",
+     "reimport": "Not applicable.",
+     "cancellation": "Uninstall removes the forum; the page and template stay."
+    },
+    "not_tested": [
+     "Customer posts and replies (store account login)",
+     "Growth and Pro features",
+     "Moderation of real posts",
+     "Appearance settings",
+     "Menu link"
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "export_evidence": null,
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Nereo",
+   "product_id": "nereo",
+   "run_date": "15 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the tests on 10, 11, 13 and 15 December 2026 in a browser, in an existing free Nereo account, with the interface in English. We turned our own drawn image into a clip with Image to Video, asked the Agent for a 6 second vertical ad, downloaded that ad as an MP4, read the monthly and yearly plans, opened the Mini checkout up to the payment fields without entering a card, and looked for a way to cancel and to delete the account. On 16 December 2026 we also sent four questions to Nereo support and got a written answer the same day.",
+   "findings": [
+    "Free credits: the account showed 12 credits on 10 December 2026, and the pricing FAQ says every new account receives 12 free starter credits. An Image to Video clip of 4 seconds at 480p cost 6 credits, so the 12 credits cover two short test clips. The credits left the balance when we pressed submit, not when the clip finished.",
+    "Image to Video: we uploaded our own drawn image of a bicycle on grass and asked for a slow roll with a camera push in. The default model was Seedance 2.0 Fast. The clip was ready in about 3 minutes and carried a watermark, which was switched on by default; the crown icon beside the switch marks removing it as a paid feature.",
+    "Agent: we asked in one sentence for a 6 second vertical ad for a small bicycle repair shop. After about 35 seconds the Agent showed a plan with two shots, said that nothing had run yet, quoted 11 credits and waited for our confirmation. The credits left the balance when we confirmed (16 to 5). The 6 second 9:16 clip at 720p was ready after 2 to 3 minutes, and the Agent said it had not watched the clip itself yet.",
+    "Quote against picker: the model picker listed Seedance 2 Mini at 0.75 credits a second, which is 4.5 credits for 6 seconds, but the Agent quoted 11. Our ad was 720p with sound and two shots, which may explain part of the gap, but we did not confirm that, so read the quote before you confirm.",
+    "Result: the final frame of the Agent clip showed a smiling mechanic giving a thumbs up next to a bike on a workbench in warm window light. We saw the chain repair only as a still frame and did not judge the motion frame by frame or listen to the audio.",
+    "Download: the Download button on the canvas saved the Agent clip as an MP4 of 4.2 MB at once, with no format choice. Its first frame had no watermark and no text.",
+    "Prices: on 15 December 2026 the pricing page listed Mini at $39 a month for 400 credits, Standard at $80 for 1,600 and Plus at $160 for 4,800, billed monthly. The yearly view showed $28, $56 and $112 a month, with Plus at $80 in a holiday sale that renews at $112. Every plan lists watermark free output, commercial usage rights and add on credit packs valid for 90 days.",
+    "Checkout: the Mini checkout on 15 December 2026 asked US$ 39.00 a month, shown as EUR 37.80 by default (1 USD = 0.9693 EUR) for a Netherlands billing address, with no tax or fee line before any card was entered. It asks for a card, Apple Pay, Link or Google Pay. We did not pay.",
+    "Cancel and delete: we had no subscription, so there was nothing to cancel, and on 15 December 2026 we found no button to delete the account in Membership, Billing or the account menu. The FAQ says you can cancel a subscription at any time from your account settings and keep access until the end of the billing period.",
+    "Support: we emailed four questions to support@nereo.io on 16 December 2026 at 08:09 Amsterdam time. A written answer to all four came at 14:21, after 6 hours 12 minutes."
+   ],
+   "not_tested": [
+    "any paid plan, so we cannot confirm from our own use that paid clips come without a watermark; Nereo support told us that new clips on Mini, Standard and Plus do",
+    "Text to Video and other models such as Veo and Kling: Text to Video asked 6 credits and we had 5 left",
+    "Skills, Upscale and Quote",
+    "team roles, API keys and the separate API site at api.nereo.io",
+    "deleting the account or a subscription, because we had no subscription and found no delete button",
+    "the length, resolution and audio of the downloaded file, and importing it into an editor",
+    "the sign up screens, because the account already existed"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "Pricing page: Mini $39.00 a month, billed monthly, cancel anytime.",
+     "claim_source": "https://www.nereo.io/pricing",
+     "claim_read_on": "2026-12-15",
+     "observed": "The Stripe checkout for Mini showed US$ 39.00 a month (EUR 37.80 by default) with no tax or fee line for a Netherlands billing address, before any card was entered.",
+     "observed_on": "2026-12-15",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://aibuildermarketplace.com/b2b/nereo-review/#claim-vs-measured"
+     },
+     "plan": "Mini monthly",
+     "comparability": "Same account and day as the pricing page reading.",
+     "status": "confirmed",
+     "buying_consequence": "The listed price is what the checkout asks before tax; the checkout opens in euros, so switch to USD to compare.",
+     "buyer_direction": "neutral",
+     "claim_changed_on": "2026-12-16"
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-12-15",
+    "what": "A free Nereo account between 10 and 15 December 2026. We made a clip from our own image, a 6 second ad with the Agent, downloaded the ad, opened the Mini checkout up to the payment fields and looked for a cancel and delete route.",
+    "first_import": null,
+    "file_inspected": true,
+    "reimport_tested": false,
+    "awkward": "No delete account button in Membership, Billing or the account menu. Free clips from Image to Video carry a watermark by default. The Agent quoted 11 credits for a clip the model picker priced lower.",
+    "friction": {
+     "export_route": "Download on each clip saves an MP4 at once, without a format choice.",
+     "format": "MP4, 4.2 MB for 6 seconds.",
+     "reimport": "Not tried.",
+     "cancellation": "No subscription; no delete button found."
+    },
+    "not_tested": [
+     "Paid plans and the watermark on paid clips",
+     "Text to Video and other models (6 credits needed, 5 left)",
+     "Skills",
+     "Team roles and API keys",
+     "Deleting the account"
+    ],
+    "came_along": [
+     "One generated video clip in MP4 format (4.2 MB)."
+    ],
+    "lost": [],
+    "export_evidence": {
+     "date": "2026-12-15",
+     "route": "Download on each clip saves an MP4 at once, without a format choice.",
+     "file": "MP4, 4.2 MB for 6 seconds.",
+     "sentence": null
+    },
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "DataForSEO",
    "product_id": "dataforseo",
    "run_date": "9 December 2026",
@@ -38199,6 +38363,34 @@
   },
   {
    "source": "session",
+   "product_name": "Momence",
+   "product_id": "momence",
+   "run_date": "17 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant tested Momence on 17 December 2026 in our own 14-day trial account, without a card and without a payment provider. We created a free online test class with a test teacher, opened its public booking page and read the membership settings without saving anything. No customer booked and nothing was paid.",
+   "findings": [
+    "A class needs a teacher and a location before it can be saved. The teacher form asks for an email address and at least one role; a physical location needs a real street address picked from the address menu, so we made the class online, which needs a stream link instead.",
+    "Creating a one-off class takes three steps: basic information, payment settings and additional settings. Payment settings offer paid or free, book now and pay later, a fixed or a customer-picked price, and payment plans.",
+    "The signup link opened a public booking page with the date, time, 'Online event', '10 of 10 spots left' and a Book Now button. We did not book.",
+    "Memberships can be a subscription, a package or an on-demand subscription. The subscription form has a fixed or customer-picked price, a tax rate, a joining fee and a payment plan option.",
+    "Billing showed no card on file and 'You haven't been billed.' The account showed no plan price during the trial, so ask Momence whether the fee is flat or a percentage of bookings."
+   ],
+   "not_tested": [
+    "a booking by a customer, check-in and the member app",
+    "payments: no payment provider connected and no card",
+    "a physical location, which needs a real street address",
+    "ClassPass and Gympass integrations, marketing and reports",
+    "the price after the trial"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Survicate",
    "product_id": "survicate",
    "run_date": "2026-10-29",
@@ -39631,7 +39823,7 @@
    "session_type": "hands_on",
    "what": "Tested by our team on 28 October 2026 on the free trial: we created the account and our AI assistant ran the test in our browser. We logged three time entries with known durations, set a billable rate, exported the reports, tried to import one export again and opened the upgrade without paying.",
    "findings": [
-    "Signing up at track.toggl.com put us in the new Toggl Focus app. After three onboarding screens a dialog said 'The whole product is unlocked for 31 days' and 'No credit card needed'; the pricing page we read on 25 October says a 30-day trial. The upgrade screen gave the trial end as November 28.",
+    "We tested the new Toggl, not Toggl Track: Toggl's own page on the differences says the new Toggl is what it used to call Toggl 2.0 and Toggl Focus. Signing up at track.toggl.com put us in that new app on focus.toggl.com. After three onboarding screens a dialog said 'The whole product is unlocked for 31 days' and 'No credit card needed'; the pricing page we read on 25 October says a 30-day trial. The upgrade screen gave the trial end as November 28.",
     "Our three entries (a 2m 18s timer, 15:00 and 1:30 by hand) added up to exactly 18m 48s in the report breakdown. The summary tiles rounded that to 19m, while the day header in the timer list showed 18m.",
     "A project with a $60 hourly rate turned the 15-minute entry into $15.00 and 79.79% billable, both correct. Billable rates are one of eight features the project view labels as unlocked by the Premium trial.",
     "The Time logs CSV kept all three entries to the second, with project, client and amount on the right row. The Summary CSV matches the screen when the report uses Breakdown by Project: 3:48 without a project and 15:00 on the test project. Under the default Breakdown by Member it listed all 0:18:48 under the project of the first entry, a project the screen did not show in that view (retest 19 November 2026). Every export format (PDF, CSV, XLSX) carries a paid-feature star.",
@@ -39680,7 +39872,7 @@
       "url": "https://officesoftwaremarketplace.com/toggl-review.html#claim-vs-measured"
      },
      "plan": "Premium trial in Toggl Focus",
-     "comparability": "No checkout reached; cost-rule comparison unavailable. In-app prices differ in product context from the older Track rule.",
+     "comparability": "We did not reach a checkout, so we could not compare the in-app price with the pricing page. The in-app prices differ from the older Toggl Track pricing rule.",
      "status": "not_testable",
      "buying_consequence": "Tax-inclusive price and final payment conditions remain unknown.",
      "buyer_direction": null,
@@ -39704,7 +39896,7 @@
     "not_tested": [
      "Completed reimport and subsequent export.",
      "Export on Free after trial expiry.",
-     "All official category-kit checks; a custom time-entry fixture was used."
+     "The standard checklist we use for this category; we used our own time-entry fixture instead."
     ],
     "came_along": [
      "Time logs retains all three entries, exact durations, start/stop times, project, client, billable flag and amount."
@@ -48617,7 +48809,7 @@
    "product_id": "activecampaign",
    "run_date": "2026-09-30",
    "session_type": "hands_on",
-   "what": "On 30 September 2026 we opened a new ActiveCampaign account on the 14-day free trial, which carries the Pro plan's features, and gave Active Intelligence 3.0: Wavelength ten tasks: a brand kit from our website, a campaign from one of our test pages (twice), a Dutch translation, an image, a welcome automation, a daily scheduled task, industry benchmarks and an automation health check. We checked every result against our own pages, saved before it read them.",
+   "what": "On 30 September 2026 we opened a new ActiveCampaign account on the 14-day free trial, which carries the Pro plan's features, and gave Active Intelligence 3.0: Wavelength ten tasks: a brand kit from our website, a campaign from one of our test pages (twice), a Dutch translation, an image, a welcome automation, a daily scheduled task, industry benchmarks and an automation health check. We checked every result against our own pages, saved before it read them. Our AI assistant conducted the browser test and drafted this review under editorial rules set by the site owner. The screenshots and results come from our own account. The AI features we tested belong to ActiveCampaign, not to us.",
    "findings": [
     "On the empty account it said plainly that there were no campaigns in the past 12 months and no sends to compare with benchmarks, instead of inventing a best performer or figures.",
     "Given one of our test pages, it wrote a complete campaign in about three minutes. All ten figures in it came from the page and none was added. The same prompt in a new conversation produced a different layout with one sentence the page does not support.",
@@ -56659,6 +56851,33 @@
     "export_evidence": null,
     "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
    },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "DocSend",
+   "product_id": "docsend",
+   "run_date": "18 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant tested DocSend in our own account on the Limited Trial. On 18 December 2026 we uploaded our own three-page PDF with one test word per page, shared it through a link without an email gate, opened that link as a visitor in a separate browser and compared DocSend's analytics with our own clock. On 13 December 2026 we tried the link options and read the plans.",
+   "findings": [
+    "Upload and link: the PDF went in by drag and drop and a share link took one click. Without an upgrade you can add a passcode, allow downloads and set an expiry date; email allow and block lists, NDA gating and watermarks are marked as paid.",
+    "Visitor view: all three pages showed the right test word. DocSend adds a fourth page after your document, an ad inviting the visitor to create a free DocSend account, so the counter read 1 / 4.",
+    "Tracking: about 2 minutes after our visit the owner page listed it as a Mac visitor, 1 minute 18 seconds, with the city and a bar chart of time per page: about 52, 10 and 13 seconds. Our own timing of the pauses was roughly 45 to 55, 10 and 10 to 15 seconds.",
+    "Upgrade wall: the Performance tab with average view time, visit totals, downloads and most viewed pages is locked on the trial ('Upgrade to get access to analytics on this page').",
+    "On 13 December the link on DocSend's own sample document showed 'Content not available' after a reload and in a new tab; our own PDF on 18 December loaded without that error."
+   ],
+   "not_tested": [
+    "a link that asks for an email before viewing",
+    "the download counter, new file versions, data rooms and NDA gating",
+    "the paid plans, support and cancelling",
+    "visits from a phone or from more than one visitor"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
    "in_catalog": true
   },
   {

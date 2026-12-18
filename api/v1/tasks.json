@@ -3263,6 +3263,37 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Ecto - Persistent Cart Sync",
+   "product_id": "ecto-persistent-cart-sync",
+   "run_date": "17 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed the app in a Shopify development store of ours on 14 December 2026. On 17 December 2026 we tested the cart sync itself on the vendor's own demo store, with one customer account signed in on two browsers. Nothing was paid and no card was entered.",
+   "findings": [
+    "Install: from the Shopify listing, no plan choice, no approve subscription screen and no card. The app opened in the admin about 15 seconds after the install click, with a checklist of 3 steps. The listing says the free development plan is on request, but we did not need to ask for it.",
+    "What the install asked for: the Shopify consent screen listed customer data, staff data and access to products, customers, orders and the Online Store.",
+    "Theme embed: we switched on the Ecto app embed in the theme editor and saved it. The storefront then loaded the Ecto script. We removed the app again the same day and nothing was charged.",
+    "Sync from device A to device B: with the same customer account on both, we added a snowboard on device A. The first cart page load on device B right after the change still said the cart was empty. After about 15 seconds and a reload, device B showed the snowboard.",
+    "Sync from device B to device A: we set the quantity to 2 on device B. After about 10 seconds and a reload, device A showed 2. The sync worked in both directions, but each time the new cart only appeared after a reload.",
+    "Guest cart: we signed out on device A and added a product as a guest. Device B, still signed in, kept only the signed in cart. A guest cart is not synced, which is what the vendor says too.",
+    "Vendor view: Ecto's founder wrote to us on 17 December 2026 that this is the intended behaviour. He also offered us the vendor's own video, which we show with that label."
+   ],
+   "not_tested": [
+    "'newest cart wins, never merge' when both devices change the cart at the same moment",
+    "clear cart on logout, which the listing puts on the paid plans, and cart history",
+    "checkout, because it is switched off on the demo store, so we did not see the cart empty after an order",
+    "sync speed without a manual reload, and on a phone",
+    "the paid plans at $15 and $35 a month, the 5 day trial and cancelling a plan",
+    "the open carts view, the B2B draft orders and the API, which the listing describes"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Insider Club",
    "product_id": "insider-club",
    "run_date": "15 December 2026",
@@ -11824,7 +11855,7 @@
    "what": "We created the account and our AI assistant ran the test in our browser. On 19 November 2026 the session tested Tradelle in the 7-day trial that we started with our card and a $1 trial fee. The trial ran on Starter at $49.99 a month. Product research worked within seconds, but each research tool allows 5 searches in the trial and nothing can be sold without a Shopify store. Cancelling took 4 steps with a 50% offer and ended access at once.",
    "findings": [
     "Text we checked: \"Your trial will end on November 26, 2026 and you will be charged $49.99\". What we saw: Subscriptions shows Tradelle Starter Monthly Plan $49.99 / month after a 7-day trial, and the Stripe portal shows a paid Trial Fee of $1; the dossier gives Starter at $49.99 a month and a 7-day trial for $1.",
-    "Text we checked: \"50 Product Imports/mo\". What we saw: The cancel page lists 50 Product Imports/mo for Lite, while the dossier, read from the pricing page, gives Lite 25 product imports a month.",
+    "Text we checked: \"50 Product Imports/mo\". What we saw: The cancel page lists 50 Product Imports/mo for Lite. On 19 November 2026 our research read 25 a month on the pricing page; on 18 December 2026 the pricing page lists 50 as well, so the difference is a later change on the pricing page, not an error in the cancel page.",
     "Text we checked: \"You will immediately lose access to Tradelle Starter\". What we saw: Confirm cancellation ended the subscription at once, during the trial, after a 50% offer and a reason form; no password was asked."
    ],
    "not_tested": [

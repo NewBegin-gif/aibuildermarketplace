@@ -3308,8 +3308,8 @@
     "Bonus credit: on 18 December 2026 the wallet activity showed Bonus Credits of $50, given by Monid for this review. The review text does not depend on it.",
     "Company data: datalegion /company/enrich/base returned HTTP 200 in 2.4 seconds and cost $0.01.",
     "Scraper: mrscraper /scrape/extract with a plain language prompt returned HTTP 200 in 11.3 seconds, cost $0.001 and gave 152 KB of output.",
-    "Errors: our first context.dev call put the url in the body and returned HTTP 400 VALIDATION_FAILED with a hint that url is a query parameter, at no cost. A page that does not exist returned 404 and still cost $0.001. The docs home page returned 200 in 3.4 seconds, cost $0.002 and gave 7 KB of markdown.",
-    "Balance: after all runs the balance was $50.988, about a cent and a half spent in total. The wallet showed the new balance only on the next read."
+    "Errors: our first context.dev call put the url in the body and returned HTTP 400 VALIDATION_FAILED with a hint that url is a query parameter, at no cost. A page that does not exist returned 404; its run record showed no cost, though the balance read afterwards was $0.001 lower. The docs home page returned 200 in 3.4 seconds, cost $0.002 and gave 7 KB of markdown.",
+    "Balance: after all runs the wallet read $50.988, against $51.000 of credit ($1 signup plus $50 from Monid). The prices on the run records do not add up to that drop and we could not reconcile the gap, so we give no total spend and no count of paid runs. The wallet showed the new balance only on the next read."
    ],
    "not_tested": [
     "the Monid CLI, the MCP connector and the skill file, because we called the REST API from our own script",
@@ -9326,7 +9326,7 @@
    "findings": [
     "Three signers cost one document: the counter went from 3 of 3 to 2 of 3 free documents left this month, and Review and send said Uses 1 of your 3 remaining free documents. One click on Place signature blocks put a signature, name and date for all three signers on page 1. Free workspaces can send each document to up to 10 recipients and to 25 in any 24 hours.",
     "A correction costs a new document. Correct and resend as new version made a new draft with the same blocks and said Uses 1 of your 2 remaining free documents. Both versions then stood on Waiting. Cancelling both left the counter at 1 of 3, so cancelling does not give the document back.",
-    "VerySecure palm scan can be ticked per signer on the free plan, but Review and send then says VerySecure requires a paid subscription. The box was unticked and no palm scan followed.",
+    "VerySecure palm scan can be ticked per signer on the free plan, but Review and send then says VerySecure requires a paid subscription. The box was unticked and no palm scan followed. Later vendor information (signthis.pro/plans, read 19 December 2026): one document per account includes palm verification for up to 4 signers; we did not test the scan, the signing or the sealed document.",
     "A signer needs no account. The invitation says No account is needed, the link is valid until 14 December and opens without a login. The signer can read the PDF before agreeing, and continuing does not sign it. The sender saw Opened, opened just now at once.",
     "The invitation landed in the Junk folder of our mailbox. The first invitations to made up plus addresses did not arrive (Accepted by mail service); our mailbox does not deliver plus addresses, which is a limit on our side."
    ],
@@ -12280,7 +12280,7 @@
      "plan": "Starter plan, 14-day trial, $97 a month after the trial",
      "comparability": "The billing text against the dossier trial rule.",
      "status": "confirmed",
-     "buying_consequence": "Cancel before 3 December if you do not want the first charge.",
+     "buying_consequence": "Cancel before your own 14-day trial ends if you do not want the first charge.",
      "buyer_direction": "neutral",
      "claim_changed_on": null
     },

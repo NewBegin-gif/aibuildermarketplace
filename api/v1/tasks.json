@@ -3263,6 +3263,39 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Monid",
+   "product_id": "monid",
+   "run_date": "18 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant tested Monid on 12 and 18 December 2026 by calling its REST API from our own server with a small script and our own key. We read the balance, searched the catalog, inspected an endpoint, and ran four paid calls on three providers. On 18 December 2026 Monid added $50 of bonus test credit to our workspace for this review. We did not install the CLI, the MCP connector or the skill file, and we paid nothing ourselves.",
+   "findings": [
+    "Signup credit: the new workspace showed $1.00 of signup credit on 12 December 2026, no card was asked, and auto reload was off with the note 'Add a card to enable auto reload'.",
+    "Discover: asking for a web search tool returned ranked endpoints with price, health and tags. Examples were Parallel /search at $0.001 a call in fast mode, Keenable /v1/search at $0.004 with a free promo variant limited to 5 a minute and 30 a day, and Search1API /search at $0.001. Discover, inspect and balance calls cost nothing.",
+    "First run: Parallel /search finished in about 1.2 seconds with URLs, titles and markdown excerpts and cost $0.001. The wallet page showed $1.00 because it rounds, so the real balance was $0.999.",
+    "Time to first result: about 3 minutes from the account to the first paid result, with a script that already existed.",
+    "Bonus credit: on 18 December 2026 the wallet activity showed Bonus Credits of $50, given by Monid for this review. The review text does not depend on it.",
+    "Company data: datalegion /company/enrich/base returned HTTP 200 in 2.4 seconds and cost $0.01.",
+    "Scraper: mrscraper /scrape/extract with a plain language prompt returned HTTP 200 in 11.3 seconds, cost $0.001 and gave 152 KB of output.",
+    "Errors: our first context.dev call put the url in the body and returned HTTP 400 VALIDATION_FAILED with a hint that url is a query parameter, at no cost. A page that does not exist returned 404 and still cost $0.001. The docs home page returned 200 in 3.4 seconds, cost $0.002 and gave 7 KB of markdown.",
+    "Balance: after all runs the balance was $50.988, about a cent and a half spent in total. The wallet showed the new balance only on the next read."
+   ],
+   "not_tested": [
+    "the Monid CLI, the MCP connector and the skill file, because we called the REST API from our own script",
+    "async runs, webhooks and budget limits",
+    "paying with x402, topping up with a card and the auto reload setting",
+    "whether the no markup prices match each provider's own price, which is Monid's claim and which we did not compare",
+    "the quality of results from the more expensive providers such as Ahrefs or Apollo",
+    "the refund Monid promises when you are charged in error, because no charge went wrong for us"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Ecto - Persistent Cart Sync",
    "product_id": "ecto-persistent-cart-sync",
    "run_date": "17 December 2026",

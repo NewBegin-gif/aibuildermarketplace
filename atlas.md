@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 738 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-19.
+All 739 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-19.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -2697,6 +2697,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** companies chasing an attestation they cannot staff for: CMMC or FedRAMP to keep bidding on defence and public-sector work, SOC 2 or ISO 27001 to get through enterprise procurement: that would rather buy the platform
 - **Flags:** Hidden pricing
 - **Full review:** https://officesoftwaremarketplace.com/mycroft-review.html
+
+## Myfactory (myfactory.com)
+- **Verified pricing:** (read 2026-12-19 on myfactory.com/de/preise, EUR) The pricing page says you can start from €99 a month and that all prices are per month excluding statutory VAT.
+- **Honest take:** Cloud ERP from Germany for small trade and production firms, from €99 a month; we tested the quote step only, in a German demo.
+- **Best for:** small trading and production firms in Germany, Austria and Switzerland that want ERP, accounting and e invoicing in one cloud system and are happy to start with a 30 day trial
+- **Flags:** Add-ons extra
+- **Full review:** https://aibuildermarketplace.com/b2b/myfactory-review/
 
 ## Mystrika (mystrika.com)
 - **Verified pricing:** (read 2026-11-07 on mystrika.com) Mystrika is a cold-email platform that sells by prospect slots rather than by sender count.

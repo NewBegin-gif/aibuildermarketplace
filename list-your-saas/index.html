@@ -75,6 +75,20 @@ blockquote em,blockquote i{font-style:normal}
 /* 1 dec fix10: placeholder leesbaar, geen browserblauw op links zonder eigen kleur */
 :root input::placeholder,:root textarea::placeholder{color:#5E6B66;opacity:1}
 :where(a){color:inherit}
+</style>
+<style id="lys-1219">
+.vp-hero-list{margin:14px 0 0;padding:0;list-style:none}
+.vp-hero-list li{margin:8px 0;padding-left:26px;position:relative;font-size:1.05rem;line-height:1.45}
+.vp-hero-list li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:3px;background:var(--l-sigt,#CDEFE0);border:2px solid var(--l-sig,#0E1A17)}
+.vp-more{margin:16px 0 0;border:1px solid var(--l-line,#E4E6DF);border-radius:8px}
+.vp-more>summary{cursor:pointer;padding:12px 16px;min-height:44px;display:flex;align-items:center;font-weight:600}
+.vp-more[open]>summary{border-bottom:1px solid var(--l-line,#E4E6DF)}
+.vp-more>.vp-more-in{padding:6px 16px 16px}
+.vp-more>summary::after{content:"+";margin-left:auto;font-size:1.5rem;line-height:1}.vp-more[open]>summary::after{content:"\2212"}
+.vp-reach{margin:0;padding:18px 20px;border:1px solid var(--l-line,#E4E6DF);border-radius:10px;background:#fff}
+.vp-reach-nums{display:flex;flex-wrap:wrap;gap:12px 36px;margin:10px 0}
+.vp-reach-nums strong{display:block;font-size:2rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.vp-reach-nums span{display:block;color:var(--l-ink2,#33403C);font-size:.9rem}
 </style></head><body class="vp">
 <nav class="snav" id="nav" aria-label="Main"><style>
 :root{--snav-h:56px}
@@ -154,14 +168,19 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   <div class="vp-wrap vp-hero-grid">
     <div>
       <span class="vp-eyebrow">For SaaS vendors</span>
-      <h1>Show buyers your product properly, next to research they trust.</h1>
-      <p class="vp-lead">As a <strong>Founding partner</strong> you get a full product page with your logo, screenshots and demo, our independent pricing check beside it, a hands-on paid review and a short sponsored YouTube video.</p>
+      <h1>Get a product showcase and a sponsored YouTube video for $100</h1>
+      <ul class="vp-hero-list">
+        <li><strong>A full product page</strong>: your logo, screenshots, demo and reader deal.</li>
+        <li><strong>An independent price check</strong> beside it, with the date we read your pricing page.</li>
+        <li><strong>A 3-5 minute sponsored video</strong> (labelled, AI voice-over) that you can also put on your own site.</li>
+      </ul>
       <!-- offer:prijsregel -->
 <p class="vp-price-line"><span class="vp-big">$100</span> for 12 months <span class="vp-dot">&middot;</span> one payment, no automatic renewal</p>
+<p class="vp-note" style="margin:6px 0 0">A hands-on paid review is included too, always labelled.</p>
 <!-- /offer -->
       <div class="vp-cta-row">
-        <a class="vp-btn" href="#lform" data-plan="partner">Become a Founding partner</a>
-        <a class="vp-textlink" href="#lform" data-plan="basic">or choose Basic: $25 for 12 months</a>
+        <a class="vp-btn" href="#lform" data-plan="partner">Get my product showcase ($100)</a>
+        <a class="vp-textlink" href="#lform" data-plan="basic">Basic listing ($25 for 12 months)</a>
       </div>
       <!-- offer:teller -->
 
@@ -185,6 +204,17 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         <span class="vp-mock-btn">Visit Acme Notes</span>
       </div>
     </figure>
+  </div>
+</section>
+
+<section class="vp-wrap vp-section" id="reach">
+  <div class="vp-reach">
+    <h2 class="vp-h2" style="margin:0">The reach today, measured and dated</h2>
+    <div class="vp-reach-nums">
+      <div><strong>279</strong><span>site visitors, bots removed<br>9 Nov to 6 Dec 2026 &middot; Google Analytics 4</span></div>
+      <div><strong>2,810</strong><span>YouTube views on our channel<br>9 Nov to 6 Dec 2026 &middot; YouTube Analytics</span></div>
+    </div>
+    <p class="vp-note" style="margin:0">Small and growing: these are the real figures, measured 7 Dec 2026. Sources and the reach by category are on the <a href="/sponsorship/#audience">plans page</a>. The video below is our own explainer for this plan, not a vendor's.</p>
   </div>
 </section>
 
@@ -314,14 +344,16 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   </fieldset>
 
   <fieldset class="vp-step">
-    <legend><span class="vp-num">2</span> Your product</legend>
+    <legend><span class="vp-num">2</span> Your product, in three fields</legend>
     <label for="lys-name">Product name *</label><input id="lys-name" name="name" maxlength="60" required>
+    <label for="lys-url">Website URL *</label><input id="lys-url" name="url" maxlength="200" type="url" required placeholder="https://…">
+    <label for="lys-email">Contact e-mail * <span class="vp-hint">(not published; for your listing and invoice only)</span></label><input id="lys-email" autocomplete="email" name="email" maxlength="80" type="email" required>
+    <details class="vp-more" id="lys-more"><summary>Add your page details now (optional). Or send them after payment.</summary><div class="vp-more-in">
     <label for="lys-tagline">Tagline (one line)</label><input id="lys-tagline" name="tagline" maxlength="200" placeholder="What it does, in one honest sentence">
     <label for="lys-category">Category</label>
     <select id="lys-category" name="category"><option>Marketing</option><option>Sales & CRM</option><option>Productivity</option><option>Developer Tools</option><option>Finance & Accounting</option><option>HR & People</option><option>E-commerce</option><option>Communication</option><option>AI & Data</option><option>Design & Content</option><option>Security & Hosting</option><option>Other SaaS</option></select>
-    <label for="lys-desc">Description * <span class="vp-hint">(min. 80 characters: what it does, who it's for, what makes it different. Basic shows the first 200 characters.)</span></label>
-    <textarea id="lys-desc" name="desc" rows="6" maxlength="1500" required></textarea>
-    <label for="lys-url">Website URL *</label><input id="lys-url" name="url" maxlength="200" type="url" required placeholder="https://…">
+    <label for="lys-desc">Description <span class="vp-hint">(optional now; if you add one, at least 80 characters: what it does, who it's for, what makes it different. Basic shows the first 200 characters.)</span></label>
+    <textarea id="lys-desc" name="desc" rows="6" maxlength="1500" minlength="80"></textarea>
     <div class="vp-paidfields">
       <span class="vp-mini">Logo and screenshots show on Basic and Founding partner pages; the demo video, pricing and the reader code on Founding partner pages only</span>
       <label for="lys-price_from">Pricing (from), must match your live pricing page</label><input id="lys-price_from" name="price_from" maxlength="60" placeholder="e.g. Free plan + paid from $19/mo">
@@ -331,14 +363,10 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       <label for="lys-coupon_code">Exclusive reader code (optional)</label><input id="lys-coupon_code" name="coupon_code" maxlength="40" placeholder="e.g. AIBM20" style="text-transform:uppercase">
       <label for="lys-coupon_deal">What the code gives (exactly, including when the normal rate returns)</label><input id="lys-coupon_deal" name="coupon_deal" maxlength="160" placeholder="e.g. 20% off the first 3 months of the Pro plan">
     </div>
+    </div></details>
   </fieldset>
 
-  <fieldset class="vp-step">
-    <legend><span class="vp-num">3</span> Contact</legend>
-    <label for="lys-email">Contact e-mail * <span class="vp-hint">(not published; for your listing and invoice only)</span></label><input id="lys-email" autocomplete="email" name="email" maxlength="80" type="email" required>
-  </fieldset>
-
-  <button type="submit" id="lsubmit" class="vp-btn vp-btn-full">Continue as Founding partner ($100)</button>
+  <button type="submit" id="lsubmit" class="vp-btn vp-btn-full">Get my product showcase ($100)</button>
   <p id="lmsg" class="vp-msg" role="status"></p>
 </form>
 </section>
@@ -489,9 +517,9 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     document.getElementById('paidreview').hidden = (p !== 'partner');
     document.getElementById('lys-demo-wrap').hidden = (p !== 'partner');
     var au = !!(f.addon_audit && f.addon_audit.checked);
-    var naamKnop = p === 'partner' ? 'Founding partner' : 'Basic';
+    var naamKnop = p === 'partner' ? 'Get my product showcase' : 'Get my Basic listing';
     btn.textContent = (p === 'basic' && !BASIC_PAY) ? 'Basic opens shortly'
-      : (au ? 'Continue as ' + naamKnop + ' + audit report ($' + totaal(p, true) + ' total)' : 'Continue as ' + naamKnop + ' ($' + totaal(p, false) + ')');
+      : (au ? naamKnop + ' + audit report ($' + totaal(p, true) + ' total)' : naamKnop + ' ($' + totaal(p, false) + ')');
     btn.disabled = (p === 'basic' && !BASIC_PAY);
     var bm = document.getElementById('lmsg');
     if(p === 'basic' && !BASIC_PAY){ bm.textContent = 'Basic listings ($25 for 12 months) open shortly. Founding partner is open now.'; }
@@ -509,10 +537,20 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   try{ var qp = new URLSearchParams(location.search).get('plan');
     var qr = qp && f.querySelector('input[name=plan][value="'+(qp==='basic'?'basic':'partner')+'"]'); if(qr) qr.checked = true; }catch(e){}
   sync();
+  // 19 dec 2026: funnelstappen zonder persoonsgegevens (bezoek, formulier gestart, verzendklik); verdict en betaalklik worden serverzijdig gelogd
+  function stap(s){ try{ if(navigator.sendBeacon) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/stap', JSON.stringify({stap:s, plan:plan(), bron:window.__vfBron||''})); }catch(e){} }
+  stap('bezoek');
+  var gestart = false;
+  f.addEventListener('focusin', function(){ if(!gestart){ gestart = true; stap('form_start'); } });
   f.addEventListener('submit', function(e){
     e.preventDefault();
     var m = document.getElementById('lmsg');
-    if(!f.checkValidity()){ f.reportValidity(); return; }
+    if(!f.checkValidity()){
+      var det = document.getElementById('lys-more');
+      if(det && !det.open && f.desc && !f.desc.checkValidity()) det.open = true;
+      f.reportValidity(); return;
+    }
+    stap('verzend');
     m.textContent = 'Sending…';
     var p = plan();
     var pr = f.querySelector('input[name=paid_review]:checked');
@@ -528,7 +566,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     .then(function(d){
       if(d.ok){
         lastId = d.id || null; lastOrder = d.order || '';
-        document.getElementById('listing-receipt').textContent = d.msg || 'Submitted.';
+        document.getElementById('listing-receipt').textContent = (d.msg || 'Submitted.') + ((f.desc.value || '').trim() ? '' : ' After payment, email your short description, logo and screenshots to daniel@aibuildermarketplace.com (replying to our confirmation email works too). We publish your page once we have them.');
         document.getElementById('listing-application').hidden = true;
         document.getElementById('listing-thanks').hidden = false;
         document.getElementById('thanks-upgrade').hidden = (p !== 'basic' || !lastId);

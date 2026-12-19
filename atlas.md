@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 738 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-18.
+All 738 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-19.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -4003,7 +4003,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/smartsuite-review.html
 
 ## Smarty Discounts (neezon.com)
-- **Verified pricing:** (read 2026-09-04 on apps.shopify.com/smarty-discount) Three tiers, all billed in USD and recurring every 30 days.
+- **Verified pricing:** (read 2026-09-04 on apps.shopify.com/smarty-discount; the plan structure changed by 17 November 2026 and was re-read on 19 December 2026) Two plans, billed in USD every 30 days: Free and Pr…
 - **Honest take:** The evidence base is thin.
 - **Best for:** Shopify merchants whose promotions have outgrown the native discount engine: capped amounts, a fixed amount that behaves correctly in several currencies, tiers by quantity, subtotal or weight, BXGY, gifts, mix-and-match
 - **Flags:** Free tier

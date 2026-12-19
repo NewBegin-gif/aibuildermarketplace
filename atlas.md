@@ -1058,7 +1058,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/credit-repair-cloud-review.html
 
 ## CrossLoop (crossloop.ai)
-- **Verified pricing:** (read 2026-10-24 on crossloop.ai/pricing, crossloop.ai/terms and crossloop.ai/refund-policy, both last updated 10 October 2026) No subscription: you buy one-time credit packs.
+- **Verified pricing:** (read 2026-12-19 on crossloop.ai/pricing, the home page and crossloop.ai/refund-policy, last updated 10 October 2026; first read 2026-10-24) No subscription: you buy one-time credit packs.
 - **Honest take:** One-time packs from $9, but the refund covers only the first purchase and films are deleted after 30 days.
 - **Best for:** founders and small SaaS, AI-tool and ecommerce teams who need a narrated launch or promo video for a product page or a Product Hunt or LinkedIn launch, without hiring an editor or paying for a monthly video subscription
 - **Flags:** Usage-metered
@@ -2061,13 +2061,6 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/influencer-hero-review.html
 
-## Insider Club (insider-club.app)
-- **Verified pricing:** (read 2026-12-17 on insider-club.app/pricing, USD, billed through Shopify) Free $0.
-- **Honest take:** Forum app for Shopify stores, free to start; Growth at $19.99 a month adds photos, polls and roles.
-- **Best for:** Shopify store owners who want a customer forum on a page of their own store, with categories and a login through the store account, and who are happy to start on the free plan
-- **Flags:** Free tier
-- **Full review:** https://marketingandsalessoftware.com/insider-club-review.html
-
 ## Insightful (insightful.io)
 - **Verified pricing:** (price re-verified 2026-09-09 against the vendor's own pricing page, re-read unchanged 2026-09-26) On the September readings, the plan cards showed Workforce Analytics at $8, Workflow Optim…
 - **Honest take:** This is employee-monitoring software, so weigh the culture cost, not just the price.
@@ -2146,7 +2139,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/jobber-review.html
 
 ## Joiin (joiin.co)
-- **Verified pricing:** (re-verified 2026-10-24 in a browser render of joiin.co/pricing in US dollars at 1, 2, 10 and 100 companies on both billing periods, unchanged; the 5, 20 and 50 company steps and the above-…
+- **Verified pricing:** (re-read 2026-12-19 with a plain fetch of the price table on joiin.co/pricing, joiin.co/pricing.md and the pricing script: every company step on both billing periods and the above-100 fees …
 - **Honest take:** The headline now hides a three-way split.
 - **Best for:** finance teams and accountants consolidating multi-entity, multi-currency group reporting from Xero, QuickBooks or Sage without hand-built spreadsheets
 - **Flags:** Annual commit
@@ -2629,6 +2622,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra
 - **Full review:** https://aibuildermarketplace.com/b2b/monday-com-review/
 
+## Monid (monid.ai)
+- **Verified pricing:** (read 2026-12-19 on monid.ai and docs.monid.ai/guide/pricing, USD) No subscriptions, no minimums, one balance across every provider, billed per call.
+- **Honest take:** One balance and one key for thousands of agent tools, billed per call; $1 of free credit and no card to start.
+- **Best for:** developers and AI builders whose agents need search, scraping and data from several providers, paid per call from one balance without a subscription
+- **Flags:** Usage-metered
+- **Full review:** https://aibuildermarketplace.com/b2b/monid-review/
+
 ## Moosend (moosend.com)
 - **Verified pricing:** (re-verified 2026-09-06, 2026-09-30 and 2026-11-23) A 30-day free trial with no credit card.
 - **Honest take:** The friendly $7-9 headline is the entry rate at the smallest list size (500 contacts), and the ladder above it does not fall smoothly: paid annually, 8,000 contacts costs $51 a month while 10,000 costs $70.
@@ -2706,8 +2706,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/mystrika-review.html
 
 ## NameRobot (namerobot.com)
-- **Verified pricing:** (read 2026-10-07 on namerobot.com in a browser render, USD) NameRobot sells several naming tools.
-- **Honest take:** NameScore prices are offers against regular prices twice as high, and the checks are a screening, not legal trademark clearance.
+- **Verified pricing:** (read 2026-12-19 with a plain fetch: namerobot.com/NameScore now redirects to namescore.io; the Namefruits page on namerobot.com) NameRobot sells several naming tools.
+- **Honest take:** NameScore now costs $50 a report after a $10 first one, and the checks are a screening, not legal trademark clearance.
 - **Best for:** founders, agencies and marketers naming a company or product who want generators plus a paid availability and sound check per name, without a subscription
 - **Full review:** https://aibuildermarketplace.com/b2b/namerobot-review/
 
@@ -2831,7 +2831,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/nutshell-review.html
 
 ## Omneky (omneky.com)
-- **Verified pricing:** (read 2026-10-24 on the pricing section of omneky.com, USD, monthly and yearly prices) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and…
+- **Verified pricing:** (read 2026-12-19 with a plain fetch of the pricing section of omneky.com, USD, monthly and yearly prices; first read 2026-10-24) Lite is $29 a month billed monthly or $24 a month billed yea…
 - **Honest take:** Video formats start on Standard ($99), and the fee for launching on Omneky's own ad accounts is not published.
 - **Best for:** e-commerce brands and performance marketers who want AI-generated image and video ads launched and measured across Meta, Google, TikTok and other channels from one place
 - **Flags:** Usage-metered
@@ -3298,9 +3298,9 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/pulsemonitor-review/
 
 ## Pumper Bundles (pumper.run)
-- **Verified pricing:** (read 2026-11-17 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts and in our own test the same day; vendor site read 2026-09-19; listed amounts unchanged since 2 Septemb…
-- **Honest take:** The paid tiers ship the same features, so what you are buying is a ceiling on the revenue the app is allowed to earn you.
-- **Best for:** shopify stores that want bundles, quantity breaks, BOGO and free-gift offers without touching code, and that value a free tier which is the complete app rather than a feature-stripped demo
+- **Verified pricing:** (Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are fixed-rate charges every 30 days, and changing an app plan prompts you to approve a new recurri…
+- **Honest take:** The Free plan is smaller than the listing suggests.
+- **Best for:** shopify stores that want bundles, quantity breaks and volume discounts without touching code, and that can start on a Free plan with a lifetime limit of $300 in bundle revenue before paying for more offer types
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://marketingandsalessoftware.com/pumper-bundles-review.html
 
@@ -3936,8 +3936,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/signnow-review.html
 
 ## SignThis (signthis.pro)
-- **Verified pricing:** (read 2026-11-14 on signthis.pro and signthis.pro/reviewers, US dollars a month before tax) SignThis has a free plan that sends 3 documents a month with no card and no end date; the allowan…
-- **Honest take:** E-signatures with palm verification; free plan, paid from $8 a month.
+- **Verified pricing:** (read 2026-12-19 on signthis.pro/plans and signthis.pro/ai, plus signthis.pro/reviewers as read on 2026-11-14 where it still applies; US dollars before tax) SignThis has a free plan that se…
+- **Honest take:** E-signatures with palm verification; free plan, paid from $14.99 a month ($8 billed yearly).
 - **Best for:** senders who sign a few documents a month for free, or who want to require a palm scan from signers before a signature counts
 - **Flags:** Per-seat pricing, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/signthis-review.html

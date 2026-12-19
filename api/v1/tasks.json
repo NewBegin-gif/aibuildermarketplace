@@ -3263,6 +3263,38 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Myfactory",
+   "product_id": "myfactory",
+   "run_date": "12 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran a partial test on 11 and 12 December 2026 in the vendor's shared demo (a pre filled demo company, with the interface in German). It created an item, wrote a quote for a prospect and tried to turn that quote into an order. We used made up data only, entered no card and no password, and did not have a trial account of our own. The demo is not the free trial, so this says nothing about the trial itself.",
+   "findings": [
+    "Item: creating a new item needed a short name (Kurzbezeichnung). Our first save returned a message that asked for it, and the text we typed in that field before was lost. The second save worked and the item list went from 9,485 to 9,486.",
+    "Quote: a quote (Angebot) asks for a prospect, not a customer. Our made up customer number returned 'Keinen passenden Datensatz gefunden', so we picked a demo prospect.",
+    "Price: we typed a retail price of 49.90 on the item, yet the item came into the quote with a price of 0.00 on both days. We typed 49.90 on the quote line by hand: 2 pieces came to 99.80 including 19% VAT (15.93). We did not find out why the price did not follow.",
+    "Saving: the quote was saved with the Verarbeiten button as AN-2026-00089, status 'Beleg verarbeitet'. The Beleg menu has no separate save command.",
+    "Stock: the quote line showed 'Bestand 0 Stk'. The demo had no warehouse stock set up, so we booked no stock.",
+    "Next step: 'Weiterverarbeiten zu' offered an order confirmation, delivery note, pro forma invoice, direct invoice and more, with options to take over all open lines and to skip the stock check. The customer number was empty, because a prospect must first become a customer.",
+    "Order: we chose the order confirmation and pressed OK. A browser confirmation dialog opened that our tooling could not answer, and the demo session ended. This happened three times over the two days, so we did not reach an order, a delivery note or an invoice.",
+    "Session: after the dialog the side bar showed '$NoConnection$' and the page stayed blank, and a quote we had not saved was lost on reload."
+   ],
+   "not_tested": [
+    "turning the quote into an order, delivery note and invoice, because a browser confirmation dialog blocked our test tooling three times",
+    "stock reservation and stock booking, because the demo company had no warehouse stock",
+    "PDF export and sending a document by email",
+    "users, roles and the permission system",
+    "support, and the 30 day free trial itself, because we used the vendor's shared demo and had no trial account of our own",
+    "any language other than the German interface of the demo"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Monid",
    "product_id": "monid",
    "run_date": "18 December 2026",

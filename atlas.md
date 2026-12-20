@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 739 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-19.
+All 740 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-20.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -27,7 +27,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/800-com-review.html
 
 ## accessiBe (accessibe.com)
-- **Verified pricing:** (re-read 2026-10-25 on accessibe.com/pricing/accesswidget; first read 2026-09-10) Four tiers for accessWidget, priced per monthly website visits, with both a monthly and a yearly rate on ev…
+- **Verified pricing:** (re-read 2026-12-19 with a plain fetch of accessibe.com/pricing/accesswidget: all four tiers, both rates and the SAVE 30% label unchanged; re-read 2026-10-25; first read 2026-09-10) Four ti…
 - **Honest take:** In January 2025 the FTC ordered accessiBe to pay $1 million to settle allegations that it misrepresented what accessWidget does, including that its AI plug-in could make any website WCAG-compliant.
 - **Best for:** small and medium sites on ordinary CMS templates whose owners want a visible, cheap first step (contrast, text sizing
 - **Full review:** https://officesoftwaremarketplace.com/accessibe-review.html
@@ -1348,7 +1348,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/edesk-review.html
 
 ## EditEngine (bulkeditor.app)
-- **Verified pricing:** (read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and ever…
+- **Verified pricing:** (re-read 2026-12-19 with a plain fetch of the Shopify App Store listing: all four plans, the per-task limits, the 17% annual saving and the $6.99 to $59.99 Backup range unchanged; read 2026…
 - **Honest take:** Undo does not cover deletes; repeated percentage edits stack.
 - **Best for:** Shopify merchants with hundreds or thousands of products who change prices, tags, SEO fields or metafields in bulk and want a preview and an undo before anything goes live
 - **Flags:** Add-ons extra, Free tier
@@ -2061,6 +2061,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/influencer-hero-review.html
 
+## Insider Club (insider-club.app)
+- **Verified pricing:** (read 2026-12-17 on insider-club.app/pricing, USD, billed through Shopify) Free $0.
+- **Honest take:** Forum app for Shopify stores, free to start; Growth at $19.99 a month adds photos, polls and roles.
+- **Best for:** Shopify store owners who want a customer forum on a page of their own store, with categories and a login through the store account, and who are happy to start on the free plan
+- **Flags:** Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/insider-club-review/
+
 ## Insightful (insightful.io)
 - **Verified pricing:** (price re-verified 2026-09-09 against the vendor's own pricing page, re-read unchanged 2026-09-26) On the September readings, the plan cards showed Workforce Analytics at $8, Workflow Optim…
 - **Honest take:** This is employee-monitoring software, so weigh the culture cost, not just the price.
@@ -2311,7 +2318,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/kumo-review.html
 
 ## Landbot (landbot.io)
-- **Verified pricing:** (read 2026-10-25 on landbot.io/pricing with both the Annual and the Monthly toggle clicked, and in Landbot's billing FAQ at help.landbot.io) Free is €0 for 100 chats a month, one seat, the …
+- **Verified pricing:** (re-read 2026-12-19 with a plain fetch of landbot.io/pricing, marked 'Prices updated: November 2026': every euro price, allowance and overage unchanged; read 2026-10-25 on landbot.io/pricin…
 - **Honest take:** Free plan has no AI chats, and AI conversations are metered separately at €0.10 each beyond the allowance.
 - **Best for:** marketing, sales and support teams that want a visual, no-code chatbot for lead capture or first-line answers on their website or WhatsApp, and want to start free and pay a fixed monthly base with published overage prices
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -2648,7 +2655,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** A pricing page with a form where the prices should be.
 - **Best for:** fleets large enough that ELD compliance and dash-cam evidence are already costing you money, and who will negotiate a quote rather than accept the first one
 - **Flags:** Hidden pricing
-- **Full review:** https://officesoftwaremarketplace.com/motive-review.html
+- **Full review:** https://aibuildermarketplace.com/b2b/motive-review/
 
 ## Movavi (movavi.com)
 - **Verified pricing:** (read 2026-11-09 on movavi.com/video-editor-plus/buynow.html) The purchase page lists three paid options, with prices in euros including VAT.
@@ -2703,7 +2710,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Cloud ERP from Germany for small trade and production firms, from €99 a month; we tested the quote step only, in a German demo.
 - **Best for:** small trading and production firms in Germany, Austria and Switzerland that want ERP, accounting and e invoicing in one cloud system and are happy to start with a 30 day trial
 - **Flags:** Add-ons extra
-- **Full review:** https://aibuildermarketplace.com/b2b/myfactory-review/
+- **Full review:** https://officesoftwaremarketplace.com/myfactory-review.html
 
 ## Mystrika (mystrika.com)
 - **Verified pricing:** (read 2026-11-07 on mystrika.com) Mystrika is a cold-email platform that sells by prospect slots rather than by sender count.
@@ -2733,7 +2740,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/nereo-review/
 
 ## Netart (netart.com)
-- **Verified pricing:** (read 2026-10-25 on netart.com/us/pricing/pricing-cloudhosting/ and on netart.com/us/hosting/) Netart sells a broad range of cloud services; this review covers CloudHosting, its main web ho…
+- **Verified pricing:** (re-read 2026-12-19 with a plain fetch of netart.com/us/pricing/pricing-cloudhosting/: plan prices, the Superdeal and the Promotion tables unchanged; add-on prices corrected to the standard…
 - **Honest take:** The cheap first term is a promotion; renewals are at the standard price, and backup costs extra.
 - **Best for:** businesses and developers who want managed cloud hosting with a built-in CDN, PHP and Node.js, MariaDB, PostgreSQL, MongoDB and Redis on one platform, room to grow storage to 10 TB, and 24/7 support
 - **Flags:** Add-ons extra
@@ -4452,7 +4459,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/todoist-review.html
 
 ## Toggl (toggl.com)
-- **Verified pricing:** (re-verified 2026-09-09 and again 2026-10-01 on toggl.com/track/pricing, which now redirects to toggl.com/pricing) Free is $0 and the page calls it free forever; the pricing FAQ read 22 Oct…
+- **Verified pricing:** (re-read 2026-12-19 with a plain fetch of toggl.com/pricing in both billing states, the add-on cards and the pricing FAQ: the four plans, both add-ons and the 30-day trial unchanged; re-ver…
 - **Honest take:** Toggl's honesty problem is the good kind: the free tier is so capable that many teams never need to pay: the paid line is drawn exactly at 'do you bill clients' (budgets, rates, profitability).
 - **Best for:** freelancers, consultants and agencies that bill by the hour and want frictionless tracking with budgets, rates and profitability per project
 - **Flags:** Per-seat pricing, Add-ons extra, Free tier
@@ -4818,7 +4825,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The free plan's 2-app limit is tight, and browser profiles and PWAs solve part of the same problem for free.
 - **Best for:** people juggling many web apps and multiple accounts per service who want them as clean, separate desktop apps with per-profile isolation
 - **Flags:** Per-seat pricing, Free tier
-- **Full review:** https://officesoftwaremarketplace.com/webcatalog-review.html
+- **Full review:** https://aibuildermarketplace.com/b2b/webcatalog-review/
 
 ## Webflow (webflow.com)
 - **Verified pricing:** (re-verified 2026-08-04, read on their own pricing page with every plan accordion and billing tab open) Webflow bills in two places at once.

@@ -5,11 +5,11 @@
  "research_status": "researched",
  "vendor_domain": "monid.ai",
  "category": "Developer Tools",
- "task": null,
+ "task": "AI development, agents & data",
  "summary": "Marketplace that lets an AI agent find and run thousands of data and automation tools through one key and one balance, billed per call with no subscription.",
  "best_for": "developers and AI builders whose agents need search, scraping and data from several providers, paid per call from one balance without a subscription",
  "skip_if": "you only need one provider's API and already have a key and a contract with them, or your agent must run costly providers whose results we did not test",
- "honest_knock": "The no markup claim is Monid's own and we did not check it. A request for a page that does not exist returned 404 and still cost $0.001, and the wallet page rounded our balance and showed the new figure only on the next read. We ran four cheap calls from the REST API and did not test top ups, budget limits, the MCP connector, the CLI or the expensive providers.",
+ "honest_knock": "New accounts start with $1. Monid gave us $50 in extra test credit. We paid nothing ourselves. The no markup claim is Monid's own and we did not check it. A request for a page that does not exist returned 404 with no cost on its run record, and the wallet page rounded our balance and showed the new figure only on the next read. We ran four cheap calls from the REST API and did not test top ups, budget limits, the MCP connector, the CLI or the expensive providers.",
  "pricing": {
   "status": "public",
   "entry_price": "$0.00",
@@ -170,8 +170,8 @@
      "Bonus credit: on 18 December 2026 the wallet activity showed Bonus Credits of $50, given by Monid for this review. The review text does not depend on it.",
      "Company data: datalegion /company/enrich/base returned HTTP 200 in 2.4 seconds and cost $0.01.",
      "Scraper: mrscraper /scrape/extract with a plain language prompt returned HTTP 200 in 11.3 seconds, cost $0.001 and gave 152 KB of output.",
-     "Errors: our first context.dev call put the url in the body and returned HTTP 400 VALIDATION_FAILED with a hint that url is a query parameter, at no cost. A page that does not exist returned 404 and still cost $0.001. The docs home page returned 200 in 3.4 seconds, cost $0.002 and gave 7 KB of markdown.",
-     "Balance: after all runs the balance was $50.988, about a cent and a half spent in total. The wallet showed the new balance only on the next read."
+     "Errors: our first context.dev call put the url in the body and returned HTTP 400 VALIDATION_FAILED with a hint that url is a query parameter, at no cost. A page that does not exist returned 404; its run record showed no cost, though the balance read afterwards was $0.001 lower. The docs home page returned 200 in 3.4 seconds, cost $0.002 and gave 7 KB of markdown.",
+     "Balance: after all runs the wallet read $50.988, against $51.000 of credit ($1 signup plus $50 from Monid). The prices on the run records do not add up to that drop and we could not reconcile the gap, so we give no total spend and no count of paid runs. The wallet showed the new balance only on the next read."
     ],
     "not_tested": [
      "the Monid CLI, the MCP connector and the skill file, because we called the REST API from our own script",

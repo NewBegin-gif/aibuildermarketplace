@@ -5,7 +5,7 @@
  "research_status": "researched",
  "vendor_domain": "sign.plus",
  "category": "Operations & Workflow",
- "task": null,
+ "task": "Documents, PDF & e-signing",
  "summary": "E-signatures with per-user plans, qualified signatures and a separately priced API. Part of the Alohi suite.",
  "best_for": "freelancers and small teams that want legally binding e-signatures with a clear per-user ladder, unlimited requests from Professional and EU qualified signatures available on every plan",
  "skip_if": "you only sign a document or two a year (the free plan's 3 requests in total may be enough) or you need qualified signatures for many recipients (they are billed per recipient)",
@@ -62,14 +62,14 @@
  "links": {
   "record": "https://aibuildermarketplace.com/api/v1/products/sign-plus.json",
   "review": "https://officesoftwaremarketplace.com/sign-plus-review.html",
-  "marketplace": null,
+  "marketplace": "https://aibuildermarketplace.com/marketplace/sign-plus/",
   "vendor_site": "https://sign.plus"
  },
  "purchase": {
   "seller": "the vendor",
   "how": "AIBuilder Marketplace does not sell this software. Sign up, start a trial or buy on the vendor's site.",
-  "handoff_url": "https://officesoftwaremarketplace.com/sign-plus-review.html",
-  "affiliate": true,
+  "handoff_url": "https://sign.plus",
+  "affiliate": false,
   "disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links."
  },
  "provenance": {
@@ -80,16 +80,503 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Free: 3 signature requests in total, 1 template, 1 user"
+    },
+    {
+     "id": "personal",
+     "name": "Personal",
+     "audience": "personal",
+     "model": "flat",
+     "max_units": 1,
+     "annual_month": 9.99,
+     "annual_year": 119.99,
+     "monthly": 14.99,
+     "evidence": "Personal $9.99 a month billed annually, $119.99 a year, $14.99 monthly (1 user"
+    },
+    {
+     "id": "professional",
+     "name": "Professional",
+     "model": "per_unit",
+     "max_units": 5,
+     "annual_month": 19.99,
+     "monthly": 29.99,
+     "evidence": "Professional $19.99 per user a month billed annually, $239.99 a year, $29.99 monthly (up to 5 users"
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "per_unit",
+     "annual_month": 29.99,
+     "monthly": 49.99,
+     "evidence": "Business $29.99 per user, $359.99 a year, $49.99 monthly"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "per_unit",
+     "annual_month": 49.99,
+     "monthly": 79.99,
+     "evidence": "Enterprise $49.99 per user, $599.99 a year, $79.99 monthly"
+    }
+   ],
+   "not_computable": [
+    "Qualified Electronic Signatures cost $5 per recipient on every plan, in credit packs of 10 to 1,000, and are not in the plan price.",
+    "The eSignature API is a separate subscription (Essential $75.99 a month, Grow $279.99, Scale $659.99) and is not in these rules.",
+    "SMS and WhatsApp requests are capped per seat per month (Professional 10, Business 30, Enterprise 150); extra volume is not priced in our notes.",
+    "Taxes are excluded."
+   ],
+   "notes": [
+    "Sign.Plus is a separate subscription from Fax.Plus; each product has its own pricing page."
+   ],
+   "rules_verified_at": "2026-12-10"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "sign-plus",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "personal": "not_eligible",
+       "professional": 19.99,
+       "business": 29.99,
+       "enterprise": 49.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 39.98,
+      "billed": {
+       "amount": 479.76,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": 39.98,
+       "business": 59.98,
+       "enterprise": 99.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 59.97,
+      "billed": {
+       "amount": 719.64,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": 59.97,
+       "business": 89.97,
+       "enterprise": 149.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 99.95,
+      "billed": {
+       "amount": 1199.4,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": 99.95,
+       "business": 149.95,
+       "enterprise": 249.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 299.9,
+      "billed": {
+       "amount": 3598.8,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 299.9,
+       "enterprise": 499.9
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 449.85,
+      "billed": {
+       "amount": 5398.2,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 449.85,
+       "enterprise": 749.85
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 599.8,
+      "billed": {
+       "amount": 7197.6,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 599.8,
+       "enterprise": 999.8
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 749.75,
+      "billed": {
+       "amount": 8997.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 749.75,
+       "enterprise": 1249.75
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 1499.5,
+      "billed": {
+       "amount": 17994.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 1499.5,
+       "enterprise": 2499.5
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 2999.0,
+      "billed": {
+       "amount": 35988.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 2999.0,
+       "enterprise": 4999.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "professional",
+      "from_plan_name": "Free",
+      "to_plan_name": "Professional"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "professional",
+      "to_plan": "business",
+      "from_plan_name": "Professional",
+      "to_plan_name": "Business"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Qualified Electronic Signatures cost $5 per recipient on every plan, in credit packs of 10 to 1,000, and are not in the plan price.",
+     "The eSignature API is a separate subscription (Essential $75.99 a month, Grow $279.99, Scale $659.99) and is not in these rules.",
+     "SMS and WhatsApp requests are capped per seat per month (Professional 10, Business 30, Enterprise 150); extra volume is not priced in our notes.",
+     "Taxes are excluded."
+    ]
+   },
+   "monthly": {
+    "product_id": "sign-plus",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "personal": "not_eligible",
+       "professional": 29.99,
+       "business": 49.99,
+       "enterprise": 79.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 59.98,
+      "billed": {
+       "amount": 59.98,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": 59.98,
+       "business": 99.98,
+       "enterprise": 159.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 89.97,
+      "billed": {
+       "amount": 89.97,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": 89.97,
+       "business": 149.97,
+       "enterprise": 239.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 149.95,
+      "billed": {
+       "amount": 149.95,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": 149.95,
+       "business": 249.95,
+       "enterprise": 399.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 499.9,
+      "billed": {
+       "amount": 499.9,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 499.9,
+       "enterprise": 799.9
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 749.85,
+      "billed": {
+       "amount": 749.85,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 749.85,
+       "enterprise": 1199.85
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 999.8,
+      "billed": {
+       "amount": 999.8,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 999.8,
+       "enterprise": 1599.8
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 1249.75,
+      "billed": {
+       "amount": 1249.75,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 1249.75,
+       "enterprise": 1999.75
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 2499.5,
+      "billed": {
+       "amount": 2499.5,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 2499.5,
+       "enterprise": 3999.5
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 4999.0,
+      "billed": {
+       "amount": 4999.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "personal": "not_eligible",
+       "professional": "not_eligible",
+       "business": 4999.0,
+       "enterprise": 7999.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "professional",
+      "from_plan_name": "Free",
+      "to_plan_name": "Professional"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "professional",
+      "to_plan": "business",
+      "from_plan_name": "Professional",
+      "to_plan_name": "Business"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Qualified Electronic Signatures cost $5 per recipient on every plan, in credit packs of 10 to 1,000, and are not in the plan price.",
+     "The eSignature API is a separate subscription (Essential $75.99 a month, Grow $279.99, Scale $659.99) and is not in these rules.",
+     "SMS and WhatsApp requests are capped per seat per month (Professional 10, Business 30, Enterprise 150); extra volume is not priced in our notes.",
+     "Taxes are excluded."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -150,9 +637,27 @@
    "status": "open"
   },
   {
-   "question_id": "sign-plus:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "sign-plus:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Qualified Electronic Signatures cost $5 per recipient on every plan, in credit packs of 10 to 1,000, and are not in the plan price. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "sign-plus:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: The eSignature API is a separate subscription (Essential $75.99 a month, Grow $279.99, Scale $659.99) and is not in these rules. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "sign-plus:pricing_gap_3",
+   "key": "pricing_gap_3",
+   "question": "Our price check could not put a number on this part of the cost: SMS and WhatsApp requests are capped per seat per month (Professional 10, Business 30, Enterprise 150); extra volume is not priced in our notes. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "sign-plus:pricing_gap_4",
+   "key": "pricing_gap_4",
+   "question": "Our price check could not put a number on this part of the cost: Taxes are excluded. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

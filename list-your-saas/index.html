@@ -584,8 +584,8 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         document.getElementById('listing-receipt').textContent = (d.msg || 'Submitted.') + ((f.desc.value || '').trim() ? '' : ' After payment, email your short description, logo and screenshots to daniel@aibuildermarketplace.com (replying to our confirmation email works too). We publish your page once we have them.');
         document.getElementById('listing-application').hidden = true;
         document.getElementById('listing-thanks').hidden = false;
-        document.getElementById('thanks-upgrade').hidden = (p === 'partner' || !lastId);
-        if(p === 'partner' || p === 'basic' || addons.length) toonBetaling(p === 'partner', addons.length > 0, p === 'basic');
+        document.getElementById('thanks-upgrade').hidden = (p === 'partner' || !lastId || !!d.onbesliste);
+        if(!d.onbesliste && (p === 'partner' || p === 'basic' || addons.length)) toonBetaling(p === 'partner', addons.length > 0, p === 'basic');
         if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now()});
         document.getElementById('other-product').hidden = false;
         naarBetaling();

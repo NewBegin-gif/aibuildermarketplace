@@ -2388,10 +2388,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/lemlist-review.html
 
 ## Lensmor (lensmor.com)
-- **Verified pricing:** (read 2026-10-26 on lensmor.com/pricing and Lensmor's billing policy in its help centre; dollar amounts, the pages do not name the currency) Lensmor sells credits.
-- **Honest take:** From $499 a month; a full event unlock costs 5,000 credits.
+- **Verified pricing:** (read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual…
+- **Honest take:** From $4,990 a year; a full event unlock costs 5,000 credits.
 - **Best for:** B2B sales and marketing teams that exhibit at or prospect around trade shows and want exhibitor and attendee lists per event, with verified contacts revealed only for the accounts that fit
-- **Flags:** Usage-metered, Add-ons extra, Annual commit
+- **Flags:** Usage-metered, Add-ons extra
 - **Full review:** https://marketingandsalessoftware.com/lensmor-review.html
 
 ## LettrLabs (lettrlabs.com)

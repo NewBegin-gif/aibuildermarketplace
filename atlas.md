@@ -142,7 +142,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/aiipworld-review.html
 
 ## Aira (aira.app)
-- **Verified pricing:** (re-verified 2026-10-15 on aira.app/pricing; first read in this form 2026-10-10) Aira now sells one product on its pricing page: Aira Connect at €499 a month, billed annually (€5,988 a year…
+- **Verified pricing:** (re-verified 2026-12-20 on aira.app/pricing; first read in this form 2026-10-10) Aira now sells one product on its pricing page: Aira Connect at €499 a month, billed annually (€5,988 a year…
 - **Honest take:** Young product, sharp focus: European B2B prospecting on a 65-million-company database with meeting notes flowing into records automatically.
 - **Best for:** European B2B sales teams that want AI-assisted prospecting and automatic meeting/CRM hygiene from a Europe-native database
 - **Full review:** https://marketingandsalessoftware.com/aira-review.html
@@ -369,7 +369,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/auware-review.html
 
 ## Ava AI (avasales.ai)
-- **Verified pricing:** (verified 2026-10-16 on apps.shopify.com/ava-ai and avasales.ai) Three paid tiers, no free plan, each with a 7-day trial.
+- **Verified pricing:** (re-verified 2026-12-20 on apps.shopify.com/ava-ai; first read on avasales.ai and the listing in August 2026) Three paid tiers, no free plan, each with a 7-day trial.
 - **Honest take:** The monthly price is a minutes allowance, not a flat fee: every minute past the bucket bills at $0.07 to $0.10, so a busy support line can cost far more than the headline.
 - **Best for:** Shopify DTC and cash-on-delivery stores with real inbound call volume that want 24/7 phone support and outbound cart-recovery automated, and are comfortable with per-minute economics
 - **Flags:** Usage-metered
@@ -497,7 +497,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/bitvavo-review.html
 
 ## Bizee (bizee.com)
-- **Verified pricing:** (read 2026-10-15 on bizee.com and its registered agent and cancellation pages; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state'…
+- **Verified pricing:** (re-verified 2026-12-20 on bizee.com, its registered agent page and its cancellation policy; first read in this form 2026-10-15; the cards show $ without naming a currency) Three formation …
 - **Honest take:** State fee on top; registered agent free only in year one.
 - **Best for:** first-time US founders and side-hustlers who want an LLC or corporation filed for them for little more than the state fee, with a registered agent included for the first year
 - **Flags:** Free tier
@@ -2066,7 +2066,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Forum app for Shopify stores, free to start; Growth at $19.99 a month adds photos, polls and roles.
 - **Best for:** Shopify store owners who want a customer forum on a page of their own store, with categories and a login through the store account, and who are happy to start on the free plan
 - **Flags:** Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/insider-club-review/
+- **Full review:** https://marketingandsalessoftware.com/insider-club-review.html
 
 ## Insightful (insightful.io)
 - **Verified pricing:** (price re-verified 2026-09-09 against the vendor's own pricing page, re-read unchanged 2026-09-26) On the September readings, the plan cards showed Workforce Analytics at $8, Workflow Optim…
@@ -3416,7 +3416,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/reachstream-review/
 
 ## Readymode (readymode.com)
-- **Verified pricing:** (re-verified 2026-10-15 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a…
+- **Verified pricing:** (re-verified 2026-12-20 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a…
 - **Honest take:** The per-seat price is premium: the dialer earns its keep on a 5-plus-agent floor, but for one or two reps it's expensive for what a lighter dialer would do.
 - **Best for:** high-volume outbound call teams (insurance, real estate, collections) with 5+ agents that need predictive dialing, compliance tools and supervisor monitoring
 - **Flags:** Per-seat pricing
@@ -3554,7 +3554,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/riibase-crm-review.html
 
 ## Rippling (rippling.com)
-- **Verified pricing:** (re-verified 2026-10-16) Rippling is modular and mostly quote-led.
+- **Verified pricing:** (re-verified 2026-12-20 on rippling.com/pricing and rippling.com/solutions/small-businesses) Rippling is modular and mostly quote-led.
 - **Honest take:** The published '$8 per employee a month' is real but it's only the floor, it comes with a monthly base fee ($40 on the small-business page), and it's the HR-and-payroll entry, not the price of the platform.
 - **Best for:** growing companies that want HR, IT and Finance on one employee record, so a single hire can trigger payroll, a provisioned laptop and app access at once, and offboarding claws it all back automatically
 - **Flags:** Per-seat pricing
@@ -4585,7 +4585,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The entry price is high for a landing-page tool, and the visitor caps bite if a campaign takes off.
 - **Best for:** PPC specialists and agencies running paid campaigns who want A/B testing and Smart Traffic (AI routing each visitor to the best-converting variant)
 - **Flags:** Annual commit
-- **Full review:** https://aibuildermarketplace.com/b2b/unbounce-review/
+- **Full review:** https://marketingandsalessoftware.com/unbounce-review.html
 
 ## Uniqode (uniqode.com)
 - **Verified pricing:** (re-verified 2026-11-18 on their own pricing page, plain HTML) The page now shows four plans.

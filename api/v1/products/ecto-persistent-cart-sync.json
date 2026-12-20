@@ -55,16 +55,206 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "standard",
+     "name": "Standard",
+     "model": "per_unit",
+     "monthly": 15,
+     "annual_status": "unknown",
+     "evidence": "Standard $15 a month with a 5 day free trial"
+    },
+    {
+     "id": "shopify-plus",
+     "name": "Shopify Plus",
+     "model": "per_unit",
+     "monthly": 35,
+     "annual_status": "unknown",
+     "evidence": "Shopify Plus $35 a month with a 5 day free trial"
+    }
+   ],
+   "notes": "Shopify app billed in USD every 30 days per store that installs it. The Shopify Plus plan is the tier for stores on Shopify Plus, so a store picks one of the two by its Shopify plan, not by size.",
+   "not_computable": [
+    "Dev and Staging stores are free on request; no amount applies."
+   ],
+   "rules_verified_at": "2026-12-20"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "ecto-persistent-cart-sync",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "standard": "price_unknown_on_billing",
+       "shopify-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "standard": "price_unknown_on_billing",
+       "shopify-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "standard": "price_unknown_on_billing",
+       "shopify-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "standard": "price_unknown_on_billing",
+       "shopify-plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "standard": "price_unknown_on_billing",
+       "shopify-plus": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Dev and Staging stores are free on request; no amount applies."
+    ]
+   },
+   "monthly": {
+    "product_id": "ecto-persistent-cart-sync",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 15.0,
+      "billed": {
+       "amount": 15.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "standard": 15.0,
+       "shopify-plus": 35.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 30.0,
+      "billed": {
+       "amount": 30.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "standard": 30.0,
+       "shopify-plus": 70.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 45.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "standard": 45.0,
+       "shopify-plus": 105.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 75.0,
+      "billed": {
+       "amount": 75.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "standard": 75.0,
+       "shopify-plus": 175.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 150.0,
+      "billed": {
+       "amount": 150.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "standard": 150.0,
+       "shopify-plus": 350.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Dev and Staging stores are free on request; no amount applies."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -241,9 +431,9 @@
    "status": "open"
   },
   {
-   "question_id": "ecto-persistent-cart-sync:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "ecto-persistent-cart-sync:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Dev and Staging stores are free on request; no amount applies. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

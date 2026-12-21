@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 740 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-20.
+All 742 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-21.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -852,7 +852,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/citeroute-review.html
 
 ## Claap (claap.io)
-- **Verified pricing:** (re-read 2026-10-17 on claap.io/pricing, plan cards, FAQ and the full comparison table; first read 2026-09-04) Licenses are priced per license per month, and the page now prints dollars bes…
+- **Verified pricing:** (re-read 2026-12-21 and 2026-10-17 on claap.io/pricing, plan cards, FAQ and the full comparison table; first read 2026-09-04) Licenses are priced per license per month, and the page now pri…
 - **Honest take:** The four tiers sell two different products, and only one of them is self-serve.
 - **Best for:** revenue teams that want every call captured: by default with no notetaker bot in the meeting, though a customisable bot is there for teams that prefer one, and want those calls to end up as CRM fields
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra, Annual commit, Free tier
@@ -1284,6 +1284,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** Shopify merchants who want build-your-own-box, gift-box, mix-and-match, fixed-price or volume bundles live in days rather than sprints, with bundle inventory syncing across Shopify and 3PLs and bundles that also sell through POS
 - **Flags:** Usage-metered, Add-ons extra, Annual commit, Free tier
 - **Full review:** https://marketingandsalessoftware.com/easy-bundles-review.html
+
+## Easy Popups on Exit Intent (apps.qodebites.com)
+- **Verified pricing:** (read 2026-12-21 on apps.shopify.com/easy-downsell and apps.qodebites.com/easy-popups, US dollars, billed through Shopify) One plan in two billing options.
+- **Honest take:** Shopify exit intent popup app from $9.99 a month with a 7 day trial; live in about three minutes in our test, but the discount code is not created for you.
+- **Best for:** small Shopify stores that want an exit offer popup live in minutes at one flat price, and will create the discount code in Shopify themselves
+- **Full review:** https://aibuildermarketplace.com/b2b/easy-popups-on-exit-intent-review/
 
 ## Easy-Peasy.AI (easy-peasy.ai)
 - **Verified pricing:** (read 2026-11-18 on easy-peasy.ai/pricing, US dollars, unchanged since 2026-11-17, and in our own test that day) Free: $0, 1,000 words, 1 image credit, 1 transcription, 1,000 text-to-speech…
@@ -2312,7 +2318,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/kudoscrm-review.html
 
 ## Kumo (cloudlift.app)
-- **Verified pricing:** (read 2026-09-16 on apps.shopify.com/b2b-wholesale-tools; re-verified 2026-10-19, unchanged) Two plans and no free tier: B2B at $15 a month and PLUS at $30, both with a 7-day free trial, bi…
+- **Verified pricing:** (read 2026-09-16 on apps.shopify.com/b2b-wholesale-tools; re-verified 2026-10-19 and 2026-12-21, unchanged) Two plans and no free tier: B2B at $15 a month and PLUS at $30, both with a 7-day…
 - **Honest take:** Five stars over nine reviews is not a track record, and the age makes that worse rather than better.
 - **Best for:** Shopify merchants on a standard plan who need wholesale prices for named customer groups, with CSV price lists and a registration form that someone approves
 - **Full review:** https://marketingandsalessoftware.com/kumo-review.html
@@ -2330,6 +2336,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** budget-conscious teams, international businesses and anyone needing bulk or programmatic page generation across 29 languages
 - **Flags:** Usage-metered, Renewal jump, Annual commit
 - **Full review:** https://marketingandsalessoftware.com/landingi-review.html
+
+## langify (langify-app.com)
+- **Verified pricing:** (read 2026-12-21 on apps.shopify.com/langify and langify-app.com, US dollars, billed every 30 days) Four plans.
+- **Honest take:** Shopify translation app that has been in the App Store since 2014; the free plan translates by hand in up to 5 languages, and the paid plans start at $17.50.
+- **Best for:** Shopify merchants who want a second language on their store and are happy to translate by hand on the free plan, then add machine translation from Basic when the catalogue grows
+- **Flags:** Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/langify-review/
 
 ## LangShop (langshop.io)
 - **Verified pricing:** (read 2026-11-17 on apps.shopify.com/langshop and langshop.io/pricing, and in our own test session on 17 November 2026) Basic is $10 a month or $100 a year, Standard $40 or $400, Advanced $…
@@ -4541,7 +4554,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/truemargin-review/
 
 ## TrueReview (truereview.co)
-- **Verified pricing:** (read 2026-10-15 on truereview.co/pricing with the Monthly and Yearly toggles, and on its help-centre price list for request add-ons) TrueReview has three plans.
+- **Verified pricing:** (read 2026-10-15 on truereview.co/pricing with the Monthly and Yearly toggles, and on its help-centre price list for request add-ons; plan prices re-verified 2026-12-21, unchanged) TrueRevi…
 - **Honest take:** Payments non-refundable; card required for the trial; requests expire monthly.
 - **Best for:** local businesses that want to send review requests by SMS and email, watch their Google reviews and answer them from one dashboard, with up to five locations on one Premium plan
 - **Flags:** Add-ons extra
@@ -4877,7 +4890,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/wholesale-gorilla-review.html
 
 ## Wing Assistant (wingassistant.com)
-- **Verified pricing:** (price re-verified 2026-12-01 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time, $999 full-time, Executive Assistant $1,299 and Super Assistant $4,999 unchanged…
+- **Verified pricing:** (price re-verified 2026-12-21 against the homepage plan cards and wingassistant.com/llms.txt: $699, $999, $1,299 and $4,999 unchanged) (price re-verified 2026-12-01 against the homepage pla…
 - **Honest take:** You're renting a person, not automating a task: a good VA is real leverage, but only if you already have documented, delegatable work.
 - **Best for:** founders drowning in delegatable admin who have processes to hand off and want a managed VA without recruiting one themselves
 - **Full review:** https://officesoftwaremarketplace.com/wing-assistant-review.html

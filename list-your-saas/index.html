@@ -552,10 +552,17 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     var qr = qp && f.querySelector('input[name=plan][value="'+(qp==='basic'?'basic':qp==='free'?'free':'partner')+'"]'); if(qr) qr.checked = true; }catch(e){}
   sync();
   // 19 dec 2026: funnelstappen zonder persoonsgegevens (bezoek, formulier gestart, verzendklik); verdict en betaalklik worden serverzijdig gelogd
-  function stap(s){ try{ if(navigator.sendBeacon) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/stap', JSON.stringify({stap:s, plan:plan(), bron:window.__vfBron||''})); }catch(e){} }
+  function stap(s, v){ try{ if(navigator.sendBeacon) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/stap', JSON.stringify({stap:s, plan:plan(), bron:window.__vfBron||'', veld:v||''})); }catch(e){} }
   stap('bezoek');
   var gestart = false;
   f.addEventListener('focusin', function(){ if(!gestart){ gestart = true; stap('form_start'); } });
+  // 21 dec 2026 (CEO, lys-funnel-meting-2212): welk veld het laatst gevuld was bij verlaten na form_start; alleen de veldnaam, nooit de inhoud
+  var laatsteVeld = '', verzonden = false, verlatenGemeld = false;
+  function onthoud(e){ var t = e.target; if(t && t.name && (t.value || t.checked)) laatsteVeld = t.name; }
+  f.addEventListener('change', onthoud); f.addEventListener('input', onthoud);
+  function verlaten(){ if(gestart && !verzonden && !verlatenGemeld){ verlatenGemeld = true; stap('verlaten', laatsteVeld); } }
+  document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'hidden') verlaten(); });
+  window.addEventListener('pagehide', verlaten);
   f.addEventListener('submit', function(e){
     e.preventDefault();
     var m = document.getElementById('lmsg');
@@ -563,8 +570,10 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     if(!f.checkValidity()){
       var det = document.getElementById('lys-more');
       if(det && !det.open && f.desc && !f.desc.checkValidity()) det.open = true;
+      var bad = f.querySelector(':invalid'); stap('veldfout', bad && bad.name ? bad.name : '');
       f.reportValidity(); return;
     }
+    verzonden = true;
     stap('verzend');
     m.textContent = 'Sending…';
     var p = plan(), fr = (p === 'free');

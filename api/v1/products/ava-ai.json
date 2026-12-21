@@ -90,16 +90,342 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "support",
+     "name": "Support",
+     "model": "per_unit",
+     "monthly": 29,
+     "annual_status": "unknown",
+     "evidence": "Support is $29 a month and includes 100 call minutes, then $0.10 a minute"
+    },
+    {
+     "id": "recover",
+     "name": "Recover",
+     "model": "per_unit",
+     "monthly": 99,
+     "annual_status": "unknown",
+     "evidence": "Recover is $99 a month with 400 minutes and $0.08 over"
+    },
+    {
+     "id": "scale",
+     "name": "Scale",
+     "model": "per_unit",
+     "monthly": 499,
+     "annual_status": "unknown",
+     "evidence": "Scale is $499 a month with 1,500 minutes and $0.07 over"
+    }
+   ],
+   "notes": "Shopify app, priced per store; each tier is a bucket of call minutes (100, 400 or 1,500) with a 7-day trial and no free plan.",
+   "not_computable": [
+    "Call minutes beyond the bundle ($0.10, $0.08 or $0.07 a minute by tier): depends on call volume, which the motor does not ask for."
+   ],
+   "rules_verified_at": "2026-12-21"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "ava-ai",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "support": "price_unknown_on_billing",
+       "recover": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "support": "price_unknown_on_billing",
+       "recover": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "support": "price_unknown_on_billing",
+       "recover": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "support": "price_unknown_on_billing",
+       "recover": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "support": "price_unknown_on_billing",
+       "recover": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Call minutes beyond the bundle ($0.10, $0.08 or $0.07 a minute by tier): depends on call volume, which the motor does not ask for."
+    ],
+    "measured": [
+     {
+      "claim": "$0.10 per additional minute",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The app shows 100 minutes included at $0.10 per additional minute and 1 call at a time for the entry plan, as the dossier says; the plan name and price were scrolled out of view in the screenshot but the same $29 was on the approval screen.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/ava-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Entry plan approval screen, cancelled, development store",
+      "comparability": "Dossier entry plan minutes and overage rate versus the plan card in the app.",
+      "status": "confirmed",
+      "buying_consequence": "The entry plan is a minutes bucket: after the included minutes every extra minute is billed.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/ava-ai-review.html"
+     },
+     {
+      "claim": "$0.07 per additional minute",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The top card shows 1,500 minutes included and $0.07 per additional minute with unlimited simultaneous calls and multiple phone numbers, as the dossier says; this plan was not opened at checkout.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/ava-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Entry plan approval screen, cancelled, development store",
+      "comparability": "Dossier top plan minutes and overage rate versus the plan card in the app; no checkout was opened for it.",
+      "status": "confirmed",
+      "buying_consequence": "The overage rate falls from $0.10 to $0.07 per minute as the plan grows.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/ava-ai-review.html"
+     },
+     {
+      "claim": "3 simultaneous calls",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The middle card lists 3 simultaneous calls, the entry card 1 call at a time and the top card unlimited simultaneous calls; the dossier does not give the number of simultaneous calls per plan.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/ava-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Entry plan approval screen, cancelled, development store",
+      "comparability": "The dossier has no statement about simultaneous calls per plan, so there is nothing to compare it with.",
+      "status": "not_comparable",
+      "buying_consequence": "A busy line on the entry plan can only take one call at a time, which the dossier does not say.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/ava-ai-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "ava-ai",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "support",
+      "cheapest_plan_name": "Support",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "support": 29.0,
+       "recover": 99.0,
+       "scale": 499.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "support",
+      "cheapest_plan_name": "Support",
+      "total_month": 58.0,
+      "billed": {
+       "amount": 58.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "support": 58.0,
+       "recover": 198.0,
+       "scale": 998.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "support",
+      "cheapest_plan_name": "Support",
+      "total_month": 87.0,
+      "billed": {
+       "amount": 87.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "support": 87.0,
+       "recover": 297.0,
+       "scale": 1497.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "support",
+      "cheapest_plan_name": "Support",
+      "total_month": 145.0,
+      "billed": {
+       "amount": 145.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "support": 145.0,
+       "recover": 495.0,
+       "scale": 2495.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "support",
+      "cheapest_plan_name": "Support",
+      "total_month": 290.0,
+      "billed": {
+       "amount": 290.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "support": 290.0,
+       "recover": 990.0,
+       "scale": 4990.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Call minutes beyond the bundle ($0.10, $0.08 or $0.07 a minute by tier): depends on call volume, which the motor does not ask for."
+    ],
+    "measured": [
+     {
+      "claim": "$0.10 per additional minute",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The app shows 100 minutes included at $0.10 per additional minute and 1 call at a time for the entry plan, as the dossier says; the plan name and price were scrolled out of view in the screenshot but the same $29 was on the approval screen.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/ava-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Entry plan approval screen, cancelled, development store",
+      "comparability": "Dossier entry plan minutes and overage rate versus the plan card in the app.",
+      "status": "confirmed",
+      "buying_consequence": "The entry plan is a minutes bucket: after the included minutes every extra minute is billed.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/ava-ai-review.html"
+     },
+     {
+      "claim": "$0.07 per additional minute",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The top card shows 1,500 minutes included and $0.07 per additional minute with unlimited simultaneous calls and multiple phone numbers, as the dossier says; this plan was not opened at checkout.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/ava-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Entry plan approval screen, cancelled, development store",
+      "comparability": "Dossier top plan minutes and overage rate versus the plan card in the app; no checkout was opened for it.",
+      "status": "confirmed",
+      "buying_consequence": "The overage rate falls from $0.10 to $0.07 per minute as the plan grows.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/ava-ai-review.html"
+     },
+     {
+      "claim": "3 simultaneous calls",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The middle card lists 3 simultaneous calls, the entry card 1 call at a time and the top card unlimited simultaneous calls; the dossier does not give the number of simultaneous calls per plan.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/ava-ai-review.html#claim-vs-measured"
+      },
+      "plan": "Entry plan approval screen, cancelled, development store",
+      "comparability": "The dossier has no statement about simultaneous calls per plan, so there is nothing to compare it with.",
+      "status": "not_comparable",
+      "buying_consequence": "A busy line on the entry plan can only take one call at a time, which the dossier does not say.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/ava-ai-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -120,7 +446,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-20T02:18:02.812145Z",
+   "observed_at": "2026-12-21T02:18:03.246820Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -353,7 +679,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-21",
     "evidence_url": "https://marketingandsalessoftware.com/ava-ai-review.html#inbox-timeline"
    }
   }
@@ -560,9 +886,9 @@
    "status": "open"
   },
   {
-   "question_id": "ava-ai:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "ava-ai:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Call minutes beyond the bundle ($0.10, $0.08 or $0.07 a minute by tier): depends on call volume, which the motor does not ask for. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

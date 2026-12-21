@@ -17,8 +17,8 @@
   "from_price_usd_month": 49.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-10-15 on truereview.co/pricing with the Monthly and Yearly toggles, and on its help-centre price list for request add-ons) TrueReview has three plans. Starter is $49 a month, or $29 a month on a yearly plan ($348 a year); Small Business $99, or $59 yearly ($708); Premium $299, or $179 yearly ($2,148). The base plan cards show a dollar sign without a currency code; the add-on price list is labelled USD. Premium includes five locations; more are sold per location per month, $39 each for the first ten extra, then $35, $32 and $29 from the 31st, and add-on locations are billed monthly even when the plan is yearly. Extra review requests are sold as recurring packs, from $12 a month for 100 to $600 a month for 10,000; one-time purchases are billed at the default price without those discounts. The free trial lasts 14 days with up to 250 SMS and email requests, and the terms say all accounts require a valid credit card. Monthly and annual payments are non-refundable under the terms, and you must cancel at least 24 hours before renewal.",
-  "verified_at": "2026-12-03",
+  "notes": "(read 2026-10-15 on truereview.co/pricing with the Monthly and Yearly toggles, and on its help-centre price list for request add-ons; plan prices re-verified 2026-12-21, unchanged) TrueReview has three plans. Starter is $49 a month, or $29 a month on a yearly plan ($348 a year); Small Business $99, or $59 yearly ($708); Premium $299, or $179 yearly ($2,148). The base plan cards show a dollar sign without a currency code; the add-on price list is labelled USD. Premium includes five locations; more are sold per location per month, $39 each for the first ten extra, then $35, $32 and $29 from the 31st, and add-on locations are billed monthly even when the plan is yearly. Each add-on location comes with 100 more monthly review requests. Extra review requests are sold as recurring packs, from $12 a month for 100 to $600 a month for 10,000; one-time purchases are billed at the default price without those discounts. The free trial lasts 14 days with up to 250 review requests by email; since our December reading the pricing page says SMS is included only on the Small Business and Premium trials. The terms say all accounts require a valid credit card. Monthly and annual payments are non-refundable under the terms, and you must cancel at least 24 hours before renewal.",
+  "verified_at": "2026-12-21",
   "source_url": "https://www.truereview.co/pricing",
   "schema_offer": {
    "price": 49.0,
@@ -73,7 +73,7 @@
    "id": "addons_extra",
    "label": "Key features are paid add-ons",
    "evidence": "Premium includes five locations; more are sold per location per month, $39 each for the first ten extra, then $35, $32 and $29 from the 31st, and add-on locations are billed monthly even when the plan is yearly.",
-   "verified_at": "2026-12-03",
+   "verified_at": "2026-12-21",
    "source_url": "https://www.truereview.co/pricing"
   }
  ],
@@ -102,15 +102,461 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "location",
+   "axis": "locations",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "monthly": 49,
+     "annual_month": 29,
+     "annual_year": 348,
+     "included_units": 1,
+     "evidence": "Starter is $49 a month, or $29 a month on a yearly plan ($348 a year)"
+    },
+    {
+     "id": "small-business",
+     "name": "Small Business",
+     "model": "flat",
+     "monthly": 99,
+     "annual_month": 59,
+     "annual_year": 708,
+     "included_units": 1,
+     "evidence": "Small Business $99, or $59 yearly ($708)"
+    },
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "flat",
+     "monthly": 299,
+     "annual_month": 179,
+     "annual_year": 2148,
+     "included_units": 5,
+     "max_units": 15,
+     "extra_unit": {
+      "monthly": 39,
+      "annual_month": 39,
+      "evidence": "$39 each for the first ten extra"
+     },
+     "evidence": "Premium $299, or $179 yearly ($2,148). The base plan cards show a dollar sign without a currency code; the add-on price list is labelled USD. Premium includes five locations; more are sold per location per month, $39 each for the first ten extra"
+    }
+   ],
+   "notes": [
+    "Starter and Small Business cover one location; Premium includes five and sells more per location per month.",
+    "Add-on locations are billed monthly even when the plan is yearly, so on a yearly Premium plan the extra locations are a monthly charge on top of the yearly bill.",
+    "The base plan cards show $ without a currency code; the add-on price list is labelled USD."
+   ],
+   "not_computable": [
+    "More than 15 locations: add-on locations get cheaper in steps ($35, $32, $29 from the 31st) and the motor applies one rate, so it stops at the first ten extra.",
+    "Extra review request packs ($12 a month for 100 up to $600 for 10,000): not tied to locations."
+   ],
+   "rules_verified_at": "2026-12-21"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "truereview",
+    "currency": "USD",
+    "axis": "locations",
+    "unit": "location",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 348.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 29.0,
+       "small-business": 59.0,
+       "premium": 179.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 179.0,
+      "billed": {
+       "amount": 2148.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 179.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 179.0,
+      "billed": {
+       "amount": 2148.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 179.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 179.0,
+      "billed": {
+       "amount": 2148.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 179.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 374.0,
+      "billed": {
+       "amount": 4488.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 374.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "starter",
+      "to_plan": "premium",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Premium"
+     },
+     {
+      "from_units": 10,
+      "to_units": 20,
+      "from_plan": "premium",
+      "to_plan": null,
+      "from_plan_name": "Premium",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "More than 15 locations: add-on locations get cheaper in steps ($35, $32, $29 from the 31st) and the motor applies one rate, so it stops at the first ten extra.",
+     "Extra review request packs ($12 a month for 100 up to $600 for 10,000): not tied to locations."
+    ],
+    "measured": [
+     {
+      "claim": "SMS Review Request",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The SMS step of the request series is switched off with this message on the Starter trial, while the dossier says the trial includes up to 250 SMS and e-mail requests.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/truereview-review.html#claim-vs-measured"
+      },
+      "plan": "Starter plan, 14-day trial, $49 a month after the trial",
+      "comparability": "The SMS step in the app against the dossier trial allowance.",
+      "status": "contradicted",
+      "buying_consequence": "Count on e-mail requests only in the Starter trial.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/truereview-review.html"
+     },
+     {
+      "claim": "REQUEST USAGE 0 / 250*",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The dashboard shows 250 requests for the trial, matching the dossier number of trial requests.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/truereview-review.html#claim-vs-measured"
+      },
+      "plan": "Starter plan, 14-day trial, $49 a month after the trial",
+      "comparability": "The usage counter against the dossier trial allowance; no request was sent.",
+      "status": "confirmed",
+      "buying_consequence": "The trial allows 250 requests.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/truereview-review.html"
+     },
+     {
+      "claim": "If you cancel now, your 14-day free trial will be forfeited.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "Cancelling on 19 November ended the trial at once; Billing then asked for a card to start a new trial. The dossier only says to cancel at least 24 hours before renewal.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/truereview-review.html#claim-vs-measured"
+      },
+      "plan": "Starter plan, 14-day trial, $49 a month after the trial",
+      "comparability": "The warning and the result in Billing against the dossier renewal rule.",
+      "status": "confirmed",
+      "buying_consequence": "Cancel at the end of your test, not at the start: access stops immediately.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/truereview-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "truereview",
+    "currency": "USD",
+    "axis": "locations",
+    "unit": "location",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "small-business": 99.0,
+       "premium": 299.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 299.0,
+      "billed": {
+       "amount": 299.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 299.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 299.0,
+      "billed": {
+       "amount": 299.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 299.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 299.0,
+      "billed": {
+       "amount": 299.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 299.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 494.0,
+      "billed": {
+       "amount": 494.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": 494.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "small-business": "not_eligible",
+       "premium": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "starter",
+      "to_plan": "premium",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Premium"
+     },
+     {
+      "from_units": 10,
+      "to_units": 20,
+      "from_plan": "premium",
+      "to_plan": null,
+      "from_plan_name": "Premium",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "More than 15 locations: add-on locations get cheaper in steps ($35, $32, $29 from the 31st) and the motor applies one rate, so it stops at the first ten extra.",
+     "Extra review request packs ($12 a month for 100 up to $600 for 10,000): not tied to locations."
+    ],
+    "measured": [
+     {
+      "claim": "SMS Review Request",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The SMS step of the request series is switched off with this message on the Starter trial, while the dossier says the trial includes up to 250 SMS and e-mail requests.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/truereview-review.html#claim-vs-measured"
+      },
+      "plan": "Starter plan, 14-day trial, $49 a month after the trial",
+      "comparability": "The SMS step in the app against the dossier trial allowance.",
+      "status": "contradicted",
+      "buying_consequence": "Count on e-mail requests only in the Starter trial.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/truereview-review.html"
+     },
+     {
+      "claim": "REQUEST USAGE 0 / 250*",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "The dashboard shows 250 requests for the trial, matching the dossier number of trial requests.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/truereview-review.html#claim-vs-measured"
+      },
+      "plan": "Starter plan, 14-day trial, $49 a month after the trial",
+      "comparability": "The usage counter against the dossier trial allowance; no request was sent.",
+      "status": "confirmed",
+      "buying_consequence": "The trial allows 250 requests.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/truereview-review.html"
+     },
+     {
+      "claim": "If you cancel now, your 14-day free trial will be forfeited.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-19",
+      "observed": "Cancelling on 19 November ended the trial at once; Billing then asked for a card to start a new trial. The dossier only says to cancel at least 24 hours before renewal.",
+      "observed_on": "2026-11-19",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/truereview-review.html#claim-vs-measured"
+      },
+      "plan": "Starter plan, 14-day trial, $49 a month after the trial",
+      "comparability": "The warning and the result in Billing against the dossier renewal rule.",
+      "status": "confirmed",
+      "buying_consequence": "Cancel at the end of your test, not at the start: access stops immediately.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/truereview-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
-  "Tested on 2026-11-19; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Tested on 2026-11-19; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test."
  ],
  "verification": {
   "price": "quoted",
@@ -164,7 +610,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-20T02:18:02.812145Z",
+   "observed_at": "2026-12-21T02:18:03.246820Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 2,
@@ -180,7 +626,7 @@
     "window_days": 30,
     "time_basis": "event_date_midnight_Europe_Amsterdam",
     "status": "complete",
-    "observed_at": "2026-12-20T02:18:02.812145Z",
+    "observed_at": "2026-12-21T02:18:03.246820Z",
     "counts": {
      "transactional": 0,
      "marketing": 2,
@@ -358,7 +804,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-21",
     "evidence_url": null
    }
   }
@@ -512,9 +958,15 @@
    "status": "open"
   },
   {
-   "question_id": "truereview:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "truereview:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: More than 15 locations: add-on locations get cheaper in steps ($35, $32, $29 from the 31st) and the motor applies one rate, so it stops at the first ten extra. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "truereview:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Extra review request packs ($12 a month for 100 up to $600 for 10,000): not tied to locations. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

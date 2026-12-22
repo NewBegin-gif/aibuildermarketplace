@@ -186,7 +186,19 @@ body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div c
 <div class="row"><div><label for="ic-maxw">Max width in px (optional)</label><input type="number" id="ic-maxw" placeholder="e.g. 1600" min="16"></div>
 <div><label for="ic-target">Target size in KB (optional)</label><input type="number" id="ic-target" placeholder="e.g. 200" min="5"></div></div>
 <div id="ic-out" style="margin-top:16px"><p class="muted">Pick JPG, PNG or WebP files &mdash; they stay on your device. No 5 MB cap, no 20-image limit.</p></div>
-<button class="btn" id="ic-zip" disabled style="margin-top:8px">Download all as .zip</button></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://aibuildermarketplace.com/tools/image-compressor/?utm_source=embed&utm_medium=widget" target="_blank" rel="noopener" style="color:#8b93a7;text-decoration:none">&#9889; Image Compressor &mdash; free tool by <span style="color:#60a5fa">AIBuilder Marketplace</span></a></p></div><script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<button class="btn" id="ic-zip" disabled style="margin-top:8px">Download all as .zip</button></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://aibuildermarketplace.com/tools/image-compressor/?utm_source=embed&utm_medium=widget" target="_blank" rel="noopener" style="color:#8b93a7;text-decoration:none">&#9889; Image Compressor &mdash; free tool by <span style="color:#60a5fa">AIBuilder Marketplace</span></a></p></div><script>
+function leesGetal(r){var s=String(r).replace(/\s/g,'');if(s==='')return '';
+if(/^-?(\d+(\.\d*)?|\.\d+)$/.test(s))return s;
+var m=s.match(/^(-?)(\d*),(\d*)$/);
+if(m&&(m[2]||m[3])&&(m[3].length!==3||m[2]===''||m[2]==='0'||m[2].length>3))return m[1]+(m[2]||'0')+(m[3]?'.'+m[3]:'');
+return s;}
+(function(){var d=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value');
+[].forEach.call(document.querySelectorAll('input[type=number]'),function(e){if(e.readOnly)return;
+var mn=e.getAttribute('min'),heel=e.getAttribute('step')==='1';e.type='text';e.setAttribute('autocomplete','off');
+e.inputMode=(mn!==null&&Number(mn)>=0)?(heel?'numeric':'decimal'):'text';
+Object.defineProperty(e,'value',{configurable:true,get:function(){var u=leesGetal(d.get.call(this));return isFinite(Number(u))?u:'';},set:function(v){d.set.call(this,v);}});
+Object.defineProperty(e,'ongeldig',{get:function(){return !isFinite(Number(leesGetal(d.get.call(this))));}});});})();
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
 (function(){
 var $=function(id){return document.getElementById(id);},items=[];

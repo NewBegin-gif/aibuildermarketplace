@@ -58,16 +58,236 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "premium",
+     "name": "Premium",
+     "model": "flat",
+     "monthly": 9.99,
+     "annual_year": 99.99,
+     "max_units": 1,
+     "evidence": "Premium Monthly is $9.99 a month. Premium Yearly is $99.99 a year, which the vendor says is two months free."
+    }
+   ],
+   "notes": [
+    "Shopify app billed per store through Shopify. One plan in two billing options; both have a 7 day free trial and the same features. The vendor's FAQ says there is no free plan."
+   ],
+   "not_computable": [],
+   "rules_verified_at": "2026-12-22"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "easy-popups-on-exit-intent",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 8.33,
+      "billed": {
+       "amount": 99.99,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "premium": 8.33
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "premium",
+      "to_plan": null,
+      "from_plan_name": "Premium",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "The setup template shows a ready discount popup with the code SAVE10 and a Copy Code button.",
+      "claim_source": "https://apps.shopify.com/easy-downsell",
+      "claim_read_on": "2026-12-15",
+      "observed": "After setup the popup with SAVE10 was live, but the store's Discounts list had no SAVE10 code; the app did not create it and setup did not warn about it.",
+      "observed_on": "2026-12-15",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html#claim-vs-measured"
+      },
+      "plan": "Premium, granted by the developer",
+      "comparability": "Same store and session as the setup.",
+      "status": "confirmed",
+      "buying_consequence": "Create the discount code in Shopify yourself before you turn the popup on, or change the code in the popup to one that exists.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": "2026-12-16",
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "easy-popups-on-exit-intent",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "premium",
+      "cheapest_plan_name": "Premium",
+      "total_month": 9.99,
+      "billed": {
+       "amount": 9.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "premium": 9.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "premium": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "premium",
+      "to_plan": null,
+      "from_plan_name": "Premium",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "The setup template shows a ready discount popup with the code SAVE10 and a Copy Code button.",
+      "claim_source": "https://apps.shopify.com/easy-downsell",
+      "claim_read_on": "2026-12-15",
+      "observed": "After setup the popup with SAVE10 was live, but the store's Discounts list had no SAVE10 code; the app did not create it and setup did not warn about it.",
+      "observed_on": "2026-12-15",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html#claim-vs-measured"
+      },
+      "plan": "Premium, granted by the developer",
+      "comparability": "Same store and session as the setup.",
+      "status": "confirmed",
+      "buying_consequence": "Create the discount code in Shopify yourself before you turn the popup on, or change the code in the popup to one that exists.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": "2026-12-16",
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-12-15; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -287,12 +507,6 @@
    "question_id": "easy-popups-on-exit-intent:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "easy-popups-on-exit-intent:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

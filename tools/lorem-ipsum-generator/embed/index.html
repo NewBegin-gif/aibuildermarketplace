@@ -188,6 +188,18 @@ body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div c
 <label for="lo-out" style="margin-top:12px">Placeholder text (click to copy)</label>
 <textarea id="lo-out" class="out" rows="9" readonly></textarea>
 <p class="note">Generated locally in your browser. Remember to replace it before launch &mdash; shipped lorem ipsum is the web&rsquo;s most public oops.</p></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://aibuildermarketplace.com/tools/lorem-ipsum-generator/?utm_source=embed&utm_medium=widget" target="_blank" rel="noopener" style="color:#8b93a7;text-decoration:none">&#9889; Lorem Ipsum Generator &mdash; free tool by <span style="color:#60a5fa">AIBuilder Marketplace</span></a></p></div><script>
+function leesGetal(r){var s=String(r).replace(/\s/g,'');if(s==='')return '';
+if(/^-?(\d+(\.\d*)?|\.\d+)$/.test(s))return s;
+var m=s.match(/^(-?)(\d*),(\d*)$/);
+if(m&&(m[2]||m[3])&&(m[3].length!==3||m[2]===''||m[2]==='0'||m[2].length>3))return m[1]+(m[2]||'0')+(m[3]?'.'+m[3]:'');
+return s;}
+(function(){var d=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value');
+[].forEach.call(document.querySelectorAll('input[type=number]'),function(e){if(e.readOnly)return;
+var mn=e.getAttribute('min'),heel=e.getAttribute('step')==='1';e.type='text';e.setAttribute('autocomplete','off');
+e.inputMode=(mn!==null&&Number(mn)>=0)?(heel?'numeric':'decimal'):'text';
+Object.defineProperty(e,'value',{configurable:true,get:function(){var u=leesGetal(d.get.call(this));return isFinite(Number(u))?u:'';},set:function(v){d.set.call(this,v);}});
+Object.defineProperty(e,'ongeldig',{get:function(){return !isFinite(Number(leesGetal(d.get.call(this))));}});});})();
+</script><script>
 (function(){
 var W='lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt culpa qui officia deserunt mollit anim id est laborum'.split(' ');
 function rnd(n){return Math.floor(Math.random()*n);}

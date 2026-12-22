@@ -196,6 +196,18 @@ body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div c
 <div class="row" style="margin-top:10px"><div><button class="btn ghost" id="fm-csv" type="button">Download month-by-month CSV</button></div><div><button class="btn ghost" id="fm-share" type="button">Copy share link</button></div></div>
 <details style="margin-top:10px"><summary>Month-by-month table</summary><div id="fm-table" style="overflow-x:auto;font-size:.82rem;margin-top:8px"></div></details>
 <p class="note">Base, bear and bull scenarios; the bear and bull lines move the growth rate by the spread you set. Runs in your browser, remembered in the URL so you can share a scenario.</p></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://aibuildermarketplace.com/tools/startup-financial-model/?utm_source=embed&utm_medium=widget" target="_blank" rel="noopener" style="color:#8b93a7;text-decoration:none">&#9889; Startup Financial Model &mdash; free tool by <span style="color:#60a5fa">AIBuilder Marketplace</span></a></p></div><script>
+function leesGetal(r){var s=String(r).replace(/\s/g,'');if(s==='')return '';
+if(/^-?(\d+(\.\d*)?|\.\d+)$/.test(s))return s;
+var m=s.match(/^(-?)(\d*),(\d*)$/);
+if(m&&(m[2]||m[3])&&(m[3].length!==3||m[2]===''||m[2]==='0'||m[2].length>3))return m[1]+(m[2]||'0')+(m[3]?'.'+m[3]:'');
+return s;}
+(function(){var d=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value');
+[].forEach.call(document.querySelectorAll('input[type=number]'),function(e){if(e.readOnly)return;
+var mn=e.getAttribute('min'),heel=e.getAttribute('step')==='1';e.type='text';e.setAttribute('autocomplete','off');
+e.inputMode=(mn!==null&&Number(mn)>=0)?(heel?'numeric':'decimal'):'text';
+Object.defineProperty(e,'value',{configurable:true,get:function(){var u=leesGetal(d.get.call(this));return isFinite(Number(u))?u:'';},set:function(v){d.set.call(this,v);}});
+Object.defineProperty(e,'ongeldig',{get:function(){return !isFinite(Number(leesGetal(d.get.call(this))));}});});})();
+</script><script>
 (function(){
 var $=function(id){return document.getElementById(id);},IDS=['fm-cash','fm-mrr','fm-n','fm-growth','fm-churn','fm-decay','fm-margin','fm-opex','fm-opexg','fm-raise','fm-raisem','fm-spread'],last=null;
 function N(x){var s=x<0?'-':'';x=Math.abs(x);return s+(x>=1e6?'$'+(x/1e6).toFixed(2)+'M':x>=1e3?'$'+Math.round(x/1e3)+'k':'$'+Math.round(x));}

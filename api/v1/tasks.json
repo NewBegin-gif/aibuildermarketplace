@@ -3263,6 +3263,243 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Fecto",
+   "product_id": "fecto",
+   "run_date": "19 December 2026",
+   "session_type": "hands_on",
+   "what": "We ran Fecto's free scan on our own site on 19 December 2026 without an account, checked each finding against the HTML of our homepage fetched the same morning, and read the pricing page up to the sign-in step. Disclosure: the vendor invited this review and offered us free access. We used only the free public scan, took no plan and saved no card.",
+   "findings": [
+    "Scan: we entered our own domain on fecto.ai, whose box says 'Free, about ten seconds, no account'. The report was on screen within ten seconds, without signing in.",
+    "Result: 71 out of 100, with 0 serious, 3 to improve and 38 passed. The report lists only the three points to improve, not the 38 that passed.",
+    "Point 1, our business description for AI assistants is thin and has no contact details: correct. Our Organization markup has no email, contact point or description of its own.",
+    "Point 2, the page structure is not marked up: partly correct. Our homepage has no header or main element, but it does have nav, footer, 13 sections and 31 articles.",
+    "The suggested fix for point 2 showed example code with div elements called 'top' and 'content'. Neither appears on our page, so that example was generic, not taken from our site.",
+    "The report address (fecto.ai/report/ plus the domain) opened with a 200 status and no login, and carries a noindex tag. Anyone who knows or types the domain can see the report.",
+    "Next step: 'Open a pull request for the first fix' asks you to sign in to Fecto and connect a coding agent (Claude app, Codex, Claude Code or Cursor). We stopped there. No card was asked at this point.",
+    "Pricing page, read 19 December 2026 and again 22 December: you pay only when Fecto's own count shows the agreed result, and never more than $100 a month for one site. Fecto's homepage says it has no customer case studies yet."
+   ],
+   "not_tested": [
+    "signing in, connecting a coding agent through Fecto's MCP server and the pull request it opens",
+    "a paid plan, saving a card and how Fecto counts the result",
+    "the 38 checks that passed, because the report does not list them",
+    "pages other than the homepage"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Cartie: Cart Drawer & Upsell",
+   "product_id": "cartie-cart-drawer-upsell",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Cartie in a Shopify development store on 14 December 2026, built a cart drawer with a free shipping bar and an upsell row, added items as a shopper, and uninstalled the app. A development store gets the full app free, so we never saw a paid plan screen or entered a card. We used test data only and installed from the normal Shopify App Store listing, not through a partner link.",
+   "findings": [
+    "Install: one click from the App Store listing, then a Shopify permission screen. A banner said 'Development store: Complimentary access', so the full app was unlocked. No card and no password.",
+    "Setup: four steps (template, widgets, theme app embed, name). The theme app embed has to be switched on in the theme editor and saved. The dashboard banner kept saying the embed was off after the wizard said it was on.",
+    "AI design: after about 40 seconds Cartie proposed a cart design from our theme colours and set a free shipping goal of $800, because our snowboards cost about $700. It replaced the cart name we had typed.",
+    "Working drawer: about four minutes and eight screens from install to a live drawer. Publish said the cart goes live immediately.",
+    "Free shipping bar: with two $35 shirts the bar read $730.00 away from free shipping, which matches $800 minus $70. The product name wrapped letter by letter in the drawer.",
+    "Upsell: Add on a snowboard from the 'You Might Also Like' row opened a variant picker first. After we chose one the subtotal was $769.95 and the bar read $30.05 away, which is correct.",
+    "Plans on the listing: the first 100 orders free, then Starter $99 a month for up to 500 orders, Growth $199 for up to 5,000 and Scale $399 for up to 20,000, all with the full app and a 14 day trial on paid plans.",
+    "Leaving: the uninstall took one dialog with a required reason and no retention offer. The old theme drawer came back with the same items, and Cartie says nothing is added to the theme code."
+   ],
+   "not_tested": [
+    "A/B experiments, gamification and reward ladders",
+    "analytics with real orders",
+    "the mobile view",
+    "support",
+    "a paid plan, because a development store gets the full app free and we never opened billing"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Yoya",
+   "product_id": "yoya",
+   "run_date": "19 December 2026",
+   "session_type": "hands_on",
+   "what": "We tested Yoya on 19 December 2026 in our own account, first on the Free plan and then on Business: one booking link, a guest booking through the chat with the meeting brief, Google Calendar busy times, a Google Meet booking that landed in Google Calendar, cancellations, and cancelling Business before the first payment.",
+   "findings": [
+    "Business checkout: the code BIZFREE30 from Glide Labs made the first month EUR 0.00, then EUR 28.27 a month ($29), but the Stripe checkout still asked for a card, Apple Pay, Link or Google Pay. Our account owner paid with a card himself; the first invoice was USD 0.00.",
+    "Booking link: three steps (template, basics, hours of weekdays 9 to 5), and the link was live right away. The link name we typed did not stick; the public link used the account's first name.",
+    "Guest booking by chat: Yoya asked one follow-up question, understood 'next Tuesday morning' and offered Tuesday 22 December at 09:00, 09:30 and 10:00. A review card followed, then 'You're booked!'.",
+    "Meeting brief: the dashboard showed the guest's goal, agenda and background in three lines. All three matched what we had written in the chat, and nothing was invented.",
+    "Email address: an example.com address kept the Continue button grey with no message. Our own test address worked.",
+    "Language: dates on the booking form were in our browser's language (Dutch) while the rest of the page was English.",
+    "Cancelling: two clicks, and the booking moved to Archived.",
+    "Google Calendar: connecting asked for two permissions (calendar events and Meet). After we put a 10:00 to 11:00 block in the calendar, the booking page dropped 10:00 and 10:30 and kept 09:30 and 11:00.",
+    "Google Meet: a booking for Monday 21 December at 14:00 through Pick a time showed Google Meet with a Join meeting link, and the event appeared in Google Calendar right away. Cancelling it in the dashboard also removed it from the calendar. A booking made this way had no AI brief; the brief came from the chat.",
+    "Leaving: we disconnected Google Calendar, and Yoya was gone from the Google account's connected apps. We cancelled Business in the Stripe portal on 19 December; access runs until 19 January 2027 and nothing further is charged."
+   ],
+   "not_tested": [
+    "teams and round robin, because we had no second person",
+    "voice booking, because we had no microphone",
+    "payment at booking, because we did not connect Stripe",
+    "Outlook, Zoho and CalDAV calendars, because we tested Google Calendar only",
+    "the confirmation and reminder emails"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Upload-Lift",
+   "product_id": "upload-lift",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Upload-Lift on the free plan in a Shopify development store on 14 December 2026, set up one logo upload field for a printed T shirt, uploaded a test PNG on the product page, checked the cart and the admin, and removed the app again.",
+   "findings": [
+    "Install: one Shopify permission screen, then the app opened on the free plan. It showed no plan screen and asked for no card.",
+    "Setup: five onboarding steps (contact and privacy, product targeting, field location, where you found the app, and an AI setup box). Pressing Next on the first step accepts the terms of service and the data processing agreement.",
+    "Language: the app opened in Dutch because it follows the browser language, and the first step let us switch it to English.",
+    "AI setup: we typed one sentence, that customers upload one PNG or JPG logo for a printed T shirt, max 10 MB, on the product page. About one minute later the field was set to one required file, PNG or JPG only, max 10 MB.",
+    "Surprise: the AI wrote the customer label in Dutch although our prompt and the app were English. We changed the label to English by hand before saving.",
+    "Storefront: after saving, the field showed on the product page straight away, without theme editor work, because the theme embed was already on from an earlier round.",
+    "Upload: our 191 byte test PNG uploaded with an Upload complete bar, and the file link was added to the cart line as a property.",
+    "Admin: the uploads list showed the file, its size and Download, Archive and Delete buttons. The Order column was empty because we placed no order.",
+    "Leaving: we deleted the test upload and uninstalled the app. The product page then had no upload field left."
+   ],
+   "not_tested": [
+    "a file link on a placed order, because we placed no order",
+    "rejection of files over 10 MB or of the wrong type",
+    "blocking add to cart when no file is uploaded",
+    "the 30 day storage on the free plan",
+    "the paid plans and the paid extensions, because we did not pay"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Easy Popups on Exit Intent",
+   "product_id": "easy-popups-on-exit-intent",
+   "run_date": "15 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Easy Popups on Exit Intent in a Shopify development store on 15 December 2026, put an exit offer popup live on a product page, triggered it as a shopper, read the dashboard and uninstalled the app. Disclosure: the developer, Qode Bites, switched on free Premium access for our test store for this test, so we never saw a paid plan screen or entered a card. We used test data only and installed from the normal Shopify App Store listing, not through a partner link.",
+   "findings": [
+    "Install: after the Shopify permission screen the app opened on 'You're Pro! Your subscription is active.', because of the access the developer gave us. No plan screen and no card appeared.",
+    "Setup: four steps (plan, theme app embed, template, done). The Continue Setup button hung on 'Processing' once and worked after a page reload. The app embed showed 'Not Detected' until we switched it on in the theme editor and saved.",
+    "Templates: the setup step offered four (Classic Beam, Modern Minimal, Midnight Glass and Side Kick), while the listing says 9+. We chose Classic Beam, which previews the code SAVE10. From install to a live popup took about three minutes.",
+    "Mouse trigger: moving the mouse to the top edge of the product page did not show the popup, with a scripted mouse move and with a real hover. The vendor's docs say desktop exit intent watches the mouse leaving the page, so this may be a limit of our browser tooling.",
+    "Back button trigger: pressing the browser back button on the product page showed the popup with SAVE10 and a Copy Code button, and the address got #exit-popup added. We copied the code.",
+    "Dashboard: afterwards the Welcome Offer campaign showed 2 views and 1 click. Orders and revenue stayed at zero because we placed no order.",
+    "Discount code: SAVE10 did not exist in Shopify Discounts (17 discounts, none called SAVE10). The app does not create the discount, and setup did not say so, so a shopper who copies the code gets one that does not work until the merchant creates it.",
+    "Before the grant: on 14 December, Shopify's approval screen for the app offered a 7 day trial with no test label, and we did not approve it. The listing shows $9.99 a month or $99.99 a year, both with a 7 day trial.",
+    "Leaving: Shopify confirmed the uninstall, and the popup script and the #exit-popup address part were gone from the product page. A hidden HTML comment about a failed app block stayed in the theme code."
+   ],
+   "not_tested": [
+    "the other templates and the popup editor",
+    "behaviour on a phone",
+    "a real order with the discount code, and the Orders and Revenue counts in the dashboard",
+    "A/B testing and the timer and hybrid triggers",
+    "paid billing, because the developer gave us Premium and we never opened Plans and Billing",
+    "support, because we sent no message"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "claim_checks": [
+    {
+     "claim": "The setup template shows a ready discount popup with the code SAVE10 and a Copy Code button.",
+     "claim_source": "https://apps.shopify.com/easy-downsell",
+     "claim_read_on": "2026-12-15",
+     "observed": "After setup the popup with SAVE10 was live, but the store's Discounts list had no SAVE10 code; the app did not create it and setup did not warn about it.",
+     "observed_on": "2026-12-15",
+     "evidence": {
+      "label": "Our test observations",
+      "url": "https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html#claim-vs-measured"
+     },
+     "plan": "Premium, granted by the developer",
+     "comparability": "Same store and session as the setup.",
+     "status": "confirmed",
+     "buying_consequence": "Create the discount code in Shopify yourself before you turn the popup on, or change the code in the popup to one that exists.",
+     "buyer_direction": "neutral",
+     "claim_changed_on": "2026-12-16"
+    }
+   ],
+   "claim_checks_note": "A vendor claim (quoted, with source and read date) set against what we observed in this session on the plan stated. status is confirmed, contradicted, not_comparable, not_testable or out_of_date; it is not a score of the product.",
+   "exit_test": {
+    "run_date": "2026-12-15",
+    "what": "Easy Popups on Exit Intent on Premium in our Shopify development store on 15 December 2026; the developer gave us that access for free. We ran the setup, put the Classic Beam discount popup live, triggered it as a shopper on a product page, copied the code, read the dashboard counts and uninstalled the app.",
+    "first_import": null,
+    "file_inspected": false,
+    "reimport_tested": false,
+    "awkward": "The popup offered the code SAVE10, but the app did not create that discount in Shopify and setup did not say so; a shopper would get an invalid code. On desktop the popup came on the back button, not when the mouse left the top of the page. The setup button hung on Processing once and worked after a reload.",
+    "friction": {
+     "export_route": "Not checked.",
+     "format": "No file.",
+     "reimport": "Not applicable.",
+     "cancellation": "Uninstall removes the popup from the store at once."
+    },
+    "not_tested": [
+     "Other templates and the popup editor",
+     "Mobile behaviour",
+     "A real order with the code and the Revenue and Orders counts",
+     "Paid billing, because Premium was granted by the developer",
+     "Support"
+    ],
+    "available_fields": [],
+    "not_offered": [],
+    "export_evidence": null,
+    "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
+   },
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "langify",
+   "product_id": "langify",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed langify on the free plan in a Shopify development store on 14 December 2026, translated one product into German by hand, checked the German product page, looked at the paid plans, stopped at Shopify's approval screen for Basic and uninstalled the app. We used test data only, entered no card and created no account. We installed from the normal Shopify App Store listing, not through a partner link.",
+   "findings": [
+    "Install: one Shopify permission screen (staff and contributor data, products, online store, custom data), then the app opened outside the Shopify admin. The dashboard showed up after about one minute, about three screens in all. It asked for no account, no password and no card.",
+    "Setup: English to German was already preselected, because German was already a published language of the store.",
+    "Interruptions: a cookie banner came first and a newsletter popup covered the menu straight after it.",
+    "Product list: it loaded for about 25 seconds before our 29 products showed.",
+    "Manual translation: we typed a German title and description with a unique test code on one product and saved. The German product page in the theme preview showed both about a minute later, and the English page did not change.",
+    "Plan limits: the free plan covers unlimited manual translations in up to 5 languages. The Machine Translation menu told us to upgrade to Basic or higher, and it listed machine translation, bulk translation, glossary entries and the words log as locked.",
+    "Checkout: upgrading to Basic opened Shopify's approval screen with $17.50 every 30 days, a total of $17.50 due that day, and no trial days and no test charge label. We cancelled there, so we were not billed and no card was asked.",
+    "Leaving: the uninstall asked for a reason (required), showed no retention offer and finished with a single confirmation.",
+    "Lock in: after the uninstall the German title and description were still live on the German page, because the translation is stored in Shopify itself."
+   ],
+   "not_tested": [
+    "machine and AI translation, because it needs the Basic plan or higher and we did not pay",
+    "bulk translation, the glossary and the words log, which sit behind Basic or Growth",
+    "translating text inside third party apps",
+    "the language switcher, which we did not set up",
+    "the public storefront, because our test store is password protected and we used the theme preview",
+    "support, because we sent no message"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Myfactory",
    "product_id": "myfactory",
    "run_date": "12 December 2026",
@@ -3299,7 +3536,7 @@
    "product_id": "monid",
    "run_date": "18 December 2026",
    "session_type": "hands_on",
-   "what": "Our AI assistant tested Monid on 12 and 18 December 2026 by calling its REST API from our own server with a small script and our own key. We read the balance, searched the catalog, inspected an endpoint, and ran four paid calls on three providers. On 18 December 2026 Monid added $50 of bonus test credit to our workspace for this review. We did not install the CLI, the MCP connector or the skill file, and we paid nothing ourselves.",
+   "what": "Our AI assistant tested Monid on 12 and 18 December 2026 by calling its REST API from our own server with a small script and our own key. We read the balance, searched the catalog, inspected an endpoint, and ran paid calls on three providers. On 18 December 2026 Monid added $50 of bonus test credit to our workspace for this review. We did not install the CLI, the MCP connector or the skill file, and we paid nothing ourselves.",
    "findings": [
     "Signup credit: the new workspace showed $1.00 of signup credit on 12 December 2026, no card was asked, and auto reload was off with the note 'Add a card to enable auto reload'.",
     "Discover: asking for a web search tool returned ranked endpoints with price, health and tags. Examples were Parallel /search at $0.001 a call in fast mode, Keenable /v1/search at $0.004 with a free promo variant limited to 5 a minute and 30 a day, and Search1API /search at $0.001. Discover, inspect and balance calls cost nothing.",
@@ -3332,7 +3569,7 @@
    "product_id": "ecto-persistent-cart-sync",
    "run_date": "17 December 2026",
    "session_type": "hands_on",
-   "what": "Our AI assistant installed the app in a Shopify development store of ours on 14 December 2026. On 17 December 2026 we tested the cart sync itself on the vendor's own demo store, with one customer account signed in on two browsers. Nothing was paid and no card was entered.",
+   "what": "Our AI assistant installed the app in a Shopify development store of ours on 14 December 2026. On 17 December 2026 we tested cart sync on Ecto's demo store with a customer account we created there, signed in on two browsers; we did not verify the demo store's plan or test either paid plan. Nothing was paid and no card was entered.",
    "findings": [
     "Install: from the Shopify listing, no plan choice, no approve subscription screen and no card. The app opened in the admin about 15 seconds after the install click, with a checklist of 3 steps. The listing says the free development plan is on request, but we did not need to ask for it.",
     "What the install asked for: the Shopify consent screen listed customer data, staff data and access to products, customers, orders and the Online Store.",
@@ -3347,7 +3584,7 @@
     "clear cart on logout, which the listing puts on the paid plans, and cart history",
     "checkout, because it is switched off on the demo store, so we did not see the cart empty after an order",
     "sync speed without a manual reload, and on a phone",
-    "the paid plans at $15 and $35 a month, the 5 day trial and cancelling a plan",
+    "the plan the demo store runs on, the paid plans at $15 and $35 a month, the 5 day trial and cancelling a plan",
     "the open carts view, the B2B draft orders and the API, which the listing describes"
    ],
    "report": null,
@@ -5464,7 +5701,7 @@
    "session_type": "hands_on",
    "what": "Our AI assistant ran the test on 22 November 2026 in the MailerLite web app on a new 14-day trial account, with the interface in English. We added a subscriber to a new group, built a campaign from a template and sent ourselves a test email, opened the automation templates, read the plans and opened the Comfort checkout. We did not send a campaign and did not pay.",
    "findings": [
-    "Dashboard: the 14-day trial opened with a Lite Friday offer, 26% off annual plans with the code LITEFRIDAY26 and a banner saying it ends on 18 December. That offer has ended.",
+    "Dashboard: the 14-day trial opened with a Lite Friday offer, 26% off annual plans with the code LITEFRIDAY26 and a banner saying it ends on 18 December 2026 (that offer has ended).",
     "Subscribers: adding one subscriber to a new group took under a minute, but the subscriber showed in the list only about 30 seconds after the Saved message.",
     "Campaign: a regular campaign starts from 130 templates or a blank canvas. The test email arrived in the inbox, not in spam, sent from a temporary address because no domain was connected; MailerLite asked us to connect a domain for better delivery.",
     "Automations: the page was empty and offered 18 templates, three of them marked Premium. We did not build one.",
@@ -11958,7 +12195,7 @@
      "claim": "50 Product Imports/mo",
      "claim_source": "our test notes",
      "claim_read_on": "2026-11-19",
-     "observed": "The cancel page lists 50 Product Imports/mo for Lite, while the dossier, read from the pricing page, gives Lite 25 product imports a month.",
+     "observed": "The cancel page lists 50 Product Imports/mo for Lite, while our research, read from the pricing page in November 2026, gave Lite 25 product imports a month. On 22 December 2026 the pricing page said 50.",
      "observed_on": "2026-11-19",
      "evidence": {
       "label": "Our test observations",
@@ -23325,7 +23562,7 @@
    "product_id": "poptin",
    "run_date": "2026-10-30",
    "session_type": "hands_on",
-   "what": "Tested by our team on 30 October 2026 on the free plan: we created the account and our AI assistant ran the test in our browser. We built a contact form with our own custom fields on a test domain, kept it switched off and looked at leads, export and the paid plans.",
+   "what": "Our AI assistant ran this test on 30 October 2026 on the free plan, in an account we created, in our browser. We built a contact form with our own custom fields on a test domain, kept it switched off and looked at leads, export and the paid plans.",
    "findings": [
     "The free plan needs no card and gives you 1,000 visitors a month on one domain, with Poptin branding.",
     "A new form asks for a domain and is switched on by default; we used a test domain and switched it off.",
@@ -26827,7 +27064,7 @@
    "product_id": "tidio",
    "run_date": "2026-10-21",
    "session_type": "hands_on",
-   "what": "Tested by our team on 21 October 2026 on the 7-day trial that starts with a new account, without a card: we created the account and our AI assistant ran the test in our browser. We gave the Lyro AI agent five questions and answers about a made-up shop, asked it ten questions in the Playground, two it could not know, and changed one answer to see how fast it followed. In that first test the chat widget was not installed on a page. On 28 November 2026 we added one test: the chat widget on a test page on our own computer, and one visitor conversation that Lyro could not answer, followed to a human in the inbox.",
+   "what": "Our AI assistant ran this test on 21 October 2026 on the 7-day trial that starts with a new account, without a card, in an account we created, in our browser. We gave the Lyro AI agent five questions and answers about a made-up shop, asked it ten questions in the Playground, two it could not know, and changed one answer to see how fast it followed. In that first test the chat widget was not installed on a page. On 28 November 2026 we added one test: the chat widget on a test page on our own computer, and one visitor conversation that Lyro could not answer, followed to a human in the inbox.",
    "findings": [
     "Sign-up requires a website URL ('Can't be empty!'). Within minutes Tidio read 71 pages of the site we entered into Lyro's knowledge on its own. The source list can delete or set an audience in bulk, but excluding a source without deleting it is one source at a time. Before testing our five Q&As we deleted all 71 website sources Tidio had imported automatically, so the answers were checked against our test knowledge alone.",
     "Usage and plan showed 'AI conversations 0/50' marked 'Lifetime quota' for Lyro. After 13 Playground questions it still read 0 / 50: Playground questions do not count.",
@@ -39111,7 +39348,7 @@
    "product_id": "cometchat",
    "run_date": "2026-10-23",
    "session_type": "hands_on",
-   "what": "Tested by our team on 23 October 2026 in CometChat's public UI Kit Builder (preview.cometchat.com), without an account: our AI assistant ran the test in our browser. We set our own layout, brand colour and theme, switched read receipts and all calling features on and off, and tried to export the code. No code was run or deployed and no messages were sent.",
+   "what": "Tested on 23 October 2026 in CometChat's public UI Kit Builder (preview.cometchat.com), without an account: our AI assistant ran the test in our browser. We set our own layout, brand colour and theme, switched read receipts and all calling features on and off, and tried to export the code. No code was run or deployed and no messages were sent.",
    "findings": [
     "The builder opened without an account on a demo chat (Chats, Calls, Users, Groups) with sample conversations. Customize offers a layout with or without sidebar (default with) and the tabs Conversations, Call Logs, Users and Groups, all on by default.",
     "Setting the brand colour to #663399 with the colour picker recoloured our own chat bubbles at once. In Dark the brand colour stayed; the primary and secondary text colours switched automatically (#FFFFFF and #989898, against #141414 and #727272 in Light).",
@@ -39917,7 +40154,7 @@
    "product_id": "toggl",
    "run_date": "2026-10-28",
    "session_type": "hands_on",
-   "what": "Tested by our team on 28 October 2026 on the free trial: we created the account and our AI assistant ran the test in our browser. We logged three time entries with known durations, set a billable rate, exported the reports, tried to import one export again and opened the upgrade without paying.",
+   "what": "Our AI assistant ran this test on 28 October 2026 on the free trial, in an account we created, in our browser. We logged three time entries with known durations, set a billable rate, exported the reports, tried to import one export again and opened the upgrade without paying.",
    "findings": [
     "We tested the new Toggl, not Toggl Track: Toggl's own page on the differences says the new Toggl is what it used to call Toggl 2.0 and Toggl Focus. Signing up at track.toggl.com put us in that new app on focus.toggl.com. After three onboarding screens a dialog said 'The whole product is unlocked for 31 days' and 'No credit card needed'; the pricing page we read on 25 October says a 30-day trial. The upgrade screen gave the trial end as November 28.",
     "Our three entries (a 2m 18s timer, 15:00 and 1:30 by hand) added up to exactly 18m 48s in the report breakdown. The summary tiles rounded that to 19m, while the day header in the timer list showed 18m.",
@@ -47649,7 +47886,7 @@
    "product_id": "brevo",
    "run_date": "2026-10-24",
    "session_type": "hands_on",
-   "what": "Tested by our team on 24 October 2026 on the Free plan, in an existing Brevo account: our AI assistant ran the test in our browser. We added two made-up contacts, exported them and opened the Starter checkout without paying.",
+   "what": "Our AI assistant ran this test on 24 October 2026 on the Free plan, in an existing Brevo account, in our browser. We added two made-up contacts, exported them and opened the Starter checkout without paying.",
    "findings": [
     "The account showed the Free plan with 300 emails a day ('300 / 300 Marketing & Transactional emails left') and single-user access.",
     "A CSV file whose fields contain line breaks was misread in the import preview: the quoted line breaks became extra rows and the columns shifted. The same contacts as an XLSX file previewed correctly.",

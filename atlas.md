@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 742 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-21.
+All 746 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-22.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -783,6 +783,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Annual commit
 - **Full review:** https://marketingandsalessoftware.com/carouselbot-review.html
 
+## Cartie: Cart Drawer & Upsell (cartie.io)
+- **Verified pricing:** (read 2026-12-22 on apps.shopify.com/cartie and cartie.io/pricing, US dollars, billed through Shopify every 30 days) Four plans with the same full app, priced by monthly order volume.
+- **Honest take:** Shopify cart drawer builder with shipping bar, upsells and A/B tests; first 100 orders free, then from $99 a month.
+- **Best for:** Shopify stores that want a drag and drop cart drawer with a free shipping bar and upsells, and will try it free on the first 100 orders before paying
+- **Flags:** Free tier
+- **Full review:** https://marketingandsalessoftware.com/cartie-cart-drawer-upsell-review.html
+
 ## Cartly (apps.shopify.com)
 - **Verified pricing:** (older rates from the Cartly app, read 2026-11-21) Free for the first 20 lifetime orders.
 - **Honest take:** Shopify cart drawer with upsells. The Shopify listing showed “Free” under Pricing on 3 December 2026.
@@ -1289,7 +1296,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-12-21 on apps.shopify.com/easy-downsell and apps.qodebites.com/easy-popups, US dollars, billed through Shopify) One plan in two billing options.
 - **Honest take:** Shopify exit intent popup app from $9.99 a month with a 7 day trial; live in about three minutes in our test, but the discount code is not created for you.
 - **Best for:** small Shopify stores that want an exit offer popup live in minutes at one flat price, and will create the discount code in Shopify themselves
-- **Full review:** https://aibuildermarketplace.com/b2b/easy-popups-on-exit-intent-review/
+- **Full review:** https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html
 
 ## Easy-Peasy.AI (easy-peasy.ai)
 - **Verified pricing:** (read 2026-11-18 on easy-peasy.ai/pricing, US dollars, unchanged since 2026-11-17, and in our own test that day) Free: $0, 1,000 words, 1 image credit, 1 transcription, 1,000 text-to-speech…
@@ -1571,6 +1578,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The critical reviews are about tracking that stopped without warning or events that never arrived, and with 23 reviews in eight years there is little else to weigh them against.
 - **Best for:** Shopify stores that advertise on Meta plus TikTok, Snapchat or Pinterest and want several pixels, for example one per collection or a backup pixel, with server-side events for all of them managed from one screen
 - **Full review:** https://marketingandsalessoftware.com/fbtrack-review.html
+
+## Fecto (fecto.ai)
+- **Verified pricing:** (read 2026-12-22 on fecto.ai/pricing, last updated 25 November 2026 by the vendor, US dollars a month per site) The scan and its reports are free.
+- **Honest take:** Free AI readiness scan of your site in about ten seconds with no account; paid fixes only bill when Fecto's own count shows the result, up to $100 a month.
+- **Best for:** owners of small sites who want a free ten second AI readiness scan with no account, and who are open to paying only when a measured rise is reached
+- **Flags:** Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/fecto-review/
 
 ## FeedbackGate (feedbackgate.com)
 - **Verified pricing:** (re-read 2026-11-25 with plain HTTP and the page's own pricing feed (feedbackgate.com/api/v1/system/pricing), which returns $69, $149 and $399 for Starter, Growth and Agency; the static pag…
@@ -2342,7 +2356,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Shopify translation app that has been in the App Store since 2014; the free plan translates by hand in up to 5 languages, and the paid plans start at $17.50.
 - **Best for:** Shopify merchants who want a second language on their store and are happy to translate by hand on the free plan, then add machine translation from Basic when the catalogue grows
 - **Flags:** Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/langify-review/
+- **Full review:** https://marketingandsalessoftware.com/langify-review.html
 
 ## LangShop (langshop.io)
 - **Verified pricing:** (read 2026-11-17 on apps.shopify.com/langshop and langshop.io/pricing, and in our own test session on 17 November 2026) Basic is $10 a month or $100 a year, Standard $40 or $400, Advanced $…
@@ -3192,9 +3206,9 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/ploy-review.html
 
 ## Poptin (poptin.com)
-- **Verified pricing:** (re-verified 2026-12-04 on poptin.com/pricing, served HTML, every amount we could read unchanged; earlier reading: re-verified 10 October 2026 in a live browser on poptin.com/pricing, in bo…
-- **Honest take:** Poptin sells two products behind one toggle, and the catch depends on which one you buy.
-- **Best for:** sites that want popups, forms and coupons with a usable free tier and a cheap first paid rung ($20 a month billed annually for 10,000 visitors
+- **Verified pricing:** (read 21 December 2026 in a live browser on poptin.com/pricing; earlier readings 18 September, 10 October and 4 December 2026) On 21 December 2026 the page showed only the combined Emails &…
+- **Honest take:** Their prices are still in the page's own pricing data, but a visitor no longer sees them, so the paid plan you can choose there is Growth.
+- **Best for:** sites that want popups, forms and coupons with a usable free tier (1,000 visitors a month on one domain), and small teams that want popups and email together
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://marketingandsalessoftware.com/poptin-review.html
 
@@ -3749,7 +3763,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/semrush-review.html
 
 ## Sendcloud (sendcloud.com)
-- **Verified pricing:** (price re-verified 2026-11-23 against the vendor's own pricing page, read from our EU server; every figure below matched the 2026-11-17 reading, including the carrier rates; earlier reading…
+- **Verified pricing:** (price re-verified 2026-12-21 against the vendor's own pricing page, read from our EU server; earlier readings 2026-12-14, 2026-11-23, 2026-11-17, 2026-09-22 from a Dutch exit and 31 Aug 20…
 - **Honest take:** The pricing has layers: a per-label fee on top of the subscription, plus carrier surcharges that can land on invoices weeks later.
 - **Best for:** European e-commerce stores that want easy multi-carrier shipping (DHL, PostNL, Colissimo, GLS, DPD), branded tracking and a returns portal live in under 30 minutes
 - **Flags:** Usage-metered, Free tier
@@ -4440,7 +4454,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Tidio (tidio.com)
 - **Verified pricing:** (read 20 November 2026 on www.tidio.com/pricing/, including its FAQ; this replaces the plan table we read on 24 August and 10 October 2026, which Tidio has since restructured) Every paid pl…
-- **Honest take:** The AI number on the homepage and the AI number on the pricing page do not agree, and the pricing page is the lower of the two.
+- **Honest take:** Tidio's homepage advertised 67% resolution and its pricing table guaranteed 50% on Premium (both read 24 August 2026).
 - **Best for:** support teams that want an AI agent and a help desk from one vendor and can size the shared conversation quota against their own volume, and Shopify
 - **Flags:** Add-ons extra, Annual commit, Free tier
 - **Full review:** https://zerotouchsupport.com/tidio-review.html
@@ -4473,7 +4487,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Toggl (toggl.com)
 - **Verified pricing:** (re-read 2026-12-19 with a plain fetch of toggl.com/pricing in both billing states, the add-on cards and the pricing FAQ: the four plans, both add-ons and the 30-day trial unchanged; re-ver…
-- **Honest take:** Toggl's honesty problem is the good kind: the free tier is so capable that many teams never need to pay: the paid line is drawn exactly at 'do you bill clients' (budgets, rates, profitability).
+- **Honest take:** We tested the new Toggl, which Toggl used to call Toggl Focus, not Toggl Track.
 - **Best for:** freelancers, consultants and agencies that bill by the hour and want frictionless tracking with budgets, rates and profitability per project
 - **Flags:** Per-seat pricing, Add-ons extra, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/toggl-review.html
@@ -4627,6 +4641,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** individuals and small teams who want a full PDF editor on Windows, Mac and mobile under one licence, and who like the option to pay once
 - **Flags:** Usage-metered, Renewal jump, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/updf-review.html
+
+## Upload-Lift (cloudlift.app)
+- **Verified pricing:** (read 2026-12-21 on apps.shopify.com/upload-lift and cloudlift.app, US dollars, billed every 30 days) Four plans.
+- **Honest take:** Shopify app for customer file uploads on product pages; the free plan covers 50 uploads linked to orders, and the paid plans start at $9 a month.
+- **Best for:** Shopify stores that sell personalised products and want customers to upload a logo or photo on the product page, starting on the free plan
+- **Flags:** Free tier
+- **Full review:** https://marketingandsalessoftware.com/upload-lift-review.html
 
 ## Upsell & Cross Sell - AW (csell.io)
 - **Verified pricing:** (re-read 2026-11-25 on csell.io/pricing and the Shopify listing, unchanged for the first four plans; read 2026-10-11 on the Shopify App Store listing apps.shopify.com/cross-sell and on the …
@@ -5003,6 +5024,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** UK and overseas founders who want to form a UK limited company online for a small fee, with the option of a London registered office and service address instead of their home address
 - **Flags:** Renewal jump
 - **Full review:** https://officesoftwaremarketplace.com/your-company-formations-review.html
+
+## Yoya (yoya.ai)
+- **Verified pricing:** (read 2026-12-22 on yoya.ai/pricing, US dollars) Three plans.
+- **Honest take:** AI meeting booking links with a guest chat and a brief for each booking; Free covers one link and 10 bookings a month, paid plans start at $12 a month.
+- **Best for:** freelancers and consultants who book calls with new leads and want a booking chat that gives them a short brief before the call, starting on the Free plan
+- **Flags:** Per-seat pricing, Free tier
+- **Full review:** https://officesoftwaremarketplace.com/yoya-review.html
 
 ## Zapier (zapier.com)
 - **Verified pricing:** (read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps.

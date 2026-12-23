@@ -52,7 +52,7 @@
   {
    "id": "files_inspected",
    "label": "obtained files we opened and checked",
-   "numerator": 60,
+   "numerator": 62,
    "denominator": 63
   },
   {
@@ -65,7 +65,7 @@
    "id": "data_missing_or_changed",
    "label": "obtained files where some test data was missing or changed",
    "numerator": 39,
-   "denominator": 60
+   "denominator": 62
   },
   {
    "id": "reimport_tested",
@@ -90,7 +90,8 @@
   "Not a random sample: tools we review and could test ourselves, mostly for small and mid-sized businesses.",
   "One account per tool, on the plan the test used (often a trial); a higher plan can export more.",
   "We export only the synthetic records we put in during the test, not a full account backup.",
-  "Each verdict is coded from the published test record and links to it; friction is described, not scored."
+  "Each verdict is coded from the published test record and links to it; friction is described, not scored.",
+  "For AI Studios, DigiParser, DocHub, LiveChat, Pepys and VideoScribe no test kit check was run; for DocHub and Pepys we read a file but did not compare it record by record. AI Studios, DigiParser, DocHub and Pepys are counted among the files with no data missing or changed: for them that means we saw nothing missing in what we opened, not that a set of test records was checked. Several other tests used a reduced or custom set of records; the evidence page of each tool says which."
  ],
  "method_url": "#method",
  "evidence_url": "#tools",
@@ -103,8 +104,8 @@
   {
    "name": "exit_tests.csv",
    "url": "/research/saas-data-exit-test-2026/data/2026-12-15/exit_tests.csv",
-   "bytes": 94196,
-   "sha256": "53d4a12a931929a33b55b358b4f1a481baf6730011ea6e5aa2b69c9db512e2b5"
+   "bytes": 94487,
+   "sha256": "49a9d3518b40e85e5818e900a9b34fdcde545eddf195e55839f3e06e41ff2ed1"
   }
  ],
  "author": {
@@ -120,8 +121,16 @@
   "scope": "Our own data, analysis, tables and charts. Quoted vendor text and screenshots of vendor pages remain the vendor's; we reproduce them as evidence."
  },
  "contact": "daniel@aibuildermarketplace.com",
- "corrections": [],
- "fingerprint": "19ce75072b4a4688",
+ "corrections": [
+  {
+   "date": "2026-12-23",
+   "what": "Added a limitation: For AI Studios, DigiParser, DocHub, LiveChat, Pepys and VideoScribe no test kit check was run; for DocHub and Pepys we read a file but did not compare it record by record. AI Studios, DigiParser, DocHub and Pepys are counted among the files with no data missing or changed: for them that means we saw nothing missing in what we opened, not that a set of test records was checked. Several other tests used a reduced or custom set of records; the evidence page of each tool says which. The number of files counted as opened goes from 60 to 62 because DocHub and Pepys are now included; the number with data missing or changed stays 39.",
+   "previous_fingerprint": "19ce75072b4a4688",
+   "previous_version": "/research/saas-data-exit-test-2026/data/2026-12-15/previous-2026-12-23/manifest.json"
+  }
+ ],
+ "fingerprint": "56fcee1234f8db64",
  "edition_published": "2026-12-15",
+ "status_note": "Corrected 2026-12-23",
  "status": "current"
 }

@@ -9,7 +9,7 @@
  "summary": "Email API for developers with transactional and marketing plans, verified-domain sending, inbound email, delivery events and hosted templates.",
  "best_for": "developers and small product teams that want a simple email API with fixed monthly plans and no overage billing, and that keep bounce and complaint rates low",
  "skip_if": "you need a free tier, pay-as-you-go overage instead of a hard cap, or a high-volume plan above 200,000 emails a month",
- "honest_knock": "There is no free plan, only a 100-delivery trial to your own address. The monthly allowance is a hard cap: further sends are rejected, not billed. Sending is limited per sender address and paused automatically at the published bounce and complaint rates, and a pause stops sending for the whole workspace until support reviews it.",
+ "honest_knock": "There is no free plan and no free sending allowance (as of 23 Dec 2026). The monthly allowance is a hard cap: further sends are rejected, not billed. Sending starts under a daily cap, and sender addresses are throttled or paused automatically at the published bounce and complaint rates, and a pause stops sending for the whole workspace until support reviews it.",
  "pricing": {
   "status": "public",
   "entry_price": "$9",
@@ -17,13 +17,13 @@
   "from_price_usd_month": 9.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-06 on sendhq.cc/pricing) SendHQ sells an email API in two plans, each for transactional or for marketing email. Starter costs $9 a month for transactional email or $19 a month for marketing email and includes 50,000 emails a month and 25 verified domains. Scale costs $39 a month for either type and includes 200,000 emails a month and 100 verified domains, plus priority support. Annual billing is 10% off twelve monthly payments: $97.20 a year for Starter Transactional, $205.20 for Starter Marketing and $421.20 for Scale. Every To, Cc and Bcc address counts as one email, and there are no automatic overage charges: once the monthly allowance is used, further sends are rejected until the next month or until you move to a larger plan. There is no free plan; new workspaces get a trial of 100 deliveries to your own account email or a test address. Plans are billed in USD, and stablecoins (USDC) are accepted on every plan.",
-  "verified_at": "2026-11-06",
+  "notes": "(read 2026-12-23 on sendhq.cc/pricing) SendHQ sells an email API in two plans, each for transactional or for marketing email. Starter costs $9 a month for transactional email or $19 a month for marketing email and includes 50,000 emails a month and 25 verified domains. Scale costs $39 a month for either type and includes 200,000 emails a month and 100 verified domains, plus priority support. Annual billing is 10% off twelve monthly payments: $97.20 a year for Starter Transactional, $205.20 for Starter Marketing and $421.20 for Scale. Every To, Cc and Bcc address counts as one email, and there are no automatic overage charges: once the monthly allowance is used, further sends are rejected until the next month or until you move to a larger plan. As of 23 Dec 2026 there is no free plan and no free sending allowance: you can create an account, verify a domain and create an API key before paying, but no email is sent until a plan is active. Our 2 November 2026 test ran on an unpaid integration trial that showed 100 recipient deliveries. Plans are billed in USD, and stablecoins (USDC) are accepted on every plan.",
+  "verified_at": "2026-12-23",
   "source_url": "https://sendhq.cc/pricing",
   "schema_offer": {
    "price": 9.0,
    "currency": "USD",
-   "description": "Starter Transactional, Starter Transactional billed monthly, 50,000 emails a month and 25 verified domains; Starter Marketing $19 a month; Scale $39 a month for either type with 200,000 emails and 100 verified domains; annual billing is 10% off ($97.20 Starter Transactional, $205.20 Starter Marketing, $421.20 Scale); no overage charges. Read on the vendor's own pricing page on 2026-11-06.",
+   "description": "Starter Transactional, Starter Transactional billed monthly, 50,000 emails a month and 25 verified domains; Starter Marketing $19 a month; Scale $39 a month for either type with 200,000 emails and 100 verified domains; annual billing is 10% off ($97.20 Starter Transactional, $205.20 Starter Marketing, $421.20 Scale); no overage charges. Read on the vendor's own pricing page on 2026-12-23.",
    "page": "https://aibuildermarketplace.com/b2b/sendhq-review/"
   },
   "source_quotes": null,
@@ -50,7 +50,7 @@
    "id": "annual_lock",
    "label": "Annual commitment",
    "evidence": "Annual billing is 10% off twelve monthly payments: $97.20 a year for Starter Transactional, $205.20 for Starter Marketing and $421.20 for Scale.",
-   "verified_at": "2026-11-06",
+   "verified_at": "2026-12-23",
    "source_url": "https://sendhq.cc/pricing"
   }
  ],
@@ -147,7 +147,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-20T02:18:02.812145Z",
+   "observed_at": "2026-12-23T02:18:02.918940Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 1,
@@ -345,7 +345,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-23",
     "evidence_url": null
    }
   }
@@ -361,7 +361,7 @@
     "session_type": "hands_on",
     "what": "Tested by our team on 2 November 2026 on the unpaid integration trial: we created the account and our AI assistant ran the test in our browser. We imported two fictional contacts from a CSV file, then ran a second import to update one of them. We sent nothing, created no API key and did not open checkout.",
     "findings": [
-     "The trial shows 'Integration trial', 'No active subscription' and 100 recipient deliveries (0 of 100 used). No card was asked for. The plan page lists Transactional Starter at $9 a month, Marketing Starter at $19 and Scale at $39 a month, with a 10% annual discount and the note 'Hard monthly caps, no overage bills.'",
+     "On 2 November 2026 the workspace showed 'Integration trial', 'No active subscription' and 100 recipient deliveries (0 of 100 used). No card was asked for. The plan page lists Transactional Starter at $9 a month, Marketing Starter at $19 and Scale at $39 a month, with a 10% annual discount and the note 'Hard monthly caps, no overage bills.'",
      "Contacts accepts a CSV of up to 5,000 rows and 5 MB, and nothing is imported until you confirm. Name and email columns matched on their own. Every other column became a custom contact field.",
      "The import asks why you may email these people and requires an answer. Our records were synthetic, so we said so; the answer is stored on each contact as evidence of consent.",
      "Our test file marked one contact 'blocked'. SendHQ did not recognise that word and showed both rows as subscribed in the preview. After we changed the value to 'unsubscribed', the preview showed zero subscribed and both contacts arrived as unsubscribed.",

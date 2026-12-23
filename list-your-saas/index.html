@@ -90,7 +90,159 @@ blockquote em,blockquote i{font-style:normal}
 .vp-reach-nums strong{display:block;font-size:2rem;line-height:1.1;font-variant-numeric:tabular-nums}
 .vp-reach-nums span{display:block;color:var(--l-ink2,#33403C);font-size:.9rem}
 body.vp-free .vp-paidfields,body.vp-free .vp-addon{display:none}
-</style></head><body class="vp">
+</style><style id="lv-css">
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-latin-wght.woff2) format("woff2")}
+.lv{color-scheme:light;--paper:#FFFEFA;--ink:#0E1A17;--ink2:#33403C;--ink3:#56625E;--line:#D9DDD3;--mint:#A9EECB;--soft:#CDEFE0;--ok:#085B40;--nav:56px}
+.lv,.lv *{box-sizing:border-box}
+.lv{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Bricolage Grotesque",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.lv h1,.lv h2,.lv h3,.lv p,.lv ul,.lv ol,.lv figure,.lv fieldset{margin:0;padding:0}
+.lv ul,.lv ol{list-style:none}
+.lv img{display:block;width:100%;height:auto}
+.lv .w{max-width:1184px;margin:0 auto;padding:0 20px}
+.lv h1{font-weight:800;font-size:clamp(2.15rem,4.4vw,3.6rem);line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.lv h2{font-weight:800;font-size:clamp(1.75rem,3.1vw,2.6rem);line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.lv h3{font-weight:750;font-size:1.3rem;line-height:1.2;letter-spacing:-.015em}
+.lv a{color:inherit;text-decoration:underline;text-decoration-color:#3FB68B;text-decoration-thickness:2px;text-underline-offset:.18em}
+.lv a:hover{text-decoration-color:var(--ink)}
+.lv :focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--soft)}
+.lv [id]{scroll-margin-top:calc(var(--nav) + 20px)}
+.lv .btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:#fff;font:700 1.0625rem/1.2 "Bricolage Grotesque",Arial,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.lv .btn:hover{background:#24332F}
+.lv .btn.o{background:#fff;color:var(--ink)}
+.lv .btn.o:hover{background:var(--soft)}
+.lv .top{background:var(--mint)}
+.lv .top .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);column-gap:60px;grid-template-areas:"kop beeld" "doen beeld";grid-template-rows:auto 1fr;padding-top:60px;padding-bottom:68px}
+.lv .kop{grid-area:kop}
+.lv .beeld{grid-area:beeld;align-self:center}
+.lv .doen{grid-area:doen}
+.lv .top .zeg{margin-top:18px;font-size:1.25rem;line-height:1.45;color:var(--ink2);max-width:30em}
+.lv .top .zeg b{color:var(--ink)}
+.lv .doen{margin-top:26px;max-width:480px}
+.lv .doen .btn{width:100%}
+.lv .klein2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.lv .klein2 a{background:#fff;border-radius:14px;padding:9px 14px 10px;min-height:62px;text-decoration:none;line-height:1.3;font-size:1rem;color:var(--ink2)}
+.lv .klein2 a:hover{background:var(--soft)}
+.lv .klein2 b{display:block;color:var(--ink);font-size:1.0625rem;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:#3FB68B;text-underline-offset:.18em}
+.lv .voet{margin-top:14px;font-size:1rem;line-height:1.45;color:var(--ink2)}
+.lv .raam{display:block;background:#fff;border:1.5px solid var(--ink);border-radius:12px;overflow:hidden}
+.lv .balk{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-bottom:1.5px solid var(--ink);font-size:.875rem;font-weight:600;color:var(--ink2);white-space:nowrap;overflow:hidden}
+.lv .balk i{width:8px;height:8px;border-radius:50%;background:var(--soft);border:1px solid var(--ink);flex:none}
+.lv .balk span{margin-left:6px}
+.lv .beeld{position:relative}
+.lv .film{position:relative;display:block;text-decoration:none;box-shadow:0 30px 60px -30px rgba(14,26,23,.55)}
+.lv .film .pl{position:relative;display:block}
+.lv .speel{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:9px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;background:#fff;border:2px solid var(--ink);font-weight:700;font-size:1rem;color:var(--ink)}
+.lv .speel:before{content:"";border:solid transparent;border-width:8px 0 8px 13px;border-left-color:var(--ink)}
+.lv .film:hover .speel{background:var(--soft)}
+.lv .mini{position:absolute;right:-14px;bottom:-14px;width:43%;box-shadow:0 24px 44px -20px rgba(14,26,23,.6);transform:rotate(1.5deg)}
+.lv .mini .mk{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:1rem;line-height:1.25}
+.lv .mini .mk i{width:32px;height:32px;border-radius:8px;background:var(--mint);display:grid;place-items:center;font-style:normal;font-weight:800;flex:none}
+.lv .mini img{border-top:1px solid var(--line);height:132px;object-fit:cover;object-position:top left}
+@media(min-width:901px){.lv .fig{max-width:52%;padding-bottom:20px}}
+.lv .fig{margin-top:14px;font-size:1rem;line-height:1.45;color:var(--ink2)}
+.lv .fig b{color:var(--ink)}
+.lv section.s{padding:76px 0 0}
+.lv .intro{margin-top:12px;max-width:40em;color:var(--ink2)}
+.lv .pl3{display:grid;grid-template-columns:1.32fr 1fr 1fr;gap:18px;margin-top:30px;align-items:start}
+.lv .pk{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px 24px}
+.lv .pk.een{border:2px solid var(--ink);padding:0;overflow:hidden}
+.lv .pk.een .k{background:var(--soft);padding:24px 26px 20px}
+.lv .pk.een .r{padding:20px 26px 26px;display:flex;flex-direction:column;flex:1}
+.lv .prijs{margin-top:6px;color:var(--ink2);line-height:1.2}
+.lv .prijs b{display:block;margin-bottom:6px;font-size:3rem;line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums}
+.lv .pk ul{display:grid;gap:9px;margin:0 0 20px}
+.lv .pk .k+ul{margin-top:18px}
+.lv .pk li{position:relative;padding-left:26px;line-height:1.42}
+.lv .pk li:before{content:"";position:absolute;left:3px;top:.36em;width:12px;height:6px;border:solid var(--ok);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.lv .pk .niet{color:var(--ink3);margin-bottom:20px;font-size:1rem}
+.lv .pk .btn{margin-top:auto}
+.lv .onder a{display:inline-block;padding:10px 0}
+.lv .onder{margin-top:18px;color:var(--ink2);max-width:48em;font-size:1rem}
+.lv .vb{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;margin-top:30px;align-items:center}
+.lv .pag{padding:22px 24px 24px;display:grid;gap:16px}
+.lv .ph{display:flex;align-items:center;gap:14px}
+.lv .ph .lg{width:52px;height:52px;border-radius:12px;background:var(--mint);display:grid;place-items:center;font-weight:800;font-size:1.5rem;flex:none}
+.lv .ph strong{display:block;font-size:1.35rem;line-height:1.2;letter-spacing:-.02em}
+.lv .ph .sp{margin-left:auto}
+.lv .st{display:inline-block;border:2px solid var(--ink);border-radius:4px;padding:3px 8px;font-size:.8125rem;line-height:1.3;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+.lv .sh{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lv .sh img{border:1px solid var(--line);border-radius:6px}
+.lv .dl{position:relative;padding:12px 14px 12px 52px;border:1px solid var(--line);border-radius:10px;line-height:1.45;font-size:1rem}
+.lv .dl b{display:block}
+.lv .nr{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-weight:750;font-size:.9375rem;line-height:1;flex:none}
+.lv .dl .nr{position:absolute;left:12px;top:12px}
+.lv .kant{display:grid;gap:22px}
+.lv .kant li{display:flex;gap:14px}
+.lv .kant b{display:block;font-size:1.125rem;line-height:1.35}
+.lv .kant p{color:var(--ink2)}
+.lv .ber{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.lv .cij{display:flex;gap:44px;margin:26px 0 14px}
+.lv .cij b{display:block;font-size:clamp(2.9rem,5vw,4.2rem);line-height:1;font-weight:800;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.lv .cij span{display:block;margin-top:6px;line-height:1.35}
+.lv .ber p{color:var(--ink2);margin-top:12px}
+.lv .ber p strong{color:var(--ink)}
+.lv .eerl{border-top:2px solid var(--ink);margin-top:26px}
+.lv .eerl li{padding:13px 0;border-bottom:1px solid var(--line);line-height:1.45;color:var(--ink2)}
+.lv .eerl b{color:var(--ink)}
+.lv .best{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:64px;align-items:start}
+.lv .stap{display:grid;gap:16px;margin-top:26px}
+.lv .stap li{display:flex;gap:14px}
+.lv form{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:26px}
+.lv fieldset{border:0;min-width:0}
+.lv legend,.lv label.v{display:block;font-weight:700;padding:0;line-height:1.35}
+.lv .kies{display:grid;gap:8px;margin-top:10px}
+.lv .kies label{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 14px;border:1.5px solid #8A958F;border-radius:10px;cursor:pointer;line-height:1.3}
+.lv .kies label:hover{background:#F2FBF6}
+.lv .kies input{width:20px;height:20px;margin:0;accent-color:var(--ink);flex:none}
+.lv .kies span{margin-left:auto;font-weight:750;font-variant-numeric:tabular-nums}
+.lv .kies label:has(:checked){border-color:var(--ink);background:var(--soft);box-shadow:inset 0 0 0 1px var(--ink)}
+.lv label.v{margin-top:18px}
+.lv label.v small{font-size:1rem;font-weight:400;color:var(--ink3)}
+.lv .f{width:100%;margin-top:6px;min-height:50px;padding:11px 14px;border:1.5px solid #8A958F;border-radius:10px;background:#fff;color:var(--ink);font:400 1.0625rem/1.4 "Bricolage Grotesque",Arial,sans-serif}
+.lv textarea.f{min-height:112px;resize:vertical}
+.lv .f::placeholder{color:#5E6B66;opacity:1}
+.lv .tel{font-size:1rem;color:var(--ink3);margin-top:4px}
+.lv .som{margin:22px 0 16px;padding:14px 16px;background:var(--soft);border-radius:10px;line-height:1.45}
+.lv .som strong{display:block;font-size:1.125rem}
+.lv .som>div,.lv form .btn span,.lv .gratis{display:none}
+.lv form:has(input[value=partner]:checked) .s100,.lv form:has(input[value=basic]:checked) .s25,.lv form:has(input[value=free]:checked) .s0,.lv form:has(input[value=free]:checked) .gratis,.lv form:not(:has(.kies :checked)) .s-{display:block}
+.lv form .btn{width:100%}
+.lv #uit{margin-top:12px;font-weight:700;min-height:0}
+.lv .eind{margin-top:84px;border-top:1px solid var(--line);padding:22px 0 40px;font-size:1rem;color:var(--ink2)}
+.lv .eind a{display:inline-block;padding:10px 0;margin-right:18px}
+@media(max-width:900px){.lv .top .w{display:block;padding-top:20px;padding-bottom:30px}
+.lv .top .zeg{margin-top:10px;font-size:1.0625rem;line-height:1.42}
+.lv .beeld{margin-top:14px}
+.lv .doen{margin-top:16px;max-width:none}
+.lv .fig{margin-top:9px;line-height:1.35}
+.lv .mini{display:none}
+.lv .speel{left:10px;bottom:10px}
+.lv .balk{height:26px}
+.lv section.s{padding-top:52px}
+.lv .pl3,.lv .vb,.lv .ber,.lv .best{grid-template-columns:minmax(0,1fr)}
+.lv .pl3{gap:14px;margin-top:20px}
+.lv .vb{gap:26px;margin-top:20px}
+.lv .ber{gap:44px}
+.lv .best{gap:24px}
+.lv .pk{padding:20px 18px 18px}
+.lv .pk.een .k{padding:18px 18px 14px}
+.lv .pk.een .r{padding:16px 18px 18px}
+.lv .prijs b{font-size:2.6rem}}
+@media(max-width:480px){.lv .w{padding:0 16px}
+.lv h1{font-size:2.12rem}
+.lv .pag{padding:16px 14px}
+.lv form{padding:20px 16px}
+.lv .cij{gap:30px}}
+html{scroll-behavior:smooth}
+body.vp{background:#FFFEFA}
+.lv section{margin:0}.lv .w{width:auto}
+.lv form{max-width:none}.lv .vp-claim{margin:0 0 16px}
+.lv section.s{padding:76px 0 0}
+@media(max-width:900px){.lv section.s{padding-top:52px}}
+.vp .lv .kies label{display:flex;margin:0;font-size:1.0625rem;color:var(--ink)}.vp .lv label.v{margin:18px 0 0;font-size:1.0625rem;color:var(--ink)}
+.vp .lv input.f,.vp .lv select.f,.vp .lv textarea.f{margin-top:6px;border:1.5px solid #8A958F;border-radius:10px;padding:11px 14px;font:400 1.0625rem/1.4 "Bricolage Grotesque",Arial,sans-serif;color:var(--ink)}
+</style>
+</head><body class="vp">
 <nav class="snav" id="nav" aria-label="Main"><style>
 :root{--snav-h:56px}
 nav.snav{display:block;position:sticky;top:0;left:auto;right:auto;z-index:1000;margin:0;padding:0;height:auto;border:0;width:auto;
@@ -163,114 +315,110 @@ document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;
  if(w&&!l.hidden){zetMeer(false);w.focus();}else if(n.classList.contains('open')){zetMenu(false);m.focus();}});
 document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(false);zetMenu(false);}});
 })();</script></nav>
-<main id="listing-application">
+<main id="listing-application" class="lv">
 
-<section class="vp-hero">
-  <div class="vp-wrap vp-hero-grid">
-    <div>
-      <span class="vp-eyebrow">For SaaS vendors</span>
-      <h1>Get a product showcase and a sponsored YouTube video for $100</h1>
-      <ul class="vp-hero-list">
-        <li><strong>A full product page</strong>: your logo, screenshots, demo and reader deal.</li>
-        <li><strong>An independent price check</strong> beside it, with the date we read your pricing page.</li>
-        <li><strong>A 3-5 minute sponsored video</strong> (labelled, AI voice-over) that you can also put on your own site.</li>
-      </ul>
-      <!-- offer:prijsregel -->
-<p class="vp-price-line"><span class="vp-big">$100</span> for 12 months <span class="vp-dot">&middot;</span> one payment, no automatic renewal</p>
-<p class="vp-note" style="margin:6px 0 0">A hands-on paid review is included too, always labelled.</p>
-<!-- /offer -->
-      <div class="vp-cta-row">
-        <a class="vp-btn" href="#lform" data-plan="partner">Get my product showcase ($100)</a>
-        <a class="vp-textlink" href="#lform" data-plan="basic">Basic listing ($25 for 12 months)</a>
-        <a class="vp-textlink" href="#lform" data-plan="free">or start free (30-day trial)</a>
-      </div>
-      <!-- offer:teller -->
+<header class="top" id="top"><div class="w">
+ <div class="kop">
+  <h1>Your product on video, for your own website.</h1>
+  <p class="zeg">We make a 3 to 5 minute sponsored video about your software, plus a full product page here. <b>$100 once, for 12 months.</b></p>
+ </div>
+ <figure class="beeld">
+  <a class="raam film" href="https://www.youtube.com/watch?v=TcfFrGMv_NM" target="_blank" rel="noopener" aria-label="Watch the style example on YouTube: our PrintSage review, 2 minutes 37 seconds">
+   <span class="balk" aria-hidden="true"><i></i><i></i><i></i><span>your-website.com</span></span>
+   <span class="pl"><img src="/assets/vendor-example/printsage-thumb.webp" width="1120" height="630" alt="Thumbnail of our PrintSage review on YouTube, used here as a style example"><span class="speel">Watch, 2:37</span></span>
+  </a>
+  <figcaption class="fig"><b>A real video from our channel.</b> Nobody paid for it; it shows the style.</figcaption>
+  <div class="raam mini" aria-hidden="true"><div class="balk"><i></i><i></i><i></i><span>Your product page</span></div><div class="mk"><i>A</i><span><b>Acme Notes</b><br>made-up example</span></div><img src="/assets/vendor-example/acme-notes-editor.jpg" width="480" height="300" alt=""></div>
+ </figure>
+ <div class="doen">
+  <a class="btn" id="hoofdknop" href="#order" data-plan="partner">Get my video and page ($100)</a>
+  <div class="klein2"><a href="#order" data-plan="basic"><b>Basic, $25</b>Live in 5 business days</a><a href="#order" data-plan="free"><b>Free, $0</b>Name, text and link</a></div>
+  <p class="voet">One payment, no automatic renewal. The voice-over is AI, and the video is marked as paid promotion.</p>
+ </div>
+</div></header>
 
-<!-- /offer -->
-    </div>
-    <figure class="vp-compare" aria-label="Example: a Basic listing next to a Founding partner page">
-      <figcaption>Example, not a real product</figcaption>
-      <div class="vp-mock vp-mock-basic">
-        <span class="vp-mock-tag">Basic</span>
-        <div class="vp-mock-head"><span class="vp-mock-logo" aria-hidden="true">A</span><div><strong>Acme Notes</strong><span class="vp-mock-line">Shared notes for small teams</span></div></div>
-        <div class="vp-mock-shots"><img src="/assets/vendor-example/acme-notes-editor.jpg" width="480" height="300" alt="Example screenshot: a shared note in the made-up Acme Notes app"></div>
-        <span class="vp-mock-link">Visit website</span>
-      </div>
-      <div class="vp-mock vp-mock-partner">
-        <span class="vp-mock-tag vp-tag-paid">Founding partner</span>
-        <div class="vp-mock-head"><span class="vp-mock-logo" aria-hidden="true">A</span><div><strong>Acme Notes</strong><span class="vp-mock-line">Shared notes for small teams</span></div></div>
-        <div class="vp-mock-shots"><img src="/assets/vendor-example/acme-notes-editor.jpg" width="480" height="300" alt="Example screenshot: a shared note in the made-up Acme Notes app"><img src="/assets/vendor-example/acme-notes-team.jpg" width="480" height="300" alt="Example screenshot: the team notes overview in the made-up Acme Notes app"><a class="vp-play" href="https://www.youtube.com/watch?v=qBqtMZRdRmI" target="_blank" rel="noopener" aria-label="Watch an example video: our Wrike review on YouTube"><img src="/assets/vendor-example/example-video-thumb.jpg" width="480" height="300" alt=""></a></div>
-        <span class="vp-mock-cap">Screenshots are made up. The video is a real review from our channel.</span>
-        <div class="vp-mock-box"><b>Our pricing check</b> &middot; read 12 Nov<br>From $8/user/month, billed yearly. Card required for the trial.</div>
-        <div class="vp-mock-box vp-mock-paid"><b>Paid review</b> &middot; Acme paid us for this review. They could correct facts, not the tone.</div>
-        <span class="vp-mock-btn">Visit Acme Notes</span>
-      </div>
-    </figure>
-  </div>
-</section>
+<section class="s" id="plans"><div class="w">
+ <h2>Three ways to be listed</h2>
+ <div class="pl3">
+  <article class="pk een" id="plan100"><div class="k"><h3>Founding partner</h3><p class="prijs"><b>$100</b> one payment, 12 months</p></div><div class="r">
+   <ul>
+    <li><b>A sponsored video of 3 to 5 minutes</b> on our YouTube channel. Embed it on your site, or share it in your newsletter and sales mails.</li>
+    <li><b>Your full product page:</b> logo, up to five screenshots, full description, demo video and reader deal</li>
+    <li>Our independent price check beside it, with the date</li>
+    <li>A hands-on paid review, or your own text marked &ldquo;Written by the vendor&rdquo;</li>
+    <li>A Sponsored spot at the top of your category</li>
+    <li>A report after 30 days, then every quarter</li>
+   </ul>
+   <p class="niet">Page live within one business day after payment. The video, price check, review and Sponsored spot follow within 10 business days after payment, or after we have your details and working access where we need them.</p>
+   <a class="btn" href="#order" data-plan="partner">Choose Founding partner</a></div></article>
+  <article class="pk" id="plan25"><div class="k"><h3>Basic</h3><p class="prijs"><b>$25</b> one payment, 12 months</p></div>
+   <ul>
+    <li><b>Live within 5 business days</b> after payment</li>
+    <li>Your logo and up to five screenshots</li>
+    <li>Name, tagline, category and a link to your site</li>
+    <li>A description of up to 200 characters</li>
+   </ul>
+   <p class="niet">No video, price check, paid review or Sponsored spot.</p>
+   <a class="btn o" href="#order" data-plan="basic">Choose Basic</a></article>
+  <article class="pk" id="plan0"><div class="k"><h3>Free</h3><p class="prijs"><b>$0</b> trial offer until 18 Jan 2027</p></div>
+   <ul>
+    <li>Name, category and a link to your site</li>
+    <li>A short description, at least 80 characters</li>
+    <li>Published in a weekly batch, about 4 to 6 weeks out</li>
+    <li>Upgrade whenever you like</li>
+   </ul>
+   <p class="niet">No logo or screenshots. The trial offer started on 19 Dec 2026.</p>
+   <a class="btn o" href="#order" data-plan="free">Choose Free</a></article>
+ </div>
+ <p class="onder">Every listing passes the same check before it goes live, paid or free. <a href="/sponsorship/terms/">Read the full terms</a></p>
+</div></section>
 
-<section class="vp-wrap vp-section" id="reach">
-  <div class="vp-reach">
-    <h2 class="vp-h2" style="margin:0">The reach today, measured and dated</h2>
-    <div class="vp-reach-nums">
-      <div><strong>335</strong><span>site visitors, bots removed<br>23 Nov to 20 Dec 2026 &middot; Google Analytics 4</span></div>
-      <div><strong>3,761</strong><span>YouTube views on our channel<br>23 Nov to 20 Dec 2026 &middot; YouTube Analytics</span></div>
-    </div>
-    <p class="vp-note" style="margin:0">Small and growing: these are the real figures, measured 21 Dec 2026. Sources and the reach by category are on the <a href="/sponsorship/#audience">plans page</a>. The video below is our own explainer for this plan, not a vendor's.</p>
-  </div>
-</section>
+<section class="s" id="page"><div class="w">
+ <h2>What your $100 page looks like</h2>
+ <p class="intro">Acme Notes does not exist. We made it up to show the layout.</p>
+ <div class="vb">
+  <div class="raam"><div class="balk" aria-hidden="true"><i></i><i></i><i></i><span>Example page</span></div><div class="pag">
+   <div class="ph"><span class="lg" aria-hidden="true">A</span><div><strong>Acme Notes</strong>Shared notes for small teams</div><span class="st sp">Sponsored</span></div>
+   <div class="sh"><img src="/assets/vendor-example/acme-notes-editor.jpg" width="480" height="300" alt="Made-up screenshot: a shared note in Acme Notes"><img src="/assets/vendor-example/acme-notes-team.jpg" width="480" height="300" alt="Made-up screenshot: the team overview in Acme Notes"></div>
+   <div class="dl"><span class="nr" aria-hidden="true">1</span><b>From the vendor</b>Meeting notes, decisions and to-dos in one place your whole team can edit.</div>
+   <div class="dl"><span class="nr" aria-hidden="true">2</span><b>Our price check, read 12 Nov</b>From $8 per user a month, billed yearly. Card required for the trial.</div>
+   <div class="dl"><span class="nr" aria-hidden="true">3</span><b>Paid review</b>Acme paid us for this review. They could correct facts, not the tone.</div>
+  </div></div>
+  <ol class="kant">
+   <li><span class="nr" aria-hidden="true">1</span><div><b>You tell it your way</b><p>Your description, screenshots, demo video and a deal for readers if you have one.</p></div></li>
+   <li><span class="nr" aria-hidden="true">2</span><div><b>We check the price ourselves</b><p>We read your live pricing page and write down what a buyer pays, with the date. You cannot edit this part.</p></div></li>
+   <li><span class="nr" aria-hidden="true">3</span><div><b>A review with a clear label</b><p>We test your product and may be critical. Or you write your own text, and it says so.</p></div></li>
+  </ol>
+ </div>
+</div></section>
 
-<section class="vp-wrap vp-section" id="plans">
-  <h2 class="vp-h2">Get listed</h2>
-<!-- offer:formulier -->
-<div class="vp-plans vp-plans-solo">
-  <section class="vp-plan vp-plan-paid">
-    <span class="vp-plan-badge">Recommended</span>
-    <h3>Founding partner</h3>
-    <p class="vp-plan-price">$100 <small>for 12 months</small></p>
-    <p class="vp-plan-after">One payment by PayPal. No automatic renewal.</p>
-    <ul>
-      <li>Listing live within one business day after payment</li>
-      <li>Sponsored spot at the top of your marketplace category</li>
-      <li>A hands-on paid review, or your own text labelled &ldquo;Written by the vendor&rdquo;</li>
-      <li>Your full product page: logo, screenshots, long description, demo video, reader deal</li>
-      <li>Our independent pricing check beside it, dated</li>
-      <li>One short sponsored video (about 3-5 minutes, AI voice-over, labelled) on our YouTube channel. The sponsored video is published within 10 business days after payment.</li>
-      <li>Client report after 30 days and every quarter</li>
-    </ul>
-    <p class="vp-plan-after">Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p>
-    <p class="vp-plan-after">After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored or paid-review label stays on our pages.</p>
-    <a class="vp-btn" href="#form-section" data-plan="partner">Choose Founding partner</a>
-  </section>
-</div>
-<p class="vp-basic-line">Prefer a simpler listing? A <strong>Basic listing</strong> is $25 for 12 months, one payment by PayPal, no automatic renewal. It shows your logo and up to five screenshots next to your name, tagline, category, a short description and a link, and goes live within 5 business days after payment. It has no sponsored spot, paid review or pricing check. After purchase you are free to share and link to your listing anywhere (no permission needed, no extra cost). <a class="vp-plain" href="#form-section" data-plan="basic">Choose Basic &rarr;</a></p>
-<!-- /offer -->
-  <p class="vp-note"><strong>Our editorial review is the same either way.</strong> Our reviews, verdicts, scores, picks, best-of places and links are not for sale. A paid review appears only on your own listing page, always labelled. <a href="/sponsorship/?bron=formulier">Full plan details and terms &rarr;</a></p>
-</section>
+<section class="s" id="reach"><div class="w ber">
+ <div>
+  <h2>Our reach is small. Here it is.</h2>
+  <div class="cij"><div><b>335</b><span>website visitors</span></div><div><b>3,761</b><span>YouTube views</span></div></div>
+  <p><strong><time datetime="2026-11-23">23 Nov</time> to <time datetime="2026-12-20">20 Dec 2026</time>, whole site and whole channel.</strong> Your own page and video get a part of that. Bots are filtered out. Sources: Google Analytics 4 and YouTube Analytics.</p>
+  <p>So count on the video for what you do with it yourself: on your site, in your newsletter, in a sales mail. We do not promise views, leads or rankings.</p>
+ </div>
+ <div>
+  <h2>What your money does not buy</h2>
+  <ul class="eerl">
+   <li><b>A better verdict.</b> Our own reviews, scores and best-of lists are not for sale.</li>
+   <li><b>SEO links.</b> Listing pages carry noindex, so they stay out of Google. Paid links are marked as sponsored.</li>
+   <li><b>A soft review.</b> You can correct facts before a paid review goes up, not the tone. Once paid, it is published.</li>
+  </ul>
+ </div>
+</div></section>
 
-<section class="vp-wrap vp-section">
-  <h2 class="vp-h2">What a Founding partner page includes</h2>
-  <div class="vp-features">
-    <div><h3>Your full product page</h3><p>Logo, up to five screenshots, your long description, a demo video and your reader deal, laid out the way a buyer reads.</p></div>
-    <div><h3>Our pricing check beside it</h3><p>We read your live pricing page and publish what we found with the date: plans, units, renewal and cost conditions. It is honest, so buyers trust it.</p></div>
-    <div><h3>A hands-on paid review</h3><p>We test your product with access you provide and publish it on your listing page, labelled. Or write your own, labelled &ldquo;Written by the vendor&rdquo;. Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p></div>
-    <div><h3>A short sponsored YouTube video</h3><p>About 3-5 minutes with an AI voice-over on our channel, marked &ldquo;Includes paid promotion&rdquo;. It links back to your page.</p></div>
-    <div><h3>A Sponsored spot in your category</h3><p>Your card at the top of your marketplace category, labelled Sponsored, with a spotlight we write from sources.</p></div>
-    <div><h3>Live within one business day</h3><p>Your full page goes live within one business day after payment; the pricing check, spotlight and paid review follow within 10 business days. Basic listings go live within 5 business days after payment.</p></div>
-    <div><h3>A client report</h3><p>After 30 days and every quarter: visits, clicks and video views, dated and bot-filtered. What we cannot measure, we mark as &ldquo;not measurable&rdquo;.</p></div>
-    <div><h3>One payment for 12 months</h3><p>$100 for 12 months, for every vendor. You pay once by PayPal; there is no automatic renewal.</p></div>
-  </div>
-</section>
-
-<section class="vp-wrap vp-section vp-straight">
-  <h2 class="vp-h2">Being straight with you</h2>
-  <p><strong>Our audience is small and growing.</strong> We publish the real figures on the <a href="/sponsorship/#audience">plans page</a>, dated and bot-filtered, so you can judge it yourself. If you need a flood of traffic today, this is not the place.</p>
-  <p><strong>A paid review can be critical.</strong> You can correct facts before publication, not the tone. Once paid, it is published. We refund only if we cannot deliver.</p>
-</section>
-
-<section class="vp-wrap vp-section" id="form-section">
-  <h2 class="vp-h2">List your SaaS</h2>
-  <div id="claimbox" class="vp-claim" style="display:none">
+<section class="s" id="form-section"><div class="w best">
+ <div>
+  <h2 id="order">List your product</h2>
+  <ol class="stap">
+   <li><span class="nr" aria-hidden="true">1</span><div>Send this short form. Nothing is charged yet.</div></li>
+   <li><span class="nr" aria-hidden="true">2</span><div>Paid plan? Pay once by card or PayPal, then send us your logo, screenshots and text.</div></li>
+   <li><span class="nr" aria-hidden="true">3</span><div>We email you when your page is live.</div></li>
+  </ol>
+ </div>
+   <div id="claimbox" class="vp-claim" style="display:none">
     <strong id="claimtitel"></strong>
     <p id="claimvoor"></p>
     <p>Our research on the page stays exactly as it is: you are adding your words next to it, not replacing it. Listing pages carry <code>noindex</code>; only the marketplace overview is indexed.</p>
@@ -308,8 +456,8 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     var zin=gevuld.length
       ? 'We have pre-filled the '+(gevuld.length>1
           ? gevuld.slice(0,-1).join(', ')+' and '+gevuld[gevuld.length-1]
-          : gevuld[0])+' we already have on file, so the main thing left for you to write is the description.'
-      : 'Write your own description below; our research on the page is already there.';
+          : gevuld[0])+' we already have on file.'
+      : 'Our research on the page is already there.';
     document.getElementById('claimvoor').textContent=zin;
     var box=document.getElementById('claimbox');
     document.getElementById('claimtitel').textContent='You are claiming the page for '+(naam||slug)+'.';
@@ -321,71 +469,30 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
 </script>
 <form id="lform" novalidate>
   <input name="website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <fieldset><legend>Your plan</legend><div class="kies">
+   <label><input type="radio" name="plan" value="partner">Founding partner<span>$100</span></label>
+   <label><input type="radio" name="plan" value="basic">Basic<span>$25</span></label>
+   <label><input type="radio" name="plan" value="free">Free<span>$0</span></label>
+  </div></fieldset>
+  <label class="v" for="lys-name">Product name</label><input class="f" id="lys-name" name="name" type="text" maxlength="60" required>
+  <label class="v" for="lys-url">Website</label><input class="f" id="lys-url" name="url" type="url" maxlength="200" required placeholder="https://">
+  <label class="v" for="lys-email">Email <small>(we never publish it)</small></label><input class="f" id="lys-email" name="email" type="email" autocomplete="email" maxlength="80" required>
+  <div class="gratis">
+   <label class="v" for="lys-category">Category</label><select class="f" id="lys-category" name="category"><option value="">Choose one</option><option>Marketing</option><option>Sales &amp; CRM</option><option>Productivity</option><option>Developer Tools</option><option>Finance &amp; Accounting</option><option>HR &amp; People</option><option>E-commerce</option><option>Communication</option><option>AI &amp; Data</option><option>Design &amp; Content</option><option>Security &amp; Hosting</option><option>Other SaaS</option></select>
+   <label class="v" for="lys-desc">What does it do, and for whom?</label><textarea class="f" id="lys-desc" name="desc" maxlength="1500" minlength="80"></textarea><p class="tel" id="tel">At least 80 characters.</p>
+  </div>
+  <div class="som" aria-live="polite">
+   <div class="s-">Choose a plan above to see your order.</div>
+   <div class="s100"><strong>Your order: Founding partner, $100</strong>Sponsored video, full product page, price check, paid review, Sponsored spot and reports. One payment for 12 months, no automatic renewal.</div>
+   <div class="s25"><strong>Your order: Basic, $25</strong>Logo, up to five screenshots, short description and link. Live within 5 business days after payment. One payment for 12 months, no automatic renewal.</div>
+   <div class="s0"><strong>Your order: Free, $0</strong>Name, category, short description and link. Published in about 4 to 6 weeks. No payment details needed.</div>
+  </div>
+  <button type="submit" class="btn" id="lsubmit">Choose a plan first</button>
+  <p id="lmsg" role="status"></p>
+ </form>
+</div></section>
 
-  <fieldset class="vp-step">
-    <legend><span class="vp-num">1</span> Choose your plan</legend>
-    <label class="vp-choice vp-choice-paid">
-      <input type="radio" name="plan" value="partner">
-      <span class="vp-choice-body"><strong>Founding partner</strong> <span class="vp-choice-price">$100 for 12 months</span>
-        <span class="vp-choice-sub">Full page, our pricing check, paid review, short sponsored video, category spot. Live within one business day after payment. You pay with PayPal right after submitting.</span></span>
-    </label>
-    <div class="vp-paidreview" id="paidreview">
-      <span class="vp-mini">Your paid review</span>
-      <label class="vp-radio"><input type="radio" name="paid_review" value="we_review" checked> We review it: hands-on, with access you give us</label>
-      <label class="vp-radio"><input type="radio" name="paid_review" value="vendor_written"> I write it myself (shown as &ldquo;Written by the vendor&rdquo;)</label>
-      <label class="vp-radio"><input type="radio" name="paid_review" value="later"> Decide later</label>
-      <p class="vp-note" style="margin:6px 0 0">Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p>
-    </div>
-    <label class="vp-choice vp-choice-basic">
-      <input type="radio" name="plan" value="basic">
-      <span class="vp-choice-body"><strong>Basic listing</strong> <span class="vp-choice-price">$25 for 12 months</span>
-        <span class="vp-choice-sub">Name, tagline, category, a 200-character description and a link to your site. Includes your logo and up to five screenshots. No sponsored spot, paid review or pricing check. One payment by PayPal, no automatic renewal; live within 5 business days after payment.</span></span>
-    </label>
-    <label class="vp-choice vp-choice-basic" id="choice-free">
-      <input type="radio" name="plan" value="free">
-      <span class="vp-choice-body"><strong>Free trial listing</strong> <span class="vp-choice-price">$0, 30-day trial (19 Dec 2026 to 18 Jan 2027)</span>
-        <span class="vp-choice-sub">Name, category, a short description (at least 80 characters) and your website. It passes the same review gate as paid listings. No logo, screenshots, sponsored spot, paid review or pricing check. Published in our weekly batches, planned about 4 to 6 weeks out. You can upgrade to Founding partner at any time. Nothing is charged unless you choose to.</span></span>
-    </label>
-    <label class="vp-addon"><input type="checkbox" name="addon_audit" value="audit">
-      <span><strong>Add a product audit report, $50.</strong> A private PDF within 5 business days: pricing page clarity, onboarding friction, cost traps, trust signals, SEO and accessibility basics, with five fixes ranked. Private. Never published. Has no effect on any review, score or placement.</span></label>
-  </fieldset>
-
-  <fieldset class="vp-step">
-    <legend><span class="vp-num">2</span> Your product, in three fields</legend>
-    <label for="lys-name">Product name *</label><input id="lys-name" name="name" maxlength="60" required>
-    <label for="lys-url">Website URL *</label><input id="lys-url" name="url" maxlength="200" type="url" required placeholder="https://…">
-    <label for="lys-email">Contact e-mail * <span class="vp-hint">(not published; for your listing and invoice only)</span></label><input id="lys-email" autocomplete="email" name="email" maxlength="80" type="email" required>
-    <details class="vp-more" id="lys-more"><summary>Add your page details now (optional). Or send them after payment.</summary><div class="vp-more-in">
-    <label for="lys-tagline">Tagline (one line)</label><input id="lys-tagline" name="tagline" maxlength="200" placeholder="What it does, in one honest sentence">
-    <label for="lys-category">Category</label>
-    <select id="lys-category" name="category"><option>Marketing</option><option>Sales & CRM</option><option>Productivity</option><option>Developer Tools</option><option>Finance & Accounting</option><option>HR & People</option><option>E-commerce</option><option>Communication</option><option>AI & Data</option><option>Design & Content</option><option>Security & Hosting</option><option>Other SaaS</option></select>
-    <label for="lys-desc">Description <span class="vp-hint">(optional now; if you add one, at least 80 characters: what it does, who it's for, what makes it different. Basic shows the first 200 characters.)</span></label>
-    <textarea id="lys-desc" name="desc" rows="6" maxlength="1500" minlength="80"></textarea>
-    <div class="vp-paidfields">
-      <span class="vp-mini">Logo and screenshots show on Basic and Founding partner pages; the demo video, pricing and the reader code on Founding partner pages only</span>
-      <label for="lys-price_from">Pricing (from), must match your live pricing page</label><input id="lys-price_from" name="price_from" maxlength="60" placeholder="e.g. Free plan + paid from $19/mo">
-      <label for="lys-logo_url">Logo URL (direct image link, square works best)</label><input id="lys-logo_url" name="logo_url" maxlength="300" type="url">
-      <label for="lys-shots">Screenshot URLs (up to 5, comma-separated direct image links)</label><input id="lys-shots" name="shots" maxlength="900" placeholder="https://…/screen1.png, https://…/screen2.png">
-      <div id="lys-demo-wrap"><label for="lys-demo">Demo video URL (optional, Founding partner only; YouTube, Vimeo, Loom or a page on your own site, https only)</label><input id="lys-demo" name="demo_url" maxlength="300" type="url" placeholder="https://www.youtube.com/watch?v=…"></div>
-      <label for="lys-coupon_code">Exclusive reader code (optional)</label><input id="lys-coupon_code" name="coupon_code" maxlength="40" placeholder="e.g. AIBM20" style="text-transform:uppercase">
-      <label for="lys-coupon_deal">What the code gives (exactly, including when the normal rate returns)</label><input id="lys-coupon_deal" name="coupon_deal" maxlength="160" placeholder="e.g. 20% off the first 3 months of the Pro plan">
-    </div>
-    </div></details>
-  </fieldset>
-
-  <button type="submit" id="lsubmit" class="vp-btn vp-btn-full">Get my product showcase ($100)</button>
-  <p id="lmsg" class="vp-msg" role="status"></p>
-</form>
-</section>
-
-<section class="vp-wrap vp-section">
-  <h2 class="vp-h2">How listing works</h2>
-  <p class="vp-lead"><strong>Founding partner:</strong> $100 for 12 months, one payment by PayPal, no automatic renewal. Your full page goes live within one business day after payment; our pricing check, your spotlight and your paid review follow within 10 business days.</p>
-  <p class="vp-lead"><strong>Basic:</strong> $25 for 12 months, one payment by PayPal, no automatic renewal. Your logo, up to five screenshots, name, tagline, category, a short description and a link. No sponsored spot, paid review or pricing check. It goes live within 5 business days after payment.</p>
-  <p class="vp-lead"><strong>Free trial (19 Dec 2026 to 18 Jan 2027):</strong> name, category, a short description and your website. Same review gate, no logo or screenshots, queued for our weekly batch about 4 to 6 weeks out. Upgrade to Founding partner whenever you like.</p>
-  <p class="vp-lead">Whichever you choose, our editorial reviews, scores and rankings stay the same.</p>
-  <div class="vv-embed" data-vendorvideo="qbLxoDCKIdk" style="position:relative;aspect-ratio:16/9;max-width:720px;margin:16px 0 0;border-radius:14px;overflow:hidden;border:1px solid rgba(15,23,42,.12);background:#0f172a"><iframe title="List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months" loading="lazy" srcdoc="&lt;style&gt;html,body{margin:0;height:100%;background:#0f172a;overflow:hidden}a{display:block;position:relative;height:100%}img{width:100%;height:100%;object-fit:cover;display:block}b{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:12px;background:rgba(15,23,42,.82);transition:background .15s}b:after{content:&#x27;&#x27;;position:absolute;left:26px;top:14px;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #fff}a:hover b,a:focus b{background:#dc2626}&lt;/style&gt;&lt;a href=&quot;https://www.youtube-nocookie.com/embed/qbLxoDCKIdk?autoplay=1&amp;rel=0&quot; aria-label=&quot;Play video: List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months&quot;&gt;&lt;img src=&quot;https://i.ytimg.com/vi/qbLxoDCKIdk/hqdefault.jpg&quot; alt=&quot;List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/a&gt;" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="vp-note">Video: how Founding partner works. <a href="https://www.youtube.com/watch?v=qbLxoDCKIdk" rel="noopener">Watch on YouTube</a></p>
-</section>
+<div class="w"><div class="eind"><a href="/sponsorship/">All plan details</a><a href="/sponsorship/terms/">Terms</a><a href="/how-we-review/">How we review</a></div></div>
 </main>
 
 <section class="vp-wrap vp-section" id="listing-thanks" aria-labelledby="listing-thanks-title" hidden>
@@ -522,18 +629,15 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   function sync(){
     var p = plan(), btn = document.getElementById('lsubmit');
     document.body.classList.toggle('vp-basic', p === 'basic');
-    document.getElementById('paidreview').hidden = (p !== 'partner');
-    document.getElementById('lys-demo-wrap').hidden = (p !== 'partner');
     var au = !!(f.addon_audit && f.addon_audit.checked);
     var fr = (p === 'free');
     document.body.classList.toggle('vp-free', fr);
-    if(f.desc){ f.desc.required = fr; }
-    if(fr){ var dt = document.getElementById('lys-more'); if(dt) dt.open = true; }
-    var naamKnop = p === 'partner' ? 'Get my product showcase' : 'Get my Basic listing';
-    btn.textContent = !p ? 'Choose a package'
-      : fr ? 'Start my free trial listing ($0)'
+    // beschrijving en categorie alleen bij de gratis listing; uitgeschakeld = geen onzichtbare veldfout
+    f.desc.disabled = !fr; f.desc.required = fr; f.category.disabled = !fr; f.category.required = fr;
+    btn.textContent = !p ? 'Choose a plan first'
+      : fr ? 'Send my free listing'
       : (p === 'basic' && !BASIC_PAY) ? 'Basic opens shortly'
-      : (au ? naamKnop + ' + audit report ($' + totaal(p, true) + ' total)' : naamKnop + ' ($' + totaal(p, false) + ')');
+      : 'Continue to payment ($' + totaal(p, false) + ')';
     btn.disabled = (p === 'basic' && !BASIC_PAY);
     var bm = document.getElementById('lmsg');
     if(p === 'basic' && !BASIC_PAY){ bm.textContent = 'Basic listings ($25 for 12 months) open shortly. Founding partner is open now.'; }
@@ -566,7 +670,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   f.addEventListener('submit', function(e){
     e.preventDefault();
     var m = document.getElementById('lmsg');
-    if(!plan()){ m.textContent = 'Please choose a package first: Founding partner, Basic or the free trial.'; var fs = f.querySelector('fieldset'); if(fs && fs.scrollIntoView) fs.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+    if(!plan()){ m.textContent = 'Please choose a plan first.'; var fs = f.querySelector('fieldset'); if(fs && fs.scrollIntoView) fs.scrollIntoView({behavior:'smooth', block:'start'}); return; }
     if(!f.checkValidity()){
       var det = document.getElementById('lys-more');
       if(det && !det.open && f.desc && !f.desc.checkValidity()) det.open = true;
@@ -577,28 +681,25 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     stap('verzend');
     m.textContent = 'Sending…';
     var p = plan(), fr = (p === 'free');
-    var pr = f.querySelector('input[name=paid_review]:checked');
-    var shots = fr ? [] : (f.shots.value || '').split(',').map(function(s){return s.trim();}).filter(function(s){return s.indexOf('http')===0;}).slice(0,5);
-    var addons = (!fr && f.addon_audit.checked) ? ['audit'] : [];
     fetch('https://api.aibuildermarketplace.com/listing', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({website:f.website.value, name:f.name.value, tagline:f.tagline.value, category:f.category.value,
-        desc:f.desc.value, price_from:(fr ? '' : f.price_from.value), url:f.url.value, logo_url:(fr ? '' : f.logo_url.value), shot_urls:shots, demo_url:(p === 'partner' ? (f.demo_url.value||'').trim() : ''), email:f.email.value,
-        coupon_code:(fr ? '' : (f.coupon_code.value||'').toUpperCase().trim()), coupon_deal:(fr ? '' : f.coupon_deal.value),
-        plan:p, addons:addons, paid_review:(p==='partner' && pr) ? pr.value : '',
+      body: JSON.stringify({website:f.website.value, name:f.name.value, tagline:'', category:f.category.value,
+        desc:(fr ? f.desc.value : ''), price_from:'', url:f.url.value, logo_url:'', shot_urls:[], demo_url:'', email:f.email.value,
+        coupon_code:'', coupon_deal:'',
+        plan:p, addons:[], paid_review:(p === 'partner' ? 'later' : ''),
         bron:window.__vfBron||'', claim_slug:window.__vfClaim||''})})
     .then(function(r){return r.json();})
     .then(function(d){
       if(d.ok){
         lastId = d.id || null; lastOrder = d.order || '';
-        document.getElementById('listing-receipt').textContent = (d.msg || 'Submitted.') + ((f.desc.value || '').trim() ? '' : ' After payment, email your short description, logo and screenshots to daniel@aibuildermarketplace.com (replying to our confirmation email works too). We publish your page once we have them.');
+        document.getElementById('listing-receipt').textContent = (d.msg || 'Submitted.') + (fr || d.onbesliste ? '' : ' After payment, email your tagline, category, short description, logo and up to five screenshots' + (p === 'partner' ? ', plus a demo video and a reader deal if you have them,' : '') + ' to daniel@aibuildermarketplace.com (replying to our confirmation email works too). We publish your page once we have them.');
         document.getElementById('listing-application').hidden = true;
         document.getElementById('listing-thanks').hidden = false;
         document.getElementById('thanks-upgrade').hidden = (p === 'partner' || !lastId || !!d.onbesliste);
-        if(!d.onbesliste && (p === 'partner' || p === 'basic' || addons.length)) toonBetaling(p === 'partner', addons.length > 0, p === 'basic');
+        if(!d.onbesliste && !fr && (p === 'partner' || p === 'basic')) toonBetaling(p === 'partner', false, p === 'basic');
         if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now()});
         document.getElementById('other-product').hidden = false;
         naarBetaling();
-        if(window.gtag) gtag('event','listing_submit',{plan:p, audit:addons.length ? 'yes' : 'no', src:window.__vfBron||'', transport_type:'beacon'});
+        if(window.gtag) gtag('event','listing_submit',{plan:p, audit:'no', src:window.__vfBron||'', transport_type:'beacon'});
       } else {
         m.textContent = d.error || 'Something went wrong.';
       }
@@ -624,6 +725,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   });
 })();
 </script>
+<script>(function(){var o=document.getElementById('lys-desc'),t=document.getElementById('tel');if(o&&t)o.addEventListener('input',function(){var n=this.value.trim().length;t.textContent=n<80?n+' of at least 80 characters':n+' characters, long enough';});})();</script>
 <script src="/assets/conversion.js" defer></script>
 <!--sister-net-start-->
 <nav aria-label="Sister sites" style="display:block;max-width:1100px;margin:28px auto 0;padding:12px 20px 4px;border-top:1px solid rgba(128,128,128,.22);font-size:.72rem;line-height:1.8;text-align:center">Six sites, one owner, built and run by <a href="/about/" style="color:inherit">Daan Haket</a>.<span style="display:block;margin-top:2px">Follow us: <a href="https://www.youtube.com/@aibuildermarketplace" target="_blank" rel="me noopener" style="color:inherit">YouTube</a> <span style="opacity:.4">&middot;</span> <a href="https://bsky.app/profile/aibuildermarketplace.com" target="_blank" rel="me noopener" style="color:inherit">Bluesky</a></span></nav>

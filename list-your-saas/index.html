@@ -691,6 +691,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     .then(function(d){
       if(d.ok){
         lastId = d.id || null; lastOrder = d.order || '';
+        document.getElementById('pay').hidden = true;   // geen betaalknop van een vorige inzending laten staan
         document.getElementById('listing-receipt').textContent = (d.msg || 'Submitted.') + (fr || d.onbesliste ? '' : ' After payment, email your tagline, category, short description, logo and up to five screenshots' + (p === 'partner' ? ', plus a demo video and a reader deal if you have them,' : '') + ' to daniel@aibuildermarketplace.com (replying to our confirmation email works too). We publish your page once we have them.');
         document.getElementById('listing-application').hidden = true;
         document.getElementById('listing-thanks').hidden = false;

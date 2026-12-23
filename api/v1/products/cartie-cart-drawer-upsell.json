@@ -5,7 +5,7 @@
  "research_status": "researched",
  "vendor_domain": "cartie.io",
  "category": "E-commerce",
- "task": null,
+ "task": "E-commerce growth",
  "summary": "Shopify cart drawer builder with drag and drop widgets: a free shipping bar, upsells, discount fields, rewards and A/B testing, with analytics by widget.",
  "best_for": "Shopify stores that want a drag and drop cart drawer with a free shipping bar and upsells, and will try it free on the first 100 orders before paying",
  "skip_if": "you have more than 100 orders a month and want a low priced cart drawer, you need an app with a long record of public reviews, or you want to compare plans in small steps",
@@ -58,16 +58,447 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "order a month",
+   "axis": "orders_per_month",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 100,
+     "evidence": "Free covers the first 100 orders"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "monthly": 99,
+     "annual_status": "unknown",
+     "max_units": 500,
+     "evidence": "Starter is $99 a month for up to 500 orders"
+    },
+    {
+     "id": "growth",
+     "name": "Growth",
+     "model": "flat",
+     "monthly": 199,
+     "annual_status": "unknown",
+     "max_units": 5000,
+     "evidence": "Growth is $199 a month for up to 5,000 orders"
+    },
+    {
+     "id": "scale",
+     "name": "Scale",
+     "model": "flat",
+     "monthly": 399,
+     "annual_status": "unknown",
+     "max_units": 20000,
+     "evidence": "Scale is $399 a month for up to 20,000 orders"
+    }
+   ],
+   "notes": [
+    "Every plan has the same full app; the price scales with monthly order volume and is billed through Shopify every 30 days.",
+    "Paid plans have a 14 day free trial, and development stores get the full app free."
+   ],
+   "not_computable": [
+    "Stores above 20,000 orders a month: no published plan in our notes."
+   ],
+   "rules_verified_at": "2026-12-23"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "cartie-cart-drawer-upsell",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "order a month",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": "price_unknown_on_billing",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "price_unknown_on_billing",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 50,
+      "to_units": 300,
+      "from_plan": "free",
+      "to_plan": null,
+      "from_plan_name": "Free",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Stores above 20,000 orders a month: no published plan in our notes."
+    ]
+   },
+   "monthly": {
+    "product_id": "cartie-cart-drawer-upsell",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "order a month",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 99.0,
+       "growth": 199.0,
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 99.0,
+       "growth": 199.0,
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 99.0,
+      "billed": {
+       "amount": 99.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 99.0,
+       "growth": 199.0,
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 199.0,
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 199.0,
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 199.0,
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": 199.0,
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 399.0,
+      "billed": {
+       "amount": 399.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 399.0,
+      "billed": {
+       "amount": 399.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": 399.0
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": "not_eligible",
+       "growth": "not_eligible",
+       "scale": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 50,
+      "to_units": 300,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     },
+     {
+      "from_units": 300,
+      "to_units": 700,
+      "from_plan": "starter",
+      "to_plan": "growth",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Growth"
+     },
+     {
+      "from_units": 5000,
+      "to_units": 10000,
+      "from_plan": "growth",
+      "to_plan": "scale",
+      "from_plan_name": "Growth",
+      "to_plan_name": "Scale"
+     },
+     {
+      "from_units": 20000,
+      "to_units": 50000,
+      "from_plan": "scale",
+      "to_plan": null,
+      "from_plan_name": "Scale",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Stores above 20,000 orders a month: no published plan in our notes."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -131,9 +562,9 @@
    "status": "open"
   },
   {
-   "question_id": "cartie-cart-drawer-upsell:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "cartie-cart-drawer-upsell:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Stores above 20,000 orders a month: no published plan in our notes. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

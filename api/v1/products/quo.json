@@ -17,7 +17,7 @@
   "from_price_usd_month": 15.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(price re-verified 2026-08-31 against the vendor's own pricing page; all prices are quoted on the page in USD) (2026) Three tiers: Starter $15/user/mo annual (billed $180/yr) or $19 monthly; Business $23 annual ($276/yr) or $33 monthly; Scale $35 annual ($420/yr) or $47 monthly. 7-day free trial. When we went through signup on 18 November 2026, there was no way into the app without choosing a plan: the plan screen reads 'Choose a plan to start your 7-day free trial', and selecting Starter opened a 'Billing details' form with a card field. That page says 'we'll place a temporary $1 hold on your credit card upon signup' and showed $0.00 due today, with $19.00 billed on 25 November 2026 for one Starter user on monthly billing. The six plan prices matched the ones above. We stopped before entering a card. Taxes and fees are added at checkout and are not quantified on the page. Itemised extras: The Campaign Registry takes $19.50 once plus $1.50-$3/month to keep US carrier messaging deliverable, each additional phone number is $5/month, and international calling is billed per minute. The Sona AI answering agent is included on every plan with 1,000 automation credits a month (a call costs 100 credits, so ten calls); more credits run $25/mo for 4,000 up to $199/mo for 60,000, with per-call overage falling from $1.00 to $0.45 across those tiers. Re-verified 11 October 2026 on quo.com/pricing: all six rates, the $180/$276/$420 annual totals, the Sona credit tiers and overage rates, the $19.50 and $1.50-$3 Campaign Registry fees and the $5 extra number are unchanged. Two lines the earlier reading did not carry: the compare-plans table caps Starter at up to 10 paid users (Business and Scale unlimited), and Quo's help article 'Quo Plans and Pricing' (read 11 October 2026) adds a $15 Campaign Registry resubmission fee if a registration has to be resubmitted and lists the 16 states where telecom taxes are collected, based on your billing address. Re-read on 20 November 2026 on quo.com/pricing and quo.com/pricing.md: the six rates ($19/$15 Starter, $33/$23 Business, $47/$35 Scale), the Sona credit tiers and per-call overage, the $19.50 and $1.50-$3 registry fees and the $5 extra number are unchanged. The page now also prices Sona text conversations: overage runs from $0.50 per conversation on the free tier down to $0.225 on the $199 tier, a conversation counts once the lead has replied at least twice, and calls shorter than 15 seconds do not consume credits.",
+  "notes": "(price re-verified 2026-08-31 against the vendor's own pricing page; all prices are quoted on the page in USD) (2026) Three tiers: Starter $15/user/mo annual (billed $180/yr) or $19 monthly; Business $23 annual ($276/yr) or $33 monthly; Scale $35 annual ($420/yr) or $47 monthly. 7-day free trial. When we went through signup on 18 November 2026, there was no way into the app without choosing a plan: the plan screen reads 'Choose a plan to start your 7-day free trial', and selecting Starter opened a 'Billing details' form with a card field. That page says 'we'll place a temporary $1 hold on your credit card upon signup' and showed $0.00 due today, with $19.00 billed on 25 November 2026 for one Starter user on monthly billing. The six plan prices matched the ones above. We stopped before entering a card. Taxes and fees are added at checkout and are not quantified on the page. Itemised extras: The Campaign Registry takes $19.50 once plus $1.50-$3/month to keep US carrier messaging deliverable, each additional phone number is $5/month, and international calling is billed per minute. The Sona AI answering agent is included on every plan with 1,000 automation credits a month (a call costs 100 credits, so ten calls); more credits run $25/mo for 4,000 up to $199/mo for 60,000, with per-call overage falling from $1.00 to $0.45 across those tiers. Re-verified 11 October 2026 on quo.com/pricing: all six rates, the $180/$276/$420 annual totals, the Sona credit tiers and overage rates, the $19.50 and $1.50-$3 Campaign Registry fees and the $5 extra number are unchanged. Two lines the earlier reading did not carry: a shared phone number on Starter is limited to 10 paid users, with no cap on users in the workspace (read 24 December 2026; Business and Scale have no such limit), and Quo's help article 'Quo Plans and Pricing' (read 11 October 2026) adds a $15 Campaign Registry resubmission fee if a registration has to be resubmitted and lists the 16 states where telecom taxes are collected, based on your billing address. Re-read on 20 November 2026 on quo.com/pricing and quo.com/pricing.md: the six rates ($19/$15 Starter, $33/$23 Business, $47/$35 Scale), the Sona credit tiers and per-call overage, the $19.50 and $1.50-$3 registry fees and the $5 extra number are unchanged. The page now also prices Sona text conversations: overage runs from $0.50 per conversation on the free tier down to $0.225 on the $199 tier, a conversation counts once the lead has replied at least twice, and calls shorter than 15 seconds do not consume credits.",
   "verified_at": "2026-11-20",
   "source_url": null,
   "schema_offer": {
@@ -89,7 +89,6 @@
      "id": "starter",
      "name": "Starter",
      "model": "per_unit",
-     "max_units": 10,
      "annual_month": 15,
      "annual_year": 180,
      "monthly": 19,
@@ -115,7 +114,7 @@
     }
    ],
    "notes": [
-    "The compare-plans table caps Starter at up to 10 paid users; Business and Scale are unlimited.",
+    "A shared phone number on Starter is limited to 10 paid users; Business and Scale have no such limit.",
     "Extras are billed on top: a Campaign Registry fee of $19.50 once plus $1.50-$3 a month for US carrier messaging, $5 a month per additional phone number, and international calling per minute."
    ],
    "not_computable": [
@@ -214,95 +213,86 @@
      },
      {
       "units": 15,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 345.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 225.0,
       "billed": {
-       "amount": 4140.0,
+       "amount": 2700.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 225.0,
        "business": 345.0,
        "scale": 525.0
       }
      },
      {
       "units": 20,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 460.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 300.0,
       "billed": {
-       "amount": 5520.0,
+       "amount": 3600.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 300.0,
        "business": 460.0,
        "scale": 700.0
       }
      },
      {
       "units": 25,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 575.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 375.0,
       "billed": {
-       "amount": 6900.0,
+       "amount": 4500.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 375.0,
        "business": 575.0,
        "scale": 875.0
       }
      },
      {
       "units": 50,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 1150.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 750.0,
       "billed": {
-       "amount": 13800.0,
+       "amount": 9000.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 750.0,
        "business": 1150.0,
        "scale": 1750.0
       }
      },
      {
       "units": 100,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 2300.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 1500.0,
       "billed": {
-       "amount": 27600.0,
+       "amount": 18000.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 1500.0,
        "business": 2300.0,
        "scale": 3500.0
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 10,
-      "to_units": 15,
-      "from_plan": "starter",
-      "to_plan": "business",
-      "from_plan_name": "Starter",
-      "to_plan_name": "Business"
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "International calling is billed per minute",
@@ -457,95 +447,86 @@
      },
      {
       "units": 15,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 495.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 285.0,
       "billed": {
-       "amount": 495.0,
+       "amount": 285.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 285.0,
        "business": 495.0,
        "scale": 705.0
       }
      },
      {
       "units": 20,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 660.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 380.0,
       "billed": {
-       "amount": 660.0,
+       "amount": 380.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 380.0,
        "business": 660.0,
        "scale": 940.0
       }
      },
      {
       "units": 25,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 825.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 475.0,
       "billed": {
-       "amount": 825.0,
+       "amount": 475.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 475.0,
        "business": 825.0,
        "scale": 1175.0
       }
      },
      {
       "units": 50,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 1650.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 950.0,
       "billed": {
-       "amount": 1650.0,
+       "amount": 950.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 950.0,
        "business": 1650.0,
        "scale": 2350.0
       }
      },
      {
       "units": 100,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 3300.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 1900.0,
       "billed": {
-       "amount": 3300.0,
+       "amount": 1900.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
+       "starter": 1900.0,
        "business": 3300.0,
        "scale": 4700.0
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 10,
-      "to_units": 15,
-      "from_plan": "starter",
-      "to_plan": "business",
-      "from_plan_name": "Starter",
-      "to_plan_name": "Business"
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "International calling is billed per minute",

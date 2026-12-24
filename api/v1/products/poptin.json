@@ -17,7 +17,7 @@
   "from_price_usd_month": 19.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 21 December 2026 in a live browser on poptin.com/pricing; earlier readings 18 September, 10 October and 4 December 2026) On 21 December 2026 the page showed only the combined Emails & Poptins plans: Free, Growth from $19 a month and Enterprise. The “What are you looking for?” question that switched to the popup-only plans was gone.\n\nEmails & Poptins is priced by the size of your email list. Free is $0 for 250 active contacts, 3,000 emails a month (re-read on 14 December 2026; our earlier readings said 500) and 1,000 visitors. Growth, the tier the page marks RECOMMENDED, follows a contact selector with eighteen bands: $19 a month for 500 active contacts (with 5,000 visitors a month), $35 for 1,500, $95 for 7,500 (with 75,000 visitors), $269 for 25,000 and $1,279 for 200,000 (with two million visitors); the bands above $19 were read on 10 October 2026. Every Growth band includes unlimited emails, segments, campaigns and automations, unlimited domains and poptins, no Poptin branding, account and user management, the Poptin API and premium support. Enterprise is quote-only.\n\nHistory: until at least 4 December 2026 the same page also sold Poptins, the popup-only product, priced by visitors. Free had 1,000 unique visitors a month and one domain; Basic was $20 a month billed annually ($240 a year) or $25 monthly, for 10,000 visitors; Pro was $47 annually or $59 monthly, for 50,000 visitors and four domains; Agency was $95 annually or $119 monthly, from 150,000 visitors, with unlimited domains. On 21 December these prices were still in the page's pricing data but no longer shown, so we do not recommend a plan from that list. Ask Poptin whether it can still be bought.\n\nA correction: our first reading on 18 September recorded no amount on the Growth card. That was wrong. The figure renders on the live page, as Poptin pointed out to us.\n\nThe meter is unique monthly visitors, and their FAQ defines it: anyone who loads a page carrying the snippet in the last 30 days, counted once however many sessions or pages they open, unless they clear cookies or switch device or browser, in which case they count again.",
+  "notes": "(read 21 December 2026 in a live browser on poptin.com/pricing; earlier readings 18 September, 10 October and 4 December 2026) On 21 December 2026 the page showed only the combined Emails & Poptins plans: Free, Growth from $19 a month and Enterprise. The “What are you looking for?” question that switched to the popup-only plans was gone.\n\nEmails & Poptins is priced by the size of your email list. Free is $0 for 250 active contacts, 3,000 emails a month (re-read on 14 December 2026; our earlier readings said 500) and 1,000 visitors. Growth, the tier the page marks RECOMMENDED, follows a contact selector with eighteen bands, all read on 24 December 2026. Growth costs $19 for 500, $29 for 1,000, $35 for 1,500, $45 for 2,500, $55 for 3,500, $70 for 5,000, $95 for 7,500, $119 for 10,000, $145 for 12,500, $169 for 15,000, $219 for 20,000, $269 for 25,000, $369 for 35,000, $469 for 50,000, $619 for 75,000, $769 for 100,000, $1,029 for 150,000 and $1,279 a month for 200,000 active contacts; the monthly visitor allowance is ten times the contact band, from 5,000 at $19 to two million at $1,279. Above 200,000 contacts the page points to Enterprise. Every Growth band includes unlimited emails, segments, campaigns and automations, unlimited domains and poptins, no Poptin branding, account and user management, the Poptin API and premium support. Enterprise is quote-only.\n\nHistory: until at least 4 December 2026 the same page also sold Poptins, the popup-only product, priced by visitors. Free had 1,000 unique visitors a month and one domain; Basic was $20 a month billed annually ($240 a year) or $25 monthly, for 10,000 visitors; Pro was $47 annually or $59 monthly, for 50,000 visitors and four domains; Agency was $95 annually or $119 monthly, from 150,000 visitors, with unlimited domains. On 21 December these prices were still in the page's pricing data but no longer shown, so we do not recommend a plan from that list. Ask Poptin whether it can still be bought.\n\nA correction: our first reading on 18 September recorded no amount on the Growth card. That was wrong. The figure renders on the live page, as Poptin pointed out to us.\n\nThe meter is unique monthly visitors, and their FAQ defines it: anyone who loads a page carrying the snippet in the last 30 days, counted once however many sessions or pages they open, unless they clear cookies or switch device or browser, in which case they count again.",
   "verified_at": "2026-12-21",
   "source_url": "https://www.poptin.com/pricing/",
   "schema_offer": null,
@@ -82,16 +82,537 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "contact",
+   "axis": "contacts",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "flat",
+     "monthly": 0,
+     "annual_month": 0,
+     "annual_year": 0,
+     "max_units": 250,
+     "evidence": "Free is $0 for 250 active contacts"
+    },
+    {
+     "id": "growth",
+     "name": "Growth",
+     "model": "ladder",
+     "annual_status": "unknown",
+     "rungs": [
+      {
+       "units": 500,
+       "monthly": 19
+      },
+      {
+       "units": 1000,
+       "monthly": 29
+      },
+      {
+       "units": 1500,
+       "monthly": 35
+      },
+      {
+       "units": 2500,
+       "monthly": 45
+      },
+      {
+       "units": 3500,
+       "monthly": 55
+      },
+      {
+       "units": 5000,
+       "monthly": 70
+      },
+      {
+       "units": 7500,
+       "monthly": 95
+      },
+      {
+       "units": 10000,
+       "monthly": 119
+      },
+      {
+       "units": 12500,
+       "monthly": 145
+      },
+      {
+       "units": 15000,
+       "monthly": 169
+      },
+      {
+       "units": 20000,
+       "monthly": 219
+      },
+      {
+       "units": 25000,
+       "monthly": 269
+      },
+      {
+       "units": 35000,
+       "monthly": 369
+      },
+      {
+       "units": 50000,
+       "monthly": 469
+      },
+      {
+       "units": 75000,
+       "monthly": 619
+      },
+      {
+       "units": 100000,
+       "monthly": 769
+      },
+      {
+       "units": 150000,
+       "monthly": 1029
+      },
+      {
+       "units": 200000,
+       "monthly": 1279
+      }
+     ],
+     "evidence": "Growth costs $19 for 500, $29 for 1,000, $35 for 1,500, $45 for 2,500, $55 for 3,500, $70 for 5,000, $95 for 7,500, $119 for 10,000, $145 for 12,500, $169 for 15,000, $219 for 20,000, $269 for 25,000, $369 for 35,000, $469 for 50,000, $619 for 75,000, $769 for 100,000, $1,029 for 150,000 and $1,279 a month for 200,000 active contacts"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise is quote-only"
+    }
+   ],
+   "notes": [
+    "Growth also caps monthly visitors: ten times the contact band. With heavy traffic and a small list you pay for the band that fits your visitors.",
+    "Free allows 1,000 visitors a month on one domain and shows Poptin branding."
+   ],
+   "not_computable": [
+    "yearly billing (no yearly amount shown for Growth)",
+    "lists above 200,000 contacts"
+   ],
+   "rules_verified_at": "2026-12-24"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "poptin",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "contact",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "yearly billing (no yearly amount shown for Growth)",
+     "lists above 200,000 contacts"
+    ],
+    "measured": [
+     {
+      "claim": "Get Started For Free",
+      "claim_source": "https://app.popt.in/register",
+      "claim_read_on": "2026-10-25",
+      "observed": "Billing says Current plan Free with one thousand visitors and one domain. The form draft saves successfully.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/poptin-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "The Poptin free-start offer is checked against billing and draft creation, with live-site response collection outside this setup.",
+      "status": "confirmed",
+      "buying_consequence": "Starting free does not establish a response workflow without installing code on a live website.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/poptin-review.html"
+     },
+     {
+      "claim": "No credit card required",
+      "claim_source": "https://app.popt.in/register",
+      "claim_read_on": "2026-10-25",
+      "observed": "No card was requested according to source notes, and no payment details were entered in the observed route. Complete signup screens were not counted.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/poptin-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Poptin Free draft creation uses no card, while the separate Basic upgrade presents empty card fields.",
+      "status": "confirmed",
+      "buying_consequence": "The recorded session proceeded without card entry; this does not promise payment-free access to every feature.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/poptin-review.html"
+     },
+     {
+      "claim": "$25/monthly",
+      "claim_source": "https://app.popt.in/",
+      "claim_read_on": "2026-10-30",
+      "observed": "Basic monthly USD 25 shown before card; no tax or final total. No matching cost-engine product rule.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/poptin-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "The selected Basic monthly screen shows USD 25; the initially displayed annual equivalent and unknown tax and absent cost rule cannot supply its final payable amount.",
+      "status": "not_testable",
+      "buying_consequence": "Budget for possible tax; the final amount is not established before card entry.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-12-12",
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/poptin-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "poptin",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "contact",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 19.0,
+      "billed": {
+       "amount": 19.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 19.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 29.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 45.0,
+      "billed": {
+       "amount": 45.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 45.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 70.0,
+      "billed": {
+       "amount": 70.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 70.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 119.0,
+      "billed": {
+       "amount": 119.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 119.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 169.0,
+      "billed": {
+       "amount": 169.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 169.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 269.0,
+      "billed": {
+       "amount": 269.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 269.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 469.0,
+      "billed": {
+       "amount": 469.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 469.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 769.0,
+      "billed": {
+       "amount": 769.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "growth": 769.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "yearly billing (no yearly amount shown for Growth)",
+     "lists above 200,000 contacts"
+    ],
+    "measured": [
+     {
+      "claim": "Get Started For Free",
+      "claim_source": "https://app.popt.in/register",
+      "claim_read_on": "2026-10-25",
+      "observed": "Billing says Current plan Free with one thousand visitors and one domain. The form draft saves successfully.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/poptin-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "The Poptin free-start offer is checked against billing and draft creation, with live-site response collection outside this setup.",
+      "status": "confirmed",
+      "buying_consequence": "Starting free does not establish a response workflow without installing code on a live website.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/poptin-review.html"
+     },
+     {
+      "claim": "No credit card required",
+      "claim_source": "https://app.popt.in/register",
+      "claim_read_on": "2026-10-25",
+      "observed": "No card was requested according to source notes, and no payment details were entered in the observed route. Complete signup screens were not counted.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/poptin-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "Poptin Free draft creation uses no card, while the separate Basic upgrade presents empty card fields.",
+      "status": "confirmed",
+      "buying_consequence": "The recorded session proceeded without card entry; this does not promise payment-free access to every feature.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/poptin-review.html"
+     },
+     {
+      "claim": "$25/monthly",
+      "claim_source": "https://app.popt.in/",
+      "claim_read_on": "2026-10-30",
+      "observed": "Basic monthly USD 25 shown before card; no tax or final total. No matching cost-engine product rule.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/poptin-review.html#claim-vs-measured"
+      },
+      "plan": "Free",
+      "comparability": "The selected Basic monthly screen shows USD 25; the initially displayed annual equivalent and unknown tax and absent cost rule cannot supply its final payable amount.",
+      "status": "not_testable",
+      "buying_consequence": "Budget for possible tax; the final amount is not established before card entry.",
+      "buyer_direction": null,
+      "claim_changed_on": "2026-12-12",
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/poptin-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-10-30; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -411,9 +932,15 @@
    "status": "open"
   },
   {
-   "question_id": "poptin:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "poptin:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: yearly billing (no yearly amount shown for Growth). Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "poptin:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: lists above 200,000 contacts. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

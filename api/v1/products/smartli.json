@@ -70,14 +70,13 @@
   "engine": "https://aibuildermarketplace.com/agents/#cost",
   "rules": {
    "currency": "USD",
-   "unit": "store account",
-   "axis": "users",
+   "unit": "store",
+   "axis": "stores",
    "plans": [
     {
      "id": "starter",
      "name": "Starter",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 39,
      "annual_status": "not_offered",
      "evidence": "Monthly: Starter $39, Pro $59, Empire $99, Unicorn $299, each with a 7-day free trial. Switch to annual billing and Starter disappears from the table; the rest become Pro $24/mo (billed annually at $288), Empire $57/mo ($684) and Unicorn $79/mo ($948)"
@@ -85,8 +84,7 @@
     {
      "id": "pro",
      "name": "Pro",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 59,
      "annual_month": 24,
      "annual_year": 288,
@@ -95,8 +93,7 @@
     {
      "id": "empire",
      "name": "Empire",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 99,
      "annual_month": 57,
      "annual_year": 684,
@@ -105,8 +102,7 @@
     {
      "id": "unicorn",
      "name": "Unicorn",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 299,
      "annual_month": 79,
      "annual_year": 948,
@@ -127,8 +123,8 @@
    "annual": {
     "product_id": "smartli",
     "currency": "USD",
-    "axis": "users",
-    "unit": "store account",
+    "axis": "stores",
+    "unit": "store",
     "billing": "annual",
     "rows": [
      {
@@ -150,141 +146,74 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 48.0,
+      "billed": {
+       "amount": 576.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": "not_offered_on_billing",
+       "pro": 48.0,
+       "empire": 114.0,
+       "unicorn": 158.0
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 72.0,
+      "billed": {
+       "amount": 864.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": "not_offered_on_billing",
+       "pro": 72.0,
+       "empire": 171.0,
+       "unicorn": 237.0
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 120.0,
+      "billed": {
+       "amount": 1440.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": "not_offered_on_billing",
+       "pro": 120.0,
+       "empire": 285.0,
+       "unicorn": 395.0
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 240.0,
+      "billed": {
+       "amount": 2880.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": "not_offered_on_billing",
+       "pro": 240.0,
+       "empire": 570.0,
+       "unicorn": 790.0
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 1,
-      "to_units": 2,
-      "from_plan": "pro",
-      "to_plan": null,
-      "from_plan_name": "Pro",
-      "to_plan_name": null
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "The Shopify listing shows a Free plan whose limits are not stated."
@@ -352,8 +281,8 @@
    "monthly": {
     "product_id": "smartli",
     "currency": "USD",
-    "axis": "users",
-    "unit": "store account",
+    "axis": "stores",
+    "unit": "store",
     "billing": "monthly",
     "rows": [
      {
@@ -375,141 +304,74 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 78.0,
+      "billed": {
+       "amount": 78.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": 78.0,
+       "pro": 118.0,
+       "empire": 198.0,
+       "unicorn": 598.0
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 117.0,
+      "billed": {
+       "amount": 117.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": 117.0,
+       "pro": 177.0,
+       "empire": 297.0,
+       "unicorn": 897.0
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 195.0,
+      "billed": {
+       "amount": 195.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": 195.0,
+       "pro": 295.0,
+       "empire": 495.0,
+       "unicorn": 1495.0
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 390.0,
+      "billed": {
+       "amount": 390.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_eligible",
-       "pro": "not_eligible",
-       "empire": "not_eligible",
-       "unicorn": "not_eligible"
+       "starter": 390.0,
+       "pro": 590.0,
+       "empire": 990.0,
+       "unicorn": 2990.0
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 1,
-      "to_units": 2,
-      "from_plan": "starter",
-      "to_plan": null,
-      "from_plan_name": "Starter",
-      "to_plan_name": null
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "The Shopify listing shows a Free plan whose limits are not stated."
@@ -677,7 +539,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-20T02:18:02.812145Z",
+   "observed_at": "2026-12-24T02:18:02.340693Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 0,
@@ -858,7 +720,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-24",
     "evidence_url": null
    }
   }

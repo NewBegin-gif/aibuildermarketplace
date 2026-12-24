@@ -70,21 +70,19 @@
   "engine": "https://aibuildermarketplace.com/agents/#cost",
   "rules": {
    "currency": "USD",
-   "unit": "Shopify store",
-   "axis": "users",
+   "unit": "store",
+   "axis": "stores",
    "plans": [
     {
      "id": "free",
      "name": "Free",
      "model": "free",
-     "max_units": 1,
      "evidence": "Free is $0: copy protection, country blocking, clone detection with shopper warnings, a monthly lookalike scan"
     },
     {
      "id": "premium",
      "name": "Premium",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 19,
      "annual_status": "not_offered",
      "evidence": "Premium is $19 a month with real-time lookalike monitoring, evidence packages, 5 automated reports and 100 image scans a month, then $0.05 per scan"
@@ -92,8 +90,7 @@
     {
      "id": "plus",
      "name": "Plus",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 149,
      "annual_status": "not_offered",
      "evidence": "Plus is $149 a month for up to 5 domains or brand terms, with subdomain monitoring, 50 reports and 1,000 image scans, then $0.02"
@@ -101,8 +98,7 @@
     {
      "id": "enterprise",
      "name": "Enterprise",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 499,
      "annual_status": "not_offered",
      "evidence": "Enterprise is $499 a month as of 23 Dec 2026"
@@ -121,8 +117,8 @@
    "annual": {
     "product_id": "storelock",
     "currency": "USD",
-    "axis": "users",
-    "unit": "Shopify store",
+    "axis": "stores",
+    "unit": "store",
     "billing": "annual",
     "rows": [
      {
@@ -144,141 +140,74 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": "not_offered_on_billing",
+       "plus": "not_offered_on_billing",
+       "enterprise": "not_offered_on_billing"
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": "not_offered_on_billing",
+       "plus": "not_offered_on_billing",
+       "enterprise": "not_offered_on_billing"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": "not_offered_on_billing",
+       "plus": "not_offered_on_billing",
+       "enterprise": "not_offered_on_billing"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": "not_offered_on_billing",
+       "plus": "not_offered_on_billing",
+       "enterprise": "not_offered_on_billing"
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 1,
-      "to_units": 2,
-      "from_plan": "free",
-      "to_plan": null,
-      "from_plan_name": "Free",
-      "to_plan_name": null
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "Image scans above a paid plan allowance are billed per scan ($0.05 Premium, $0.02 Plus, $0.01 Enterprise).",
@@ -347,8 +276,8 @@
    "monthly": {
     "product_id": "storelock",
     "currency": "USD",
-    "axis": "users",
-    "unit": "Shopify store",
+    "axis": "stores",
+    "unit": "store",
     "billing": "monthly",
     "rows": [
      {
@@ -370,141 +299,74 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": 38.0,
+       "plus": 298.0,
+       "enterprise": 998.0
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": 57.0,
+       "plus": 447.0,
+       "enterprise": 1497.0
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": 95.0,
+       "plus": 745.0,
+       "enterprise": 2495.0
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "premium": "not_eligible",
-       "plus": "not_eligible",
-       "enterprise": "not_eligible"
+       "free": 0.0,
+       "premium": 190.0,
+       "plus": 1490.0,
+       "enterprise": 4990.0
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 1,
-      "to_units": 2,
-      "from_plan": "free",
-      "to_plan": null,
-      "from_plan_name": "Free",
-      "to_plan_name": null
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "Image scans above a paid plan allowance are billed per scan ($0.05 Premium, $0.02 Plus, $0.01 Enterprise).",
@@ -596,7 +458,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-23T02:18:02.918940Z",
+   "observed_at": "2026-12-24T02:18:02.340693Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -766,7 +628,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-23",
+    "observed_on": "2026-12-24",
     "evidence_url": "https://officesoftwaremarketplace.com/storelock-review.html#inbox-timeline"
    }
   }

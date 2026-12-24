@@ -326,7 +326,7 @@
     "billing": "annual",
     "rows": [
      {
-      "units": 1,
+      "units": 500,
       "cheapest_plan": "starter",
       "cheapest_plan_name": "Starter",
       "total_month": 15.0,
@@ -340,7 +340,7 @@
       }
      },
      {
-      "units": 2,
+      "units": 1000,
       "cheapest_plan": "starter",
       "cheapest_plan_name": "Starter",
       "total_month": 15.0,
@@ -354,119 +354,122 @@
       }
      },
      {
-      "units": 3,
+      "units": 2500,
       "cheapest_plan": "starter",
       "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
+      "total_month": 39.0,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
+       "starter": 39.0,
+       "plus": 95.0,
+       "pro": 149.0,
+       "enterprise": 255.0
       }
      },
      {
-      "units": 5,
+      "units": 5000,
       "cheapest_plan": "starter",
       "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
+      "total_month": 79.0,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
+       "starter": 79.0,
+       "plus": 145.0,
+       "pro": 205.0,
+       "enterprise": 375.0
       }
      },
      {
-      "units": 10,
+      "units": 10000,
       "cheapest_plan": "starter",
       "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
+      "total_month": 149.0,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
+       "starter": 149.0,
+       "plus": 189.0,
+       "pro": 375.0,
+       "enterprise": 589.0
       }
      },
      {
-      "units": 15,
+      "units": 15000,
       "cheapest_plan": "starter",
       "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
+      "total_month": 231.0,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
+       "starter": 231.0,
+       "plus": 265.0,
+       "pro": 465.0,
+       "enterprise": 689.0
       }
      },
      {
-      "units": 20,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
+      "units": 25000,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 389.0,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
+       "starter": 391.0,
+       "plus": 389.0,
+       "pro": 629.0,
+       "enterprise": 879.0
       }
      },
      {
-      "units": 25,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
+      "units": 50000,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 609.0,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
+       "starter": "not_eligible",
+       "plus": 609.0,
+       "pro": 969.0,
+       "enterprise": 1169.0
       }
      },
      {
-      "units": 50,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
+      "units": 100000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 15.0,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": 15.0,
-       "plus": 49.0,
-       "pro": 79.0,
-       "enterprise": 145.0
+       "starter": "not_eligible",
+       "plus": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "enterprise": "price_unknown_on_billing"
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 15000,
+      "to_units": 25000,
+      "from_plan": "starter",
+      "to_plan": "plus",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Plus"
+     },
+     {
+      "from_units": 50000,
+      "to_units": 100000,
+      "from_plan": "plus",
+      "to_plan": null,
+      "from_plan_name": "Plus",
+      "to_plan_name": null
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "Extra Active Intelligence credits beyond the 10, 50 or 500 a plan includes, and the separate WhatsApp plans (Core, Advanced, Premium), whose amounts our reading did not show."
@@ -480,7 +483,7 @@
     "billing": "monthly",
     "rows": [
      {
-      "units": 1,
+      "units": 500,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
@@ -494,7 +497,7 @@
       }
      },
      {
-      "units": 2,
+      "units": 1000,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
@@ -508,7 +511,7 @@
       }
      },
      {
-      "units": 3,
+      "units": 2500,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
@@ -522,7 +525,7 @@
       }
      },
      {
-      "units": 5,
+      "units": 5000,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
@@ -536,7 +539,7 @@
       }
      },
      {
-      "units": 10,
+      "units": 10000,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
@@ -550,7 +553,7 @@
       }
      },
      {
-      "units": 15,
+      "units": 15000,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
@@ -564,7 +567,7 @@
       }
      },
      {
-      "units": 20,
+      "units": 25000,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
@@ -578,42 +581,28 @@
       }
      },
      {
-      "units": 25,
+      "units": 50000,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": "price_unknown_on_billing",
+       "starter": "not_eligible",
        "plus": "price_unknown_on_billing",
        "pro": "price_unknown_on_billing",
        "enterprise": "price_unknown_on_billing"
       }
      },
      {
-      "units": 50,
+      "units": 100000,
       "cheapest_plan": null,
       "cheapest_plan_name": null,
       "total_month": null,
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "starter": "price_unknown_on_billing",
-       "plus": "price_unknown_on_billing",
-       "pro": "price_unknown_on_billing",
-       "enterprise": "price_unknown_on_billing"
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "starter": "price_unknown_on_billing",
+       "starter": "not_eligible",
        "plus": "price_unknown_on_billing",
        "pro": "price_unknown_on_billing",
        "enterprise": "price_unknown_on_billing"

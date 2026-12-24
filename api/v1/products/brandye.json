@@ -91,21 +91,19 @@
   "engine": "https://aibuildermarketplace.com/agents/#cost",
   "rules": {
    "currency": "USD",
-   "unit": "Shopify store",
-   "axis": "users",
+   "unit": "store",
+   "axis": "stores",
    "plans": [
     {
      "id": "free",
      "name": "Free",
      "model": "free",
-     "max_units": 1,
      "evidence": "Free covers 100 activations in total, not per month"
     },
     {
      "id": "starter",
      "name": "Starter",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 19,
      "evidence": "Starter is $19 a month for 400 activations",
      "annual_year": 182.4
@@ -113,8 +111,7 @@
     {
      "id": "growth",
      "name": "Growth",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 49,
      "evidence": "Growth is $49 for 1,000",
      "annual_year": 470.4
@@ -122,8 +119,7 @@
     {
      "id": "pro",
      "name": "Pro",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 89,
      "evidence": "Pro is $89 for 2,000",
      "annual_year": 854.4
@@ -131,8 +127,7 @@
     {
      "id": "advanced",
      "name": "Advanced",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 149,
      "evidence": "Advanced is $149 for 3,500",
      "annual_status": "unknown"
@@ -140,8 +135,7 @@
     {
      "id": "business",
      "name": "Business",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 249,
      "evidence": "Business $249 for 6,000",
      "annual_status": "unknown"
@@ -149,8 +143,7 @@
     {
      "id": "scale",
      "name": "Scale",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
      "monthly": 449,
      "evidence": "Scale $449 for 11,000",
      "annual_status": "unknown"
@@ -176,8 +169,8 @@
    "annual": {
     "product_id": "brandye",
     "currency": "USD",
-    "axis": "users",
-    "unit": "Shopify store",
+    "axis": "stores",
+    "unit": "store",
     "billing": "annual",
     "rows": [
      {
@@ -203,177 +196,90 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 30.4,
+       "growth": 78.4,
+       "pro": 142.4,
+       "advanced": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 45.6,
+       "growth": 117.6,
+       "pro": 213.6,
+       "advanced": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 76.0,
+       "growth": 196.0,
+       "pro": 356.0,
+       "advanced": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 152.0,
+       "growth": 392.0,
+       "pro": 712.0,
+       "advanced": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
+       "scale": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 1,
-      "to_units": 2,
-      "from_plan": "free",
-      "to_plan": null,
-      "from_plan_name": "Free",
-      "to_plan_name": null
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "The vendor page advertises 20% off yearly billing for Advanced, Business and Scale without printing the yearly amounts."
@@ -441,8 +347,8 @@
    "monthly": {
     "product_id": "brandye",
     "currency": "USD",
-    "axis": "users",
-    "unit": "Shopify store",
+    "axis": "stores",
+    "unit": "store",
     "billing": "monthly",
     "rows": [
      {
@@ -468,177 +374,90 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 38.0,
+       "growth": 98.0,
+       "pro": 178.0,
+       "advanced": 298.0,
+       "business": 498.0,
+       "scale": 898.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 57.0,
+       "growth": 147.0,
+       "pro": 267.0,
+       "advanced": 447.0,
+       "business": 747.0,
+       "scale": 1347.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 95.0,
+       "growth": 245.0,
+       "pro": 445.0,
+       "advanced": 745.0,
+       "business": 1245.0,
+       "scale": 2245.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
-       "enterprise": "quote"
-      }
-     },
-     {
-      "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
-      "ranges": [],
-      "per_plan": {
-       "free": "not_eligible",
-       "starter": "not_eligible",
-       "growth": "not_eligible",
-       "pro": "not_eligible",
-       "advanced": "not_eligible",
-       "business": "not_eligible",
-       "scale": "not_eligible",
+       "free": 0.0,
+       "starter": 190.0,
+       "growth": 490.0,
+       "pro": 890.0,
+       "advanced": 1490.0,
+       "business": 2490.0,
+       "scale": 4490.0,
        "enterprise": "quote"
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 1,
-      "to_units": 2,
-      "from_plan": "free",
-      "to_plan": null,
-      "from_plan_name": "Free",
-      "to_plan_name": null
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "The vendor page advertises 20% off yearly billing for Advanced, Business and Scale without printing the yearly amounts."
@@ -729,7 +548,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-20T02:18:02.812145Z",
+   "observed_at": "2026-12-24T02:18:02.340693Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -946,7 +765,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-24",
     "evidence_url": "https://marketingandsalessoftware.com/brandye-review.html#inbox-timeline"
    }
   }

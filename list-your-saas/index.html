@@ -766,8 +766,16 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   var laatsteVeld = '', verzonden = false, verlatenGemeld = false;
   function onthoud(e){ var t = e.target; if(t && t.name && (t.value || t.checked)) laatsteVeld = t.name; }
   f.addEventListener('change', onthoud); f.addEventListener('input', onthoud);
-  function verlaten(){ if(gestart && !verzonden && !verlatenGemeld){ verlatenGemeld = true; stap('verlaten', laatsteVeld); } }
-  document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'hidden') verlaten(); });
+  // 24 dec 2026 (CEO, Astra punt 7): een ander tabblad openen (url of tekst opzoeken) is geen afhaken. Verborgen = 'tab_weg',
+  // terug = 'tab_terug', elk een keer per bezoek; de pagina echt verlaten = 'verlaten' (of 'verlaten_na_weg' als hij al verborgen was).
+  // Afhakers = verlaten + tab_weg - tab_terug: wie terugkomt telt niet, wie verborgen blijft (mobiel weggeveegd) wel, een keer.
+  var tabWeg = false, tabTerug = false;
+  function verlaten(){ if(gestart && !verzonden && !verlatenGemeld){ verlatenGemeld = true;
+    stap(tabWeg && !tabTerug ? 'verlaten_na_weg' : 'verlaten', laatsteVeld); } }
+  document.addEventListener('visibilitychange', function(){
+    if(!gestart || verzonden || verlatenGemeld) return;
+    if(document.visibilityState === 'hidden' && !tabWeg){ tabWeg = true; stap('tab_weg', laatsteVeld); }
+    else if(document.visibilityState === 'visible' && tabWeg && !tabTerug){ tabTerug = true; stap('tab_terug', laatsteVeld); } });
   window.addEventListener('pagehide', verlaten);
   // 24 dec 2026 (CEO, listing-details-na-betaling-1220): "acme.com" wordt "https://acme.com"
   function vulUrl(){ var u = f.url, v = (u.value || '').trim();

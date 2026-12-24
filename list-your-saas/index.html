@@ -441,6 +441,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   <details><summary>What do you need from me?</summary><p>Your logo, screenshots and a short description. For the video and the review we sometimes need access to your product.</p></details>
   <details><summary>How is the video made?</summary><p>We write the script, show your product on screen and edit it. The voice-over is AI. Like every sponsored video on YouTube, it is marked as paid promotion.</p></details>
   <details><summary>Can I change the review?</summary><p>You can correct facts before it goes up. The opinion stays ours, and that is why buyers take it seriously. Want full control? Choose your own text.</p></details>
+  <details><summary>Does paying change your reviews?</summary><p>No. A paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p></details>
   <details><summary>How many people see it?</summary><p>Our YouTube channel had 3,761 views and our site 335 visitors from 23 Nov to 20 Dec 2026. Your own homepage, mails and newsletter come on top of that. We do not promise views, leads or rankings.</p></details>
   <details><summary>Will my page show up in Google?</summary><p>With Founding partner, yes: once your page is complete, Google can index it. We do not promise a position, and paid links are marked as sponsored. Basic and Free pages stay out of Google.</p></details>
   <details><summary>What happens after 12 months?</summary><p>Nothing is charged automatically. You decide if you want to continue.</p></details>
@@ -554,12 +555,27 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   <p class="vp-note" id="other-product" hidden><button type="button" class="vp-textlink" id="other-product-btn" style="background:none;border:0;cursor:pointer;font-family:inherit;text-decoration:underline">Submit a different product</button></p>
   <div id="thanks-upgrade" hidden>
   <!-- offer:bedankt -->
-<div class="vp-plans">
-  <section class="vp-plan vp-plan-paid">
-    <span class="vp-plan-badge">Upgrade your listing</span>
-    <h3>Make it a Founding partner page</h3>
-    <p class="vp-plan-price">$100 <small>for 12 months</small></p>
-    <p class="vp-plan-after">One payment by PayPal. No automatic renewal.</p>
+<style>.vp-thanks2 .vp-plan .vp-btn{margin-top:4px}.vp-thanks2 .vp-plan-price{margin-top:6px}.vp-thanks2 details{margin-top:14px;font-size:.94rem}.vp-thanks2 summary{cursor:pointer;color:var(--vp-muted)}</style>
+<div class="vp-plans vp-thanks2">
+  <section class="vp-plan" data-plan-card="basic">
+    <h3>Go live sooner, with your logo and screenshots</h3>
+    <p class="vp-plan-price">$25 <small>once, for 12 months</small></p>
+    <p class="vp-plan-after">Basic: your listing is live within 5 business days after we have your payment and details.</p>
+    <button type="button" class="vp-btn" data-upgrade="basic">Upgrade to Basic ($25)</button>
+    <details><summary>What Basic includes</summary>
+    <ul>
+      <li>Logo and up to five screenshots</li>
+      <li>Name, tagline, category and a 200-character description</li>
+      <li>Link to your website</li>
+      <li>$25 for 12 months, paid once: live within 5 business days after we have your payment and details</li>
+    </ul></details>
+  </section>
+  <section class="vp-plan vp-plan-paid" data-plan-card="partner">
+    <h3>Want a video too?</h3>
+    <p class="vp-plan-price">$100 <small>once, for 12 months</small></p>
+    <p class="vp-plan-after">Founding partner: we make a 3 to 5 minute video about your product and build your full page, with a Sponsored spot at the top of your category.</p>
+    <button type="button" class="vp-btn" data-upgrade="partner">Get my video and page ($100)</button>
+    <details><summary>What Founding partner includes</summary>
     <ul>
       <li>Listing live within one business day after we have your payment and details</li>
       <li>Sponsored spot at the top of your marketplace category</li>
@@ -569,12 +585,10 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       <li>One short sponsored video (about 3-5 minutes, AI voice-over, labelled) on our YouTube channel. The sponsored video is published within 10 business days after we have your payment and details.</li>
       <li>Client report after 30 days and every quarter</li>
     </ul>
-    <p class="vp-plan-after">Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p>
-    <p class="vp-plan-after">After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored or paid-review label stays on our pages.</p>
-    <button type="button" class="vp-btn" data-upgrade="partner">Upgrade to Founding partner</button>
-    <p class="vp-plan-after" style="margin:10px 0 0">You pay with PayPal on the next step.</p>
+    <p class="vp-plan-after">After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost). The Sponsored or paid-review label stays on our pages.</p></details>
   </section>
 </div>
+<p class="vp-plan-after" style="margin:10px 0 0">One PayPal payment, by card or PayPal, no automatic renewal. You pay on the next step.</p>
 <!-- /offer -->
   <p id="upmsg" class="vp-msg" role="status"></p>
   </div>
@@ -680,7 +694,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     btn.disabled = (p === 'basic' && !BASIC_PAY);
     var bm = document.getElementById('lmsg');
     if(p === 'basic' && !BASIC_PAY){ bm.textContent = 'Basic listings ($25 for 12 months) open shortly. Founding partner is open now.'; }
-    else if(bm.textContent.indexOf('open shortly') > -1){ bm.textContent = ''; }
+    else if(bm.textContent.indexOf('open shortly') > -1 || (p && bm.textContent === 'Please choose a plan first.')){ bm.textContent = ''; }
     if(p && window.gtag) gtag('event','plan_select',{plan:p});
   }
   Array.prototype.forEach.call(f.querySelectorAll('input[name=plan]'), function(r){ r.addEventListener('change', sync); });
@@ -695,7 +709,12 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     var qr = qp && f.querySelector('input[name=plan][value="'+(qp==='basic'?'basic':qp==='free'?'free':'partner')+'"]'); if(qr) qr.checked = true; }catch(e){}
   sync();
   // 19 dec 2026: funnelstappen zonder persoonsgegevens (bezoek, formulier gestart, verzendklik); verdict en betaalklik worden serverzijdig gelogd
-  function stap(s, v){ try{ if(navigator.sendBeacon) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/stap', JSON.stringify({stap:s, plan:plan(), bron:window.__vfBron||'', veld:v||''})); }catch(e){} }
+  // 24 dec 2026 (listing-details-na-betaling-1220): de bezoekregel ging weg voordat __vfBron gezet was (131 lege bronvelden)
+  function bronNu(){ if(window.__vfBron) return window.__vfBron;
+    try{ var q = (new URLSearchParams(location.search).get('src')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,24);
+      if(!q && document.referrer){ q = new URL(document.referrer).hostname.indexOf('aibuildermarketplace.com') > -1 ? 'site' : 'ext'; }
+      return q || 'direct'; }catch(e){ return 'direct'; } }
+  function stap(s, v){ try{ if(navigator.sendBeacon) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/stap', JSON.stringify({stap:s, plan:plan(), bron:bronNu(), veld:v||''})); }catch(e){} }
   stap('bezoek');
   var gestart = false;
   f.addEventListener('focusin', function(){ if(!gestart){ gestart = true; stap('form_start'); } });
@@ -706,8 +725,13 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   function verlaten(){ if(gestart && !verzonden && !verlatenGemeld){ verlatenGemeld = true; stap('verlaten', laatsteVeld); } }
   document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'hidden') verlaten(); });
   window.addEventListener('pagehide', verlaten);
+  // 24 dec 2026 (CEO, listing-details-na-betaling-1220): "acme.com" wordt "https://acme.com"
+  function vulUrl(){ var u = f.url, v = (u.value || '').trim();
+    if(v && !/^[a-z][a-z0-9+.-]*:\/\//i.test(v) && /^[a-z0-9-]+(\.[a-z0-9-]+)+(\/\S*)?$/i.test(v)) u.value = 'https://' + v; }
+  f.url.addEventListener('blur', vulUrl);
   f.addEventListener('submit', function(e){
     e.preventDefault();
+    vulUrl();
     var m = document.getElementById('lmsg');
     if(!plan()){ m.textContent = 'Please choose a plan first.'; var fs = f.querySelector('fieldset'); if(fs && fs.scrollIntoView) fs.scrollIntoView({behavior:'smooth', block:'start'}); return; }
     if(!f.checkValidity()){
@@ -735,6 +759,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         document.getElementById('listing-application').hidden = true;
         document.getElementById('listing-thanks').hidden = false;
         document.getElementById('thanks-upgrade').hidden = (p === 'partner' || !lastId || !!d.onbesliste);
+        Array.prototype.forEach.call(document.querySelectorAll('[data-plan-card=basic]'), function(c){ c.hidden = (p === 'basic'); });
         if(!d.onbesliste && !fr && (p === 'partner' || p === 'basic')) toonBetaling(p === 'partner', false, p === 'basic');
         if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now()});
         document.getElementById('other-product').hidden = false;
@@ -750,16 +775,21 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     var b = e.target.closest && e.target.closest('[data-upgrade]');
     if(!b || !lastId) return;
     e.preventDefault();
+    var up = b.getAttribute('data-upgrade') === 'basic' ? 'basic' : 'partner';
     var um = document.getElementById('upmsg');
     um.textContent = 'Sending…';
     fetch('https://api.aibuildermarketplace.com/listing/plan', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({id:lastId, plan:'partner', addons:[]})})
+      body: JSON.stringify({id:lastId, plan:up, addons:[]})})
     .then(function(r){return r.json();})
     .then(function(d){
       um.textContent = d.ok ? (d.msg || 'Done.') : (d.error || 'Something went wrong.');
-      if(d.ok){ b.hidden = true; toonBetaling(true, !document.getElementById('pay-audit').hidden);
+      if(d.ok){
+        if(d.order) lastOrder = d.order;
+        Array.prototype.forEach.call(document.querySelectorAll('[data-upgrade]'), function(x){ x.hidden = true; });
+        toonBetaling(up === 'partner', !document.getElementById('pay-audit').hidden, up === 'basic');
+        if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now()});
         document.getElementById('pay').scrollIntoView({behavior:'smooth'});
-        if(window.gtag) gtag('event','listing_upgrade',{bron:'bedankt'}); }
+        if(window.gtag) gtag('event','listing_upgrade',{bron:'bedankt', plan:up}); }
     })
     .catch(function(){ um.textContent = 'Temporarily unavailable. Please try again later.'; });
   });

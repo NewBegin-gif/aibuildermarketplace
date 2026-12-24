@@ -179,13 +179,7 @@ footer{border-top:1px solid var(--border);padding:24px;text-align:center;color:v
 mark.mk-r,mark.mk-o,mark.mk-a,mark.mk-b,mark.mk-c{color:var(--text);border-radius:3px;padding:0 2px}
 mark.mk-r{background:rgba(248,113,113,.28)}mark.mk-o{background:rgba(245,158,11,.30)}
 mark.mk-a{background:color-mix(in srgb,var(--accent) 40%,transparent)}mark.mk-b{background:rgba(34,197,94,.28)}mark.mk-c{background:rgba(168,85,247,.30)}
-body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div class="wrap"><div class="ws" data-type="calc" data-res="#pf-out" data-slug="payment-fee-calculator" data-name="Payment Fee Calculator"><div class="tool">
-<label for="pf-amt">Transaction amount</label><input type="number" id="pf-amt" value="100" min="0" step="0.01">
-<label for="pf-proc">Processor</label><select id="pf-proc"><option value="2.9|0.30">Stripe (2.9% + 0.30)</option><option value="3.49|0.49">PayPal (3.49% + 0.49)</option><option value="2.9|0.30">Square (2.9% + 0.30)</option><option value="custom">Custom</option></select>
-<div class="row"><div><label for="pf-pct">Percent fee (%)</label><input type="number" id="pf-pct" value="2.9" min="0" max="100" step="0.01"></div>
-<div><label for="pf-fix">Fixed fee</label><input type="number" id="pf-fix" value="0.30" min="0" step="0.01"></div></div>
-<div id="pf-out" style="margin-top:16px"></div></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://aibuildermarketplace.com/tools/payment-fee-calculator/?utm_source=embed&utm_medium=widget" target="_blank" rel="noopener" style="color:#8b93a7;text-decoration:none">&#9889; Payment Fee Calculator &mdash; free tool by <span style="color:#60a5fa">AIBuilder Marketplace</span></a></p></div><script>
-function leesGetal(r){var s=String(r).replace(/\s/g,'');if(s==='')return '';
+body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div class="wrap"><div class="ws" data-type="calc" data-res="#pf-out" data-mee="#pf-verder" data-slug="payment-fee-calculator" data-name="Payment Fee Calculator"><div class="tool"><div class="row"><div><label for="pf-amt">Transaction amount</label><input type="number" id="pf-amt" value="100" min="0" max="1000000000" step="0.01"></div><div><label for="pf-card">Customer's card</label><select id="pf-card"><option value="us">US card</option><option value="int">Non-US card</option></select></div></div><label for="pf-proc">Processor</label><select id="pf-proc"><option value="stripe" selected>Stripe (2.9% + 0.30)</option><option value="paypal">PayPal Checkout (3.49% + 0.49)</option><option value="square">Square Free plan (3.3% + 0.30)</option><option value="custom">Custom</option></select><div class="row"><div><label for="pf-pct">Percent fee (%)</label><input type="number" id="pf-pct" value="2.9" min="0" max="100" step="0.01"></div><div><label for="pf-fix">Fixed fee</label><input type="number" id="pf-fix" value="0.30" min="0" step="0.01"></div></div><label for="pf-n">Payments a month (optional)</label><input type="number" id="pf-n" value="" min="0" max="1000000" step="1" data-optional placeholder="e.g. 400"><p class="muted" style="margin:6px 0 0">Fill this in to include processors that charge a monthly fee.</p><noscript><p class="muted">The calculator needs JavaScript. The figures shown are for a $100.00 payment through Stripe.</p></noscript><div id="pf-out" aria-live="polite" style="margin-top:16px"><p>Fee: <b class="sig-n" data-k="Fee per payment">3.20</b></p><p class="big sig-y" data-k="You receive">96.80</p><p class="muted" data-k="Lost to fees" data-v="3.2%">you actually receive (3.2% lost to fees).</p></div><div id="pf-verder" style="flex:1 1 100%;min-width:0;margin-top:8px"><div id="pf-next" aria-live="polite"><p style="margin:0"><b>Stripe is already the lowest here.</b> It takes $3.20 on this payment. None of the others we compare without a monthly fee takes less.</p><p class="muted" style="margin:6px 0 0">Prices read on 24 December 2026. US list prices for online card payments, in dollars. Currency conversion and chargebacks come on top.</p></div><details style="margin-top:12px"><summary style="cursor:pointer;font-weight:700">Prices we compare</summary><ul class="muted" style="margin:8px 0 0;padding-left:18px"><li><b>Stripe</b>: 2.9% + $0.30, or 4.4% + $0.30 for a non-US card. No monthly fee. <a href="https://stripe.com/payments/pricing" target="_blank" rel="nofollow noopener" style="text-decoration:underline">Price page</a>, read on 24 December 2026.</li><li><b>PayPal Checkout</b>: 3.49% + $0.49, or 4.99% + $0.49 for a non-US card. No monthly fee. <a href="https://www.paypal.com/us/business/paypal-business-fees" target="_blank" rel="nofollow noopener" style="text-decoration:underline">Price page</a>, read on 24 December 2026.</li><li><b>Square Free plan</b>: 3.3% + $0.30, or 4.8% + $0.30 for a non-US card. No monthly fee. <a href="https://squareup.com/help/us/en/article/5068-what-are-square-s-fees" target="_blank" rel="nofollow noopener" style="text-decoration:underline">Price page</a>, read on 24 December 2026.</li><li><b>Airwallex</b>: 2.8% + $0.30, or 4.3% + $0.30 for a non-US card. $29 a month. The $29 is waived while you hold $10,000 with them. <a href="https://www.airwallex.com/en-us/pricing" target="_blank" rel="nofollow noopener" style="text-decoration:underline">Price page</a>, read on 24 December 2026.</li></ul></details></div></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://aibuildermarketplace.com/tools/payment-fee-calculator/?utm_source=embed&utm_medium=widget" target="_blank" rel="noopener" style="color:#8b93a7;text-decoration:none">&#9889; Payment Fee Calculator &mdash; free tool by <span style="color:#60a5fa">AIBuilder Marketplace</span></a></p></div><script>function leesGetal(r){var s=String(r).replace(/\s/g,'');if(s==='')return '';
 if(/^-?(\d+(\.\d*)?|\.\d+)$/.test(s))return s;
 var m=s.match(/^(-?)(\d*),(\d*)$/);
 if(m&&(m[2]||m[3])&&(m[3].length!==3||m[2]===''||m[2]==='0'||m[2].length>3))return m[1]+(m[2]||'0')+(m[3]?'.'+m[3]:'');
@@ -215,15 +209,48 @@ if(!fout.length&&!leeg.length)return w;
 o.innerHTML=fout.length?'<p class="sig-n" style="grid-column:1/-1;margin:0">'+fout.join(' ')+'</p>'
 :'<p class="muted" style="grid-column:1/-1;margin:0">Fill in '+leeg.join(', ')+' to see the result. An empty field is not read as zero.</p>';
 return null;}
-
-function pfSet(){var v=document.getElementById('pf-proc').value;if(v!=='custom'){var p=v.split('|');document.getElementById('pf-pct').value=p[0];document.getElementById('pf-fix').value=p[1];}pfCalc();}
-function pfCalc(){if(!veldPoort('pf-out',['pf-amt','pf-pct','pf-fix']))return;var a=+document.getElementById('pf-amt').value,pct=+document.getElementById('pf-pct').value/100,fix=+document.getElementById('pf-fix').value,o=document.getElementById('pf-out');
-var fee=a*pct+fix,net=a-fee;
-o.innerHTML='<p>Fee: <b class="sig-n">'+fee.toFixed(2)+'</b></p><p class="big sig-y">'+net.toFixed(2)+'</p><p class="muted">you actually receive ('+(a>0?(fee/a*100).toFixed(1):0)+'% lost to fees).</p>';
+var PF_T=[{"id": "stripe", "n": "Stripe", "us": 2.9, "int": 4.4, "fix": 0.3, "m": 0, "v": "", "u": "https://stripe.com/payments/pricing"}, {"id": "paypal", "n": "PayPal Checkout", "us": 3.49, "int": 4.99, "fix": 0.49, "m": 0, "v": "", "u": "https://www.paypal.com/us/business/paypal-business-fees"}, {"id": "square", "n": "Square Free plan", "us": 3.3, "int": 4.8, "fix": 0.3, "m": 0, "v": "", "u": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees"}, {"id": "airwallex", "n": "Airwallex", "us": 2.8, "int": 4.3, "fix": 0.3, "m": 29, "v": "The $29 is waived while you hold $10,000 with them.", "u": "https://www.airwallex.com/en-us/pricing"}],PF_SCOPE="Prices read on 24 December 2026. US list prices for online card payments, in dollars. Currency conversion and chargebacks come on top.",PF_ZONDER="None of the others we compare without a monthly fee takes less.",PF_OUD="2026-12-24",PF_MAX=120;
+function pfEl(id){return document.getElementById(id);}
+function pfCent(x){return Math.round((x+Math.max(1e-9,Math.abs(x)*1e-14))*100)/100;}
+function pfG(x){return x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function pfRij(id){return PF_T.filter(function(r){return r.id===id;})[0]||null;}
+// Kosten per betaling, of per maand als n is ingevuld (elke betaling op de cent afgerond, plus de maandprijs).
+function pfKost(a,pct,fix,n,m){var f=pfCent(a*pct/100+fix);return n?pfCent(f*n+m):f;}
+// Rangorde: alleen de prijs. Een rij met een maandprijs doet pas mee als n bekend is.
+function pfBeste(a,kaart,n){return PF_T.filter(function(r){return n>0||!r.m;}).map(function(r){return {r:r,c:pfKost(a,r[kaart],r.fix,n,r.m)};})
+ .sort(function(x,y){return x.c-y.c||x.r.m-y.r.m;});}
+function pfVolg(a,pct,fix,n){
+ var o=pfEl('pf-next'),p=pfEl('pf-partner'),kaart=pfEl('pf-card').value,rij=pfRij(pfEl('pf-proc').value);
+ if(p)p.hidden=true;
+ if((Date.now()-Date.parse(PF_OUD))/864e5>PF_MAX){o.innerHTML='';return;}
+ var lijst=pfBeste(a,kaart,n),b=lijst[0],mijn=pfKost(a,pct,fix,n,0),wie=rij?rij.n:'Your rate',
+  op=n?' on '+n.toLocaleString('en-US')+(n===1?' payment a month':' payments a month'):' on this payment',t;
+ if(mijn<=b.c){
+  t=rij?'<b>'+wie+' is already the lowest here.</b> It takes $'+pfG(mijn)+op+'. '+(n?'None of the others we compare costs less, monthly fees included.':PF_ZONDER)
+   :'<b>Your rate is already '+(mijn<b.c?'lower':'as low')+'.</b> It takes $'+pfG(mijn)+op+'. The lowest list price we compare'+(n?'':' without a monthly fee')+' is '+b.r.n+' at $'+pfG(b.c)+'.';
+ }else{
+  t='<b>'+b.r.n+' takes $'+pfG(pfCent(mijn-b.c))+' less'+(n?' a month':'')+'.</b> '+wie+' takes $'+pfG(mijn)+op+'. '+b.r.n+' takes $'+pfG(b.c)
+   +(b.r.m?' including its $'+b.r.m+' monthly fee':'')+', the lowest of the '+lijst.length+' we compare'+(n?'':' without a monthly fee')+'.'+(b.r.v?' '+b.r.v:'');
+  if(p&&p.getAttribute('data-voor')===b.r.id)p.hidden=false;
+  else t+=' <a href="'+b.r.u+'" target="_blank" rel="nofollow noopener" style="text-decoration:underline">Check the '+b.r.n+' price page</a>';
+ }
+ o.innerHTML='<p style="margin:0">'+t+'</p><p class="muted" style="margin:6px 0 0">'+PF_SCOPE+'</p>';
+}
+function pfSet(){var r=pfRij(pfEl('pf-proc').value);if(r){pfEl('pf-pct').value=r[pfEl('pf-card').value];pfEl('pf-fix').value=r.fix.toFixed(2);}pfCalc();}
+// Een zelf getypt tarief is geen lijstprijs meer: de keuze springt dan op Custom.
+function pfEigen(){var r=pfRij(pfEl('pf-proc').value);if(r&&(+pfEl('pf-pct').value!==r[pfEl('pf-card').value]||+pfEl('pf-fix').value!==r.fix))pfEl('pf-proc').value='custom';pfCalc();}
+function pfCalc(){var p=pfEl('pf-partner'),o=pfEl('pf-out'),w=veldPoort('pf-out',['pf-amt','pf-n','pf-pct','pf-fix'],['pf-next']);
+if(!w){if(p)p.hidden=true;return;}
+var a=w['pf-amt'],n=w['pf-n']||0,pct=w['pf-pct'],fix=w['pf-fix'];
+if(a===0){o.innerHTML='<p class="muted">Enter an amount above 0 to see the fee.</p>';pfEl('pf-next').innerHTML='';if(p)p.hidden=true;return;}
+var fee=pfKost(a,pct,fix,0,0),net=pfCent(a-fee),deel=(fee/a*100).toFixed(1)+'%';
+o.innerHTML='<p>Fee: <b class="sig-n" data-k="Fee per payment">'+pfG(fee)+'</b></p><p class="big sig-y" data-k="You receive">'+pfG(net)+'</p><p class="muted" data-k="Lost to fees" data-v="'+deel+'">you actually receive ('+deel+' lost to fees).</p>'
+ +(n?'<p class="muted">On '+n.toLocaleString('en-US')+' payments: <b data-k="Fees a month">'+pfG(pfCent(fee*n))+'</b> a month, <b data-k="Fees a year">'+pfG(pfCent(fee*n*12))+'</b> a year in fees.</p>':'');
+pfVolg(a,pct,fix,n);
 gtag&&gtag('event','tool_use',{event_label:'payment_fee'});}
-document.getElementById('pf-proc').addEventListener('change',pfSet);
-['pf-amt','pf-pct','pf-fix'].forEach(function(id){document.getElementById(id).addEventListener('input',pfCalc);});pfCalc();</script><script>
-// Gedeelde planner-hulpen (6 okt 2026): getallen lezen, opmaak, kopiëren, CSV, PDF-rapport, melding.
+['pf-proc','pf-card'].forEach(function(id){pfEl(id).addEventListener('change',pfSet);});
+['pf-amt','pf-n'].forEach(function(id){pfEl(id).addEventListener('input',pfCalc);});
+['pf-pct','pf-fix'].forEach(function(id){pfEl(id).addEventListener('input',pfEigen);});pfCalc();</script><script>// Gedeelde planner-hulpen (6 okt 2026): getallen lezen, opmaak, kopiëren, CSV, PDF-rapport, melding.
 window.PL=window.PL||(function(){
 "use strict";
 var FONT_R='https://cdn.jsdelivr.net/gh/googlefonts/roboto@v2.138/src/hinted/Roboto-Regular.ttf',FONT_B='https://cdn.jsdelivr.net/gh/googlefonts/roboto@v2.138/src/hinted/Roboto-Bold.ttf',fonts=null,timer=null;
@@ -303,8 +330,7 @@ function today(){var d=new Date(),M=['Jan','Feb','Mar','Apr','May','Jun','Jul','
 function accent(el){var c=getComputedStyle(el).getPropertyValue('--accent').trim();if(/^#[0-9a-f]{6}$/i.test(c))return c;var m=/rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(c);if(m)return '#'+[m[1],m[2],m[3]].map(function(x){return ('0'+(+x).toString(16)).slice(-2);}).join('');return '#4f46e5';}
 return {num:num,fmt:fmt,esc:esc,toast:toast,copy:copy,csv:csv,report:report,today:today,accent:accent};
 })();
-</script><script>
-// Werkruimte-laag (free-tools-upgrade 6 okt 2026): zet de bestaande invoer links en de uitkomst of het voorbeeld rechts.
+</script><script>// Werkruimte-laag (free-tools-upgrade 6 okt 2026): zet de bestaande invoer links en de uitkomst of het voorbeeld rechts.
 // Rekenkernen blijven onaangeroerd: elementen worden alleen verplaatst (id's en luisteraars blijven). Bij rekentools:
 // kopiëren, PDF-rapport en tot drie bewaarde scenario's naast elkaar. Configuratie per tool in data-attributen.
 (function(){

@@ -1,5 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+<script>/*lys-sleutel*/(function(){try{var m=location.hash.match(/^#basic=([0-9a-f]{32}\.\d{8}\.[0-9a-f]{32})\.?$/);if(location.hash.indexOf('#basic=')===0){window.__lysKey=m?m[1]:'ongeldig';history.replaceState(null,'',location.pathname+location.search);}}catch(e){}})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-19QLKCM7GB"></script>
 <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}/*cmv2*/gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('js',new Date());gtag('config','G-19QLKCM7GB');/*vind-1128 ga4-poort*/var s=document.createElement('script');s.src='/ga4-gate.js';s.defer=true;document.head.appendChild(s);</script>
 <title>List your SaaS: product video and page for $100</title>
@@ -555,7 +556,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   <p class="vp-note" id="other-product" hidden><button type="button" class="vp-textlink" id="other-product-btn" style="background:none;border:0;cursor:pointer;font-family:inherit;text-decoration:underline">Submit a different product</button></p>
   <div id="thanks-upgrade" hidden>
   <!-- offer:bedankt -->
-<style>.vp-thanks2 .vp-plan .vp-btn{margin-top:4px}.vp-thanks2 .vp-plan-price{margin-top:6px}.vp-thanks2 details{margin-top:14px;font-size:.94rem}.vp-thanks2 summary{cursor:pointer;color:var(--vp-muted)}</style>
+<style>.vp-thanks2 .vp-plan[hidden]{display:none!important}.vp-thanks2 .vp-plan .vp-btn{margin-top:4px}.vp-thanks2 .vp-plan-price{margin-top:6px}.vp-thanks2 details{margin-top:14px;font-size:.94rem}.vp-thanks2 summary{cursor:pointer;color:var(--vp-muted)}</style>
 <div class="vp-plans vp-thanks2">
   <section class="vp-plan" data-plan-card="basic">
     <h3>Go live sooner, with your logo and screenshots</h3>
@@ -644,6 +645,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     document.getElementById('form-section').scrollIntoView({block:'start'});
   });
   (function(){
+    if(window.__lysKey) return;   // de link uit de mail gaat voor
     var o = null; try{ o = JSON.parse(localStorage.getItem(OK) || 'null'); }catch(e){}
     if(!o || !o.id || !(Date.now() - (o.t || 0) < 30*864e5)){ if(o) vergeet(); return; }
     fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
@@ -662,6 +664,48 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       naarBetaling();
     })
     .catch(function(){});
+  })();
+  // 24 dec 2026 (CEO, sjabloon-gratis-weiger-2612): Basic kiezen via de link in de gratis bevestiging (#basic=<sleutel>).
+  // Zonder geldige, niet verlopen sleutel toont de pagina niets van de aanvraag.
+  (function(){
+    var k = window.__lysKey; if(!k) return;
+    var titel = document.getElementById('listing-thanks-title'), rc = document.getElementById('listing-receipt');
+    var up = document.getElementById('thanks-upgrade');
+    function zet(sel, verborgen){ Array.prototype.forEach.call(document.querySelectorAll(sel), function(c){ c.hidden = verborgen; }); }
+    function toon(){ document.getElementById('listing-application').hidden = true; document.getElementById('listing-thanks').hidden = false; naarBetaling(); }
+    function ongeldig(t){ titel.textContent = 'This link is not valid or has expired';
+      rc.textContent = t || 'Email daniel@aibuildermarketplace.com and we will help you.';
+      up.hidden = true; document.getElementById('pay').hidden = true; toon(); }
+    if(k === 'ongeldig'){ ongeldig(); return; }
+    fetch('https://api.aibuildermarketplace.com/listing/sleutel', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({k:k})})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(!d.ok){ ongeldig(d.error); return; }
+      lastId = d.id; lastOrder = d.order || '';
+      f.name.value = d.name || ''; f.url.value = d.url || '';
+      var naam = d.name || 'your product';
+      if(d.staat === 'kan_basic'){
+        titel.textContent = 'Upgrade ' + naam + ' to Basic';
+        rc.textContent = 'Your free listing is in our queue. Basic puts it live sooner, with your logo and screenshots: $25 once, for 12 months, no automatic renewal.';
+        up.hidden = false; zet('[data-plan-card=basic]', false); zet('[data-plan-card=partner]', false);
+      } else if(d.staat === 'open_order'){
+        titel.textContent = naam + ': your order is waiting for payment';
+        rc.textContent = 'Order ' + lastOrder + ' is waiting for your payment, so no new order is needed: pay with the button above.';
+        up.hidden = true; toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic');
+      } else if(d.staat === 'live'){
+        titel.textContent = naam + ' is already live';
+        rc.textContent = 'Basic can only be added while a free listing is in our queue, so it cannot be added here any more. Founding partner ($100 once, for 12 months) still can: a short video and your full page. Or email daniel@aibuildermarketplace.com and we will help you.';
+        up.hidden = false; zet('[data-plan-card=basic]', true); zet('[data-plan-card=partner]', false);
+      } else {
+        titel.textContent = naam + ' already has a paid plan';
+        rc.textContent = 'There is nothing more to do here. Questions? Email daniel@aibuildermarketplace.com.';
+        up.hidden = true;
+      }
+      toon();
+      if(window.gtag) gtag('event','listing_sleutel',{staat:d.staat});
+    })
+    .catch(function(){ ongeldig('Temporarily unavailable. Please try again later.'); });
   })();
   document.getElementById('paycopy').addEventListener('click', function(){
     var t = document.getElementById('paynote').textContent, b = this;

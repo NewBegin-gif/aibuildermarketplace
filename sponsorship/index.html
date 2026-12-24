@@ -73,7 +73,205 @@ blockquote em,blockquote i{font-style:normal}
 /* 1 dec fix10: placeholder leesbaar, geen browserblauw op links zonder eigen kleur */
 :root input::placeholder,:root textarea::placeholder{color:#5E6B66;opacity:1}
 :where(a){color:inherit}
-</style></head><body class="vp">
+</style><style id="lv-css">
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-latin-wght.woff2) format("woff2")}
+.lv{color-scheme:light;--paper:#FFFEFA;--ink:#0E1A17;--ink2:#33403C;--ink3:#56625E;--line:#D9DDD3;--mint:#A9EECB;--soft:#CDEFE0;--ok:#085B40;--nav:56px}
+.lv,.lv *{box-sizing:border-box}
+.lv{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Bricolage Grotesque",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.lv h1,.lv h2,.lv h3,.lv p,.lv ul,.lv ol,.lv figure,.lv fieldset{margin:0;padding:0}
+.lv ul,.lv ol{list-style:none}
+.lv img{display:block;width:100%;height:auto}
+.lv .w{max-width:1184px;margin:0 auto;padding:0 20px}
+.lv h1{font-weight:800;font-size:clamp(2.15rem,4.4vw,3.6rem);line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.lv h2{font-weight:800;font-size:clamp(1.75rem,3.1vw,2.6rem);line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.lv h3{font-weight:750;font-size:1.3rem;line-height:1.2;letter-spacing:-.015em}
+.lv a{color:inherit;text-decoration:underline;text-decoration-color:#3FB68B;text-decoration-thickness:2px;text-underline-offset:.18em}
+.lv a:hover{text-decoration-color:var(--ink)}
+.lv :focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--soft)}
+.lv [id]{scroll-margin-top:calc(var(--nav) + 20px)}
+.lv .btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:#fff;font:700 1.0625rem/1.2 "Bricolage Grotesque",Arial,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.lv .btn:hover{background:#24332F}
+.lv .btn.o{background:#fff;color:var(--ink)}
+.lv .btn.o:hover{background:var(--soft)}
+.lv .top{background:var(--mint)}
+.lv .top .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);column-gap:60px;grid-template-areas:"kop beeld" "doen beeld";grid-template-rows:auto 1fr;padding-top:60px;padding-bottom:68px}
+.lv .kop{grid-area:kop}
+.lv .beeld{grid-area:beeld;align-self:center}
+.lv .doen{grid-area:doen}
+.lv .top .zeg{margin-top:18px;font-size:1.25rem;line-height:1.45;color:var(--ink2);max-width:30em}
+.lv .top .zeg b{color:var(--ink)}
+.lv .doen{margin-top:26px;max-width:480px}
+.lv .doen .btn{width:100%}
+.lv .klein2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.lv .klein2 a{background:#fff;border-radius:14px;padding:9px 14px 10px;min-height:62px;text-decoration:none;line-height:1.3;font-size:1rem;color:var(--ink2)}
+.lv .klein2 a:hover{background:var(--soft)}
+.lv .klein2 b{display:block;color:var(--ink);font-size:1.0625rem;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:#3FB68B;text-underline-offset:.18em}
+.lv .voet{margin-top:14px;font-size:1rem;line-height:1.45;color:var(--ink2)}
+.lv .raam{display:block;background:#fff;border:1.5px solid var(--ink);border-radius:12px;overflow:hidden}
+.lv .balk{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-bottom:1.5px solid var(--ink);font-size:.875rem;font-weight:600;color:var(--ink2);white-space:nowrap;overflow:hidden}
+.lv .balk i{width:8px;height:8px;border-radius:50%;background:var(--soft);border:1px solid var(--ink);flex:none}
+.lv .balk span{margin-left:6px}
+.lv .beeld{position:relative}
+.lv .film{position:relative;display:block;text-decoration:none;box-shadow:0 30px 60px -30px rgba(14,26,23,.55)}
+.lv .film .pl{position:relative;display:block}
+.lv .speel{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:9px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;background:#fff;border:2px solid var(--ink);font-weight:700;font-size:1rem;color:var(--ink)}
+.lv .speel:before{content:"";border:solid transparent;border-width:8px 0 8px 13px;border-left-color:var(--ink)}
+.lv .film:hover .speel{background:var(--soft)}
+.lv .mini{position:absolute;right:-14px;bottom:-14px;width:43%;box-shadow:0 24px 44px -20px rgba(14,26,23,.6);transform:rotate(1.5deg)}
+.lv .mini .mk{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:1rem;line-height:1.25}
+.lv .mini .mk i{width:32px;height:32px;border-radius:8px;background:var(--mint);display:grid;place-items:center;font-style:normal;font-weight:800;flex:none}
+.lv .mini img{border-top:1px solid var(--line);height:132px;object-fit:cover;object-position:top left}
+@media(min-width:901px){.lv .fig{max-width:52%;padding-bottom:20px}}
+.lv .fig{margin-top:14px;font-size:1rem;line-height:1.45;color:var(--ink2)}
+.lv .fig b{color:var(--ink)}
+.lv section.s{padding:76px 0 0}
+.lv .drie{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.lv .drie p{margin-top:10px;color:var(--ink2)}
+.lv .pk .k .st{margin-bottom:10px}
+.lv .pakket{margin-top:10px;color:var(--ink2);line-height:1.4}
+.lv .pk.lang{margin-top:30px;max-width:760px}
+.lv .lang .r p{margin-bottom:18px}
+.lv .lang .r .niet{margin:14px 0 0}
+.lv .lang .r .btn{align-self:flex-start}
+.lv .meerkop{margin-top:34px}
+.lv .meer{margin-top:10px;max-width:760px}
+.lv .meer li{border-bottom:1px solid var(--line)}
+.lv .meer a{display:block;padding:12px 0}
+.lv .vragen{margin-top:26px;max-width:760px}
+.lv .vragen details{border-bottom:1px solid var(--line)}
+.lv .vragen summary{cursor:pointer;padding:16px 0;font-weight:750;min-height:44px}
+.lv .vragen details p{padding:0 0 18px;color:var(--ink2)}
+@media(max-width:900px){.lv .drie{grid-template-columns:1fr}.lv .lang .r .btn{align-self:stretch}}
+.lv .intro{margin-top:12px;max-width:40em;color:var(--ink2)}
+.lv .pl3{display:grid;grid-template-columns:1.32fr 1fr 1fr;gap:18px;margin-top:30px;align-items:start}
+.lv .pk{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px 24px}
+.lv .pk.een{border:2px solid var(--ink);padding:0;overflow:hidden}
+.lv .pk.een .k{background:var(--soft);padding:24px 26px 20px}
+.lv .pk.een .r{padding:20px 26px 26px;display:flex;flex-direction:column;flex:1}
+.lv .prijs{margin-top:6px;color:var(--ink2);line-height:1.2}
+.lv .prijs b{display:block;margin-bottom:6px;font-size:3rem;line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums}
+.lv .pk ul{display:grid;gap:9px;margin:0 0 20px}
+.lv .pk .k+ul{margin-top:18px}
+.lv .pk li{position:relative;padding-left:26px;line-height:1.42}
+.lv .pk li:before{content:"";position:absolute;left:3px;top:.36em;width:12px;height:6px;border:solid var(--ok);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.lv .pk .niet{color:var(--ink3);margin-bottom:20px;font-size:1rem}
+.lv .pk .btn{margin-top:auto}
+.lv .onder a{display:inline-block;padding:10px 0}
+.lv .onder{margin-top:18px;color:var(--ink2);max-width:48em;font-size:1rem}
+.lv .vb{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;margin-top:30px;align-items:center}
+.lv .pag{padding:22px 24px 24px;display:grid;gap:16px}
+.lv .ph{display:flex;align-items:center;gap:14px}
+.lv .ph .lg{width:52px;height:52px;border-radius:12px;background:var(--mint);display:grid;place-items:center;font-weight:800;font-size:1.5rem;flex:none}
+.lv .ph strong{display:block;font-size:1.35rem;line-height:1.2;letter-spacing:-.02em}
+.lv .ph .sp{margin-left:auto}
+.lv .st{display:inline-block;border:2px solid var(--ink);border-radius:4px;padding:3px 8px;font-size:.8125rem;line-height:1.3;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+.lv .sh{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lv .sh img{border:1px solid var(--line);border-radius:6px}
+.lv .dl{position:relative;padding:12px 14px 12px 52px;border:1px solid var(--line);border-radius:10px;line-height:1.45;font-size:1rem}
+.lv .dl b{display:block}
+.lv .nr{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-weight:750;font-size:.9375rem;line-height:1;flex:none}
+.lv .dl .nr{position:absolute;left:12px;top:12px}
+.lv .kant{display:grid;gap:22px}
+.lv .kant li{display:flex;gap:14px}
+.lv .kant b{display:block;font-size:1.125rem;line-height:1.35}
+.lv .kant p{color:var(--ink2)}
+.lv .ber{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.lv .cij{display:flex;gap:44px;margin:26px 0 14px}
+.lv .cij b{display:block;font-size:clamp(2.9rem,5vw,4.2rem);line-height:1;font-weight:800;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.lv .cij span{display:block;margin-top:6px;line-height:1.35}
+.lv .ber p{color:var(--ink2);margin-top:12px}
+.lv .ber p strong{color:var(--ink)}
+.lv .eerl{border-top:2px solid var(--ink);margin-top:26px}
+.lv .eerl li{padding:13px 0;border-bottom:1px solid var(--line);line-height:1.45;color:var(--ink2)}
+.lv .eerl b{color:var(--ink)}
+.lv .best{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:64px;align-items:start}
+.lv .stap{display:grid;gap:16px;margin-top:26px}
+.lv .stap li{display:flex;gap:14px}
+.lv form{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:26px}
+.lv fieldset{border:0;min-width:0}
+.lv legend,.lv label.v{display:block;font-weight:700;padding:0;line-height:1.35}
+.lv .kies{display:grid;gap:8px;margin-top:10px}
+.lv .kies label{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 14px;border:1.5px solid #8A958F;border-radius:10px;cursor:pointer;line-height:1.3}
+.lv .kies label:hover{background:#F2FBF6}
+.lv .kies input{width:20px;height:20px;margin:0;accent-color:var(--ink);flex:none}
+.lv .kies span{margin-left:auto;font-weight:750;font-variant-numeric:tabular-nums}
+.lv .kies label:has(:checked){border-color:var(--ink);background:var(--soft);box-shadow:inset 0 0 0 1px var(--ink)}
+.lv label.v{margin-top:18px}
+.lv label.v small{font-size:1rem;font-weight:400;color:var(--ink3)}
+.lv .f{width:100%;margin-top:6px;min-height:50px;padding:11px 14px;border:1.5px solid #8A958F;border-radius:10px;background:#fff;color:var(--ink);font:400 1.0625rem/1.4 "Bricolage Grotesque",Arial,sans-serif}
+.lv textarea.f{min-height:112px;resize:vertical}
+.lv .f::placeholder{color:#5E6B66;opacity:1}
+.lv .tel{font-size:1rem;color:var(--ink3);margin-top:4px}
+.lv .som{margin:22px 0 16px;padding:14px 16px;background:var(--soft);border-radius:10px;line-height:1.45}
+.lv .som strong{display:block;font-size:1.125rem}
+.lv .som>div,.lv form .btn span,.lv .gratis{display:none}
+.lv form:has(input[value=partner]:checked) .s100,.lv form:has(input[value=basic]:checked) .s25,.lv form:has(input[value=free]:checked) .s0,.lv form:has(input[value=free]:checked) .gratis,.lv form:not(:has(.kies :checked)) .s-{display:block}
+.lv form .btn{width:100%}
+.lv #uit{margin-top:12px;font-weight:700;min-height:0}
+.lv .eind{margin-top:84px;border-top:1px solid var(--line);padding:22px 0 40px;font-size:1rem;color:var(--ink2)}
+.lv .eind a{display:inline-block;padding:10px 0;margin-right:18px}
+@media(max-width:900px){.lv .top .w{display:block;padding-top:20px;padding-bottom:30px}
+.lv .top .zeg{margin-top:10px;font-size:1.0625rem;line-height:1.42}
+.lv .beeld{margin-top:14px}
+.lv .doen{margin-top:16px;max-width:none}
+.lv .fig{margin-top:9px;line-height:1.35}
+.lv .mini{display:none}
+.lv .speel{left:10px;bottom:10px}
+.lv .balk{height:26px}
+.lv section.s{padding-top:52px}
+.lv .pl3,.lv .vb,.lv .ber,.lv .best{grid-template-columns:minmax(0,1fr)}
+.lv .pl3{gap:14px;margin-top:20px}
+.lv .vb{gap:26px;margin-top:20px}
+.lv .ber{gap:44px}
+.lv .best{gap:24px}
+.lv .pk{padding:20px 18px 18px}
+.lv .pk.een .k{padding:18px 18px 14px}
+.lv .pk.een .r{padding:16px 18px 18px}
+.lv .prijs b{font-size:2.6rem}}
+@media(max-width:480px){.lv .w{padding:0 16px}
+.lv h1{font-size:2.12rem}
+.lv .pag{padding:16px 14px}
+.lv form{padding:20px 16px}
+.lv .cij{gap:30px}}
+html{scroll-behavior:smooth}
+body.vp{background:#FFFEFA}
+.lv section{margin:0}.lv .w{width:auto}
+.lv form{max-width:none}.lv .vp-claim{margin:0 0 16px}
+.lv section.s{padding:76px 0 0}
+@media(max-width:900px){.lv section.s{padding-top:52px}}
+.vp .lv .kies label{display:flex;margin:0;font-size:1.0625rem;color:var(--ink)}.vp .lv label.v{margin:18px 0 0;font-size:1.0625rem;color:var(--ink)}
+.vp .lv input.f,.vp .lv select.f,.vp .lv textarea.f{margin-top:6px;border:1.5px solid #8A958F;border-radius:10px;padding:11px 14px;font:400 1.0625rem/1.4 "Bricolage Grotesque",Arial,sans-serif;color:var(--ink)}
+</style>
+<style id="sp-css">
+.lv .top .zeg{max-width:30em}
+.lv .pl2{display:grid;grid-template-columns:1.45fr 1fr;gap:18px;margin-top:30px;align-items:start}
+.lv .diensten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.lv .diensten .pk h3{margin-bottom:12px}
+.lv .diensten .pk p{margin-bottom:12px;color:var(--ink2)}
+.lv .diensten .pk ul li{color:var(--ink2)}
+.lv .diensten .pk .btn{align-self:flex-start;margin-top:auto}
+.lv .pk .fijn{font-size:1rem;color:var(--ink3);margin:0 0 14px;line-height:1.45}
+.lv .vv{position:relative;aspect-ratio:16/9;max-width:760px;margin:30px 0 0;border:1.5px solid var(--ink);border-radius:12px;overflow:hidden;background:#0f172a}
+.lv .vv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lv .tabel{margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow-x:auto}
+.lv table{width:100%;border-collapse:collapse;margin:0;font-size:1rem;line-height:1.4}
+.lv table th,.lv table td{text-align:left;vertical-align:top;padding:13px 18px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink2)}
+.lv table thead th{color:var(--ink);font-weight:800;background:var(--soft)}
+.lv table tbody th{color:var(--ink);font-weight:700}
+.lv table tr:last-child>*{border-bottom:0}
+.lv dl.audience{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 0}
+.lv dl.audience dt{grid-row:1;font-weight:700}
+.lv dl.audience dd{grid-row:2;margin:0;font-size:2.8rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.lv dl.audience small{display:block;margin-top:8px;font-size:.875rem;font-weight:400;letter-spacing:0;line-height:1.4;color:var(--ink3)}
+.lv .muted{margin-top:10px;font-size:.875rem;color:var(--ink3)}
+.lv .basis{margin-top:14px;max-width:48em;color:var(--ink2)}
+.lv #audience .section h2{margin-top:34px;font-size:1.3rem;letter-spacing:-.015em}
+@media(max-width:900px){.lv .pl2,.lv .diensten{grid-template-columns:minmax(0,1fr)}
+.lv table th,.lv table td{padding:10px 9px;font-size:.9375rem}
+.lv dl.audience{grid-template-columns:minmax(0,1fr);gap:4px}
+.lv dl.audience dt,.lv dl.audience dd{grid-row:auto}.lv dl.audience dd{margin-bottom:14px}}
+</style>
+</head><body class="vp">
 <nav class="snav" id="nav" aria-label="Main"><style>
 :root{--snav-h:56px}
 nav.snav{display:block;position:sticky;top:0;left:auto;right:auto;z-index:1000;margin:0;padding:0;height:auto;border:0;width:auto;
@@ -146,23 +344,34 @@ document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;
  if(w&&!l.hidden){zetMeer(false);w.focus();}else if(n.classList.contains('open')){zetMenu(false);m.focus();}});
 document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(false);zetMenu(false);}});
 })();</script></nav>
-<main>
-<section class="vp-hero">
-  <div class="vp-wrap" style="max-width:880px">
-    <span class="vp-eyebrow">Plans for vendors</span>
-    <h1>Founding partner: your product, shown properly. $100 for 12 months.</h1>
-    <p class="vp-lead">A full product page, our independent pricing check beside it, a hands-on paid review, a short sponsored video and a Sponsored spot in your category.</p>
-  </div>
-</section>
+<main class="lv">
 
-<section class="vp-wrap vp-section" id="plans">
-<div class="vp-plans vp-plans-solo">
-  <section class="vp-plan vp-plan-paid">
-    <span class="vp-plan-badge">Recommended</span>
-    <h3>Founding partner</h3>
-    <p class="vp-plan-price">$100 <small>for 12 months</small></p>
-    <p class="vp-plan-after">One payment by PayPal. No automatic renewal.</p>
-    <ul>
+<header class="top"><div class="w">
+ <div class="kop">
+  <p><span class="st">Plans for vendors</span></p>
+  <h1 style="margin-top:16px">Founding partner: your product, shown properly. $100 for 12 months.</h1>
+  <p class="zeg">A full product page, our independent pricing check beside it, a hands-on paid review, a short sponsored video and a Sponsored spot in your category.</p>
+ </div>
+ <figure class="beeld">
+  <a class="raam film" href="https://www.youtube.com/watch?v=TcfFrGMv_NM" target="_blank" rel="noopener" aria-label="Watch the style example on YouTube: our PrintSage review, 2 minutes 37 seconds">
+   <span class="balk" aria-hidden="true"><i></i><i></i><i></i><span>your-website.com</span></span>
+   <span class="pl"><img src="/assets/vendor-example/printsage-thumb.webp" width="1120" height="630" alt="Thumbnail of our PrintSage review on YouTube, used here as a style example"><span class="speel">Watch, 2:37</span></span>
+  </a>
+  <figcaption class="fig"><b>From our channel:</b> our PrintSage review.</figcaption>
+  <div class="raam mini" aria-hidden="true"><div class="balk"><i></i><i></i><i></i><span>Your product page</span></div><div class="mk"><i>A</i><span><b>Acme Notes</b><br>Example</span></div><img src="/assets/vendor-example/acme-notes-editor.jpg" width="480" height="300" alt=""></div>
+ </figure>
+ <div class="doen">
+  <a class="btn" href="/list-your-saas/?plan=partner#form-section">Pay $100 for Founding partner</a>
+  <div class="klein2"><a href="/list-your-saas/?plan=basic#form-section"><b>Basic, $25</b>A simpler listing</a><a href="#video"><b>Longer video, $150</b>8 to 12 minutes</a></div>
+  <p class="voet">One payment. No automatic renewal.</p>
+ </div>
+</div></header>
+
+<section class="s" id="plans"><div class="w">
+ <h2>Pick your plan</h2>
+ <div class="pl2">
+  <article class="pk een"><div class="k"><span class="st">Recommended</span><h3 style="margin-top:12px">Founding partner</h3><p class="prijs"><b>$100</b>for 12 months. One payment by PayPal. No automatic renewal.</p></div>
+   <div class="r"><ul>
       <li>Listing live within one business day after we have your payment and details</li>
       <li>Sponsored spot at the top of your marketplace category</li>
       <li>A hands-on paid review, or your own text labelled &ldquo;Written by the vendor&rdquo;</li>
@@ -170,22 +379,25 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       <li>Our independent pricing check beside it, dated</li>
       <li>One short sponsored video (about 3-5 minutes, AI voice-over, labelled) on our YouTube channel. The sponsored video is published within 10 business days after we have your payment, details and any access we need.</li>
       <li>Client report after 30 days and every quarter</li>
-    </ul>
-    <p class="vp-plan-after">Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p>
-    <p class="vp-plan-after">After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored or paid-review label stays on our pages.</p>
-    <a class="vp-example" href="https://www.youtube.com/watch?v=TcfFrGMv_NM" target="_blank" rel="noopener"><img src="/assets/vendor-example/printsage-review.jpg" width="128" height="72" loading="lazy" decoding="async" alt="Video thumbnail: PrintSage Review (2026)"><span><strong>See the style: our PrintSage review (2:37, not sponsored)</strong><span class="vp-example-note">A regular review on our YouTube channel with an AI voice-over. Nobody paid for it; it shows the format of the short Founding video.</span></span></a>
-    <a class="vp-btn" href="/list-your-saas/?plan=partner#form-section">Pay $100 for Founding partner</a>
-  </section>
-</div>
-<p class="vp-note vp-more" style="margin:12px 0 18px">Need more, such as a longer video, extra videos or something else? <a href="mailto:daniel@aibuildermarketplace.com?subject=Founding%20partner%3A%20more%20services">Email us</a> and we&rsquo;ll agree on it separately. For a longer hands-on video, see <a href="/sponsorship/#video">Longer sponsored video</a>.</p>
-<p class="vp-basic-line">Prefer a simpler listing? A <strong>Basic listing</strong> is $25 for 12 months, one payment by PayPal, no automatic renewal. It shows your logo and up to five screenshots next to your name, tagline, category, a short description and a link, and goes live within 5 business days after we have your payment and details. It has no sponsored spot, paid review or pricing check. After purchase you are free to share and link to your listing anywhere (no permission needed, no extra cost).</p>
-<p class="vp-paystrip"><a class="vp-btn vp-btn-alt" href="/list-your-saas/?plan=basic#form-section">Pay $25 for Basic</a><span class="vp-paystrip-note">Both plans: one PayPal payment for 12 months, no automatic renewal. A short form comes first, so we can match your payment to your listing; the PayPal button appears right after it.</span></p>
-  <p class="vp-note"><strong>Our editorial review is the same either way.</strong></p>
-</section>
+    </ul><p class="fijn">Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p><p class="fijn">After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored or paid-review label stays on our pages.</p>
+    <p class="fijn"><a href="https://www.youtube.com/watch?v=TcfFrGMv_NM" target="_blank" rel="noopener">See the style: our PrintSage review (2:37, not sponsored)</a>. A regular review on our YouTube channel with an AI voice-over. Nobody paid for it; it shows the format of the short Founding video.</p>
+    <a class="btn" href="/list-your-saas/?plan=partner#form-section">Pay $100 for Founding partner</a></div></article>
+  <article class="pk"><h3>Basic</h3><p class="prijs" style="margin-bottom:14px"><b>$25</b>for 12 months</p><p class="fijn" style="color:var(--ink2)">Prefer a simpler listing? A <strong>Basic listing</strong> is $25 for 12 months, one payment by PayPal, no automatic renewal. It shows your logo and up to five screenshots next to your name, tagline, category, a short description and a link, and goes live within 5 business days after we have your payment and details. It has no sponsored spot, paid review or pricing check. After purchase you are free to share and link to your listing anywhere (no permission needed, no extra cost).</p><a class="btn o" href="/list-your-saas/?plan=basic#form-section">Pay $25 for Basic</a></article>
+ </div>
+ <p class="onder">Both plans: one PayPal payment for 12 months, no automatic renewal. A short form comes first, so we can match your payment to your listing; the PayPal button appears right after it.</p>
+ <p class="onder">Need more, such as a longer video, extra videos or something else? <a href="mailto:daniel@aibuildermarketplace.com?subject=Founding%20partner%3A%20more%20services">Email us</a> and we&rsquo;ll agree on it separately. For a longer hands-on video, see <a href="/sponsorship/#video">Longer sponsored video</a>.</p>
+ <p class="onder"><strong>Our editorial review is the same either way.</strong></p>
+</div></section>
 
-<section class="vp-wrap vp-section">
-  <h2 class="vp-h2">Compare the plans</h2>
-  <table class="reach vp-compare-table">
+<section class="s" id="founding-video"><div class="w">
+ <h2>Founding partner, explained in a short video</h2>
+ <div class="vv vv-embed" data-vendorvideo="qbLxoDCKIdk"><iframe title="List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months" loading="lazy" srcdoc="&lt;style&gt;html,body{margin:0;height:100%;background:#0f172a;overflow:hidden}a{display:block;position:relative;height:100%}img{width:100%;height:100%;object-fit:cover;display:block}b{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:12px;background:rgba(15,23,42,.82);transition:background .15s}b:after{content:&#x27;&#x27;;position:absolute;left:26px;top:14px;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #fff}a:hover b,a:focus b{background:#dc2626}&lt;/style&gt;&lt;a href=&quot;https://www.youtube-nocookie.com/embed/qbLxoDCKIdk?autoplay=1&amp;rel=0&quot; aria-label=&quot;Play video: List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months&quot;&gt;&lt;img src=&quot;https://i.ytimg.com/vi/qbLxoDCKIdk/hqdefault.jpg&quot; alt=&quot;List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/a&gt;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+ <p class="basis">Video: how Founding partner works. <a href="https://www.youtube.com/watch?v=qbLxoDCKIdk" rel="noopener">Watch on YouTube</a></p>
+</div></section>
+
+<section class="s" id="compare"><div class="w">
+ <h2>Compare the plans</h2>
+ <div class="tabel"><table class="vergelijk">
     <thead><tr><th scope="col">What buyers see on your listing</th><th scope="col">Basic</th><th scope="col">Founding partner</th></tr></thead>
     <tbody>
       <tr><th scope="row">Name, tagline, category, link to your site</th><td>Yes</td><td>Yes</td></tr>
@@ -196,56 +408,27 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       <tr><th scope="row">Our pricing check, done for your listing</th><td>&ndash;</td><td>Yes</td></tr>
       <tr><th scope="row">Paid review (ours, or written by you and labelled)</th><td>&ndash;</td><td>Yes</td></tr>
       <tr><th scope="row">Sponsored spot at the top of your category</th><td>&ndash;</td><td>Yes</td></tr>
-      <tr><th scope="row">Short sponsored video (about 3-5 min, AI voice-over)</th><td>&ndash;</td><td>1, published within 10 business days after payment, details and any access we need</td></tr>
+      <tr><th scope="row">Short sponsored video (about 3-5 min, AI voice-over)</th><td>&ndash;</td><td>1, published within 10 business days after we have your payment, details and any access we need</td></tr>
       <tr><th scope="row">Longer sponsored video (8-12 min, hands-on)</th><td>$150 extra</td><td>$150 extra</td></tr>
       <tr><th scope="row">Client report</th><td>&ndash;</td><td>After 30 days, then quarterly</td></tr>
-      <tr><th scope="row">Goes live</th><td>Within 5 business days after payment and your details</td><td>Within one business day after payment and your details</td></tr>
+      <tr><th scope="row">Goes live</th><td>Within 5 business days after we have your payment and your details</td><td>Within one business day after we have your payment and your details</td></tr>
       <tr><th scope="row">Price</th><td>$25 for 12 months, paid once, no automatic renewal</td><td>$100 for 12 months, paid once, no automatic renewal</td></tr>
     </tbody>
-  </table>
-</section>
+  </table></div>
+</div></section>
 
-<section class="vp-wrap vp-section" id="founding-video">
-  <h2 class="vp-h2">Founding partner, explained in a short video</h2>
-  <div class="vv-embed" data-vendorvideo="qbLxoDCKIdk" style="position:relative;aspect-ratio:16/9;max-width:720px;margin:10px 0 0;border-radius:14px;overflow:hidden;border:1px solid rgba(15,23,42,.12);background:#0f172a"><iframe title="List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months" loading="lazy" srcdoc="&lt;style&gt;html,body{margin:0;height:100%;background:#0f172a;overflow:hidden}a{display:block;position:relative;height:100%}img{width:100%;height:100%;object-fit:cover;display:block}b{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:12px;background:rgba(15,23,42,.82);transition:background .15s}b:after{content:&#x27;&#x27;;position:absolute;left:26px;top:14px;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #fff}a:hover b,a:focus b{background:#dc2626}&lt;/style&gt;&lt;a href=&quot;https://www.youtube-nocookie.com/embed/qbLxoDCKIdk?autoplay=1&amp;rel=0&quot; aria-label=&quot;Play video: List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months&quot;&gt;&lt;img src=&quot;https://i.ytimg.com/vi/qbLxoDCKIdk/hqdefault.jpg&quot; alt=&quot;List your SaaS on AIBuilder Marketplace: Founding partner, $100 for 12 months&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/a&gt;" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="vp-note">Video: how Founding partner works. <a href="https://www.youtube.com/watch?v=qbLxoDCKIdk" rel="noopener">Watch on YouTube</a></p>
-</section>
-
-<section class="vp-wrap vp-section" id="audit">
-  <h2 class="vp-h2">Add-on: product audit report, $50</h2>
-  <div class="vp-straight">
-    <p>A private PDF within 5 business days of payment, with what we find when we look at your product the way a careful buyer does: pricing page clarity, onboarding friction, cost traps, trust signals, and SEO and accessibility basics, ending with five fixes ranked by impact.</p>
-    <p><strong>Private. Never published. Has no effect on any review, score or placement.</strong> Available with either plan.</p>
-  </div>
-</section>
-
-<section class="vp-wrap vp-section" id="ai-answers">
-  <h2 class="vp-h2">Separate service: AI answers check, $59</h2>
-  <div class="vp-straight">
-    <p>What do AI assistants tell buyers about your price, free plan, trial and limits? We ask four AI models with web search 12 buyer questions about your product and check every answer against your own public pricing page and docs. You get a private report with all the answers, the sources they cited and each error we could verify.</p>
+<section class="s" id="more"><div class="w">
+ <h2>Add-ons and separate services</h2>
+ <div class="diensten">
+  <article class="pk een-kaart" id="video"><h3>Longer sponsored video, $150</h3><p>8 to 12 minutes: a real hands-on test of your product, on our YouTube channel. You can add it to Founding partner or order it on its own. It is labelled &ldquo;Sponsored&rdquo; on screen, and YouTube&rsquo;s paid promotion box is ticked. The video appears only on your own listing page and on our channel. It never appears in our editorial reviews or comparisons. Before you order, we send you our current YouTube numbers with the date. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p>
+  <p><a class="btn o" href="mailto:daniel@aibuildermarketplace.com?subject=Longer%20video%2C%20%24150">Order a longer video ($150)</a></p></article>
+  <article class="pk" id="audit"><h3>Add-on: product audit report, $50</h3><p>A private PDF within 5 business days of payment, with what we find when we look at your product the way a careful buyer does: pricing page clarity, onboarding friction, cost traps, trust signals, and SEO and accessibility basics, ending with five fixes ranked by impact.</p>
+    <p><strong>Private. Never published. Has no effect on any review, score or placement.</strong> Available with either plan.</p></article>
+  <article class="pk" id="ai-answers"><h3>Separate service: AI answers check, $59</h3><p>What do AI assistants tell buyers about your price, free plan, trial and limits? We ask four AI models with web search 12 buyer questions about your product and check every answer against your own public pricing page and docs. You get a private report with all the answers, the sources they cited and each error we could verify.</p>
     <p><strong>Private. No promise of more AI visibility. Has no effect on any review, score or placement.</strong> You can order it without a plan.</p>
-    <div class="vp-cta-row"><a class="vp-btn" href="/sponsorship/ai-answers-check/">How it works</a> <a class="vp-plain" href="/sponsorship/ai-answers-check/sample/">See a sample report &rarr;</a></div>
-  </div>
-</section>
-
-<section class="vp-wrap vp-section" id="video">
-  <h2 class="vp-h2">Longer sponsored video, $150</h2>
-  <div class="vp-straight">
-    <p>8 to 12 minutes: a real hands-on test of your product, on our YouTube channel. You can add it to Founding partner or order it on its own. It is labelled &ldquo;Sponsored&rdquo; on screen, and YouTube&rsquo;s paid promotion box is ticked. The video appears only on your own listing page and on our channel. It never appears in our editorial reviews or comparisons. Before you order, we send you our current YouTube numbers with the date. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p>
-  <p><a class="vp-btn" href="mailto:daniel@aibuildermarketplace.com?subject=Longer%20video%2C%20%24150">Order a longer video ($150)</a></p>
-  </div>
-</section>
-
-<section class="vp-wrap vp-section" id="segment">
-  <h2 class="vp-h2">Separate service: sponsored segment in a regular video</h2>
-  <div class="vp-straight">
-    <p><strong>$99 per video</strong> (+$29 for a Short). A short segment about your product at the start or end of one of our regular videos. It is marked as paid promotion, with YouTube&rsquo;s label and on screen, and it changes nothing in what the video says about the tool we test. We never place it in a video about a direct competitor of yours. No link is required, and we promise no views; we send our real YouTube numbers on request. You pay by PayPal invoice after you have approved the video. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p>
-  </div>
-</section>
-
-<section class="vp-wrap vp-section" id="ad-rights">
-  <h2 class="vp-h2">Separate service: ad rights for your sponsored video, $99 per 30 days</h2>
-  <div class="vp-straight">
-    <p>Run the sponsored video we made about your product as an ad from your own Google Ads account, with YouTube&rsquo;s Brand Partner Access. We send you an access code for that video. Your Google Ads account then sees the video&rsquo;s statistics and can promote it as an ad, with your own media budget. The $99 covers 30 days of access. The ad budget is yours and goes straight to Google.</p>
+    <p><a class="btn o" href="/sponsorship/ai-answers-check/">How it works</a></p><p><a class="vp-plain" href="/sponsorship/ai-answers-check/sample/">See a sample report &rarr;</a></p></article>
+  <article class="pk" id="segment"><h3>Separate service: sponsored segment in a regular video</h3><p><strong>$99 per video</strong> (+$29 for a Short). A short segment about your product at the start or end of one of our regular videos. It is marked as paid promotion, with YouTube&rsquo;s label and on screen, and it changes nothing in what the video says about the tool we test. We never place it in a video about a direct competitor of yours. No link is required, and we promise no views; we send our real YouTube numbers on request. You pay by PayPal invoice after you have approved the video. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p></article>
+  <article class="pk" id="ad-rights"><h3>Separate service: ad rights for your sponsored video, $99 per 30 days</h3><p>Run the sponsored video we made about your product as an ad from your own Google Ads account, with YouTube&rsquo;s Brand Partner Access. We send you an access code for that video. Your Google Ads account then sees the video&rsquo;s statistics and can promote it as an ad, with your own media budget. The $99 covers 30 days of access. The ad budget is yours and goes straight to Google.</p>
     <p><strong>The limits:</strong></p>
     <ul>
       <li>Only for a video that is entirely about your product: the short Founding partner video or a longer sponsored video. Never for a sponsored segment in a regular video, and never for a review.</li>
@@ -254,69 +437,53 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       <li>Access stops after 30 days: we remove it in YouTube Studio. You can order another 30 days.</li>
     </ul>
     <p>We promise no views or results. You pay by PayPal invoice before we share the code.</p>
-    <div class="vp-cta-row"><a class="vp-btn" href="mailto:daniel@aibuildermarketplace.com?subject=Ad%20rights%20%28Brand%20Partner%20Access%29%20for%20my%20sponsored%20video">Ask for ad rights</a></div>
-  </div>
-</section>
+    <p><a class="btn o" href="mailto:daniel@aibuildermarketplace.com?subject=Ad%20rights%20%28Brand%20Partner%20Access%29%20for%20my%20sponsored%20video">Ask for ad rights</a></p></article>
+  <article class="pk" id="ux-report"><h3>Separate service: private UX test report, $129</h3><p>We test your onboarding and the first real task, and send you a private report with screenshots and every error we hit. The report is private and paid. We never publish it, and we never publish a review of the same tool with a different verdict. You have no say over anything we publish about your product.</p>
+    <p><strong>Payment:</strong> PayPal or Stripe. Invoice on request.</p></article>
+ </div>
+</div></section>
 
-<section class="vp-wrap vp-section" id="ux-report">
-  <h2 class="vp-h2">Separate service: private UX test report, $129</h2>
-  <div class="vp-straight">
-    <p>We test your onboarding and the first real task, and send you a private report with screenshots and every error we hit. The report is private and paid. We never publish it, and we never publish a review of the same tool with a different verdict. You have no say over anything we publish about your product.</p>
-    <p><strong>Payment:</strong> PayPal or Stripe. Invoice on request.</p>
-  </div>
-</section>
-<section class="vp-wrap vp-section" id="paid-review">
-  <h2 class="vp-h2">How the paid review works</h2>
-  <div class="vp-features" style="grid-template-columns:repeat(2,minmax(0,1fr))">
-    <div><h3>We review it</h3><p>You give us access, we test hands-on and write it. It appears only on your own listing page, under the label &ldquo;Paid review: [your company] paid us for this review. They could correct facts, not the tone.&rdquo; Critical points stay in. Once paid, it is published.</p></div>
-    <div><h3>You write it</h3><p>Your own text about your product, shown on your listing page under the label &ldquo;Written by the vendor&rdquo; and marked Sponsored. We do not call it a review, because it is not one.</p></div>
-  </div>
-  <p class="vp-note"><strong>Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</strong> It never appears in our picks or the Atlas either, and never counts towards any of them. Listing pages carry <code>noindex</code> (a complete, paid Founding partner page can be indexed by search engines), links in paid blocks carry <code>rel="sponsored"</code>, and paid reviews get no star rating or review markup.</p>
-</section>
+<section class="s" id="paid-review"><div class="w">
+ <h2>How the paid review works</h2>
+ <div class="diensten"><article class="pk"><h3>We review it</h3><p>You give us access, we test hands-on and write it. It appears only on your own listing page, under the label &ldquo;Paid review: [your company] paid us for this review. They could correct facts, not the tone.&rdquo; Critical points stay in. Once paid, it is published.</p></article><article class="pk"><h3>You write it</h3><p>Your own text about your product, shown on your listing page under the label &ldquo;Written by the vendor&rdquo; and marked Sponsored. We do not call it a review, because it is not one.</p></article></div>
+ <p class="basis"><strong>Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</strong> It never appears in our picks or the Atlas either, and never counts towards any of them. Listing pages carry <code>noindex</code> (a complete, paid Founding partner page can be indexed by search engines), links in paid blocks carry <code>rel="sponsored"</code>, and paid reviews get no star rating or review markup.</p>
+</div></section>
 
-<section class="vp-wrap vp-section">
-  <h2 class="vp-h2">What we do not sell</h2>
-  <p class="vp-lead" style="font-size:1rem">Our editorial reviews, verdicts, scores, picks and best-of places are not for sale, and neither are links. A paid review exists only on the vendor's own listing page, always labelled &ldquo;Paid review&rdquo;.</p>
-</section>
+<section class="s"><div class="w">
+ <h2>What we do not sell</h2>
+ <p class="intro">Our editorial reviews, verdicts, scores, picks and best-of places are not for sale, and neither are links. A paid review exists only on the vendor's own listing page, always labelled &ldquo;Paid review&rdquo;.</p>
+</div></section>
 
-<section class="vp-wrap vp-section" id="audience">
-  <h2 class="vp-h2">Our audience, measured</h2>
-  <p class="vp-note" style="margin:0 0 14px">Small and growing. These are the real figures, dated and with bots removed, so you can judge for yourself.</p>
-  <section class="section">
+<section class="s" id="audience"><div class="w">
+ <h2>Our audience, measured</h2>
+ <p class="intro">Small and growing. These are the real figures, dated and with bots removed, so you can judge for yourself.</p>
+ <section class="section">
     <h2>Audience</h2>
     <dl class="audience"><dt>Site visitors, excluding bots</dt><dd>335<small>2026-11-23 to 2026-12-20 · Source Google Analytics 4, aibuildermarketplace.com, active users · Measured 2026-12-21</small></dd><dt>YouTube views</dt><dd>3,761<small>2026-11-23 to 2026-12-20 · Source YouTube Analytics, AIBuilder Marketplace channel (YouTube removes invalid views) · Measured 2026-12-21</small></dd><dt>Visitors arriving from AI assistants (ChatGPT, Perplexity)</dt><dd>1<small>2026-11-23 to 2026-12-20 · down from 3 the four weeks before · 1 ChatGPT · 11 across this site and our three sister review sites · Source Google Analytics 4, aibuildermarketplace.com, active users whose session source is ChatGPT, Perplexity, Claude, Gemini or Copilot · Measured 2026-12-21</small></dd></dl>
   </section>
 <section class="section" id="category-audience">
 <h2>Measured reach by category</h2>
-<table class="reach"><thead><tr><th scope="col">Category</th><th scope="col">Readers of category and review pages</th></tr></thead>
+<div class="tabel"><table class="reach"><thead><tr><th scope="col">Category</th><th scope="col">Readers of category and review pages</th></tr></thead>
 <tbody><tr><th scope="row">Design &amp; content</th><td>9</td></tr>
 <tr><th scope="row">E-commerce</th><td>3</td></tr>
 <tr><th scope="row">IT, security &amp; dev</th><td>11</td></tr>
 <tr><th scope="row">Marketing &amp; sales</th><td>3</td></tr>
 <tr><th scope="row">Money &amp; finance</th><td>2</td></tr>
 <tr><th scope="row">Operations &amp; HR</th><td>3</td></tr>
-<tr><th scope="row">Support &amp; phone</th><td>1</td></tr></tbody></table>
+<tr><th scope="row">Support &amp; phone</th><td>1</td></tr></tbody></table></div>
 <p class="muted small">2026-11-23 to 2026-12-20 · Source Google Analytics 4 and our own vendor-click events · Bot filter: Singapore and China direct desktop sessions removed, US direct desktop sessions counted only when engaged, repeated click clusters removed · Measured 2026-12-21</p>
 </section>
-</section>
+</div></section>
 
-<section class="vp-wrap vp-section vp-faq">
-  <h2 class="vp-h2">Questions</h2>
-  <details><summary>How do I pay?</summary><p>Use the Pay button for your plan above. It opens a short form so we can match your payment to your listing; right after submitting, the PayPal button appears (card or PayPal balance, USD). If you already sent the form, you see your open order there again instead of a new one. Prefer an invoice? Email us and we send a PayPal invoice instead. A Founding partner page goes live within one business day after we have your payment and details, and the pricing check, spotlight and paid review follow within 10 business days after that, once we have any access we need. A Basic listing goes live within 5 business days after we have your payment and details.</p></details>
-  <details><summary>Where does the paid review appear?</summary><p>Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p></details>
-  <details><summary>Can I share the review or video?</summary><p>Yes. After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored or paid-review label stays on our pages.</p></details>
-  <details><summary>Can the paid review be negative?</summary><p>Yes, it can contain critical points. You can correct factual errors before publication, not the tone. Once paid, it is published. We refund in full if we decline your order, refund pro rata if we remove a paid placement that breaks our rules, and refund if we fail to deliver what is described.</p></details>
-  <details><summary>Does paying change your editorial review or ranking?</summary><p>No. Our editorial review is the same either way, and sponsors never appear in picks, best-of lists, comparisons or as a tie-break.</p></details>
-  <details><summary>What happens after 12 months?</summary><p>This applies to Founding partner and Basic. Before your 12 months end, we send you a renewal request. Nothing renews automatically: you only pay again if you choose to. If you do not renew, your product stays listed free of charge with its name, tagline, category, short description and link. The logo, screenshots, demo video, reader deal, Sponsored spot and Sponsored label end. A paid review stays on your listing page with its paid-review label.</p></details>
-  <details><summary>I already have a free listing. What changes?</summary><p>Nothing is taken away. Listings that went live before the new plans keep everything they show today. You can upgrade at any time.</p></details>
-</section>
+<section class="s" id="questions"><div class="w">
+ <h2>Questions</h2>
+ <div class="vragen"><details><summary>How do I pay?</summary><p>Use the Pay button for your plan above. It opens a short form so we can match your payment to your listing; right after submitting, the PayPal button appears (card or PayPal balance, USD). If you already sent the form, you see your open order there again instead of a new one. Prefer an invoice? Email us and we send a PayPal invoice instead. A Founding partner page goes live within one business day after we have your payment and details, and the pricing check, spotlight and paid review follow within 10 business days after that, once we have any access we need. A Basic listing goes live within 5 business days after we have your payment and details.</p></details><details><summary>Where does the paid review appear?</summary><p>Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p></details><details><summary>Can I share the review or video?</summary><p>Yes. After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored or paid-review label stays on our pages.</p></details><details><summary>Can the paid review be negative?</summary><p>Yes, it can contain critical points. You can correct factual errors before publication, not the tone. Once paid, it is published. We refund in full if we decline your order, refund pro rata if we remove a paid placement that breaks our rules, and refund if we fail to deliver what is described.</p></details><details><summary>Does paying change your editorial review or ranking?</summary><p>No. Our editorial review is the same either way, and sponsors never appear in picks, best-of lists, comparisons or as a tie-break.</p></details><details><summary>What happens after 12 months?</summary><p>This applies to Founding partner and Basic. Before your 12 months end, we send you a renewal request. Nothing renews automatically: you only pay again if you choose to. If you do not renew, your product stays listed free of charge with its name, tagline, category, short description and link. The logo, screenshots, demo video, reader deal, Sponsored spot and Sponsored label end. A paid review stays on your listing page with its paid-review label.</p></details><details><summary>I already have a free listing. What changes?</summary><p>Nothing is taken away. Listings that went live before the new plans keep everything they show today. You can upgrade at any time.</p></details></div>
+</div></section>
 
-<section class="vp-wrap vp-section">
-  <h2 class="vp-h2">Terms and contact</h2>
-  <p class="vp-note">Open to software products, also new ones without a listing or review here yet; we may decline an order and then refund in full. Payment in advance in USD by PayPal; on request by PayPal invoice or Wise bank transfer. Your spotlight goes live on your launch or campaign date at no extra cost if you send the complete intake at least five business days beforehand. <a href="/sponsorship/terms/">Read the full terms &rarr;</a></p>
-  <p class="vp-note">Questions: <a href="mailto:daniel@aibuildermarketplace.com?subject=Founding%20partner">daniel@aibuildermarketplace.com</a></p>
-  <p class="vp-note"><strong>Disclosure.</strong> We label paid placements Sponsored and paid reviews &ldquo;Paid review&rdquo;. Reviews may contain affiliate links; if you buy through them, we may earn a commission at no extra cost to you. <a href="/how-we-review/">How we review &rarr;</a></p>
-</section>
+<section class="s" style="padding-bottom:40px"><div class="w">
+ <h2>Terms and contact</h2>
+ <p class="basis">Open to software products, also new ones without a listing or review here yet; we may decline an order and then refund in full. Payment in advance in USD by PayPal; on request by PayPal invoice or Wise bank transfer. Your spotlight goes live on your launch or campaign date at no extra cost if you send the complete intake at least five business days beforehand. <a href="/sponsorship/terms/">Read the full terms &rarr;</a></p><p class="basis">Questions: <a href="mailto:daniel@aibuildermarketplace.com?subject=Founding%20partner">daniel@aibuildermarketplace.com</a></p><p class="basis"><strong>Disclosure.</strong> We label paid placements Sponsored and paid reviews &ldquo;Paid review&rdquo;. Reviews may contain affiliate links; if you buy through them, we may earn a commission at no extra cost to you. <a href="/how-we-review/">How we review &rarr;</a></p>
+</div></section>
 </main>
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="list-your-saas"]');if(a&&window.gtag)gtag('event','plans_cta',{href:a.getAttribute('href')});});

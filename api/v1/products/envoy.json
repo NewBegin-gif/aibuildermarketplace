@@ -17,7 +17,7 @@
   "from_price_usd_month": 362.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually. Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only. Emergency Notifications $2 per user per month. Reservations $5 per bookable resource per month. Screens $12 per device per month. Deliveries $250 per delivery location per month. All five amounts are unchanged since 1 August 2026, and the pricing page now publishes the Visitors Premium rate in JSON-LD with a billingDuration of one year. The line 'Price excludes platform fee' appears exactly four times, on Emergency Notifications, Reservations, Screens and Deliveries — not on the Visitors card. The platform page supplies the shape of that fee without its number: the platform is required to use Envoy products, it is 'priced as a flat annual fee', and it has its own Premium and Enterprise tiers that you choose before adding modules. That page also lists visitor management as one of the modules. Invoicing by ACH is offered only on Enterprise or with three or more Premium Yearly locations. Re-read on 28 November 2026 (served HTML of envoy.com/pricing and envoy.com/llms.txt): every amount above is unchanged. Two things moved on the page. Emergency Notifications is now sold as Envoy Response, still $2 per user a month billed annually, and the Visitors ladder has a fourth tier, Critical, priced as custom above Enterprise, which adds approval workflows and denied-party screening. The Basic column of the comparison table also caps the employee directory at 50 people, next to the 100 entries a month. The page still prints no platform fee; envoy.com/llms.txt still gives Core Platform at $4,000 and Premium Platform at $8,000 a year.",
+  "notes": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently, with rates shown for annual billing (Visitors can also be billed monthly). Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only. Emergency Notifications $2 per user per month. Reservations $5 per bookable resource per month. Screens $12 per device per month. Deliveries $250 per delivery location per month. All five amounts are unchanged since 1 August 2026, and the pricing page now publishes the Visitors Premium rate in JSON-LD with a billingDuration of one year. The line 'Price excludes platform fee' appears exactly four times, on Emergency Notifications, Reservations, Screens and Deliveries — not on the Visitors card. The platform page supplies the shape of that fee without its number: the platform is required to use Envoy products, it is 'priced as a flat annual fee', and it has its own Premium and Enterprise tiers that you choose before adding modules. That page also lists visitor management as one of the modules. Invoicing by ACH is offered only on Enterprise or with three or more Premium Yearly locations. Re-read on 28 November 2026 (served HTML of envoy.com/pricing and envoy.com/llms.txt): every amount above is unchanged. Two things moved on the page. Emergency Notifications is now sold as Envoy Response, still $2 per user a month billed annually, and the Visitors ladder has a fourth tier, Critical, priced as custom above Enterprise, which adds approval workflows and denied-party screening. The Basic column of the comparison table also caps the employee directory at 50 people, next to the 100 entries a month. The page still prints no platform fee; envoy.com/llms.txt still gives Core Platform at $4,000 and Premium Platform at $8,000 a year.",
   "verified_at": "2026-11-28",
   "source_url": null,
   "schema_offer": {
@@ -43,7 +43,14 @@
   {
    "id": "usage_metered",
    "label": "Usage-metered",
-   "evidence": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually.",
+   "evidence": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently, with rates shown for annual billing (Visitors can also be billed monthly).",
+   "verified_at": "2026-11-28",
+   "source_url": null
+  },
+  {
+   "id": "annual_lock",
+   "label": "Annual commitment",
+   "evidence": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently, with rates shown for annual billing (Visitors can also be billed monthly).",
    "verified_at": "2026-11-28",
    "source_url": null
   }
@@ -101,7 +108,7 @@
      "evidence": "Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only."
     }
    ],
-   "notes": "Visitors module only; all Envoy products are billed annually. A fourth Visitors tier, Critical, is custom-priced above Enterprise (read 28 November 2026). Other modules meter differently: Emergency Notifications (now Envoy Response) $2 per user, Reservations $5 per bookable resource, Screens $12 per device, Deliveries $250 per delivery location, each per month.",
+   "notes": "Visitors module only; the published rates are for annual billing; Visitors can also be billed monthly, at a rate the page does not show. A fourth Visitors tier, Critical, is custom-priced above Enterprise (read 28 November 2026). Other modules meter differently: Emergency Notifications (now Envoy Response) $2 per user, Reservations $5 per bookable resource, Screens $12 per device, Deliveries $250 per delivery location, each per month.",
    "not_computable": [
     "The Envoy platform fee: the pricing page prints no amount; envoy.com/llms.txt gives Core Platform at $4,000 and Premium Platform at $8,000 a year, which any total here excludes."
    ],

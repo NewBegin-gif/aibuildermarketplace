@@ -17,7 +17,7 @@
   "from_price_usd_month": 24.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-01 on aistudios.com/pricing, USD) Free: $0, 3 videos of up to 1 minute, 720p, 12 one-time credits. Personal: $24 a month billed yearly ($29 billed monthly per the in-app popup), videos up to 30 minutes, 1080p, 700 credits a month. Team: $55 per seat a month billed yearly ($69 billed monthly per the in-app popup), videos up to 60 minutes, 4K, 1,000 shared credits per seat a month. Enterprise: custom.",
+  "notes": "(read 2026-12-01 on aistudios.com/pricing, USD) Free: $0, 3 videos of up to 1 minute, 720p, 12 one-time credits. Personal: $24 a month billed yearly ($29 billed monthly per the in-app popup), videos up to 30 minutes, 1080p, 700 credits a month. Team: $55 per seat a month billed yearly ($69 billed monthly per the in-app popup), videos up to 60 minutes, 4K, 1,000 shared credits per seat a month. Team plans start at 2 seats (read 24 December 2026). Enterprise: custom.",
   "verified_at": "2026-12-01",
   "source_url": "https://www.aistudios.com/pricing",
   "schema_offer": {
@@ -109,6 +109,7 @@
      "model": "per_unit",
      "annual_month": 55,
      "monthly": 69,
+     "min_units": 2,
      "evidence": "Team: $55 per seat a month billed yearly ($69 billed monthly per the in-app popup)"
     },
     {
@@ -119,7 +120,7 @@
     }
    ],
    "notes": [
-    "The notes give no seat count for Free and Personal; they are modelled here as single-user plans by their names, so a team is priced on Team.",
+    "The pricing page gives Free and Personal 1 seat each and starts Team at 2 seats (read 24 December 2026).",
     "The monthly rates come from the in-app popup, not from the public pricing page.",
     "Credits are a second meter: 700 a month on Personal, 1,000 shared credits per seat on Team."
    ],
@@ -140,16 +141,16 @@
       "units": 1,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 55.0,
+      "total_month": 110.0,
       "billed": {
-       "amount": 660.0,
+       "amount": 1320.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
        "personal": "not_eligible",
-       "team": 55.0,
+       "team": 110.0,
        "enterprise": "quote"
       }
      },
@@ -364,16 +365,16 @@
       "units": 1,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 138.0,
       "billed": {
-       "amount": 69.0,
+       "amount": 138.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
        "personal": "not_eligible",
-       "team": 69.0,
+       "team": 138.0,
        "enterprise": "quote"
       }
      },

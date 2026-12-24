@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 746 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-22.
+All 750 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-24.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -115,14 +115,14 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/ahaslides-review/
 
 ## AI Autocomplete (ai-autocomplete.com)
-- **Verified pricing:** (read 2026-11-13 on apps.shopify.com/ai-autocomplete, charges in USD billed every 30 days) AI Autocomplete has two plans, both with a 30-day free trial.
+- **Verified pricing:** (read 2026-12-23 on apps.shopify.com/ai-autocomplete, charges in USD billed every 30 days) AI Autocomplete has two plans, both with a 30-day free trial.
 - **Honest take:** Filter suggestions as shoppers type; from $10 a month plus usage, 30-day trial.
 - **Best for:** Shopify store owners with large catalogues who want filter suggestions to appear as shoppers type in the search box
 - **Full review:** https://marketingandsalessoftware.com/ai-autocomplete-review.html
 
 ## AI for Database (aifordatabase.com)
-- **Verified pricing:** (read 2026-11-05 on aifordatabase.com/pricing) AI for Database sells per user, and every payment turns into that user's own AI credits.
-- **Honest take:** AI usage runs on credits; no confirmed free AI allowance.
+- **Verified pricing:** (read 2026-12-23 on aifordatabase.com/pricing) AI for Database sells per user.
+- **Honest take:** On Basic, AI usage runs on credits; no confirmed free AI allowance.
 - **Best for:** small teams without a data analyst who want to ask their own database questions in plain English and turn the answers into dashboards and scheduled alerts
 - **Flags:** Per-seat pricing, Usage-metered, Annual commit, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/ai-for-database-review/
@@ -254,7 +254,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Answering Service Care (answeringservicecare.com)
 - **Verified pricing:** (2026-09-10, re-verified 13 October 2026 on their own pricing page, both billing toggles) Four plans, priced on included minutes.
-- **Honest take:** Starter buys the line and nothing else: at $40 plus $1.75 a minute it stays the cheapest option only up to roughly 79 minutes a month, and there is a $50 start-up fee on top.
+- **Honest take:** Starter buys the line and nothing else: at $40 plus $1.75 a minute it stays the cheapest option only up to roughly 79 minutes a month, and ASC charges a one-time $50 if its team sets up the account.
 - **Best for:** a small business that loses money when a call goes to voicemail (trades, clinics
 - **Flags:** Usage-metered
 - **Full review:** https://zerotouchsupport.com/answering-service-care-review.html
@@ -287,15 +287,15 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/asknest-review.html
 
 ## Aspire (aspireapp.com)
-- **Verified pricing:** (price re-verified 2026-10-09 against the vendor's own pricing page, in a browser and by plain fetch) SGD $0 monthly fee on Basic, no minimum balance and no deposit to open.
+- **Verified pricing:** (price read 23 December 2026 on aspireapp.com/en-sg/pricing) Four plans, in Singapore dollars and excluding GST: Starter S$0 a month, Scale S$25 a month, Max S$75 a month and Enterprise cus…
 - **Honest take:** It's a fintech account (strongest in Southeast Asia), not a full bank.
 - **Best for:** startups and SMBs that want a business account with $0 monthly fees and built-in spend management
-- **Flags:** Free tier
+- **Flags:** Per-seat pricing, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/aspire-review.html
 
 ## Assembly (assembly.com)
-- **Verified pricing:** (re-verified 28 September 2026 and again 27 November 2026 in a rendered browser, both billing tabs and the full comparison table; every amount unchanged) Assembly, the client-portal platfor…
-- **Honest take:** Two meters run at once. Active contacts bite first: Starter stops at 50, and the step to 500 costs $70 more a month on yearly billing ($90 monthly).
+- **Verified pricing:** (read 23 December 2026 on assembly.com/pricing, both billing tabs and the full comparison table) Assembly, the client-portal platform at assembly.com, publishes five tiers.
+- **Honest take:** Two meters run at once. Active contacts bite first: Starter stops at 50, and the step to 500 costs $110 more a month on yearly billing ($130 monthly), as of 23 Dec 2026.
 - **Best for:** agencies and professional services firms who want one branded place for clients to message, sign, pay and share files instead of four tools and an email thread
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/assembly-review.html
@@ -314,7 +314,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/atlas-ai-store-builder-review.html
 
 ## Atria (tryatria.com)
-- **Verified pricing:** Read 9 December 2026 on https://www.tryatria.com/pricing.
+- **Verified pricing:** Read 9 December 2026 on https://www.tryatria.com/pricing; the annual cards were read again on 23 December 2026 and the team prices were unchanged.
 - **Honest take:** Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus.
 - **Best for:** performance marketers and creative teams that want competitor ad research and AI ad-creative generation for Meta and TikTok in one platform
 - **Flags:** Usage-metered
@@ -457,7 +457,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/bidx-review.html
 
 ## Bill.com (bill.com)
-- **Verified pricing:** (re-verified 2026-10-30 on bill.com/product/pricing, the Accounts Payable & Receivable tab and the fee tables; the Spend and Expense tab and the accountant prices were last read 2026-09-15)…
+- **Verified pricing:** (re-verified 2026-12-24 on bill.com/product/pricing, the Accounts Payable & Receivable tab, the fee tables and the Spend and Expense plan in the page FAQ; the accountant prices were last re…
 - **Honest take:** Per-user pricing plus per-transaction fees means the real cost depends on team size and payment volume.
 - **Best for:** growing companies with real accounts-payable volume and approval chains that want to automate bill pay and sync to accounting
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra
@@ -484,7 +484,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/bitdefender-review.html
 
 ## Bitscale (bitscale.ai)
-- **Verified pricing:** (re-verified 28 October 2026 on bitscale.ai/pricing, extended on 11 September 2026 from inside a free account; every headline figure unchanged since 1 September 2026) The meter is credits.
+- **Verified pricing:** (re-verified 23 December 2026 on bitscale.ai/pricing, extended on 11 September 2026 from inside a free account; every headline figure unchanged since 1 September 2026) The meter is credits.
 - **Honest take:** Every email or phone the waterfall finds costs one to twelve credits depending on how many providers you let it try, so the same 15,000 credits are 15,000 enriched contacts or 1,250.
 - **Best for:** sales and RevOps teams that already run enrichment across several vendors and want the waterfall, the signals and the CRM sync in one place, with enough monthly volume to put 15,000 credits to work
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -531,7 +531,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/bold-custom-pricing-review.html
 
 ## Bold Memberships (boldcommerce.com)
-- **Verified pricing:** (re-read 2026-11-26 on apps.shopify.com/recurring-memberships: every plan name and amount unchanged; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-mem…
+- **Verified pricing:** (re-read 2026-12-23 on apps.shopify.com/recurring-memberships, where the app is now listed as month13: Memberships & Loyalty, formerly Bold Memberships: the Scale rate is unchanged and the …
 - **Honest take:** You pay $0.13 a month for every member beyond the first 10, so a large free loyalty tier can cost more than the paid tiers earn; the listing does not say whether free members count.
 - **Best for:** Shopify stores that want a paid or free membership with store credit, member pricing, free shipping, gated products and checkout, POS sign-ups and wallet cards in one app
 - **Flags:** Per-seat pricing, Free tier
@@ -552,7 +552,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 ## Bolt Business (bolt.eu)
 - **Verified pricing:** No subscription and, in the words of Bolt's business page, no upfront fees (re-verified 2026-10-09 and 2026-11-19; on 2026-08-20 the page also said no minimum commitment): you pay per ride …
 - **Honest take:** The honest boundary is geography: Bolt's network is Europe/Africa-centric across 600+ cities.
-- **Best for:** companies with European/African travel footprints that want employee rides centrally billed, policy-controlled and expense-integrated: at zero platform cost
+- **Best for:** companies with European/African travel footprints that want employee rides centrally billed, policy-controlled and expense-integrated: with no subscription, only a service fee per trip on top of the rides
 - **Full review:** https://officesoftwaremarketplace.com/bolt-business-review.html
 
 ## bOnline (bonline.com)
@@ -563,7 +563,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/bonline-review.html
 
 ## BookX (logbase.io)
-- **Verified pricing:** (re-verified 2026-11-02 on apps.shopify.com/appointment-booking-bookeasy; first read 2026-09-08) Every paid tier was halved since our earlier readings, which had Starter at $9.99, Growth at…
+- **Verified pricing:** (read 2026-12-23 on apps.shopify.com/appointment-booking-bookeasy; first read 2026-09-08) As of 23 Dec 2026, four tiers billed in USD, and the meter is locations and team members rather tha…
 - **Honest take:** The free plan is a demonstration rather than a plan.
 - **Best for:** Shopify merchants running appointment-based services (salons, studios, clinics, rentals, classes and events) who want the booking calendar inside the store they already sell from
 - **Flags:** Free tier
@@ -661,10 +661,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/browse-ai-review.html
 
 ## BrowserAct (browseract.com)
-- **Verified pricing:** (prices re-verified 2026-11-21 on browseract.com/pricing, every plan amount quoted from the page; the yearly tab read in a live browser on 2026-11-21 and the monthly Basic, Essential and Ad…
-- **Honest take:** The free tier is the catch: its card reads 200 signup credits where it read 1,500 on 2 September, about 66 workflow steps at 3 credits a step, while the vendor's own llms.txt still advertises 2,000.
-- **Best for:** teams that need a reusable web scraper or browser bot without writing selectors, want the browsers, proxies and CAPTCHA handling managed for them, and can commit to yearly billing
-- **Flags:** Usage-metered, Add-ons extra, Free tier
+- **Verified pricing:** Re-read 23 December 2026 in a live browser on browseract.com/pricing: the plans and prices below are still shown, but none of them can be bought, because top-ups and purchases are closed.
+- **Honest take:** You cannot buy it right now.
+- **Best for:** nobody new for now: we do not recommend BrowserAct while its paid plans cannot be bought (checked 23 December 2026)
+- **Flags:** Usage-metered, Add-ons extra
 - **Full review:** https://aibuildermarketplace.com/b2b/browseract-review/
 
 ## BSS B2B Lock (apps.shopify.com)
@@ -712,7 +712,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (price re-verified 2026-11-07 on buzz.ai/pricing and buzz.ai/whitelabels/; USD) Teams: Core is $79 per seat a month with 500 credits a month, billed monthly, with a $0 setup fee footnoted '…
 - **Honest take:** Two meters run at once: seats AND credits: the seat price includes a credit allowance (500 a month on Core, 5,000 on AI Employee, read 7 November 2026), and real outbound volume means credit packages on top.
 - **Best for:** GTM teams that want AI to run outbound end-to-end: prompt-driven prospecting of intent-ready buyers, multichannel sequences and meeting booking without adding SDR headcount
-- **Flags:** Per-seat pricing, Usage-metered
+- **Flags:** Per-seat pricing, Usage-metered, Free tier
 - **Full review:** https://marketingandsalessoftware.com/buzz-ai-review.html
 
 ## Bybit (bybit.com)
@@ -852,7 +852,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/circle-review.html
 
 ## CiteRoute (citeroute.com)
-- **Verified pricing:** (re-read 2026-11-25 on citeroute.com/pricing with the same four plans, prices, limits and API rates; read 2026-11-18 on citeroute.com/pricing and the home page and in our own test that day;…
+- **Verified pricing:** (read 2026-12-23 on citeroute.com/pricing; read 2026-11-18 on citeroute.com/pricing and the home page and in our own test that day; earlier: read 2026-10-13 in a live browser on those pages…
 - **Honest take:** The GEO score is CiteRoute's own model and its terms rule out any citation guarantee; real AI-crawler data starts at $79 a month for one site.
 - **Best for:** founders and marketers who want to see whether AI crawlers visit their site and how ready their pages look for AI answers, and agencies that want white-label GEO reports for a handful of client sites
 - **Flags:** Usage-metered
@@ -908,7 +908,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/close-review.html
 
 ## CloudTalk (cloudtalk.io)
-- **Verified pricing:** Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-10-06 and 2026-11-11).
+- **Verified pricing:** Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-12-23).
 - **Honest take:** The per-seat price is only part of it: number rental, outbound minutes and the AI add-ons stack on top, so a call-heavy team's real bill runs above the plan rate.
 - **Best for:** support and sales teams that want a cloud call center with strong CRM integrations and call analytics
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra, Annual commit
@@ -955,7 +955,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/co2-impact-review.html
 
 ## Code Bulk Discounts (discountkit.app)
-- **Verified pricing:** (prices read 2026-09-06 on apps.shopify.com/code-bulk and re-verified there on 2026-10-31, unchanged) Two plans, billed in USD every 30 days.
+- **Verified pricing:** (prices read 2026-09-06 on apps.shopify.com/code-bulk and re-read there on 2026-12-24, when the plans had changed) Two plans, billed in USD; recurring and usage-based charges are billed eve…
 - **Honest take:** Read the free plan's number twice, because the word doing the work is 'lifetime': it is 500 codes in total, not 500 a month.
 - **Best for:** shopify stores that already run email or SMS campaigns and need thousands of unique, single-use codes generated out of one existing discount and handed over as a CSV
 - **Flags:** Free tier
@@ -970,7 +970,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## CometChat (cometchat.com)
 - **Verified pricing:** (re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against CometChat's own machine-readable pricing reference at cometchat.com/pricing.md, which on 29 November said CometChat last verified …
-- **Honest take:** The pricing cliff is the honest headline: from a 100-MAU free tier straight to ~$239/mo is a brutal jump for an early-stage app, and users report plan structures changing under them.
+- **Honest take:** The pricing cliff is the honest headline: the free plan is for building only, and going live starts at $239 a month billed yearly.
 - **Best for:** product teams that want proven in-app text/voice/video chat with SDKs for every major framework, without building messaging infrastructure themselves
 - **Flags:** Usage-metered, Add-ons extra, Free tier
 - **Full review:** https://zerotouchsupport.com/cometchat-review.html
@@ -1032,7 +1032,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Convert (convert.com)
 - **Verified pricing:** (re-verified 2026-11-26 on convert.com/pricing: every plan name, amount, tested-user allowance, limit and overuse rate unchanged; the Growth card now also lists an MCP Server, and Convert I…
-- **Honest take:** The meter is tested users, and it keeps running: blow past your monthly allowance and overuse blocks land at $399-699 unless you hard-cap them, and every extra custom domain is $1,000 a year.
+- **Honest take:** The meter is tested users, and it keeps running.
 - **Best for:** CRO teams running serious A/B and multivariate testing who want a privacy-first, GDPR-friendly alternative to the big experimentation suites
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/convert-review.html
@@ -1059,7 +1059,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Credit Repair Cloud (creditrepaircloud.com)
 - **Verified pricing:** (price re-verified 2026-08-21 against the vendor's own pricing page, and now with the published limits rather than approximations) There are five plans, priced monthly.
-- **Honest take:** This is business-in-a-box software for starting a credit-repair company, not a tool that repairs your own credit: the price only makes sense if you're actually building a client business on it.
+- **Honest take:** This is business-in-a-box software for starting a credit-repair company, with a $49 a month Personal plan for repairing your own credit (read 24 December 2026).
 - **Best for:** entrepreneurs building or running a credit-repair business who need client management, dispute automation and done-for-you letter workflows
 - **Flags:** Add-ons extra, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/credit-repair-cloud-review.html
@@ -1076,6 +1076,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Two numbers decide whether this is for you, and neither is the headline. The first is the 100-device ceiling on Falcon Go: it is not a soft limit you grow through, it is the point where you change product.
 - **Best for:** small and mid-size companies that want a serious endpoint agent without running a security team: Falcon Go is priced for businesses under 100 devices
 - **Full review:** https://officesoftwaremarketplace.com/crowdstrike-review.html
+
+## Dashform (getaiform.com)
+- **Verified pricing:** (read 2026-12-23 on getaiform.com/pricing, US dollars a month, annual billing saves up to 25%) Hobby: free forever, 30 AI credits, 50 replies and 5 voice minutes a month, 3 Logic Funnels, 1…
+- **Honest take:** AI form builder: describe a form in a paragraph and get it in about 20 seconds; free plan with 30 AI credits, paid from $39 a month.
+- **Best for:** coaches, consultants and small firms who want a first draft of an intake or qualification form from a short description, and are happy to adjust the logic by hand
+- **Flags:** Usage-metered, Annual commit, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/dashform-review/
 
 ## Database Mart (databasemart.com)
 - **Verified pricing:** (price re-verified 2026-12-02 on databasemart.com/pricing during the Cyber Monday sale, whose banner says up to 80% off: rows marked 'save N%' are sale prices, for example the Lite dedicate…
@@ -1099,8 +1106,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/dataforseo-review/
 
 ## DataHawk (datahawk.co)
-- **Verified pricing:** (read 2026-11-05 on datahawk.co/pricing) DataHawk does not publish a price.
-- **Honest take:** No public price; annual terms with two months' notice.
+- **Verified pricing:** (read 2026-11-05 on datahawk.co/pricing) DataHawk's documentation lists Standard at $299 a month and Growth at $599 a month, with Enterprise on custom pricing (read 24 December 2026).
+- **Honest take:** From $299 a month; annual plans need two months' notice.
 - **Best for:** Amazon and Walmart brands and agencies that want sales, advertising, search and inventory data in one analytics platform with daily alerts
 - **Flags:** Hidden pricing, Free tier
 - **Full review:** https://marketingandsalessoftware.com/datahawk-review.html
@@ -1182,10 +1189,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/digiparser-review.html
 
 ## Digit (heysutton.com)
-- **Verified pricing:** (re-read 2026-11-22 on heysutton.com/pricing, rendered and in the raw HTML; the tier prices have not moved since the 5 September 2026 reading on digit-software.com) Four tiers with three pu…
-- **Honest take:** The tier price is a floor, not a ceiling, and the add-ons are where an inventory system quietly doubles.
-- **Best for:** manufacturers and distributors outgrowing spreadsheets who need inventory, production, purchasing and sales in one system, and who need lot tracking and traceability rather than just wanting them
-- **Flags:** Per-seat pricing, Add-ons extra, Annual commit
+- **Verified pricing:** (read 2026-12-23 on heysutton.com/pricing) As of 23 Dec 2026, four tiers with three published, billed annually: Starter $600 a month ($7,200 a year) including 10 users, Growth $1,200 ($14,4…
+- **Honest take:** The tier price is a floor, not a ceiling, and the add-ons are where the bill grows.
+- **Best for:** manufacturers and distributors outgrowing spreadsheets who need inventory, production, purchasing and sales in one system, and who need lot tracking and traceability (from the Growth plan up) rather than just wanting them
+- **Flags:** Add-ons extra, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/digit-review.html
 
 ## DigitalOcean (digitalocean.com)
@@ -1210,7 +1217,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/doba-review.html
 
 ## DocHub (dochub.com)
-- **Verified pricing:** (read 2026-11-18 on dochub.com/pricing in a browser and in our own test the same day; from our European connection the page showed euros, and prices are before tax) DocHub has four plans.
+- **Verified pricing:** (read 2026-12-22 on dochub.com/pricing in a browser, unchanged since our first reading on 2026-11-18; from our European connection the page showed euros, and prices are before tax) DocHub h…
 - **Honest take:** PDF editing and e-signing; the free plan has 3 uses a month.
 - **Best for:** freelancers and small teams who fill in and sign their own PDFs in the browser, and who will pay for Pro once they send many documents for other people to sign
 - **Flags:** Free tier
@@ -1225,7 +1232,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Dondy (dondy.net)
 - **Verified pricing:** (read 2026-11-17 on apps.shopify.com/dondy-marketing-ai, listed as “Dondy: WhatsApp Marketing+Chat”, and in our own test session on 17 November 2026) The listing shows four tiers, Free, Pro…
-- **Honest take:** The free plan is a chat button.
+- **Honest take:** The free plan is a chat button, plus 10 abandoned-cart and 10 order-confirmation messages a month that you send by hand.
 - **Best for:** Shopify stores whose customers already live in WhatsApp (much of Europe, Latin America, the Middle East and Asia) that want cart recovery, order updates and campaigns on the official API without leaving the Shopify admin
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://marketingandsalessoftware.com/dondy-review.html
@@ -1341,9 +1348,9 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/ecomposer-review.html
 
 ## EcomXray (ecomxray.io)
-- **Verified pricing:** (re-verified 21 November 2026 on apps.shopify.com/ecomxray; unchanged since 21 August 2026) Two tiers.
-- **Honest take:** The split between the two tiers is unusually clean, and worth seeing clearly: everything this app is described as doing, the margins, the net units, the restock advice, is free.
-- **Best for:** small and mid-size Shopify merchants who want cost price, gross margin, clean net unit sales and restock advice inside the admin instead of exporting to a spreadsheet
+- **Verified pricing:** (re-checked 22 December 2026: the Shopify App Store listing says the app is not currently available, so neither plan can be started there; the vendor's own site still showed $29 a month for…
+- **Honest take:** Start with what changed. On 22 December 2026 apps.shopify.com/ecomxray read “This app is not currently available on the Shopify App Store.
+- **Best for:** nobody for now: we do not recommend EcomXray while its Shopify App Store listing is unavailable (checked 22 December 2026)
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/ecomxray-review.html
 
@@ -1383,7 +1390,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Elite Site Optimizer (elitesiteoptimizer.com)
 - **Verified pricing:** (monthly prices read 2026-11-05 on elitesiteoptimizer.com/pricing; annual totals read 15 October 2026) Elite Site Optimizer sells monthly or annual plans with limits on domains, users, camp…
-- **Honest take:** Refund page contradicts the 30-day guarantee.
+- **Honest take:** No money-back guarantee: payments are non-refundable.
 - **Best for:** small businesses, freelancers and agencies that want rank tracking, site crawling and competitor reports in one SEO tool with a no-card trial
 - **Flags:** Usage-metered, Add-ons extra
 - **Full review:** https://marketingandsalessoftware.com/elite-site-optimizer-review.html
@@ -1430,10 +1437,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/engagebay-review.html
 
 ## Envoy (envoy.com)
-- **Verified pricing:** (2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually.
+- **Verified pricing:** (2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently, with rates shown for annual billing (Visitors …
 - **Honest take:** None of the prices on that page is a price you can budget from.
 - **Best for:** companies with a real office and a front desk problem: visitor compliance, desk booking and deliveries in one system, where the per-location price is spread over enough employees to be worth it
-- **Flags:** Per-seat pricing, Usage-metered
+- **Flags:** Per-seat pricing, Usage-metered, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/envoy-review.html
 
 ## eReleases (ereleases.com)
@@ -1479,8 +1486,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/essential-free-shipping-bar-review.html
 
 ## Essential Loyalty (essential-apps.com)
-- **Verified pricing:** (re-read 2026-09-18 on apps.shopify.com/essential-loyalty-rewards-program) Four tiers, every amount unchanged since 22 August 2026, and the meter is still the whole decision: it counts loya…
-- **Honest take:** Two things to read closely before you pay. The meter is honest (loyalty-influenced orders, not all orders) and that is in your favour, but it also means you cannot work out your tier from your order count.
+- **Verified pricing:** (re-read 2026-09-18 on apps.shopify.com/essential-loyalty-rewards-program) Five tiers since Pro was added (Growth, Pro and the order rules re-read 24 December 2026 on essential-apps.com), a…
+- **Honest take:** Two things to read closely before you pay. The vendor describes the meter in two ways. The App Store listing says plans count loyalty-influenced orders.
 - **Best for:** Shopify stores with genuine repeat business that want a loyalty programme priced on the orders it influences rather than on total volume, and stores selling in person too
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://marketingandsalessoftware.com/essential-loyalty-review.html
@@ -1624,7 +1631,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 ## FineVoice (finevoice.ai)
 - **Verified pricing:** (read 2026-10-23, re-read 2026-10-29 and 2026-11-02 on finevoice.ai/pricing, USD selected) FineVoice has a free plan and three paid tiers.
 - **Honest take:** Unused quota expires monthly; only annual Ultra is (mostly) unlimited.
-- **Best for:** solo creators, educators and small teams who want text to speech, voice changing, cloning, transcription and sound effects in one subscription, and who use most of the quota every month
+- **Best for:** solo creators and educators who want text to speech, voice changing, cloning, transcription and sound effects in one subscription, and who use most of the quota every month
 - **Flags:** Usage-metered, Annual commit, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/finevoice-review/
 
@@ -1650,12 +1657,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Flatpay (flatpay.com)
 - **Verified pricing:** (re-verified 2026-12-05 and 2026-11-24 on Flatpay’s UK pricing page and price list.
-- **Honest take:** There is no subscription, but miss £1,100 of card turnover in a month and you are charged £39, which for a quiet month is a monthly fee wearing a different hat.
+- **Honest take:** There is no subscription, but there is a £1,100 monthly minimum of card turnover and a £39 fee when it is not met.
 - **Best for:** a physical shop, café or bar with steady card turnover above £1,100 a month that wants one predictable rate on every card type instead of a pricing table full of card categories
 - **Full review:** https://officesoftwaremarketplace.com/flatpay-review.html
 
 ## FlexiQuiz (flexiquiz.com)
-- **Verified pricing:** (re-verified 2026-10-30 on flexiquiz.com/Home/Plans, every amount unchanged since 22 September; the monthly-billed rates were read from the page's own billing-toggle script, the yearly rate…
+- **Verified pricing:** (re-verified 2026-12-24 on flexiquiz.com/Home/Plans, every amount unchanged since 22 September 2026; the monthly-billed rates were read from the page's own billing-toggle script, the yearly…
 - **Honest take:** The monthly response caps are the business model: 20 on free, 500 on Essentials, 2,000 on Premium and 25,000 on Enterprise -- one viral quiz or one big exam cohort and you're shopping a tier up.
 - **Best for:** educators, trainers and small teams that want professional graded quizzes, exams and simple courses (with certificates, timed tests, question banks and analytics) without building out a full LMS
 - **Flags:** Free tier
@@ -1669,8 +1676,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/flippa-review.html
 
 ## Flocksy (flocksy.com)
-- **Verified pricing:** Flat monthly plans priced by dedicated creative hours per business day: $1,199/mo for 2h/day, $1,699 (3h/day), $2,199 (4h/day), $2,599 (5h/day), $2,999 (6h/day), $3,399 (7h/day) and $3,799/…
-- **Honest take:** 'Unlimited' means unlimited queue, not unlimited throughput: work happens at your plan's daily capacity.
+- **Verified pricing:** (read 23 December 2026 on flocksy.com/pricing) One published plan: the Standard pod at $3,099 a month, billed monthly, with 84 shared monthly hours and a team of six (designer, video editor…
+- **Honest take:** Capacity is capped: the published Standard pod is 84 shared hours a month for $3,099 (as of 23 Dec 2026), so a big launch week still needs planning.
 - **Best for:** marketing teams and agencies with steady, recurring creative volume (ads, social, video edits) that want predictable flat-fee capacity instead of freelancer wrangling
 - **Flags:** Annual commit
 - **Full review:** https://marketingandsalessoftware.com/flocksy-review.html
@@ -1718,10 +1725,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/freshbooks-review.html
 
 ## Freshchat (freshchat.com)
-- **Verified pricing:** Read 1 Sep 2026 and re-read 16 Oct 2026 and 17 Nov 2026 on freshworks.com/live-chat-software/pricing/ (USD, both the Annually and Monthly views).
-- **Honest take:** The free tier is useful for small teams, but AI features and higher-tier routing sit behind paid plans and add-ons, and being part of the wider Freshworks suite means you'll be nudged toward the full platform.
-- **Best for:** small-to-mid support teams that want live chat and messaging with a real free tier to start
-- **Flags:** Per-seat pricing, Add-ons extra, Free tier
+- **Verified pricing:** Re-read 23 December 2026 on freshworks.com/live-chat-software/pricing/ (USD): the plan list shows Growth, Pro and Enterprise.
+- **Honest take:** Do not count on a free plan.
+- **Best for:** small-to-mid support teams that want live chat and messaging and can budget per agent
+- **Flags:** Per-seat pricing, Add-ons extra
 - **Full review:** https://zerotouchsupport.com/freshchat-review.html
 
 ## Freshservice (freshservice.com)
@@ -1841,7 +1848,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/gorgias-review.html
 
 ## GrapeLeads (grapeleads.com)
-- **Verified pricing:** (re-verified 2026-10-27, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50…
+- **Verified pricing:** (re-verified 2026-12-23, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50…
 - **Honest take:** You are billed per result, not per usable lead: one credit opens the search and one more is charged for every business it returns, so a broad filter burns credits whether or not the results are worth calling.
 - **Best for:** web developers, designers and agencies prospecting local businesses that do not have a website yet: surfaced from Google Maps with contact details
 - **Flags:** Usage-metered
@@ -1940,6 +1947,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** small Shopify stores that want ticketing, live chat and a searchable FAQ page from one app rather than bolting three together
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://zerotouchsupport.com/helpcenter-review.html
+
+## HelpRange (helprange.com)
+- **Verified pricing:** (read 2026-12-23 on helprange.com/pricing, US dollars per team) Free is $0: 100 views a month on up to 3 documents, files up to 10 MB, secure links and page by page analytics, plus a 7 day …
+- **Honest take:** Tracked links and data rooms with an NDA gate, priced per team; Free covers 100 views a month, paid plans start at $49 a month.
+- **Best for:** founders and small deal teams who send pitch decks and want page by page reading time, with a data room and NDA gate for a deal, priced per team and not per reader
+- **Full review:** https://officesoftwaremarketplace.com/helprange-review.html
 
 ## HiBob (hibob.com)
 - **Verified pricing:** Quote-only, and re-verified as such on 2026-08-17, 2026-09-28 and 2026-11-19: HiBob publishes no price list.
@@ -2089,7 +2102,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/insider-club-review.html
 
 ## Insightful (insightful.io)
-- **Verified pricing:** (price re-verified 2026-09-09 against the vendor's own pricing page, re-read unchanged 2026-09-26) On the September readings, the plan cards showed Workforce Analytics at $8, Workflow Optim…
+- **Verified pricing:** Pricing read 23 December 2026: Analytics costs $8 per seat per month on a yearly plan, or $10 if you pay monthly (as of 23 Dec 2026).
 - **Honest take:** This is employee-monitoring software, so weigh the culture cost, not just the price.
 - **Best for:** COOs, CFOs and operations leaders who want a work intelligence platform rather than a time clock: workforce analytics plus AI process capture (where the hours go, and how the work actually flows) across in-office and remote teams
 - **Flags:** Per-seat pricing, Add-ons extra
@@ -2104,7 +2117,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Intelis (intelis.ai)
 - **Verified pricing:** (re-verified 8 September 2026 on apps.shopify.com/ecoprice-analytics, intelis.ai/pricing and the Intelis homepage; listing and pricing page re-read 1 October and 28 November 2026, unchanged…
-- **Honest take:** The ladder counts variants, not products, and that is where stores get caught.
+- **Honest take:** The tiers are sold as “Products / Variants”, and the listing does not say which one it counts.
 - **Best for:** Shopify stores with hundreds to a few thousand variants that compete on price on Google Shopping and want competitor monitoring and repricing handled automatically
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/intelis-review.html
@@ -2132,7 +2145,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Inworld AI (inworld.ai)
 - **Verified pricing:** (re-verified 2026-12-05 on inworld.ai/pricing with its FAQ and the billing and zero data retention docs, every plan price and rate unchanged, see the note at the end; earlier reading 2026-1…
-- **Honest take:** Usage billed per input character; unused credits forfeit on cancel.
+- **Honest take:** Usage billed per input character; subscription credits expire after 3 months.
 - **Best for:** developers and product teams building consumer apps with realtime voice, who want text-to-speech, speech-to-text and voice cloning through one API and can start pay as you go before committing to a plan
 - **Flags:** Usage-metered, Add-ons extra, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/inworld-ai-review/
@@ -2193,14 +2206,14 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/kartra-review.html
 
 ## Katana MRP (katanamrp.com)
-- **Verified pricing:** (re-verified 2026-10-30 on katanamrp.com/pricing) The public pricing page now shows two packages.
+- **Verified pricing:** (re-verified 2026-12-24 on katanamrp.com/pricing, unchanged since 30 October 2026) The public pricing page now shows two packages.
 - **Honest take:** There is no public price above Free any more.
 - **Best for:** product makers and small manufacturers who need live inventory, production scheduling and multi-channel order sync in one cloud platform
 - **Flags:** Add-ons extra, Annual commit
 - **Full review:** https://aibuildermarketplace.com/b2b/katana-mrp-review/
 
 ## Keap (keap.com)
-- **Verified pricing:** Starting at $320 a month billed monthly for the whole platform, with no feature-based tiers and no free plan (re-read 21 and 24 November 2026 from the plan data behind the calculator on kea…
+- **Verified pricing:** Starting at $299 a month billed monthly for the whole platform, with no feature-based tiers and no free plan (read 22 December 2026 from the plan data behind the calculator on keap.com/pric…
 - **Honest take:** Cost is the big one (56% of reviewers flag it), the interface feels dated, and there's a real 2–4 week learning curve on the automation builder.
 - **Best for:** service-based small businesses, coaches and solopreneurs who want CRM, email, payments and automation in one tool, and will invest the time to learn it
 - **Flags:** Per-seat pricing, Usage-metered, Annual commit
@@ -2277,7 +2290,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/kixie-review.html
 
 ## Klap (klap.app)
-- **Verified pricing:** (read 2026-11-17 on klap.app/pricing, US dollars) Three plans, each with AI clipping, captions, scheduling and analytics.
+- **Verified pricing:** (read 2026-12-24 on klap.app/pricing, US dollars) Three plans, each with AI clipping, captions, scheduling and analytics.
 - **Honest take:** Turns long videos into short clips; free on 1 video, paid from $14.50.
 - **Best for:** creators, podcasters and small teams with long videos who want vertical clips with captions and reframing made automatically, and who will post often enough to use a plan of 100 to 1,000 clips a month
 - **Flags:** Add-ons extra
@@ -2312,7 +2325,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## KrispCall (krispcall.com)
 - **Verified pricing:** (re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo bill…
-- **Honest take:** Same honest math as most budget VoIP: the plan buys the platform, the meter buys the conversations: per-minute and per-SMS charges land on top of every seat.
+- **Honest take:** Same honest math as most budget VoIP: the plan buys the platform and a monthly allowance, the meter buys the rest.
 - **Best for:** sales and support teams that need virtual numbers across many countries with a shared dashboard, dialer and CRM hooks at a budget seat price
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra
 - **Full review:** https://zerotouchsupport.com/krispcall-review.html
@@ -2325,7 +2338,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/krystal-review.html
 
 ## KudosCRM (kudoscrm.com)
-- **Verified pricing:** (read 2026-11-20 on kudoscrm.com/pricing, US dollars per seat a month) KudosCRM is a CRM with helpdesk, invoicing and projects in one subscription.
+- **Verified pricing:** (read 2026-12-23 on kudoscrm.com/pricing, US dollars per seat a month) KudosCRM is a CRM with helpdesk, invoicing and projects in one subscription.
 - **Honest take:** CRM with pipelines, helpdesk, invoicing and projects in one subscription; free plan, paid from $9 per seat a month.
 - **Best for:** Small sales teams and growing businesses that want a CRM with pipelines, plus helpdesk and invoicing, at a per seat price and a free plan to start
 - **Flags:** Per-seat pricing, Add-ons extra, Free tier
@@ -2376,7 +2389,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (re-verified 2026-08-17, 2026-10-07 and 2026-11-29) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against …
 - **Honest take:** The Starter caps are where the price really lives: 30 posts per profile and 3 months of analytics run out fast for an active brand, pushing real users toward Growth.
 - **Best for:** creators and visual-first brands (Instagram/TikTok-centric) that want drag-and-drop visual planning, link-in-bio and scheduling in one
-- **Flags:** Usage-metered, Add-ons extra
+- **Flags:** Usage-metered, Add-ons extra, Free tier
 - **Full review:** https://marketingandsalessoftware.com/later-review.html
 
 ## Leadfeeder (leadfeeder.com)
@@ -2408,7 +2421,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/leavo-review.html
 
 ## lemlist (lemlist.com)
-- **Verified pricing:** (re-verified 2026-10-05 on www.lemlist.com/en/pricing; euros from a Dutch exit, the same numerals the earlier dollar reading carried — check your own checkout) No free plan, 14-day trial.
+- **Verified pricing:** (re-verified 2026-10-05 on www.lemlist.com/en/pricing; euros from a Dutch exit, the same numerals the earlier dollar reading carried — check your own checkout) 14-day trial, then a free Fre…
 - **Honest take:** The Multichannel plan is priced per user and contact data is a paid credit add-on.
 - **Best for:** outbound teams that live in cold email and want multichannel sequences, warm-up and a big template community in one tool (unlimited users on the Email plan, priced per user on Multichannel)
 - **Flags:** Per-seat pricing, Usage-metered, Add-ons extra
@@ -2442,10 +2455,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/liltio-review.html
 
 ## Lindy.ai (lindy.ai)
-- **Verified pricing:** (re-verified 2026-11-08, read on their own pricing page by plain fetch, ten times) Team starts at $29.99/mo per user for 3,000 credits on some fetches of lindy.ai/pricing and at $49.99/mo p…
-- **Honest take:** Cost tracks headcount as well as output: every colleague who so much as @mentions Lindy in Slack takes a seat, and a seat you remove runs to the end of the cycle with no mid-cycle proration.
+- **Verified pricing:** (read 2026-12-23 on lindy.ai/pricing) Team starts at $49.99 a month for 5,000 credits, and every active user in the workspace is billed from that amount (as of 23 Dec 2026).
+- **Honest take:** Cost tracks headcount as well as output: every active user in your workspace is billed, and a seat you remove runs to the end of the cycle with no mid-cycle proration.
 - **Best for:** teams that live in Slack and want one shared teammate that sits in their meetings, runs scheduled routines and drafts replies inside the tools they already use
-- **Flags:** Per-seat pricing, Usage-metered
+- **Flags:** Usage-metered
 - **Full review:** https://officesoftwaremarketplace.com/lindy-ai-review.html
 
 ## LinkShortener.io (linkshortener.io)
@@ -2532,7 +2545,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/mailveri-review.html
 
 ## Make (make.com)
-- **Verified pricing:** Read 7 December 2026 on make.com/pricing.
+- **Verified pricing:** Read 24 December 2026 on make.com/pricing.
 - **Honest take:** Visual automation for connecting apps. The Free plan includes 1,000 credits a month.
 - **Best for:** small and mid-sized teams that want to connect several apps and AI steps in a visual builder, with branching logic, and are happy to watch a credit meter
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -2553,8 +2566,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/manychat-review.html
 
 ## MarketerHire (marketerhire.com)
-- **Verified pricing:** (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) No rates are published…
-- **Honest take:** This is vetted senior freelance talent on a monthly retainer with no published rates.
+- **Verified pricing:** (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) The homepage FAQ gives…
+- **Honest take:** This is vetted senior freelance talent on a monthly retainer with a published range but no fixed rates.
 - **Best for:** companies that need a vetted senior marketer (growth, paid ads, email, more) matched quickly, without the time and risk of a full-time hire
 - **Flags:** Hidden pricing
 - **Full review:** https://marketingandsalessoftware.com/marketerhire-review.html
@@ -2781,7 +2794,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/neuroads-review.html
 
 ## NexGen Virtual Office (nexgenvirtualworkplace.net)
-- **Verified pricing:** (read 2026-10-27 on nexgenvirtualworkplace.net, SMB Market page; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page does not name the currency) NexGen prices i…
+- **Verified pricing:** (read 2026-12-23 on nexgenvirtualworkplace.net, SMB Market page, amounts unchanged since 20 October 2026; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page do…
 - **Honest take:** Little public documentation; no current free trial.
 - **Best for:** small and mid-sized remote or hybrid teams, up to 100 people, who want a visual virtual office with drop-in video and chat instead of scheduling every conversation
 - **Flags:** Per-seat pricing
@@ -2868,7 +2881,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles; re-verified unchanged 2026-12-12) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed mon…
 - **Honest take:** Full API access is included on every plan, so integrations are not the cost trap here: the add-ons are.
 - **Best for:** small sales teams that want a friendly CRM with unlimited contacts and full API access on every tier, including the cheapest
-- **Flags:** Per-seat pricing, Add-ons extra, Annual commit
+- **Flags:** Per-seat pricing, Usage-metered, Add-ons extra, Annual commit
 - **Full review:** https://marketingandsalessoftware.com/nutshell-review.html
 
 ## Omneky (omneky.com)
@@ -2900,7 +2913,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/optery-review/
 
 ## OptinMonster (optinmonster.com)
-- **Verified pricing:** (read 2026-11-14 on optinmonster.com/pricing, US dollars) OptinMonster sells four plans, billed yearly by default.
+- **Verified pricing:** (read 2026-12-23 on optinmonster.com/pricing, US dollars) As of 23 Dec 2026 OptinMonster sells four plans, billed yearly by default.
 - **Honest take:** Popups and signup forms; Basic $108 first year, $210 on renewal.
 - **Best for:** small sites and shops that want popups, slide-ins and signup forms with ready templates, and who accept yearly billing
 - **Flags:** Usage-metered, Renewal jump
@@ -2935,7 +2948,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## OutSends (outsends.com)
 - **Verified pricing:** (re-verified 2026-11-26 on outsends.com/pricing, /pricing.md and /llms.txt: monthly prices and limits unchanged; the yearly totals are now readable) (read 2026-10-17 in a browser on outsend…
-- **Honest take:** Non-refundable; one seat below the $199 Team plan; trial only on monthly plans.
+- **Honest take:** Refunds only within 14 days of purchase; one seat below the $199 Team plan; trial only on monthly plans.
 - **Best for:** founders, freelancers and small agencies who run cold email from Gmail and want flat monthly plans by email volume, with warm-up and follow-up sequences included
 - **Flags:** Usage-metered, Annual commit, Free tier
 - **Full review:** https://marketingandsalessoftware.com/outsends-review.html
@@ -3010,8 +3023,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/papaya-global-review.html
 
 ## Parallel AI (parallellabs.app)
-- **Verified pricing:** (re-verified 2026-11-03 on parallellabs.app/pricing; the page we read on 11 September 2026 sold credits, and that model is gone) Parallel AI now sells flat plans with usage limits instead o…
-- **Honest take:** The usage limits are not published as numbers.
+- **Verified pricing:** (re-verified 2026-12-24 on parallellabs.app/pricing; on 3 November 2026 Entrepreneur was still $119 and Business $356 a month, and the page we read on 11 September 2026 sold credits) Parall…
+- **Honest take:** Unlimited covers the agents, not the work their AI does.
 - **Best for:** small teams and solo operators that want sales, content and support agents plus lead search and outreach in one place, at a flat monthly price
 - **Flags:** Usage-metered, Add-ons extra, Free tier
 - **Full review:** https://marketingandsalessoftware.com/parallel-ai-review.html
@@ -3029,9 +3042,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/parim-review.html
 
 ## PartnerStack (partnerstack.com)
-- **Verified pricing:** (read 2026-08-26 on partnerstack.com/pricing; re-verified unchanged 2026-12-12 together with the SaaS Agreement) There is no public price at any tier.
+- **Verified pricing:** (read 2026-08-26 on partnerstack.com/pricing; re-verified unchanged 2026-12-12 together with the SaaS Agreement) Only the self-serve Spark option has a public price: $0 a month plus a 10% p…
 - **Honest take:** The reporting counts clicks and calls them customers.
 - **Best for:** B2B SaaS teams that want partner payments, lead and deal registration and a marketplace of active B2B partners in one place, and are prepared to go through a demo to find out what it costs
+- **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/partnerstack-review.html
 
 ## Passpack (passpack.com)
@@ -3090,8 +3104,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/pecan-ai-review.html
 
 ## Pepys (pepys.co)
-- **Verified pricing:** (read 2026-11-13 on pepys.co/pricing, amounts shown in euros and billed in USD) Pepys has a free account and pay-as-you-go credits.
-- **Honest take:** Timestamped transcripts in 99 languages; 60 free minutes, then from €11 for 10 hours.
+- **Verified pricing:** (read 2026-12-23 on pepys.co/pricing, amounts shown in euros and billed in USD) Pepys has a free account and pay-as-you-go credits.
+- **Honest take:** Timestamped transcripts in 99 languages; 60 free minutes, then from a €4.4 top-up.
 - **Best for:** researchers, journalists, podcasters and students who transcribe audio or video in bursts and want to pay per hour, with no monthly subscription
 - **Flags:** Usage-metered
 - **Full review:** https://aibuildermarketplace.com/b2b/pepys-review/
@@ -3125,7 +3139,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## PinBee (pinbee.net)
 - **Verified pricing:** (read 2026-11-10 on pinbee.net) PinBee has a free plan with no time limit and no account, and PinBee Pro on three plans: $9 a month, $49 a year (the page says that is $4.08 a month) or $99 …
-- **Honest take:** Free Pinterest stats in your browser; the pricing page disagrees with itself.
+- **Honest take:** Free Pinterest stats in your browser; the yearly plan has only a 1-day trial.
 - **Best for:** Pinterest bloggers, Etsy and Shopify sellers and social media managers who want to see which pins perform before they create their own
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/pinbee-review.html
@@ -3152,7 +3166,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/pippit-review.html
 
 ## Pixasocial (pixasocial.com)
-- **Verified pricing:** (read 2026-11-04 on app.pixasocial.com/pricing; prices shown in euros for Germany, tax added at checkout) Pixasocial sells one suite in four sizes.
+- **Verified pricing:** (read 2026-12-24 on app.pixasocial.com/pricing; US dollars, tax added at checkout) Pixasocial sells one suite in four sizes.
 - **Honest take:** Prices changed between reads; usage limits given as multiples, not numbers.
 - **Best for:** small brands and solo marketers who want to create posts, images and short videos with AI and publish them to many networks from one plan, without paying per channel
 - **Flags:** Add-ons extra, Annual commit
@@ -3179,11 +3193,17 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/planday-review.html
 
 ## Plansom (plansom.com)
-- **Verified pricing:** Read 30 November 2026 on plansom.com/pricing.html, both billing toggles, in a rendered browser and in the served HTML.
-- **Honest take:** The price is now public, but what it buys is not fully spelled out.
-- **Best for:** small teams that want AI to pull priorities out of their inbox and turn goals into plans, and can test the free plan or 14-day trial before paying $28 a user a month
+- **Verified pricing:** Read 24 December 2026 on plansom.com/pricing.html, both billing toggles, in a browser.
+- **Honest take:** The price list changed completely between 30 November and 24 December 2026: one Pro plan at $28 became three paid plans at €10, €25 and €45 per user a month, and the free plan lost its AI.
+- **Best for:** small teams that want AI to pull priorities out of their inbox and turn goals into plans, and can test it in the 7-day trial before paying from €10 a user a month
 - **Flags:** Per-seat pricing, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/plansom-review.html
+
+## Platmart Bulk Price Editor (platmart.io)
+- **Verified pricing:** (read 2026-12-23 on apps.shopify.com/fast-bulk-price-editor, US dollars, billed through Shopify every 30 days) Free: 2 sales and 1 price update a month, 100 products per sale or update, wit…
+- **Honest take:** Shopify app for bulk price edits and sales with rollback; free plan, paid from $14.99 a month.
+- **Best for:** Shopify stores that change prices or run sales across many variants and want a quick rollback if a change goes wrong
+- **Full review:** https://marketingandsalessoftware.com/platmart-bulk-price-editor-review.html
 
 ## Playout (playout.video)
 - **Verified pricing:** (read 2026-12-02 on playout.video/pricing, both billing views, USD per stream) Free: $0, one stream with the Playout watermark, 2 hours per session, no card.
@@ -3311,10 +3331,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/proton-review.html
 
 ## Proton Drive (proton.me)
-- **Verified pricing:** (read 2026-08-26 over a US connection and re-read 2026-10-16 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB.
+- **Verified pricing:** (read 2026-08-26 over a US connection and re-read 2026-10-16 and 2026-12-23 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB.
 - **Honest take:** Because Proton can't read your files, there's no server-side search inside documents, previews and integrations are more limited, and lost credentials without recovery mean lost data.
 - **Best for:** privacy-conscious individuals and businesses that want end-to-end-encrypted storage from a Swiss provider, ideally as part of the wider Proton suite
-- **Flags:** Per-seat pricing, Renewal jump, Free tier
+- **Flags:** Per-seat pricing, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/proton-drive-review.html
 
 ## Proton Pass (proton.me)
@@ -3465,7 +3485,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Redeemly (redeemly.ai)
 - **Verified pricing:** (read 2026-11-21 on the Shopify App Store listing apps.shopify.com/cashback-redeemly and on the Plans and billing article in Redeemly's help centre; prices in USD) Redeemly changed its plan…
-- **Honest take:** Every store order counts towards the plan allowance; extra orders cost $0.20 each.
+- **Honest take:** Every store order counts towards the plan allowance; extra orders cost $0.20 each, or $0.10 on Scale.
 - **Best for:** Shopify stores that want to give cashback as Shopify's own store credit to bring customers back, starting free with up to 50 orders every 30 days
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/redeemly-review.html
@@ -3492,7 +3512,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## rePete (repete.me)
 - **Verified pricing:** (read 19 September 2026 in a live browser on repete.me/pricing and on the App Store listing at apps.shopify.com/reorder-service) There is no subscription and no tier.
-- **Honest take:** The pricing is honest and the arithmetic still deserves care, because this is a percentage with no ceiling on it.
+- **Honest take:** The pricing is honest and the arithmetic still deserves care, because this is a percentage with a very high ceiling.
 - **Best for:** Shopify stores selling consumables or anything with a natural replenishment rhythm (coffee, supplements, pet food, skincare) whose customers refuse subscriptions but do come back
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/repete-review.html
@@ -3574,10 +3594,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/rewarx-studio-ai-review.html
 
 ## Riibase CRM (riibase.com)
-- **Verified pricing:** (read 2026-10-23 on riibase.com/pricing; dollar amounts, the page does not name the currency) Riibase prices its CRM per team, not per seat.
-- **Honest take:** Record caps of 500 and 5,000 on the cheaper plans; fees non-refundable.
+- **Verified pricing:** (read 2026-12-23 on riibase.com/pricing; dollar amounts, the page does not name the currency) Riibase prices its CRM per team, not per seat.
+- **Honest take:** Record caps of 5,000 and 10,000 on the cheaper plans; fees non-refundable.
 - **Best for:** small teams in e-commerce, insurance or services that want a simple CRM with pipelines and follow-up automation for one flat team price instead of per-seat billing
-- **Flags:** Usage-metered
+- **Flags:** Usage-metered, Free tier
 - **Full review:** https://marketingandsalessoftware.com/riibase-crm-review.html
 
 ## Rippling (rippling.com)
@@ -3689,8 +3709,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/section-library-review.html
 
 ## Section Store (apps.shopify.com)
-- **Verified pricing:** (read 2026-11-25 on apps.shopify.com/section-factory, USD) Section Store: free to install, free sections, premium sections for a one time charge (about $9 each in our test).
-- **Honest take:** Shopify app with 51 free theme sections you add from the editor; premium sections cost about $9 each, Plus is $15 a month.
+- **Verified pricing:** (read 2026-12-23 on apps.shopify.com/section-factory, USD) Section Store: free to install, free sections, premium sections for a one time charge (about $9 each in our test).
+- **Honest take:** Shopify app with 51 free theme sections you add from the editor; premium sections cost about $9 each, Plus is $20 a month as of 23 Dec 2026.
 - **Best for:** Shopify stores that want free ready made theme sections without writing code
 - **Full review:** https://marketingandsalessoftware.com/section-store-review.html
 
@@ -3729,7 +3749,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/selixer-review.html
 
 ## Selleasy (logbase.io)
-- **Verified pricing:** (prices read 2026-10-30 on apps.shopify.com/upsell-cross-sell-kit-1 and on logbase.io/selleasy/pricing; the order-based ladder read on 19 September and 20 October 2026 has been replaced) Bi…
+- **Verified pricing:** (prices read 2026-10-30 and re-verified 2026-12-24 on apps.shopify.com/upsell-cross-sell-kit-1 and on logbase.io/selleasy/pricing; the order-based ladder read on 19 September and 20 October…
 - **Honest take:** The pricing changed under this review in October 2026, and the vendor's own page has not caught up.
 - **Best for:** shopify stores that want bundles, add-ons, cart funnels and post-purchase offers out of one app on a flat fee that never takes a share of upsell revenue: small stores can test on the free plan
 - **Flags:** Free tier
@@ -3755,6 +3775,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/sellfy-review.html
 
+## SellProof (sellproof.setuplabco.com)
+- **Verified pricing:** (read 2026-12-22 on the vendor page sellproof.setuplabco.com, euros, VAT included) One licence, one time payment, no subscription.
+- **Honest take:** Desktop app that checks Meta's Ad Library in 28 European markets and says PASS, UNSURE or FAIL for a product; EUR 39 one time.
+- **Best for:** sellers in Europe who test products with paid ads and want a quick yes or no from public Meta ad data before buying stock
+- **Full review:** https://marketingandsalessoftware.com/sellproof-review.html
+
 ## Semrush (semrush.com)
 - **Verified pricing:** (read 2026-12-03 on semrush.com/pricing, both billing views, EUR per month) Free: $0, no card, 1 demo project, 10 reports per day.
 - **Honest take:** Large SEO and AI-visibility suite with keyword research, tracking and audits; free account with limited reports, paid plans from EUR 112.52 a month billed yearly.
@@ -3777,7 +3803,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/sender-review.html
 
 ## SendHQ (sendhq.cc)
-- **Verified pricing:** (read 2026-11-06 on sendhq.cc/pricing) SendHQ sells an email API in two plans, each for transactional or for marketing email.
+- **Verified pricing:** (read 2026-12-23 on sendhq.cc/pricing) SendHQ sells an email API in two plans, each for transactional or for marketing email.
 - **Honest take:** No free plan; hard monthly send cap.
 - **Best for:** developers and small product teams that want a simple email API with fixed monthly plans and no overage billing, and that keep bounce and complaint rates low
 - **Flags:** Annual commit
@@ -3819,7 +3845,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/seomatic-review.html
 
 ## Seonix (seonix.ai)
-- **Verified pricing:** (read 2026-11-13 on seonix.ai/pricing) Seonix has a free plan, a Starter plan and a custom Enterprise plan.
+- **Verified pricing:** (read 2026-11-13 on seonix.ai/pricing) Seonix has a free plan, a Starter plan, a Pro plan and a custom Enterprise plan.
 - **Honest take:** Free SEO audit with 98 keyword ideas; AI articles from $49 a month.
 - **Best for:** site owners who want a free audit and keyword ideas first, and small teams ready to pay for 30 AI articles a month on a single site
 - **Flags:** Free tier
@@ -4151,14 +4177,14 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/storefaq-review.html
 
 ## StoreLock (storelock.app)
-- **Verified pricing:** (read 2026-11-17 on apps.shopify.com/storelock and in our own test that day; earlier: re-read 2026-10-27 and re-verified unchanged 2026-11-12 on apps.shopify.com/storelock, storelock.app/pr…
+- **Verified pricing:** (read 2026-12-23 on apps.shopify.com/storelock, storelock.app/pricing and the StoreLock FAQ) Four plans are on sale as of 23 Dec 2026, launched on 16 December 2026.
 - **Honest take:** The copy protection cannot stop screenshots, developer tools or automated scrapers, which is how stores actually get cloned; the real work is detection and takedown.
 - **Best for:** Shopify merchants with their own product photography and a brand worth copying, especially those whose store has already been cloned, who want lookalike-domain and clone alerts plus DMCA notices pre-filled with the evidence
-- **Flags:** Usage-metered
+- **Flags:** Free tier
 - **Full review:** https://officesoftwaremarketplace.com/storelock-review.html
 
 ## StoreSEO (storeseo.com)
-- **Verified pricing:** (read 2026-08-19 on apps.shopify.com/storeseo, re-verified 2026-09-28 and 2026-11-12; Lite was repriced in between) Free Forever covers 25 products with SEO scoring, 200 AI credits, 25 imag…
+- **Verified pricing:** (read 2026-08-19 on apps.shopify.com/storeseo, re-verified 2026-09-28, 2026-11-12 and 2026-12-24; Lite was repriced twice in between) Free Forever covers 25 products with SEO scoring, 200 A…
 - **Honest take:** It fixes the mechanical layer, meta tags, alt text, images and sitemaps, but none of that creates demand, and on 25 products the free tier already does most of it.
 - **Best for:** Shopify stores with a few hundred products and no in-house SEO help, who want metadata, schema, alt text and indexing handled in bulk and reported against Search Console
 - **Flags:** Usage-metered, Free tier
@@ -4186,14 +4212,14 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/streak-review.html
 
 ## Success.co (success.co)
-- **Verified pricing:** (read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26 and 2026-11-27) There is a Free Forever plan at $0 with the V/TO, Accountability Chart…
+- **Verified pricing:** (read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26, 2026-11-27 and 2026-12-23) There is a Free Forever plan at $0 with the V/TO, Accounta…
 - **Honest take:** The ladder rewards size rather than commitment: each band's rate applies only to the seats inside it.
 - **Best for:** leadership teams that already run on goals and want one place to set objectives, track KPIs and scorecards, and keep strategy execution on cadence
 - **Flags:** Per-seat pricing, Add-ons extra, Annual commit, Free tier
 - **Full review:** https://marketingandsalessoftware.com/success-co-review.html
 
 ## Sucuri (sucuri.net)
-- **Verified pricing:** (read 2026-10-27 on sucuri.net/website-security-platform/signup/, both tabs; the help-centre and terms pages were read on 2026-10-15; dollar amounts, the page does not name the currency) Su…
+- **Verified pricing:** (read 2026-12-23 on sucuri.net/website-security-platform/signup/, both tabs, every amount unchanged since 27 October 2026; the help-centre and terms pages were read on 2026-10-15; dollar am…
 - **Honest take:** Priced per site; cancelling takes a ticket; refund rules conflict.
 - **Best for:** site owners and small businesses who want a firewall in front of their site plus a security team that cleans up a hack for them, on WordPress or any other CMS and host
 - **Full review:** https://officesoftwaremarketplace.com/sucuri-review.html
@@ -4241,7 +4267,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (vendor answer, 23 October 2026; pricing page re-read 6 November 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing.
 - **Honest take:** No public prices; quote-based, no lock-in term (vendor, 24 Nov 2026).
 - **Best for:** startups and scale-ups in SaaS, fintech and eCommerce that want an outsourced, human-led support team, with or without AI, and can start with a seat-based or per-resolution engagement (the vendor says there is no lock-in term)
-- **Flags:** Per-seat pricing, Usage-metered
+- **Flags:** Hidden pricing, Per-seat pricing, Usage-metered
 - **Full review:** https://zerotouchsupport.com/supportyourapp-review.html
 
 ## Surfer (SurferSEO) (surferseo.com)
@@ -4266,7 +4292,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/surveymonkey-review.html
 
 ## SurveySparrow (surveysparrow.com)
-- **Verified pricing:** (re-read 26 November 2026 from a European server, so in euros; the dollar page was not re-read) On 26 November the yearly Starter and Business cards carry a SALE price: Starter €26 against …
+- **Verified pricing:** (re-read 26 November 2026 from a European server, so in euros; the dollar page was not re-read) On 24 December 2026 the yearly Starter and Business cards carry a SALE price: Starter €30 aga…
 - **Honest take:** The conversational-survey UX is the draw, but response limits on lower tiers and the 'contact sales' wall on advanced features (API, higher volume) make budgeting fiddly, and there's no true monthly billing.
 - **Best for:** teams that want engaging, conversational surveys and NPS with a polished respondent experience
 - **Flags:** Free tier
@@ -4294,8 +4320,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/switcher-studio-review.html
 
 ## SwitchStation (switchstation.sssflow.com)
-- **Verified pricing:** (read 2026-11-12 on switchstation.sssflow.com, US dollars) SwitchStation has three licence levels and no subscription.
-- **Honest take:** Mac rail for Claude Code and Codex sessions; free plan, one-time licences.
+- **Verified pricing:** (read 2026-12-24 on switchstation.sssflow.com, US dollars) SwitchStation has a free app, Rail, and a Workspace with a Free plan and one paid licence; there is no subscription.
+- **Honest take:** Mac rail for Claude Code and Codex sessions; Rail is free, Workspace has a one-time licence.
 - **Best for:** Mac users who run several Claude Code or Codex sessions at once and want to see which one is waiting for them, then jump to the right window in one click
 - **Flags:** Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/switchstation-review/
@@ -4548,10 +4574,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/trainerize-review.html
 
 ## Trainual (trainual.com)
-- **Verified pricing:** (re-read 2026-09-18 and again on 2026-10-05 on trainual.com/pricing) No prices at all.
-- **Honest take:** You cannot find out what it costs without booking a demo.
+- **Verified pricing:** (read 2026-12-23 on trainual.com/pricing) As of 23 Dec 2026, each suite (Training, Operations and Performance) starts at $5 per user a month, billed annually, with a $3,000 minimum annual c…
+- **Honest take:** The entry price is a commitment, not a seat price.
 - **Best for:** growing teams (roughly 10+ staff) that need to document SOPs and onboard new hires consistently instead of training by osmosis
-- **Flags:** Hidden pricing, Add-ons extra
+- **Flags:** Per-seat pricing, Add-ons extra, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/trainual-review.html
 
 ## Tresorit (tresorit.com)
@@ -4700,7 +4726,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Vanity Number (vanitynumber.com)
 - **Verified pricing:** (price re-verified 2026-12-02 on the vanitynumber.com home page: numbers from $99.99, the price bands, on-sale listings at $199.99 and $200, VIP listings at $2,000 to $3,000 and the 30% off…
-- **Honest take:** A one-time fee buys the number only; your carrier still bills the line, and refunds are not possible.
+- **Honest take:** A one-time fee buys the number only; your carrier still bills the line, and the sale is final once the number is delivered.
 - **Best for:** US and Canadian businesses that want a memorable local or toll-free number for advertising, vehicles or signage and keep it on the carrier they already use
 - **Full review:** https://zerotouchsupport.com/vanity-number-review.html
 
@@ -4855,8 +4881,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/weave-review.html
 
 ## WebCatalog (webcatalog.io)
-- **Verified pricing:** (re-read 25 September 2026 on webcatalog.io/en/pricing in a browser, both billing toggles, USD) Basic is free and no card is required: 2 desktop apps, 2 profiles and 1 space, with cloud syn…
-- **Honest take:** The free plan's 2-app limit is tight, and browser profiles and PWAs solve part of the same problem for free.
+- **Verified pricing:** (re-read 25 September 2026 on webcatalog.io/en/pricing in a browser, both billing toggles, USD) Basic is free and no card is required: unlimited apps, 2 profiles and 1 space (apps read 24 D…
+- **Honest take:** The free plan's limit of 2 profiles and 1 space is tight, and browser profiles and PWAs solve part of the same problem for free.
 - **Best for:** people juggling many web apps and multiple accounts per service who want them as clean, separate desktop apps with per-profile isolation
 - **Flags:** Per-seat pricing, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/webcatalog-review/
@@ -4890,8 +4916,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/wegic-review/
 
 ## WhatConverts (whatconverts.com)
-- **Verified pricing:** (re-verified 25 September 2026 and again 18 November 2026 on whatconverts.com/pricing) Two ladders behind one toggle, and the page opens on the single-account one.
-- **Honest take:** The meter is honest and only half of it is printed: every phone number, call minute, text, form, chat, appointment, email, event and transaction is charged against a monthly credit.
+- **Verified pricing:** (read 23 December 2026 on whatconverts.com/pricing) Two ladders behind one toggle, and the page opens on the single-account one.
+- **Honest take:** The meter is the other half of the price: every phone number, call minute, text, form, chat, appointment, email, event and transaction is charged against a monthly credit.
 - **Best for:** agencies and lead-gen businesses that want every lead (calls, forms, chats) attributed to its source and campaign without enterprise-suite prices
 - **Flags:** Usage-metered, Add-ons extra
 - **Full review:** https://marketingandsalessoftware.com/whatconverts-review.html
@@ -4944,8 +4970,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/wiz-email-app-review.html
 
 ## Wondershare PDFelement (pdf.wondershare.com)
-- **Verified pricing:** (re-read 2026-11-25 with the same sale prices; read 2026-11-18 in a browser on pdf.wondershare.com/store/windows-individuals.html, USD, Windows, individuals, single-platform tab, under a Bl…
-- **Honest take:** Black Friday sale prices; 50 AI uses and 3 eSign requests per paid plan.
+- **Verified pricing:** (read 2026-12-23 on pdf.wondershare.com/store/windows-individuals.html, USD, Windows, individuals, single-platform tab, under a Christmas Sale banner) All three prices are shown as a sale p…
+- **Honest take:** Christmas Sale prices; 50 AI uses and 3 eSign requests per paid plan.
 - **Best for:** individuals and small offices on Windows or Mac who want a full PDF editor with OCR, forms and conversion, and prefer a one-time licence over an Acrobat subscription
 - **Flags:** Add-ons extra
 - **Full review:** https://officesoftwaremarketplace.com/wondershare-pdfelement-review.html
@@ -4980,7 +5006,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-11-05 on wpforms.com/pricing) WPForms sells yearly licences for WordPress, by the number of sites.
 - **Honest take:** Intro prices renew at double; free version adds 3% payment fee.
 - **Best for:** WordPress site owners and small agencies that want a drag-and-drop form builder with templates, integrations and, on higher plans, payment forms
-- **Flags:** Renewal jump, Add-ons extra, Free tier
+- **Flags:** Renewal jump
 - **Full review:** https://officesoftwaremarketplace.com/wpforms-review.html
 
 ## WPLP (wplegalpages.com)
@@ -4995,7 +5021,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** It's powerful and scales to complex, cross-team portfolios, but that power brings a learning curve and a per-seat cost that climbs: small teams often find it heavier than they need next to a simpler board tool.
 - **Best for:** mid-to-large teams running complex, cross-functional projects that need robust reporting, workflows and resource management
 - **Flags:** Per-seat pricing, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/wrike-review/
+- **Full review:** https://officesoftwaremarketplace.com/wrike-review.html
 
 ## Xero (xero.com)
 - **Verified pricing:** (re-verified 2026-12-03 on xero.com/us/pricing-plans, every amount unchanged; earlier reading: re-verified 2026-10-09 in a browser render of their own US pricing page) The 1 October price i…
@@ -5040,10 +5066,9 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/zapier-review.html
 
 ## zastech (zastech.dev)
-- **Verified pricing:** (read 2026-11-15 on zastech.dev/pricing, US dollars) zastech sells small browser tools and developer APIs.
-- **Honest take:** Pay-once invoice, payout and document tools; free to try, from $15.
+- **Verified pricing:** (read 2026-12-23 on zastech.dev/pricing, US dollars) As of 23 Dec 2026, Invoice Maker, Proposal Builder, Expense Report Builder and Client Report Builder are free with a small zastech foote…
+- **Honest take:** Pay-once invoice, payout and document tools; free to try, from $9.
 - **Best for:** Online sellers, freelancers and small teams that want a single finished job done, such as an invoice or an Etsy payout breakdown, and prefer to pay once instead of per month
-- **Flags:** Free tier
 - **Full review:** https://officesoftwaremarketplace.com/zastech-review.html
 
 ## Zedonk (zedonk.co.uk)

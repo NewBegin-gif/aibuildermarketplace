@@ -17,7 +17,7 @@
   "from_price_usd_month": 15.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-18 on apps.shopify.com/cross-device-cart, USD, billed every 30 days) Dev and Staging free, on request. Standard $15 a month with a 5 day free trial. Shopify Plus $35 a month with a 5 day free trial.",
+  "notes": "(read 2026-12-18 on apps.shopify.com/cross-device-cart, USD, billed every 30 days) Dev and Staging free, on request. Standard $15 a month with a 5 day free trial, for stores on any Shopify plan except Plus. Stores on Shopify Plus pay $35 a month, also with a 5 day free trial.",
   "verified_at": "2026-12-18",
   "source_url": null,
   "schema_offer": {
@@ -65,25 +65,30 @@
     {
      "id": "standard",
      "name": "Standard",
-     "model": "per_unit",
+     "model": "flat",
+     "max_units": 1,
      "monthly": 15,
      "annual_status": "unknown",
-     "evidence": "Standard $15 a month with a 5 day free trial"
+     "evidence": "Standard $15 a month with a 5 day free trial, for stores on any Shopify plan except Plus"
     },
     {
-     "id": "shopify-plus",
+     "id": "plus",
      "name": "Shopify Plus",
-     "model": "per_unit",
+     "model": "flat",
+     "max_units": 1,
      "monthly": 35,
      "annual_status": "unknown",
-     "evidence": "Shopify Plus $35 a month with a 5 day free trial"
+     "evidence": "Stores on Shopify Plus pay $35 a month, also with a 5 day free trial"
     }
    ],
-   "notes": "Shopify app billed in USD every 30 days per store that installs it. The Shopify Plus plan is the tier for stores on Shopify Plus, so a store picks one of the two by its Shopify plan, not by size.",
-   "not_computable": [
-    "Dev and Staging stores are free on request; no amount applies."
+   "notes": [
+    "One Shopify app subscription per store, billed every 30 days; the plan follows the store's Shopify plan (Plus or not), not a choice.",
+    "Dev and Staging stores are free on request."
    ],
-   "rules_verified_at": "2026-12-20"
+   "not_computable": [
+    "Pricing for multiple stores is unconfirmed."
+   ],
+   "rules_verified_at": "2026-12-24"
   },
   "growth": {
    "annual": {
@@ -102,7 +107,7 @@
       "ranges": [],
       "per_plan": {
        "standard": "price_unknown_on_billing",
-       "shopify-plus": "price_unknown_on_billing"
+       "plus": "price_unknown_on_billing"
       }
      },
      {
@@ -113,8 +118,8 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": "price_unknown_on_billing",
-       "shopify-plus": "price_unknown_on_billing"
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      },
      {
@@ -125,8 +130,8 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": "price_unknown_on_billing",
-       "shopify-plus": "price_unknown_on_billing"
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      },
      {
@@ -137,8 +142,8 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": "price_unknown_on_billing",
-       "shopify-plus": "price_unknown_on_billing"
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      },
      {
@@ -149,15 +154,15 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": "price_unknown_on_billing",
-       "shopify-plus": "price_unknown_on_billing"
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      }
     ],
     "switch_points": [],
     "conflicts": [],
     "unknowns": [
-     "Dev and Staging stores are free on request; no amount applies."
+     "Pricing for multiple stores is unconfirmed."
     ]
    },
    "monthly": {
@@ -179,74 +184,71 @@
       "ranges": [],
       "per_plan": {
        "standard": 15.0,
-       "shopify-plus": 35.0
+       "plus": 35.0
       }
      },
      {
       "units": 2,
-      "cheapest_plan": "standard",
-      "cheapest_plan_name": "Standard",
-      "total_month": 30.0,
-      "billed": {
-       "amount": 30.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": 30.0,
-       "shopify-plus": 70.0
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      },
      {
       "units": 3,
-      "cheapest_plan": "standard",
-      "cheapest_plan_name": "Standard",
-      "total_month": 45.0,
-      "billed": {
-       "amount": 45.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": 45.0,
-       "shopify-plus": 105.0
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": "standard",
-      "cheapest_plan_name": "Standard",
-      "total_month": 75.0,
-      "billed": {
-       "amount": 75.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": 75.0,
-       "shopify-plus": 175.0
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": "standard",
-      "cheapest_plan_name": "Standard",
-      "total_month": 150.0,
-      "billed": {
-       "amount": 150.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "standard": 150.0,
-       "shopify-plus": 350.0
+       "standard": "not_eligible",
+       "plus": "not_eligible"
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "standard",
+      "to_plan": null,
+      "from_plan_name": "Standard",
+      "to_plan_name": null
+     }
+    ],
     "conflicts": [],
     "unknowns": [
-     "Dev and Staging stores are free on request; no amount applies."
+     "Pricing for multiple stores is unconfirmed."
     ]
    }
   }
@@ -320,7 +322,7 @@
   "method": [
    "Our AI assistant installed the app from the plain Shopify listing and ran the sync test in a browser, one attempt per step",
    "The sync test ran on the vendor's demo store, whose password is printed on the store itself, with a customer account that we created there",
-   "We kept a screenshot of each step; the review shows four"
+   "We kept a screenshot of each step"
   ],
   "claims": [],
   "exit_test": null,
@@ -429,7 +431,7 @@
   {
    "question_id": "ecto-persistent-cart-sync:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Dev and Staging stores are free on request; no amount applies. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Pricing for multiple stores is unconfirmed. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

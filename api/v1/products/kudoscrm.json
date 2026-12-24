@@ -17,8 +17,8 @@
   "from_price_usd_month": 9.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-20 on kudoscrm.com/pricing, US dollars per seat a month) KudosCRM is a CRM with helpdesk, invoicing and projects in one subscription. Free is $0. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly. Prices exclude tax. Every workspace starts with 14 days of Professional with no credit card required. Add-ons include Kudos AI Boost at $10 per seat a month and Calling at $15 per seat a month. On 19 November 2026 the page showed a Black Friday offer of 40% off the first year of Professional with the code BF40, ending on 1 December 2026. We have not paid for a plan.",
-  "verified_at": "2026-11-20",
+  "notes": "(read 2026-12-23 on kudoscrm.com/pricing, US dollars per seat a month) KudosCRM is a CRM with helpdesk, invoicing and projects in one subscription. Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline. Basic covers up to 25 seats. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly. Prices exclude tax. Every workspace starts with 14 days of Professional with no credit card required. Add-ons include Kudos AI Boost at $10 per seat a month. Calling is pay per use from a prepaid balance: phone numbers from $2 a month, call minutes per country, AI voice $0.15 a minute. On 19 November 2026 the page showed a Black Friday offer of 40% off the first year of Professional with the code BF40, ending on 1 December 2026. We have not paid for a plan.",
+  "verified_at": "2026-12-23",
   "source_url": "https://kudoscrm.com/pricing/",
   "schema_offer": {
    "price": 9.0,
@@ -44,20 +44,20 @@
   "price_history": null
  },
  "free_plan": true,
- "free_plan_evidence": "Free is $0.",
+ "free_plan_evidence": "Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline.",
  "cost_traps": [
   {
    "id": "per_seat",
    "label": "Per-seat pricing",
    "evidence": "Basic costs $9 per seat a month billed yearly or $12 monthly.",
-   "verified_at": "2026-11-20",
+   "verified_at": "2026-12-23",
    "source_url": "https://kudoscrm.com/pricing/"
   },
   {
    "id": "addons_extra",
    "label": "Key features are paid add-ons",
-   "evidence": "Add-ons include Kudos AI Boost at $10 per seat a month and Calling at $15 per seat a month.",
-   "verified_at": "2026-11-20",
+   "evidence": "Add-ons include Kudos AI Boost at $10 per seat a month.",
+   "verified_at": "2026-12-23",
    "source_url": "https://kudoscrm.com/pricing/"
   }
  ],
@@ -94,12 +94,20 @@
    "axis": "users",
    "plans": [
     {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 3,
+     "evidence": "Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline. Basic covers up to 25 seats. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly."
+    },
+    {
      "id": "basic",
      "name": "Basic",
      "model": "per_unit",
      "annual_month": 9,
      "monthly": 12,
-     "evidence": "Free is $0. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly."
+     "evidence": "Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline. Basic covers up to 25 seats. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly.",
+     "max_units": 25
     },
     {
      "id": "professional",
@@ -107,7 +115,7 @@
      "model": "per_unit",
      "annual_month": 24,
      "monthly": 29,
-     "evidence": "Free is $0. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly."
+     "evidence": "Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline. Basic covers up to 25 seats. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly."
     },
     {
      "id": "enterprise",
@@ -115,7 +123,7 @@
      "model": "per_unit",
      "annual_month": 49,
      "monthly": 59,
-     "evidence": "Free is $0. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly."
+     "evidence": "Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline. Basic covers up to 25 seats. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly."
     }
    ],
    "addons": [
@@ -125,15 +133,7 @@
      "per": "unit",
      "price_month": 10,
      "billing": "unspecified",
-     "evidence": "Add-ons include Kudos AI Boost at $10 per seat a month and Calling at $15 per seat a month."
-    },
-    {
-     "id": "calling",
-     "label": "Calling",
-     "per": "unit",
-     "price_month": 15,
-     "billing": "unspecified",
-     "evidence": "Add-ons include Kudos AI Boost at $10 per seat a month and Calling at $15 per seat a month."
+     "evidence": "Add-ons include Kudos AI Boost at $10 per seat a month."
     }
    ],
    "notes": [
@@ -141,10 +141,10 @@
     "Every workspace starts with 14 days of Professional with no credit card required."
    ],
    "not_computable": [
-    "A Free plan at $0 exists, but its seat and contact limits are not in the price notes, so it is left out of these totals.",
+    "Contact limits apply next to the seats: 1,000 on Free, 25,000 on Basic and 250,000 on Professional. Calling is pay per use and is left out.",
     "The BF40 Black Friday code (40% off the first year of Professional, ending 1 December 2026) is not applied."
    ],
-   "rules_verified_at": "2026-11-20"
+   "rules_verified_at": "2026-12-23"
   },
   "growth": {
    "annual": {
@@ -156,15 +156,16 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 9.0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
       "billed": {
-       "amount": 108.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
+       "free": 0.0,
        "basic": 9.0,
        "professional": 24.0,
        "enterprise": 49.0
@@ -172,15 +173,16 @@
      },
      {
       "units": 2,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 18.0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
       "billed": {
-       "amount": 216.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
+       "free": 0.0,
        "basic": 18.0,
        "professional": 48.0,
        "enterprise": 98.0
@@ -188,15 +190,16 @@
      },
      {
       "units": 3,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 27.0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
       "billed": {
-       "amount": 324.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
+       "free": 0.0,
        "basic": 27.0,
        "professional": 72.0,
        "enterprise": 147.0
@@ -213,6 +216,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 45.0,
        "professional": 120.0,
        "enterprise": 245.0
@@ -229,6 +233,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 90.0,
        "professional": 240.0,
        "enterprise": 490.0
@@ -245,6 +250,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 135.0,
        "professional": 360.0,
        "enterprise": 735.0
@@ -261,6 +267,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 180.0,
        "professional": 480.0,
        "enterprise": 980.0
@@ -277,6 +284,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 225.0,
        "professional": 600.0,
        "enterprise": 1225.0
@@ -284,41 +292,60 @@
      },
      {
       "units": 50,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 450.0,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 1200.0,
       "billed": {
-       "amount": 5400.0,
+       "amount": 14400.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "basic": 450.0,
+       "free": "not_eligible",
+       "basic": "not_eligible",
        "professional": 1200.0,
        "enterprise": 2450.0
       }
      },
      {
       "units": 100,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 900.0,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 2400.0,
       "billed": {
-       "amount": 10800.0,
+       "amount": 28800.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "basic": 900.0,
+       "free": "not_eligible",
+       "basic": "not_eligible",
        "professional": 2400.0,
        "enterprise": 4900.0
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "free",
+      "to_plan": "basic",
+      "from_plan_name": "Free",
+      "to_plan_name": "Basic"
+     },
+     {
+      "from_units": 25,
+      "to_units": 50,
+      "from_plan": "basic",
+      "to_plan": "professional",
+      "from_plan_name": "Basic",
+      "to_plan_name": "Professional"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
-     "A Free plan at $0 exists, but its seat and contact limits are not in the price notes, so it is left out of these totals.",
+     "Contact limits apply next to the seats: 1,000 on Free, 25,000 on Basic and 250,000 on Professional. Calling is pay per use and is left out.",
      "The BF40 Black Friday code (40% off the first year of Professional, ending 1 December 2026) is not applied."
     ]
    },
@@ -331,15 +358,16 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 12.0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
       "billed": {
-       "amount": 12.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
+       "free": 0.0,
        "basic": 12.0,
        "professional": 29.0,
        "enterprise": 59.0
@@ -347,15 +375,16 @@
      },
      {
       "units": 2,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 24.0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
       "billed": {
-       "amount": 24.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
+       "free": 0.0,
        "basic": 24.0,
        "professional": 58.0,
        "enterprise": 118.0
@@ -363,15 +392,16 @@
      },
      {
       "units": 3,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 36.0,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
       "billed": {
-       "amount": 36.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
+       "free": 0.0,
        "basic": 36.0,
        "professional": 87.0,
        "enterprise": 177.0
@@ -388,6 +418,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 60.0,
        "professional": 145.0,
        "enterprise": 295.0
@@ -404,6 +435,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 120.0,
        "professional": 290.0,
        "enterprise": 590.0
@@ -420,6 +452,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 180.0,
        "professional": 435.0,
        "enterprise": 885.0
@@ -436,6 +469,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 240.0,
        "professional": 580.0,
        "enterprise": 1180.0
@@ -452,6 +486,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "free": "not_eligible",
        "basic": 300.0,
        "professional": 725.0,
        "enterprise": 1475.0
@@ -459,41 +494,60 @@
      },
      {
       "units": 50,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 600.0,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 1450.0,
       "billed": {
-       "amount": 600.0,
+       "amount": 1450.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "basic": 600.0,
+       "free": "not_eligible",
+       "basic": "not_eligible",
        "professional": 1450.0,
        "enterprise": 2950.0
       }
      },
      {
       "units": 100,
-      "cheapest_plan": "basic",
-      "cheapest_plan_name": "Basic",
-      "total_month": 1200.0,
+      "cheapest_plan": "professional",
+      "cheapest_plan_name": "Professional",
+      "total_month": 2900.0,
       "billed": {
-       "amount": 1200.0,
+       "amount": 2900.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "basic": 1200.0,
+       "free": "not_eligible",
+       "basic": "not_eligible",
        "professional": 2900.0,
        "enterprise": 5900.0
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "free",
+      "to_plan": "basic",
+      "from_plan_name": "Free",
+      "to_plan_name": "Basic"
+     },
+     {
+      "from_units": 25,
+      "to_units": 50,
+      "from_plan": "basic",
+      "to_plan": "professional",
+      "from_plan_name": "Basic",
+      "to_plan_name": "Professional"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
-     "A Free plan at $0 exists, but its seat and contact limits are not in the price notes, so it is left out of these totals.",
+     "Contact limits apply next to the seats: 1,000 on Free, 25,000 on Basic and 250,000 on Professional. Calling is pay per use and is left out.",
      "The BF40 Black Friday code (40% off the first year of Professional, ending 1 December 2026) is not applied."
     ]
    }
@@ -562,7 +616,7 @@
   {
    "question_id": "kudoscrm:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: A Free plan at $0 exists, but its seat and contact limits are not in the price notes, so it is left out of these totals. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Contact limits apply next to the seats: 1,000 on Free, 25,000 on Basic and 250,000 on Professional. Calling is pay per use and is left out. Can you publish the price or the rule?",
    "status": "open"
   },
   {

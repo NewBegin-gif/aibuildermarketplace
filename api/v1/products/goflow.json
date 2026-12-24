@@ -17,7 +17,7 @@
   "from_price_usd_month": 499.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 23 Sep 2026 on goflow.com/pricing, the plan ladder having been restructured since 3 Sep; read again 23 Nov 2026 with every amount unchanged) Goflow Core is free forever at $0/mo with no credit card, capped at 500 orders a month (new orders then wait until the 1st of the next month or an upgrade), 3 users and 1,000 newly created listings, and limited to stores on Amazon, eBay, Shopify, TikTok and Walmart, QuickBooks Online only, with no API and no App Store. Paid subscriptions are priced by typical monthly order volume through a calculator on the page; its plan data lists $499 for 750 orders, $789 for 2,500, $1,149 for 5,000, $1,449 for 10,000 plus 100 wholesale, $2,249 for 25,000, $2,999 for 50,000 and $4,599 for 100,000, each with a wholesale-weighted twin at the same price that trades retail orders for wholesale ones ($1,149 buys 5,000 retail orders or 2,000 plus 100 wholesale). The $499 and $789 plans include no wholesale orders. Overage per additional order runs from $0.70 on the $499 plan through $0.50 and $0.30 down to $0.10, and from $8 down to $3 per wholesale order. On 3 September the page showed named tiers instead, Launch $499 (750 orders) and Scale $979 (5,000 orders plus wholesale); no $979 plan exists in the current data. Every paid plan is month-to-month, billed on the 1st, with no setup or implementation fees; Enterprise is shown as \"Let's talk\" and is the one 12-month commitment. EDI, SFTP and AS2 connections carry a one-time setup and testing fee of typically $500-1,300 per connection, and custom document or label design is billed hourly. Channel-fulfilled orders count at half weight. There is no free trial and no discount programme — the free Core plan is the trial (vendor mail, 12 Aug 2026). Re-read 23 November 2026 from the calculator's plan data: the same twelve plans and prices, and the wholesale allowance of the larger plans is now visible in the data as well ($1,449 includes 100 wholesale orders, $2,249 includes 200, $2,999 includes 300 and $4,599 includes 500). The comparison table now credits a subscription with 2,100+ integrations against Core's five marketplaces, and the FAQ adds that payment is by credit card or ACH in USD and that a change or cancellation must be notified at least one business day before the next cycle.",
+  "notes": "(re-verified 23 Sep 2026 on goflow.com/pricing, the plan ladder having been restructured since 3 Sep; read again 23 Nov 2026 with every amount unchanged) Goflow Core is free forever at $0/mo with no credit card, capped at 500 orders a month (new orders then wait until the 1st of the next month or an upgrade), 3 users and 1,000 newly created listings, and limited to stores on Amazon, eBay, Shopify, TikTok and Walmart, QuickBooks Online only, with no API and no App Store. Paid subscriptions are priced by typical monthly order volume through a calculator on the page; its plan data lists $499 for 750 orders, $789 for 2,500, $1,149 for 5,000, $1,449 for 10,000 plus 100 wholesale, $2,249 for 25,000, $2,999 for 50,000 and $4,599 for 100,000, each with a wholesale-weighted twin at the same price that trades retail orders for wholesale ones ($1,149 buys 5,000 retail orders or 2,000 plus 100 wholesale). The $499 and $789 plans include no wholesale orders. Overage per additional order runs from $0.70 on the $499 plan through $0.50 and $0.30 down to $0.10, and from $8 down to $3 per wholesale order. On 3 September the page showed named tiers instead, Launch $499 (750 orders) and Scale $979 (5,000 orders plus wholesale); no $979 plan exists in the current data. Every paid plan is month-to-month, billed on the 1st, with no setup or implementation fees; Enterprise is shown as \"Let's talk\" and is the one 12-month commitment. EDI, SFTP and AS2 connections carry a one-time setup and testing fee of typically $500-1,300 per connection, and custom document or label design is billed hourly. Channel-fulfilled orders count at half weight. Retail overage is $0.70 an order on the $499 plan, $0.50 on $789 and $0.30 on $1,149. There is no free trial and no discount programme — the free Core plan is the trial (vendor mail, 12 Aug 2026). Re-read 23 November 2026 from the calculator's plan data: the same twelve plans and prices, and the wholesale allowance of the larger plans is now visible in the data as well ($1,449 includes 100 wholesale orders, $2,249 includes 200, $2,999 includes 300 and $4,599 includes 500). The comparison table now credits a subscription with 2,100+ integrations against Core's five marketplaces, and the FAQ adds that payment is by credit card or ACH in USD and that a change or cancellation must be notified at least one business day before the next cycle.",
   "verified_at": "2026-11-23",
   "source_url": "https://goflow.com/pricing",
   "schema_offer": {
@@ -88,15 +88,18 @@
      "rungs": [
       {
        "units": 750,
-       "monthly": 499
+       "monthly": 499,
+       "overage_monthly": 0.7
       },
       {
        "units": 2500,
-       "monthly": 789
+       "monthly": 789,
+       "overage_monthly": 0.5
       },
       {
        "units": 5000,
-       "monthly": 1149
+       "monthly": 1149,
+       "overage_monthly": 0.3
       },
       {
        "units": 10000,
@@ -126,14 +129,19 @@
    ],
    "notes": [
     "Every paid plan is month-to-month; the $499 and $789 plans include no wholesale orders.",
-    "Channel-fulfilled orders count at half weight."
+    "Channel-fulfilled orders count at half weight.",
+    "Below the next plan's order count the table uses the cheaper of upgrading or paying overage: 1,000 orders is the $499 plan plus 250 orders at $0.70."
    ],
    "not_computable": [
-    "Overage per additional order ($0.70 down to $0.10, wholesale $8 down to $3) depends on the plan and is not modelled.",
+    "Wholesale overage ($8 down to $3 an order) and the retail overage above the $1,149 plan are not modelled.",
     "EDI, SFTP and AS2 setup fees (typically $500-1,300 per connection) and hourly custom design work.",
     "Wholesale-weighted twin plans that trade retail orders for wholesale ones."
    ],
-   "rules_verified_at": "2026-11-23"
+   "rules_verified_at": "2026-11-23",
+   "overage": {
+    "monthly_per_unit": 0.7,
+    "evidence": "Retail overage is $0.70 an order on the $499 plan, $0.50 on $789 and $0.30 on $1,149."
+   }
   },
   "growth": {
    "annual": {
@@ -295,7 +303,7 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Overage per additional order ($0.70 down to $0.10, wholesale $8 down to $3) depends on the plan and is not modelled.",
+     "Wholesale overage ($8 down to $3 an order) and the retail overage above the $1,149 plan are not modelled.",
      "EDI, SFTP and AS2 setup fees (typically $500-1,300 per connection) and hourly custom design work.",
      "Wholesale-weighted twin plans that trade retail orders for wholesale ones."
     ],
@@ -396,15 +404,15 @@
       "units": 1000,
       "cheapest_plan": "paid",
       "cheapest_plan_name": "Paid (order-volume plans)",
-      "total_month": 789.0,
+      "total_month": 674.0,
       "billed": {
-       "amount": 789.0,
+       "amount": 674.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "core": "not_eligible",
-       "paid": 789.0,
+       "paid": 674.0,
        "enterprise": "quote"
       }
      },
@@ -501,7 +509,7 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Overage per additional order ($0.70 down to $0.10, wholesale $8 down to $3) depends on the plan and is not modelled.",
+     "Wholesale overage ($8 down to $3 an order) and the retail overage above the $1,149 plan are not modelled.",
      "EDI, SFTP and AS2 setup fees (typically $500-1,300 per connection) and hourly custom design work.",
      "Wholesale-weighted twin plans that trade retail orders for wholesale ones."
     ],
@@ -787,7 +795,7 @@
   {
    "question_id": "goflow:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Overage per additional order ($0.70 down to $0.10, wholesale $8 down to $3) depends on the plan and is not modelled. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Wholesale overage ($8 down to $3 an order) and the retail overage above the $1,149 plan are not modelled. Can you publish the price or the rule?",
    "status": "open"
   },
   {

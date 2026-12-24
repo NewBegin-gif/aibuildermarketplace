@@ -84,15 +84,340 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "pod",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "secure-cloud-pod",
+     "name": "Secure Cloud pods (billed per hour of use)",
+     "model": "flat",
+     "monthly": 0,
+     "evidence": "Secure Cloud pods range from $0.27/hr for RTX A5000 to $9.29/hr for B300"
+    }
+   ],
+   "usage": [
+    {
+     "id": "b300-pod-hours",
+     "label": "B300 Secure Cloud pod, hours",
+     "unit": "hour",
+     "price": 9.29,
+     "evidence": "On 22 December 2026 the Secure Cloud pod rates read B300 $9.29, B200 $8.99, H200 $5.29 and H100 SXM $4.39 an hour"
+    },
+    {
+     "id": "b200-pod-hours",
+     "label": "B200 Secure Cloud pod, hours",
+     "unit": "hour",
+     "price": 8.99,
+     "evidence": "On 22 December 2026 the Secure Cloud pod rates read B300 $9.29, B200 $8.99, H200 $5.29 and H100 SXM $4.39 an hour"
+    },
+    {
+     "id": "h200-pod-hours",
+     "label": "H200 Secure Cloud pod, hours",
+     "unit": "hour",
+     "price": 5.29,
+     "evidence": "On 22 December 2026 the Secure Cloud pod rates read B300 $9.29, B200 $8.99, H200 $5.29 and H100 SXM $4.39 an hour"
+    },
+    {
+     "id": "h100-sxm-pod-hours",
+     "label": "H100 SXM Secure Cloud pod, hours",
+     "unit": "hour",
+     "price": 4.39,
+     "evidence": "On 22 December 2026 the Secure Cloud pod rates read B300 $9.29, B200 $8.99, H200 $5.29 and H100 SXM $4.39 an hour"
+    }
+   ],
+   "not_computable": [
+    "Serverless workers, clusters and storage are billed separately and are not in this rule; see runpod.io/pricing."
+   ],
+   "rules_verified_at": "2026-12-23"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "runpod",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "pod",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Serverless workers, clusters and storage are billed separately and are not in this rule; see runpod.io/pricing."
+    ]
+   },
+   "monthly": {
+    "product_id": "runpod",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "pod",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "secure-cloud-pod",
+      "cheapest_plan_name": "Secure Cloud pods (billed per hour of use)",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "secure-cloud-pod": 0.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Serverless workers, clusters and storage are billed separately and are not in this rule; see runpod.io/pricing."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -122,9 +447,9 @@
    "status": "open"
   },
   {
-   "question_id": "runpod:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "runpod:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Serverless workers, clusters and storage are billed separately and are not in this rule; see runpod.io/pricing. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

@@ -12,23 +12,16 @@
  "honest_knock": "Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus. And it's specialized for Meta/TikTok ad creative research and generation, so it's a performance-marketing tool, not a general design suite. Its edge is competitor ad intelligence plus creative generation in one place; if you only need one of those, a cheaper single-purpose tool may fit.",
  "pricing": {
   "status": "public",
-  "entry_price": "$129",
-  "entry_price_terms": "a month billed annually for 5 seats and 6,000 monthly credits",
-  "from_price_usd_month": 129.0,
+  "entry_price": "$39",
+  "entry_price_terms": "a month billed annually for one seat; team plans from $129",
+  "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "Read 9 December 2026 on https://www.tryatria.com/pricing. Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo. Enterprise is custom. Extra seats are $20 each a month on Core, Plus and Business. The cards cross out $219, $549 and $1,549 and show annual savings of $1,080, $2,472 and $7,080 against those figures. They gave no expiry. The monthly cards read on 9 December 2026 showed Core $159, Plus $429 and Business $1,199. Core includes 5 seats, 6,000 monthly credits at entry, 50 brands, 5 ad accounts, a $500K monthly ad-spend limit, 5GB of storage, 3 brand profiles, 600 MCP calls and 1,200 REST API calls a month. Plus includes 8 seats, 10,000 monthly credits at entry, 100 brands with AI insights, 10 ad accounts, a $1M monthly ad-spend limit, 1TB of storage, 8 brand profiles and unlimited MCP and REST API calls. Business includes 15 seats, 25,000 monthly credits at entry, 200 brands, unlimited ad accounts and ad spend, 5TB of storage, custom metrics and guest access. Core has choices of 6,000, 16,000 and 26,000 monthly credits. Plus offers 10,000, 25,000 and 40,000. Business offers 25,000, 50,000 and 75,000. For one creator, Maker Starter shows $19 a month billed annually with 1,500 monthly credits and 1GB of storage. Maker Pro starts at $39 a month billed annually with 4,000 monthly credits and 3GB of storage. Both list 100 MCP and 100 REST API calls a month.",
-  "verified_at": "2026-12-09",
+  "notes": "Read 9 December 2026 on https://www.tryatria.com/pricing; the annual cards were read again on 23 December 2026 and the team prices were unchanged. Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo. Enterprise is custom. Extra seats are $20 each a month on Core, Plus and Business. The cards cross out $219, $549 and $1,549 and show annual savings of $1,080, $2,472 and $7,080 against those figures. They gave no expiry. The monthly cards read on 9 December 2026 showed Core $159, Plus $429 and Business $1,199. Core includes 5 seats, 6,000 monthly credits at entry, 50 brands, 5 ad accounts, a $500K monthly ad-spend limit, 5GB of storage, 3 brand profiles, 600 MCP calls and 1,200 REST API calls a month. Plus includes 8 seats, 10,000 monthly credits at entry, 100 brands with AI insights, 10 ad accounts, a $1M monthly ad-spend limit, 1TB of storage, 8 brand profiles and unlimited MCP and REST API calls. Business includes 15 seats, 25,000 monthly credits at entry, 200 brands, unlimited ad accounts and ad spend, 5TB of storage, custom metrics and guest access. Core has choices of 6,000, 16,000 and 26,000 monthly credits. Plus offers 10,000, 25,000 and 40,000. Business offers 25,000, 50,000 and 75,000. For one creator there is now one plan, read 23 December 2026: Maker $39/mo billed annually with one seat, 4,000 monthly credits, 3GB of storage and 100 MCP and 100 REST API calls a month. Until December that plan was called Maker Pro, and a cheaper Maker Starter plan has since left the page.",
+  "verified_at": "2026-12-23",
   "source_url": "https://www.tryatria.com/pricing",
   "schema_offer": null,
   "source_quotes": [
-   {
-    "field": "price",
-    "plan": "Maker Starter",
-    "quote": "$19 per month Billed annually",
-    "source_url": "https://www.tryatria.com/pricing",
-    "read_on": "2026-12-07"
-   },
    {
     "field": "price",
     "plan": "Maker Pro",
@@ -52,7 +45,7 @@
    "id": "usage_metered",
    "label": "Usage-metered",
    "evidence": "Core includes 5 seats, 6,000 monthly credits at entry, 50 brands, 5 ad accounts, a $500K monthly ad-spend limit, 5GB of storage, 3 brand profiles, 600 MCP calls and 1,200 REST API calls a month.",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-23",
    "source_url": "https://www.tryatria.com/pricing"
   }
  ],
@@ -89,28 +82,48 @@
    "axis": "users",
    "plans": [
     {
+     "id": "maker",
+     "name": "Maker",
+     "model": "flat",
+     "max_units": 1,
+     "annual_month": 39,
+     "evidence": "Maker $39/mo billed annually"
+    },
+    {
      "id": "core",
      "name": "Core",
      "model": "flat",
-     "max_units": 5,
      "annual_month": 129,
-     "evidence": "Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo"
+     "evidence": "Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo",
+     "included_units": 5,
+     "extra_unit": {
+      "annual_month": 20,
+      "monthly_status": "unknown"
+     }
     },
     {
      "id": "plus",
      "name": "Plus",
      "model": "flat",
-     "max_units": 8,
      "annual_month": 343,
-     "evidence": "Plus $343/mo"
+     "evidence": "Plus $343/mo",
+     "included_units": 8,
+     "extra_unit": {
+      "annual_month": 20,
+      "monthly_status": "unknown"
+     }
     },
     {
      "id": "business",
      "name": "Business",
      "model": "flat",
-     "max_units": 15,
      "annual_month": 959,
-     "evidence": "Business $959/mo"
+     "evidence": "Business $959/mo",
+     "included_units": 15,
+     "extra_unit": {
+      "annual_month": 20,
+      "monthly_status": "unknown"
+     }
     },
     {
      "id": "enterprise",
@@ -120,14 +133,15 @@
     }
    ],
    "not_computable": [
-    "Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats.",
     "The rule uses the entry credit allowances. Core starts at 6,000 monthly credits. The higher allowances have their own prices."
    ],
    "notes": [
     "Annual-billing cards read on 9 December 2026. Atria showed discounts on the team plans without an expiry date. The monthly-billing figures were last checked on 29 November.",
-    "The one-seat Maker subscriptions are separate from these team plans."
+    "Maker is for one seat and cannot add seats.",
+    "Core includes 5 seats, Plus 8 and Business 15; each extra seat adds $20 a month."
    ],
-   "rules_verified_at": "2026-12-09"
+   "rules_verified_at": "2026-12-23",
+   "extra_evidence": "Extra seats are $20 each a month on Core, Plus and Business"
   },
   "growth": {
    "annual": {
@@ -139,15 +153,16 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "core",
-      "cheapest_plan_name": "Core",
-      "total_month": 129.0,
+      "cheapest_plan": "maker",
+      "cheapest_plan_name": "Maker",
+      "total_month": 39.0,
       "billed": {
-       "amount": 1548.0,
+       "amount": 468.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
+       "maker": 39.0,
        "core": 129.0,
        "plus": 343.0,
        "business": 959.0,
@@ -165,6 +180,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "maker": "not_eligible",
        "core": 129.0,
        "plus": 343.0,
        "business": 959.0,
@@ -182,6 +198,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "maker": "not_eligible",
        "core": 129.0,
        "plus": 343.0,
        "business": 959.0,
@@ -199,6 +216,7 @@
       },
       "ranges": [],
       "per_plan": {
+       "maker": "not_eligible",
        "core": 129.0,
        "plus": 343.0,
        "business": 959.0,
@@ -207,116 +225,125 @@
      },
      {
       "units": 10,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 959.0,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 229.0,
       "billed": {
-       "amount": 11508.0,
+       "amount": 2748.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
+       "maker": "not_eligible",
+       "core": 229.0,
+       "plus": 383.0,
        "business": 959.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 15,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 959.0,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 329.0,
       "billed": {
-       "amount": 11508.0,
+       "amount": 3948.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
+       "maker": "not_eligible",
+       "core": 329.0,
+       "plus": 483.0,
        "business": 959.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 429.0,
+      "billed": {
+       "amount": 5148.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": 429.0,
+       "plus": 583.0,
+       "business": 1059.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 529.0,
+      "billed": {
+       "amount": 6348.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": 529.0,
+       "plus": 683.0,
+       "business": 1159.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 1029.0,
+      "billed": {
+       "amount": 12348.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": 1029.0,
+       "plus": 1183.0,
+       "business": 1659.0,
        "enterprise": "quote"
       }
      },
      {
       "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 2029.0,
+      "billed": {
+       "amount": 24348.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": 2029.0,
+       "plus": 2183.0,
+       "business": 2659.0,
        "enterprise": "quote"
       }
      }
     ],
     "switch_points": [
      {
-      "from_units": 5,
-      "to_units": 10,
-      "from_plan": "core",
-      "to_plan": "business",
-      "from_plan_name": "Core",
-      "to_plan_name": "Business"
-     },
-     {
-      "from_units": 15,
-      "to_units": 20,
-      "from_plan": "business",
-      "to_plan": null,
-      "from_plan_name": "Business",
-      "to_plan_name": null
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "maker",
+      "to_plan": "core",
+      "from_plan_name": "Maker",
+      "to_plan_name": "Core"
      }
     ],
     "conflicts": [],
     "unknowns": [
-     "Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats.",
      "The rule uses the entry credit allowances. Core starts at 6,000 monthly credits. The higher allowances have their own prices."
     ],
     "measured": [
@@ -356,6 +383,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
+       "maker": "price_unknown_on_billing",
        "core": "price_unknown_on_billing",
        "plus": "price_unknown_on_billing",
        "business": "price_unknown_on_billing",
@@ -370,6 +398,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
+       "maker": "not_eligible",
        "core": "price_unknown_on_billing",
        "plus": "price_unknown_on_billing",
        "business": "price_unknown_on_billing",
@@ -384,6 +413,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
+       "maker": "not_eligible",
        "core": "price_unknown_on_billing",
        "plus": "price_unknown_on_billing",
        "business": "price_unknown_on_billing",
@@ -398,6 +428,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
+       "maker": "not_eligible",
        "core": "price_unknown_on_billing",
        "plus": "price_unknown_on_billing",
        "business": "price_unknown_on_billing",
@@ -412,8 +443,9 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
+       "maker": "not_eligible",
+       "core": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
        "business": "price_unknown_on_billing",
        "enterprise": "quote"
       }
@@ -426,8 +458,9 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
+       "maker": "not_eligible",
+       "core": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
        "business": "price_unknown_on_billing",
        "enterprise": "quote"
       }
@@ -440,9 +473,10 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
@@ -454,9 +488,10 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
@@ -468,9 +503,10 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      },
@@ -482,9 +518,10 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "core": "not_eligible",
-       "plus": "not_eligible",
-       "business": "not_eligible",
+       "maker": "not_eligible",
+       "core": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing",
+       "business": "price_unknown_on_billing",
        "enterprise": "quote"
       }
      }
@@ -492,7 +529,6 @@
     "switch_points": [],
     "conflicts": [],
     "unknowns": [
-     "Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats.",
      "The rule uses the entry credit allowances. Core starts at 6,000 monthly credits. The higher allowances have their own prices."
     ],
     "measured": [
@@ -624,7 +660,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-23T02:18:02.918940Z",
+   "observed_at": "2026-12-24T02:18:02.340693Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 1,
@@ -763,7 +799,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-23",
+    "observed_on": "2026-12-24",
     "evidence_url": null
    }
   }
@@ -777,7 +813,7 @@
     "product_id": "atria",
     "run_date": "2026-10-23",
     "session_type": "hands_on",
-    "what": "Tested by our team on 23 October 2026 on a new Free account, without connecting an ad account, without the browser extension and without a card: we created the account and our AI assistant ran the test in our browser. We set up a made-up brand and product (a teal mug, with our own product image and a fixed headline), generated one batch of image ads and downloaded one.",
+    "what": "Our AI assistant ran this test on 23 October 2026 on a new Free account, without connecting an ad account, without the browser extension and without a card, in an account we created, in our browser. We set up a made-up brand and product (a teal mug, with our own product image and a fixed headline), generated one batch of image ads and downloaded one.",
     "findings": [
      "Atria shows the cost before you generate: hovering over the button said 'Use 144 credits to generate 4 variants', and the number of variants cannot go below 4 per reference. After about half a minute the balance went from 1,250 to 1,106, exactly 144.",
      "All four images used our headline word for word ('Your morning, one teal mug.') and showed a teal mug on a white or light background, in the shape of our own product image.",
@@ -881,12 +917,6 @@
   {
    "question_id": "atria:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Extra seats at $20 each a month on Core, Plus and Business are not added in; the rule caps each plan at its included seats. Can you publish the price or the rule?",
-   "status": "open"
-  },
-  {
-   "question_id": "atria:pricing_gap_2",
-   "key": "pricing_gap_2",
    "question": "Our price check could not put a number on this part of the cost: The rule uses the entry credit allowances. Core starts at 6,000 monthly credits. The higher allowances have their own prices. Can you publish the price or the rule?",
    "status": "open"
   }

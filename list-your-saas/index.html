@@ -467,6 +467,8 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
    <label><input type="radio" name="plan" value="basic">Basic<span>$25</span></label>
    <label><input type="radio" name="plan" value="free">Free<span>$0</span></label>
   </div></fieldset>
+  <style>.vf-video{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:4px 0 10px}.vf-video[hidden]{display:none}.vf-video input{width:auto;margin:4px 0 0;flex:none}</style>
+  <label class="vf-video" hidden><input type="checkbox" name="video_150"><span>Add a longer video, 8 to 12 minutes (+$150). We send a separate PayPal invoice for it after we confirm; your $100 payment below stays the same.</span></label>
   <label class="v" for="lys-name">Product name</label><input class="f" id="lys-name" name="name" type="text" maxlength="60" required>
   <label class="v" for="lys-url">Website</label><input class="f" id="lys-url" name="url" type="url" maxlength="200" required placeholder="https://">
   <label class="v" for="lys-email">Email <small>(we never publish it)</small></label><input class="f" id="lys-email" name="email" type="email" autocomplete="email" maxlength="80" required>
@@ -491,7 +493,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   <div class="k"><h3>Longer video, $150.</h3></div>
   <div class="r">
    <p>8 to 12 minutes in which we really use your product, step by step. On our YouTube channel, ready to embed on your own site. Add it to Founding partner or order it on its own.</p>
-   <a class="btn" href="mailto:daniel@aibuildermarketplace.com?subject=Longer%20video%2C%20%24150">Order a longer video ($150)</a>
+   <a class="btn" href="/sponsorship/?dienst=video&amp;src=lys#order-service">Order a longer video ($150)</a>
    <p class="niet">Marked as sponsored, like every paid video on YouTube. We send you our current YouTube numbers before you order.</p>
   </div>
  </div>
@@ -733,6 +735,8 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     var au = !!(f.addon_audit && f.addon_audit.checked);
     var fr = (p === 'free');
     document.body.classList.toggle('vp-free', fr);
+    // 25 dec 2026 (video-150-formulier-2812): langere video alleen bij Founding, op factuur
+    var vv = f.querySelector('.vf-video'); if(vv){ vv.hidden = (p !== 'partner'); if(p !== 'partner') f.video_150.checked = false; }
     // beschrijving en categorie alleen bij de gratis listing; uitgeschakeld = geen onzichtbare veldfout
     f.desc.disabled = !fr; f.desc.required = fr; f.category.disabled = !fr; f.category.required = fr;
     btn.textContent = !p ? 'Choose a plan first'
@@ -804,7 +808,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       body: JSON.stringify({website:f.website.value, name:f.name.value, tagline:'', category:f.category.value,
         desc:(fr ? f.desc.value : ''), price_from:'', url:f.url.value, logo_url:'', shot_urls:[], demo_url:'', email:f.email.value,
         coupon_code:'', coupon_deal:'',
-        plan:p, addons:[], paid_review:(p === 'partner' ? 'later' : ''),
+        plan:p, addons:[], paid_review:(p === 'partner' ? 'later' : ''), video_150:(p === 'partner' && !!(f.video_150 && f.video_150.checked)),
         bron:window.__vfBron||'', claim_slug:window.__vfClaim||''})})
     .then(function(r){return r.json();})
     .then(function(d){

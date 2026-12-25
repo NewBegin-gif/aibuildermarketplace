@@ -287,7 +287,23 @@ body.vp{background:#FFFEFA}
 .lv .diensten .pk .meerinfo ul{margin:0 0 14px}
 .lv .vragen details{scroll-margin-top:calc(var(--nav) + 20px)}
 </style>
-</head><body class="vp">
+<style id="dsb-css">/* 25 dec 2026: bestelformulier diensten op factuur */
+#order-service .dsb-intro{max-width:680px;color:var(--ink2)}
+#order-service .dsb-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:18px}
+#order-service .dienstform{margin:0}
+#order-service fieldset{border:0;margin:0 0 6px;padding:0;display:grid;gap:8px}
+#order-service legend{font-weight:600;font-size:.95rem;margin-bottom:6px;padding:0}
+#order-service .dsb-optie{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid #C9CDC3;border-radius:8px;background:#fff;font-weight:400;cursor:pointer;margin:0}
+#order-service .dsb-optie:has(input:checked){border-color:var(--ink,#1d1d1b);box-shadow:0 0 0 1px var(--ink,#1d1d1b)}
+#order-service .dsb-optie input{width:auto;margin:3px 0 0;flex:none}
+#order-service .dsb-optie b{white-space:nowrap}
+#order-service .dsb-optie span{display:flex;justify-content:space-between;gap:10px;width:100%}
+#order-service .dsb-short{display:flex;gap:10px;align-items:center;font-weight:400}
+#order-service .dsb-short input{width:auto;margin:0}
+#order-service .dsb-totaal{margin:10px 0 0}
+#order-service .dienst-msg{font-weight:600}
+@media(max-width:900px){#order-service .dsb-grid{grid-template-columns:minmax(0,1fr)}}
+</style></head><body class="vp">
 <nav class="snav" id="nav" aria-label="Main"><style>
 :root{--snav-h:56px}
 nav.snav{display:block;position:sticky;top:0;left:auto;right:auto;z-index:1000;margin:0;padding:0;height:auto;border:0;width:auto;
@@ -396,9 +412,9 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       <li>Client report after 30 days and every quarter</li>
     </ul><p class="fijn">Your paid review appears only on your own marketplace listing page. It is never added to our editorial reviews, best-of lists, comparisons or scores.</p><p class="fijn">After purchase you are free to share and link to your listing, review and video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored or paid-review label stays on our pages.</p>
     <p class="fijn"><a href="https://www.youtube.com/watch?v=TcfFrGMv_NM" target="_blank" rel="noopener">See the style: our PrintSage review (2:37, not sponsored)</a>. A regular review on our YouTube channel with an AI voice-over. Nobody paid for it; it shows the format of the short Founding video.</p></details></article>
-  <article class="pk" id="video"><h3>Longer video</h3><p class="prijs"><b>$150</b>8 to 12 minutes</p><p class="zin">We really use your product, step by step. Yours to embed and share.</p><ul><li>A hands-on test on our YouTube channel</li><li>Labelled &ldquo;Sponsored&rdquo;</li><li>With Founding partner or on its own</li><li>Published within 10 business days after we have your payment, details and access</li></ul><a class="btn o" href="mailto:daniel@aibuildermarketplace.com?subject=Longer%20video%2C%20%24150">Order a longer video ($150)</a><details class="meerinfo"><summary>Details</summary><p>8 to 12 minutes: a real hands-on test of your product, on our YouTube channel. You can add it to Founding partner or order it on its own. It is published within 10 business days after we have your payment, details and working access to your product. It is labelled &ldquo;Sponsored&rdquo; on screen, and YouTube&rsquo;s paid promotion box is ticked. The video appears only on your own listing page and on our channel. It never appears in our editorial reviews or comparisons. Before you order, we send you our current YouTube numbers with the date. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p></details></article>
-  <article class="pk" id="segment"><h3>A spot in one of our regular videos</h3><p class="prijs"><b>$99</b>per video</p><p class="zin">A short segment about your product at the start or end of a video. Add a Short for $29.</p><ul><li>Marked as paid promotion</li><li>Published within 15 business days after we have your payment and details</li><li>Never in a video about a direct competitor</li></ul><a class="btn o" href="mailto:daniel@aibuildermarketplace.com?subject=Sponsored%20segment%20in%20a%20video%2C%20%2499">Ask for a spot</a><details class="meerinfo"><summary>Details</summary><p><strong>$99 per video</strong> (+$29 for a Short). A short segment about your product at the start or end of one of our regular videos. It is marked as paid promotion, with YouTube&rsquo;s label and on screen, and it changes nothing in what the video says about the tool we test. We never place it in a video about a direct competitor of yours. No link is required, and we promise no views; we send our real YouTube numbers on request. You pay in advance by PayPal invoice, and the segment is published within 15 business days after we have your payment and details. Before it goes live you can point out factual errors in your segment. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p></details></article>
-  <article class="pk" id="ad-rights"><h3>Run your video as an ad</h3><p class="prijs"><b>$99</b>per 30 days</p><p class="zin">Use the video we made in your own Google Ads campaign, with its statistics.</p><ul><li>For a video entirely about your product</li><li>Your ad budget goes straight to Google</li><li>Access code within 2 business days after we have your payment and details</li><li>Access stops after 30 days</li></ul><a class="btn o" href="mailto:daniel@aibuildermarketplace.com?subject=Ad%20rights%20%28Brand%20Partner%20Access%29%20for%20my%20sponsored%20video">Ask for ad rights</a><details class="meerinfo"><summary>Details</summary><p>Run the sponsored video we made about your product as an ad from your own Google Ads account, with YouTube&rsquo;s Brand Partner Access. We send you an access code for that video. Your Google Ads account then sees the video&rsquo;s statistics and can promote it as an ad, with your own media budget. The $99 covers 30 days of access. The ad budget is yours and goes straight to Google.</p>
+  <article class="pk" id="video"><h3>Longer video</h3><p class="prijs"><b>$150</b>8 to 12 minutes</p><p class="zin">We really use your product, step by step. Yours to embed and share.</p><ul><li>A hands-on test on our YouTube channel</li><li>Labelled &ldquo;Sponsored&rdquo;</li><li>With Founding partner or on its own</li><li>Published within 10 business days after we have your payment, details and access</li></ul><a class="btn o" href="#order-service" data-dsb="video">Order a longer video ($150)</a><details class="meerinfo"><summary>Details</summary><p>8 to 12 minutes: a real hands-on test of your product, on our YouTube channel. You can add it to Founding partner or order it on its own. It is published within 10 business days after we have your payment, details and working access to your product. It is labelled &ldquo;Sponsored&rdquo; on screen, and YouTube&rsquo;s paid promotion box is ticked. The video appears only on your own listing page and on our channel. It never appears in our editorial reviews or comparisons. Before you order, we send you our current YouTube numbers with the date. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p></details></article>
+  <article class="pk" id="segment"><h3>A spot in one of our regular videos</h3><p class="prijs"><b>$99</b>per video</p><p class="zin">A short segment about your product at the start or end of a video. Add a Short for $29.</p><ul><li>Marked as paid promotion</li><li>Published within 15 business days after we have your payment and details</li><li>Never in a video about a direct competitor</li></ul><a class="btn o" href="#order-service" data-dsb="segment">Order a spot ($99)</a><details class="meerinfo"><summary>Details</summary><p><strong>$99 per video</strong> (+$29 for a Short). A short segment about your product at the start or end of one of our regular videos. It is marked as paid promotion, with YouTube&rsquo;s label and on screen, and it changes nothing in what the video says about the tool we test. We never place it in a video about a direct competitor of yours. No link is required, and we promise no views; we send our real YouTube numbers on request. You pay in advance by PayPal invoice, and the segment is published within 15 business days after we have your payment and details. Before it goes live you can point out factual errors in your segment. After purchase you are free to share and link to the video anywhere (no permission needed, no extra cost): your website, newsletter, social media or sales material. You may also embed the YouTube video. The Sponsored label stays on our pages.</p></details></article>
+  <article class="pk" id="ad-rights"><h3>Run your video as an ad</h3><p class="prijs"><b>$99</b>per 30 days</p><p class="zin">Use the video we made in your own Google Ads campaign, with its statistics.</p><ul><li>For a video entirely about your product</li><li>Your ad budget goes straight to Google</li><li>Access code within 2 business days after we have your payment and details</li><li>Access stops after 30 days</li></ul><a class="btn o" href="#order-service" data-dsb="adrights">Order ad rights ($99)</a><details class="meerinfo"><summary>Details</summary><p>Run the sponsored video we made about your product as an ad from your own Google Ads account, with YouTube&rsquo;s Brand Partner Access. We send you an access code for that video. Your Google Ads account then sees the video&rsquo;s statistics and can promote it as an ad, with your own media budget. The $99 covers 30 days of access. The ad budget is yours and goes straight to Google.</p>
     <p><strong>The limits:</strong></p>
     <ul>
       <li>Only for a video that is entirely about your product: the short Founding partner video or a longer sponsored video. Never for a sponsored segment in a regular video, and never for a review.</li>
@@ -425,11 +441,42 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     <p class="fijn">Optional: paste this line in the box &ldquo;Product name + website URL&rdquo; on the PayPal page, so we match your payment at once. The pay button copies it for you: <code class="dienst-note"></code></p></div>
   </form><details class="meerinfo"><summary>Details</summary><p>A private PDF within 5 business days after we have your payment and details, with what we find when we look at your product the way a careful buyer does: pricing page clarity, onboarding friction, cost traps, trust signals, and SEO and accessibility basics, ending with five fixes ranked by impact.</p>
     <p><strong>Private. Never published. Has no effect on any review, score or placement.</strong> You can order it on its own, or as an add-on to Founding partner or Basic.</p></details></article>
-  <article class="pk" id="ux-report"><h3>Private UX test</h3><p class="prijs"><b>$129</b>one payment</p><p class="zin">We go through your onboarding and send you every hitch, with screenshots.</p><ul><li>Your onboarding and first real task</li><li>Every error we hit</li><li>Private report within 5 business days after we have your payment, details and access</li></ul><a class="btn o" href="mailto:daniel@aibuildermarketplace.com?subject=Private%20UX%20test%2C%20%24129">Ask for a UX test</a><details class="meerinfo"><summary>Details</summary><p>We test your onboarding and the first real task, and send you a private report with screenshots and every error we hit. The report is private and paid. We never publish it, and we never publish a review of the same tool with a different verdict. You have no say over anything we publish about your product.</p>
+  <article class="pk" id="ux-report"><h3>Private UX test</h3><p class="prijs"><b>$129</b>one payment</p><p class="zin">We go through your onboarding and send you every hitch, with screenshots.</p><ul><li>Your onboarding and first real task</li><li>Every error we hit</li><li>Private report within 5 business days after we have your payment, details and access</li></ul><a class="btn o" href="#order-service" data-dsb="ux">Order a UX test ($129)</a><details class="meerinfo"><summary>Details</summary><p>We test your onboarding and the first real task, and send you a private report with screenshots and every error we hit. The report is private and paid. We never publish it, and we never publish a review of the same tool with a different verdict. You have no say over anything we publish about your product.</p>
     <p>The report arrives within 5 business days after we have your payment, details and working access. <strong>Payment:</strong> in advance by PayPal invoice.</p></details></article>
  </div>
  <p class="onder">Founding partner and Basic: one PayPal payment for 12 months, no automatic renewal. A short form comes first, so we can match your payment to your listing; the PayPal button appears right after it.</p>
  <p class="onder">Need more, such as a longer video, extra videos or something else? <a href="mailto:daniel@aibuildermarketplace.com?subject=Founding%20partner%3A%20more%20services">Email us</a> and we&rsquo;ll agree on it separately. For a longer hands-on video, see <a href="#video">Longer video</a>.</p>
+</div></section>
+
+<section class="s" id="order-service"><div class="w">
+ <h2>Order a video, ad rights or a UX test</h2>
+ <p class="dsb-intro">Pick the service and tell us who you are. You pay nothing now: we check your order, confirm it by email and send a PayPal invoice (card or PayPal balance, USD). Work starts once the invoice is paid.</p>
+ <div class="dsb-grid">
+ <form id="dienst-bestel" class="dienstform" novalidate>
+  <fieldset><legend>Service</legend>
+   <label class="dsb-optie"><input type="radio" name="dienst" value="video" required><span>Longer video, 8 to 12 minutes <b>$150</b></span></label>
+   <label class="dsb-optie"><input type="radio" name="dienst" value="segment"><span>A spot in one of our regular videos <b>$99</b></span></label>
+   <label class="dsb-optie"><input type="radio" name="dienst" value="adrights"><span>Run your video as an ad, 30 days <b>$99</b></span></label>
+   <label class="dsb-optie"><input type="radio" name="dienst" value="ux"><span>Private UX test <b>$129</b></span></label>
+  </fieldset>
+  <label class="dsb-short" hidden><input type="checkbox" name="short"> Add a Short to the spot (+$29)</label>
+  <label for="dsb-company">Company</label><input id="dsb-company" name="company" required maxlength="80" autocomplete="organization">
+  <label for="dsb-url">Product website</label><input id="dsb-url" name="url" type="url" required maxlength="200" placeholder="https://" inputmode="url">
+  <label for="dsb-contact">Your name</label><input id="dsb-contact" name="contact" required maxlength="60" autocomplete="name">
+  <label for="dsb-email">Work email</label><input id="dsb-email" name="email" type="email" required maxlength="80" autocomplete="email">
+  <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+  <p class="dsb-totaal" aria-live="polite">Choose a service to see the total.</p>
+  <button type="submit" class="btn">Send my order</button>
+  <p class="dienst-msg" role="status"></p>
+ </form>
+ <div class="vragen">
+  <details open><summary>What happens after I send this?</summary><p>We read your order and reply by email within 2 business days with the details and a PayPal invoice. Once it is paid, the delivery time starts: 10 business days for a longer video, 15 for a spot, 2 for the ad-rights access code and 5 for the UX test, counted from when we have your payment, your details and, where needed, working access to your product.</p></details>
+  <details><summary>Why is there no pay button?</summary><p>Each of these orders needs a quick check first: does your product fit, is there a video for the ad rights, which date works for you. The invoice lets us agree on that before you pay.</p></details>
+  <details><summary>What if you can&rsquo;t take my order?</summary><p>Then we tell you by email and you pay nothing.</p></details>
+  <details><summary>Does paying change what you say about my product?</summary><p>No. Videos and spots are labelled as paid promotion, and nothing you buy changes a review, score or placement. The UX test report is private and never published.</p></details>
+  <details><summary>I want ad rights but have no video with you yet.</summary><p>Ad rights are for a video we made entirely about your product. Order the longer video first; you can add ad rights once it is live.</p></details>
+ </div>
+ </div>
 </div></section>
 
 <section class="s" id="founding-video"><div class="w">
@@ -509,6 +556,61 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     })
     .catch(function(){ m.textContent = 'Temporarily unavailable. Please try again later.'; });
   });
+})();
+</script>
+<script>
+/* 25 dec 2026 (CEO, dienstformulier-2812): vier diensten bestellen op factuur via /dienst/bestel; afhaken per stap zonder persoonsgegevens */
+(function(){
+  var API = 'https://api.aibuildermarketplace.com', f = document.getElementById('dienst-bestel'); if(!f) return;
+  var PRIJS = {video:150, segment:99, adrights:99, ux:129}, SHORT = 29;
+  var bron = 'sponsorship'; try{ var q = (new URLSearchParams(location.search).get('src')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,24); if(q) bron = q; }catch(x){}
+  function kies(){ var r = f.querySelector('input[name=dienst]:checked'); return r ? r.value : ''; }
+  function stap(s, veld){ try{ if(navigator.sendBeacon) navigator.sendBeacon(API + '/listing/stap', JSON.stringify({stap:s, dienst:kies(), bron:bron, veld:veld||''})); }catch(x){} }
+  var shortRij = f.querySelector('.dsb-short'), totaal = f.querySelector('.dsb-totaal'), knop = f.querySelector('button[type=submit]');
+  function bijwerken(){ var d = kies(); shortRij.hidden = d !== 'segment'; if(d !== 'segment') f.short.checked = false;
+    if(!d){ totaal.textContent = 'Choose a service to see the total.'; return; }
+    var t = PRIJS[d] + (f.short.checked ? SHORT : 0);
+    totaal.innerHTML = 'Total: <b>$' + t + '</b>, by PayPal invoice after we confirm. Nothing to pay now.'; }
+  var gezien = false;
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es, o){ es.forEach(function(e){ if(e.isIntersecting && !gezien){ gezien = true; stap('dsb_bezoek'); o.disconnect(); } }); }, {threshold:0.25}).observe(f); }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-dsb]'), function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); var r = f.querySelector('input[name=dienst][value="' + a.getAttribute('data-dsb') + '"]');
+      if(r){ r.checked = true; bijwerken(); } stap('dsb_kies');
+      try{ document.getElementById('order-service').scrollIntoView({behavior:'smooth', block:'start'}); }catch(x){ location.hash = 'order-service'; }
+      setTimeout(function(){ try{ f.company.focus({preventScroll:true}); }catch(x){} }, 450); });
+  });
+  var gestart = false, verzonden = false, verlatenGemeld = false, laatsteVeld = '', tabWeg = false, tabTerug = false;
+  f.addEventListener('focusin', function(){ if(!gestart){ gestart = true; stap('dsb_start'); } });
+  function onthoud(e){ var t = e.target; if(t && t.name && t.name !== 'website' && (t.value || t.checked)) laatsteVeld = t.name; }
+  f.addEventListener('change', function(e){ onthoud(e); bijwerken(); }); f.addEventListener('input', onthoud);
+  function verlaten(){ if(gestart && !verzonden && !verlatenGemeld){ verlatenGemeld = true; stap(tabWeg && !tabTerug ? 'dsb_verlaten_na_weg' : 'dsb_verlaten', laatsteVeld); } }
+  document.addEventListener('visibilitychange', function(){ if(!gestart || verzonden || verlatenGemeld) return;
+    if(document.visibilityState === 'hidden' && !tabWeg){ tabWeg = true; stap('dsb_tab_weg', laatsteVeld); }
+    else if(document.visibilityState === 'visible' && tabWeg && !tabTerug){ tabTerug = true; stap('dsb_tab_terug', laatsteVeld); } });
+  window.addEventListener('pagehide', verlaten);
+  function vulUrl(){ var u = f.url, v = (u.value || '').trim();
+    if(v && !/^[a-z][a-z0-9+.-]*:\/\//i.test(v) && /^[a-z0-9-]+(\.[a-z0-9-]+)+(\/\S*)?$/i.test(v)) u.value = 'https://' + v; }
+  f.url.addEventListener('blur', vulUrl);
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); vulUrl(); var m = f.querySelector('.dienst-msg');
+    stap('dsb_verzend', laatsteVeld);
+    if(!f.checkValidity()){ var bad = f.querySelector(':invalid'); stap('dsb_veldfout', bad ? bad.name : ''); f.reportValidity(); return; }
+    knop.disabled = true; m.textContent = 'Sending\u2026';
+    fetch(API + '/dienst/bestel', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({dienst:kies(), short:f.short.checked, company:f.company.value, url:f.url.value, contact:f.contact.value, email:f.email.value, website:f.website.value, bron:bron})})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if(!d.ok || !d.order){ knop.disabled = false; m.textContent = d.error || 'Something went wrong. Please try again.'; stap('dsb_serverfout'); return; }
+      verzonden = true; m.textContent = d.msg; knop.hidden = true;
+      Array.prototype.forEach.call(f.querySelectorAll('input'), function(i){ i.disabled = true; });
+      if(window.gtag) gtag('event', 'dienst_order', {dienst:kies(), transport_type:'beacon'});
+    })
+    .catch(function(){ knop.disabled = false; m.textContent = 'Temporarily unavailable. Please try again later, or email daniel@aibuildermarketplace.com.'; stap('dsb_serverfout'); });
+  });
+  // ?dienst=video (bijv. vanaf /list-your-saas/) kiest de dienst alvast
+  try{ var vk = new URLSearchParams(location.search).get('dienst'); var vr = vk && PRIJS[vk] && f.querySelector('input[name=dienst][value="' + vk + '"]');
+    if(vr){ vr.checked = true; stap('dsb_kies'); } }catch(x){}
+  bijwerken();
 })();
 </script>
 </body></html>

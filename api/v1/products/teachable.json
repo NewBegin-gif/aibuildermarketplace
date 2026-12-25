@@ -17,9 +17,9 @@
   "from_price_usd_month": 39.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-02 on teachable.com/pricing, teachable.com/legal/usage-fees and Teachable's help article on transaction fees and bundles; the pricing page says all prices are in US dollars) Teachable has three self-serve plans and a Custom plan. Starter is $39 a month billed monthly, or $29 a month billed annually: 5 published products, 1 admin and a 7.5% transaction fee on your sales. Builder is $89 a month, or $69 billed annually: 10 products, 1 admin, a 0% transaction fee when you use Teachable Payments, an affiliate program and real-time support. Growth is $189 a month, or $139 billed annually: 50 products, 5 admins, course certificates, Teachable branding removed, imported students and custom admin permissions. Custom is priced through sales. Every plan includes up to 1TB of video storage; beyond that the usage-fee page lists $15 a month per additional TB. Payment processing comes on top of the plan: for a US school the base rate is 2.9% + $0.30 per domestic card and 3.9% + $0.30 per international card (read on teachable.com/pricing, 9 December 2026). On the default Standard bundle Teachable adds 0.5% where tax is assessed and 0.7% on recurring transactions; the optional Global bundle adds 2.8% on all transactions instead. Students added outside Teachable checkout (imports, the API, manual enrollment, $0 or 100%-coupon checkouts) are free up to 100 per school, then $0.50 a month per student. There is no free plan: the pricing page offers a 7-day free trial and a 30-day guarantee.",
-  "verified_at": "2026-11-02",
-  "source_url": null,
+  "notes": "(re-verified 2026-12-25 on teachable.com/pricing and teachable.com/legal/usage-fees; first read 2026-11-02 on those pages and in Teachable's help article on transaction fees and bundles; the pricing page says all prices are in US dollars) Teachable has three self-serve plans and a Custom plan. Starter is $39 a month billed monthly, or $29 a month billed annually: 5 published products, 1 admin and a 7.5% transaction fee on your sales. Builder is $89 a month, or $69 billed annually: 10 products, 1 admin, a 0% transaction fee when you use Teachable Payments, an affiliate program and real-time support. Growth is $189 a month, or $139 billed annually: 50 products, 5 admins, course certificates, Teachable branding removed, imported students and custom admin permissions. Custom is priced through sales. Every plan includes up to 1TB of video storage; beyond that the usage-fee page lists $15 a month per additional TB. Payment processing comes on top of the plan: for a US school the base rate is 2.9% + $0.30 per domestic card and 3.9% + $0.30 per international card (read on teachable.com/pricing, 9 December 2026). The same fee table lists PayPal sales at 3.49% + $0.49 in the US and 4.99% + $0.49 internationally, a $15 chargeback fee and an optional BackOffice fee of 2% to 2.8% (read 25 December 2026). On the default Standard bundle Teachable adds 0.5% where tax is assessed and 0.7% on recurring transactions; the optional Global bundle adds 2.8% on all transactions instead. Students added outside Teachable checkout (imports, the API, manual enrollment, $0 or 100%-coupon checkouts) are free up to 100 per school, then $0.50 a month per student. There is no free plan: the pricing page offers a 7-day free trial and a 30-day guarantee. The yearly toggle carries a \"22% OFF\" badge. Worked out from the listed prices, annual billing saves 25.6% on Starter ($120 a year), 22.5% on Builder ($240) and 26.5% on Growth ($600), so 22% is the smallest saving, not the typical one.",
+  "verified_at": "2026-12-25",
+  "source_url": "https://www.teachable.com/pricing",
   "schema_offer": {
    "price": 39.0,
    "currency": "USD",
@@ -29,23 +29,23 @@
   "source_quotes": [
    {
     "field": "price",
-    "plan": "Current-policy student usage over included one hundred",
+    "plan": null,
+    "quote": "$240/annually for schools who purchase Annual plans",
+    "source_url": "https://support.teachable.com/en/articles/11682524-admins",
+    "read_on": "2026-10-16"
+   },
+   {
+    "field": "price",
+    "plan": null,
     "quote": "$0.50/month per student above 100",
     "source_url": "https://www.teachable.com/legal/usage-fees",
     "read_on": "2026-10-16"
    },
    {
     "field": "price",
-    "plan": "Video storage above included thousand GB",
+    "plan": null,
     "quote": "$15/month per additional TB",
     "source_url": "https://www.teachable.com/legal/usage-fees",
-    "read_on": "2026-10-16"
-   },
-   {
-    "field": "price",
-    "plan": "Growth",
-    "quote": "$189/mo",
-    "source_url": "https://www.teachable.com/pricing",
     "read_on": "2026-10-16"
    },
    {
@@ -68,7 +68,15 @@
  },
  "free_plan": false,
  "free_plan_evidence": null,
- "cost_traps": [],
+ "cost_traps": [
+  {
+   "id": "annual_lock",
+   "label": "Annual commitment",
+   "evidence": "Worked out from the listed prices, annual billing saves 25.6% on Starter ($120 a year), 22.5% on Builder ($240) and 26.5% on Growth ($600), so 22% is the smallest saving, not the typical one.",
+   "verified_at": "2026-12-25",
+   "source_url": "https://www.teachable.com/pricing"
+  }
+ ],
  "compare_with": {
   "name": "LearnWorlds",
   "why": "both sell courses with a built-in checkout. LearnWorlds puts more weight on interactive video, assessments and a branded school site; Teachable's plans are built around a product limit and a transaction fee that only Starter pays. Compare the fee you would pay on your expected sales, not just the plan price"
@@ -140,9 +148,9 @@
     "There is no free plan: the pricing page offers a 7-day free trial and a 30-day guarantee."
    ],
    "not_computable": [
-    "Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100 depend on sales volume and are not modelled."
+    "Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100, PayPal sales (3.49% + $0.49 US, 4.99% + $0.49 international), the $15 chargeback fee and the optional 2% to 2.8% BackOffice fee depend on sales volume and are not modelled."
    ],
-   "rules_verified_at": "2026-11-02"
+   "rules_verified_at": "2026-12-25"
   },
   "growth": {
    "annual": {
@@ -325,7 +333,7 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100 depend on sales volume and are not modelled."
+     "Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100, PayPal sales (3.49% + $0.49 US, 4.99% + $0.49 international), the $15 chargeback fee and the optional 2% to 2.8% BackOffice fee depend on sales volume and are not modelled."
     ],
     "measured": [
      {
@@ -567,7 +575,7 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100 depend on sales volume and are not modelled."
+     "Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100, PayPal sales (3.49% + $0.49 US, 4.99% + $0.49 international), the $15 chargeback fee and the optional 2% to 2.8% BackOffice fee depend on sales volume and are not modelled."
     ],
     "measured": [
      {
@@ -1082,7 +1090,7 @@
   {
    "question_id": "teachable:pricing_gap_1",
    "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100 depend on sales volume and are not modelled. Can you publish the price or the rule?",
+   "question": "Our price check could not put a number on this part of the cost: Starter's 7.5% transaction fee on sales, payment processing (2.9% + $0.30 per domestic card for a US school, 3.9% + $0.30 international), the Standard or Global bundle surcharges, video storage beyond 1TB at $15 a month per TB, and $0.50 a month per student added outside checkout beyond 100, PayPal sales (3.49% + $0.49 US, 4.99% + $0.49 international), the $15 chargeback fee and the optional 2% to 2.8% BackOffice fee depend on sales volume and are not modelled. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

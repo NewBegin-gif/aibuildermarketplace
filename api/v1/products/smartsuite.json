@@ -17,7 +17,7 @@
   "from_price_usd_month": 15.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 2026-11-16, 2026-11-23 and 2026-11-30 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with no credit card, and the page states there is no automatic charge when it ends. Team is $15 per seat a month billed annually, or $20 billed monthly, with a minimum of 3 billable users, 5,000 records per solution, 50GB of storage and a 30-day recycle bin. Professional is $32 per seat annually, or $36 monthly, with a minimum of 5 billable users, 100,000 records, 100GB and 45 days. Enterprise is custom priced with a minimum of 25 billable users on an annual plan, and lifts the limits to 400,000 records, 500GB and 60 days, adding SSO, SCIM, audit logs, IP restrictions and data-loss prevention; a further Signature plan sits above it, on request. With automatic storage enabled, storage over the plan limit is billed in 100GB blocks at $10 a month. The minimums matter more than the rate: a three-person team on Team pays for three seats whether or not all three log in, and Professional cannot be bought for fewer than five, so the real entry price is $45 a month on Team and $160 on Professional rather than the per-seat figures on the cards. You pay for users with edit permissions; read-only users, commenters and form submitters are not billed, and charges are prorated. Re-read 2026-12-09 on https://www.smartsuite.com/pricing. Seat rates and minimums are unchanged. The FAQ says billed storage blocks apply when automatic storage is enabled. Otherwise you cannot add new attachments once you hit the limit. GRC and IT Service Delivery products are licensed only on Signature. PPM products are available on every plan at the per-seat price (read 24 December 2026).",
+  "notes": "(re-verified 2026-11-16, 2026-11-23 and 2026-11-30 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with no credit card, and the page states there is no automatic charge when it ends. Team is $15 per seat a month billed annually, or $20 billed monthly, with a minimum of 3 billable users, 5,000 records per solution, 50GB of storage and a 30-day recycle bin. Professional is $32 per seat annually, or $36 monthly, with a minimum of 5 billable users, 100,000 records, 100GB and 45 days. Enterprise is $54 per seat a month billed annually, with a minimum of 10 billable users bought in the app or 25 on an annual plan through sales, and lifts the limits to 400,000 records, 500GB and 60 days, adding SSO, SCIM, audit logs, IP restrictions and data-loss prevention; a further Signature plan sits above it, on request. With automatic storage enabled, storage over the plan limit is billed in 100GB blocks at $10 a month. The minimums matter more than the rate: a three-person team on Team pays for three seats whether or not all three log in, and Professional cannot be bought for fewer than five, so the real entry price is $45 a month on Team and $160 on Professional rather than the per-seat figures on the cards. You pay for users with edit permissions; read-only users, commenters and form submitters are not billed, and charges are prorated. Re-read 2026-12-09 on https://www.smartsuite.com/pricing. Seat rates and minimums are unchanged. The FAQ says billed storage blocks apply when automatic storage is enabled. Otherwise you cannot add new attachments once you hit the limit. GRC, IT Service Delivery, Project and Portfolio Management and Business Operations products are licensed only on Signature (read 24 December 2026).",
   "verified_at": "2026-12-23",
   "source_url": "https://www.smartsuite.com/pricing",
   "schema_offer": {
@@ -94,8 +94,11 @@
     {
      "id": "enterprise",
      "name": "Enterprise",
-     "model": "quote",
-     "evidence": "Enterprise is custom priced with a minimum of 25 billable users on an annual plan"
+     "model": "per_unit",
+     "annual_month": 54,
+     "monthly_status": "not_offered",
+     "eligible_from": 10,
+     "evidence": "Enterprise is $54 per seat a month billed annually, with a minimum of 10 billable users bought in the app or 25 on an annual plan through sales"
     },
     {
      "id": "signature",
@@ -106,9 +109,9 @@
    ],
    "notes": [
     "Read-only users, commenters and form submitters are not billed (vendor FAQ, 9 December 2026).",
-    "Enterprise starts at 25 billable users on an annual plan. GRC and IT Service Delivery products are licensed only on Signature; PPM products are available on every plan at the per-seat price.",
+    "Enterprise starts at 10 billable users in the app, or 25 on an annual plan through sales (read 24 December 2026). GRC, IT Service Delivery, Project and Portfolio Management and Business Operations products are licensed only on Signature.",
     "Re-read on smartsuite.com/pricing on 16 December 2026: the plan prices in this rule are unchanged.",
-    "Re-read 23 December 2026 on smartsuite.com/pricing: Team $15/$20 per seat with a minimum of 3, Professional $32/$36 with a minimum of 5, and Enterprise with a minimum of 25 are unchanged."
+    "Re-read 23 December 2026 on smartsuite.com/pricing: Team $15/$20 per seat with a minimum of 3, Professional $32/$36 with a minimum of 5 are unchanged."
    ],
    "not_computable": [
     "If automatic storage is enabled, additional storage is billed in 100GB blocks at $10 per month."
@@ -136,7 +139,7 @@
       "per_plan": {
        "team": 45.0,
        "professional": 160.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -153,7 +156,7 @@
       "per_plan": {
        "team": 45.0,
        "professional": 160.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -170,7 +173,7 @@
       "per_plan": {
        "team": 45.0,
        "professional": 160.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -187,7 +190,7 @@
       "per_plan": {
        "team": 75.0,
        "professional": 160.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -204,7 +207,7 @@
       "per_plan": {
        "team": 150.0,
        "professional": 320.0,
-       "enterprise": "quote",
+       "enterprise": 540.0,
        "signature": "quote"
       }
      },
@@ -221,7 +224,7 @@
       "per_plan": {
        "team": 225.0,
        "professional": 480.0,
-       "enterprise": "quote",
+       "enterprise": 810.0,
        "signature": "quote"
       }
      },
@@ -238,7 +241,7 @@
       "per_plan": {
        "team": 300.0,
        "professional": 640.0,
-       "enterprise": "quote",
+       "enterprise": 1080.0,
        "signature": "quote"
       }
      },
@@ -255,7 +258,7 @@
       "per_plan": {
        "team": 375.0,
        "professional": 800.0,
-       "enterprise": "quote",
+       "enterprise": 1350.0,
        "signature": "quote"
       }
      },
@@ -272,7 +275,7 @@
       "per_plan": {
        "team": 750.0,
        "professional": 1600.0,
-       "enterprise": "quote",
+       "enterprise": 2700.0,
        "signature": "quote"
       }
      },
@@ -289,7 +292,7 @@
       "per_plan": {
        "team": 1500.0,
        "professional": 3200.0,
-       "enterprise": "quote",
+       "enterprise": 5400.0,
        "signature": "quote"
       }
      }
@@ -320,7 +323,7 @@
       "per_plan": {
        "team": 60.0,
        "professional": 180.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -337,7 +340,7 @@
       "per_plan": {
        "team": 60.0,
        "professional": 180.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -354,7 +357,7 @@
       "per_plan": {
        "team": 60.0,
        "professional": 180.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -371,7 +374,7 @@
       "per_plan": {
        "team": 100.0,
        "professional": 180.0,
-       "enterprise": "quote",
+       "enterprise": "not_eligible",
        "signature": "quote"
       }
      },
@@ -388,7 +391,7 @@
       "per_plan": {
        "team": 200.0,
        "professional": 360.0,
-       "enterprise": "quote",
+       "enterprise": "not_offered_on_billing",
        "signature": "quote"
       }
      },
@@ -405,7 +408,7 @@
       "per_plan": {
        "team": 300.0,
        "professional": 540.0,
-       "enterprise": "quote",
+       "enterprise": "not_offered_on_billing",
        "signature": "quote"
       }
      },
@@ -422,7 +425,7 @@
       "per_plan": {
        "team": 400.0,
        "professional": 720.0,
-       "enterprise": "quote",
+       "enterprise": "not_offered_on_billing",
        "signature": "quote"
       }
      },
@@ -439,7 +442,7 @@
       "per_plan": {
        "team": 500.0,
        "professional": 900.0,
-       "enterprise": "quote",
+       "enterprise": "not_offered_on_billing",
        "signature": "quote"
       }
      },
@@ -456,7 +459,7 @@
       "per_plan": {
        "team": 1000.0,
        "professional": 1800.0,
-       "enterprise": "quote",
+       "enterprise": "not_offered_on_billing",
        "signature": "quote"
       }
      },
@@ -473,7 +476,7 @@
       "per_plan": {
        "team": 2000.0,
        "professional": 3600.0,
-       "enterprise": "quote",
+       "enterprise": "not_offered_on_billing",
        "signature": "quote"
       }
      }
@@ -500,11 +503,11 @@
   "source_url": "https://status.smartsuite.com",
   "platform": "statuspage",
   "period": {
-   "from": "2026-09-25T05:40:08.090655Z",
-   "to": "2026-12-24T05:40:08.090655Z",
+   "from": "2026-09-26T05:40:05.807785Z",
+   "to": "2026-12-25T05:40:05.807785Z",
    "days": 90
   },
-  "read_at": "2026-12-24T05:40:08.090655Z",
+  "read_at": "2026-12-25T05:40:05.807785Z",
   "source_urls": [
    "https://status.smartsuite.com/history.rss"
   ],
@@ -547,7 +550,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-24T02:18:02.340693Z",
+   "observed_at": "2026-12-25T02:18:03.384133Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -632,10 +635,10 @@
     "evidence_url": "https://officesoftwaremarketplace.com/smartsuite-review.html#hands-on"
    },
    "marketing_emails_14d": {
-    "value": 0,
-    "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-24",
-    "evidence_url": "https://officesoftwaremarketplace.com/smartsuite-review.html#inbox-timeline"
+    "value": "not_tested",
+    "basis": "No complete unambiguous 14-day inbox observation available.",
+    "observed_on": "2026-12-25",
+    "evidence_url": null
    }
   }
  },

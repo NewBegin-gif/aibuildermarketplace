@@ -8,7 +8,7 @@
  "task": "Security, backup & privacy",
  "summary": "Password manager and privileged access management for teams, with a zero-knowledge architecture.",
  "best_for": "teams that need shared credentials with real admin control and audit, and that will use the provisioning and role-based access that separate this from a consumer password manager",
- "skip_if": "you are under five people wanting a shared vault, since Business Starter is scoped at 5-10 users and Keeper's own Personal plan at $42.99 a year, or Family at $91.99, covers that case for less",
+ "skip_if": "you are under five people wanting a shared vault, since Business Starter is scoped at 5-10 users and Keeper's own Personal plan at $42.99 a year, or Family at $91.99, covers that case without the business admin tools",
  "honest_knock": "The per-user price is the smallest part of the bill. Read the add-ons page next to the plan page and the shape becomes clear: BreachWatch and KeeperChat are $24 per user per year each, Advanced Reporting & Alerts and Compliance Reports $12 per user per year each, endpoint privilege management $36 per endpoint per year, so a Business seat at $4.00 a month can quietly double once you add the monitoring and reporting most buyers assume is included, and Connection Manager and Secrets Manager are not even priced. Annual billing is stated on every tier, so there is no month-to-month option to test with, and Business Starter is scoped at 5–10 users. Ask for the base plan and each add-on you need as separate lines, because a bundled quote here hides which part is actually costing you.",
  "pricing": {
   "status": "public",
@@ -128,6 +128,8 @@
      "name": "Business Starter",
      "model": "per_unit",
      "annual_month": 2,
+     "eligible_from": 5,
+     "max_units": 10,
      "monthly_status": "not_offered",
      "evidence": "Three business tiers, all billed annually: Business Starter at $2.00 per user per month ($24 a year), described as protection for 5-10 users"
     },
@@ -149,7 +151,7 @@
     }
    ],
    "notes": [
-    "Business Starter is described as protection for 5-10 users; the notes do not state a hard minimum or maximum.",
+    "Business Starter is for 5-10 users. Above 10 users Keeper moves the account to Business at the Business price (read 24 December 2026).",
     "Enterprise lists $6.00 per user per month but is sold through Request a Quote.",
     "Personal (Keeper Unlimited) $42.99 and Family $91.99 billed annually are consumer plans and not in these rules."
    ],
@@ -169,24 +171,8 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
-      "total_month": 2.0,
-      "billed": {
-       "amount": 24.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "business-starter": 2.0,
-       "business": 4.0,
-       "enterprise": 6.0
-      }
-     },
-     {
-      "units": 2,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
       "total_month": 4.0,
       "billed": {
        "amount": 48.0,
@@ -194,23 +180,39 @@
       },
       "ranges": [],
       "per_plan": {
-       "business-starter": 4.0,
+       "business-starter": "not_eligible",
+       "business": 4.0,
+       "enterprise": 6.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 8.0,
+      "billed": {
+       "amount": 96.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business-starter": "not_eligible",
        "business": 8.0,
        "enterprise": 12.0
       }
      },
      {
       "units": 3,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
-      "total_month": 6.0,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 12.0,
       "billed": {
-       "amount": 72.0,
+       "amount": 144.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "business-starter": 6.0,
+       "business-starter": "not_eligible",
        "business": 12.0,
        "enterprise": 18.0
       }
@@ -249,56 +251,40 @@
      },
      {
       "units": 15,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
-      "total_month": 30.0,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 60.0,
       "billed": {
-       "amount": 360.0,
+       "amount": 720.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "business-starter": 30.0,
+       "business-starter": "not_eligible",
        "business": 60.0,
        "enterprise": 90.0
       }
      },
      {
       "units": 20,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
-      "total_month": 40.0,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 80.0,
       "billed": {
-       "amount": 480.0,
+       "amount": 960.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "business-starter": 40.0,
+       "business-starter": "not_eligible",
        "business": 80.0,
        "enterprise": 120.0
       }
      },
      {
       "units": 25,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
-      "total_month": 50.0,
-      "billed": {
-       "amount": 600.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "business-starter": 50.0,
-       "business": 100.0,
-       "enterprise": 150.0
-      }
-     },
-     {
-      "units": 50,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
       "total_month": 100.0,
       "billed": {
        "amount": 1200.0,
@@ -306,15 +292,15 @@
       },
       "ranges": [],
       "per_plan": {
-       "business-starter": 100.0,
-       "business": 200.0,
-       "enterprise": 300.0
+       "business-starter": "not_eligible",
+       "business": 100.0,
+       "enterprise": 150.0
       }
      },
      {
-      "units": 100,
-      "cheapest_plan": "business-starter",
-      "cheapest_plan_name": "Business Starter",
+      "units": 50,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
       "total_month": 200.0,
       "billed": {
        "amount": 2400.0,
@@ -322,13 +308,46 @@
       },
       "ranges": [],
       "per_plan": {
-       "business-starter": 200.0,
+       "business-starter": "not_eligible",
+       "business": 200.0,
+       "enterprise": 300.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 400.0,
+      "billed": {
+       "amount": 4800.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business-starter": "not_eligible",
        "business": 400.0,
        "enterprise": 600.0
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 3,
+      "to_units": 5,
+      "from_plan": "business",
+      "to_plan": "business-starter",
+      "from_plan_name": "Business",
+      "to_plan_name": "Business Starter"
+     },
+     {
+      "from_units": 10,
+      "to_units": 15,
+      "from_plan": "business-starter",
+      "to_plan": "business",
+      "from_plan_name": "Business Starter",
+      "to_plan_name": "Business"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "add-ons priced per user per year (BreachWatch, KeeperChat, Advanced Reporting & Alerts, Compliance Reports), per endpoint or per storage tier",
@@ -388,7 +407,7 @@
       "status": "confirmed",
       "buying_consequence": "Keep a separate copy of each attachment; these vault exports alone do not include files.",
       "buyer_direction": null,
-      "claim_changed_on": "2026-10-31",
+      "claim_changed_on": null,
       "status_label": "Confirmed",
       "review_url": "https://aibuildermarketplace.com/b2b/keeper-security-review/"
      }
@@ -409,7 +428,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -422,7 +441,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -435,7 +454,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -474,7 +493,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -487,7 +506,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -500,7 +519,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -513,7 +532,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -526,7 +545,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "business-starter": "not_offered_on_billing",
+       "business-starter": "not_eligible",
        "business": "not_offered_on_billing",
        "enterprise": "not_offered_on_billing"
       }
@@ -592,7 +611,7 @@
       "status": "confirmed",
       "buying_consequence": "Keep a separate copy of each attachment; these vault exports alone do not include files.",
       "buyer_direction": null,
-      "claim_changed_on": "2026-10-31",
+      "claim_changed_on": null,
       "status_label": "Confirmed",
       "review_url": "https://aibuildermarketplace.com/b2b/keeper-security-review/"
      }
@@ -672,7 +691,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-24T02:18:02.340693Z",
+   "observed_at": "2026-12-25T02:18:03.384133Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 2,
@@ -773,7 +792,7 @@
     "status": "confirmed",
     "buying_consequence": "Keep a separate copy of each attachment; these vault exports alone do not include files.",
     "buyer_direction": null,
-    "claim_changed_on": "2026-10-31"
+    "claim_changed_on": null
    },
    {
     "claim": "14-day trial",
@@ -867,7 +886,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-24",
+    "observed_on": "2026-12-25",
     "evidence_url": null
    }
   }
@@ -953,7 +972,7 @@
       "status": "confirmed",
       "buying_consequence": "Keep a separate copy of each attachment; these vault exports alone do not include files.",
       "buyer_direction": null,
-      "claim_changed_on": "2026-10-31"
+      "claim_changed_on": null
      },
      {
       "claim": "14-day trial",

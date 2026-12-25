@@ -8,22 +8,22 @@
  "task": "E-commerce growth",
  "summary": "Shopify cart drawer builder with drag and drop widgets: a free shipping bar, upsells, discount fields, rewards and A/B testing, with analytics by widget.",
  "best_for": "Shopify stores that want a drag and drop cart drawer with a free shipping bar and upsells, and will try it free on the first 100 orders before paying",
- "skip_if": "you have more than 100 orders a month and want a low priced cart drawer, you need an app with a long record of public reviews, or you want to compare plans in small steps",
+ "skip_if": "you want a low priced cart drawer once your first 100 orders are used up, because the next step is $99 a month, you need an app with a long record of public reviews, or you want to compare plans in small steps",
  "honest_knock": "The first paid plan is $99 a month, and the free tier ends after 100 orders. The app launched in August 2026 and its listing shows two reviews. In our test the product name wrapped letter by letter in the drawer, and the dashboard banner kept saying the theme embed was off after setup said it was on. We did not test A/B experiments, mobile or support.",
  "pricing": {
   "status": "public",
   "entry_price": "$99",
-  "entry_price_terms": "Starter · per month on the Shopify App Store listing, read 22 December 2026",
+  "entry_price_terms": "Starter · per month after the first 100 orders, which are free",
   "from_price_usd_month": 99.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-22 on apps.shopify.com/cartie and cartie.io/pricing, US dollars, billed through Shopify every 30 days) Four plans with the same full app, priced by monthly order volume. Free covers the first 100 orders. Starter is $99 a month for up to 500 orders. Growth is $199 a month for up to 5,000 orders. Scale is $399 a month for up to 20,000 orders. That is the App Store listing; the vendor's billing page puts the limit of Scale at 9,999 orders, with Volume at $599 a month up to 19,999 and Enterprise at $1,499 from 20,000 (read 24 December 2026). Ask Cartie which one applies before you pass 9,999 orders a month. Paid plans have a 14 day free trial, and development stores get the full app free.",
+  "notes": "(read 2026-12-22 on apps.shopify.com/cartie and cartie.io/pricing, US dollars, billed through Shopify every 30 days) Four plans with the same full app, priced by monthly order volume. Free covers the first 100 orders. Starter is $99 a month for up to 500 orders. Growth is $199 a month for up to 5,000 orders. Scale is $399 a month for up to 20,000 orders. That is the App Store listing; the vendor's billing page puts the limit of Scale at 9,999 orders, with Volume at $599 a month up to 19,999 and Enterprise at $1,499 from 20,000 (read 24 December 2026). Ask Cartie which one applies before you pass 9,999 orders a month. Paid plans have a 14 day free trial, once per store, and development stores get the full app free. The billing page also says stores that Shopify bills in euros, pounds, Canadian or Australian dollars and several other currencies pay a fixed price in that currency, and that stores billed in India pay 40% of the US price (read 24 December 2026).",
   "verified_at": "2026-12-22",
   "source_url": "https://apps.shopify.com/cartie",
   "schema_offer": {
    "price": 99.0,
    "currency": "USD",
-   "description": "Starter, per month on the Shopify App Store listing, read 22 December 2026; Free covers the first 100 orders; Growth is $199 a month and Scale $399 a month; paid plans have a 14 day trial. Read on the vendor's own pricing page on 2026-12-22.",
+   "description": "Starter, per month after the first 100 orders, which are free; Free covers the first 100 orders; Growth is $199 a month and Scale $399 a month; paid plans have a 14 day trial. Read on the vendor's own pricing page on 2026-12-22.",
    "page": "https://marketingandsalessoftware.com/cartie-cart-drawer-upsell-review.html"
   },
   "source_quotes": null,
@@ -66,13 +66,6 @@
    "axis": "orders_per_month",
    "plans": [
     {
-     "id": "free",
-     "name": "Free",
-     "model": "free",
-     "max_units": 100,
-     "evidence": "Free covers the first 100 orders"
-    },
-    {
      "id": "starter",
      "name": "Starter",
      "model": "flat",
@@ -96,13 +89,13 @@
      "model": "flat",
      "monthly": 399,
      "annual_status": "unknown",
-     "max_units": 9999,
+     "max_units": 20000,
      "evidence": "Scale is $399 a month for up to 20,000 orders"
     }
    ],
    "notes": [
     "Every plan has the same full app; the price scales with monthly order volume and is billed through Shopify every 30 days.",
-    "Paid plans have a 14 day free trial, and development stores get the full app free."
+    "The first 100 orders are free in total, not per month, so they are not in this table. Paid plans have a 14 day free trial, and development stores get the full app free."
    ],
    "not_computable": [
     "Stores with 10,000 or more orders a month: the App Store listing says $399 up to 20,000, the vendor's billing page says $599 from 10,000 and $1,499 from 20,000."
@@ -119,16 +112,12 @@
     "rows": [
      {
       "units": 0,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": 0.0,
        "starter": "price_unknown_on_billing",
        "growth": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing"
@@ -136,16 +125,12 @@
      },
      {
       "units": 50,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": 0.0,
        "starter": "price_unknown_on_billing",
        "growth": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing"
@@ -159,7 +144,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "price_unknown_on_billing",
        "growth": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing"
@@ -173,7 +157,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing"
@@ -187,7 +170,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing"
@@ -201,7 +183,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing"
@@ -215,7 +196,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "price_unknown_on_billing",
        "scale": "price_unknown_on_billing"
@@ -229,10 +209,9 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "not_eligible",
-       "scale": "not_eligible"
+       "scale": "price_unknown_on_billing"
       }
      },
      {
@@ -243,10 +222,9 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "not_eligible",
-       "scale": "not_eligible"
+       "scale": "price_unknown_on_billing"
       }
      },
      {
@@ -257,23 +235,13 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "not_eligible",
        "scale": "not_eligible"
       }
      }
     ],
-    "switch_points": [
-     {
-      "from_units": 50,
-      "to_units": 300,
-      "from_plan": "free",
-      "to_plan": null,
-      "from_plan_name": "Free",
-      "to_plan_name": null
-     }
-    ],
+    "switch_points": [],
     "conflicts": [],
     "unknowns": [
      "Stores with 10,000 or more orders a month: the App Store listing says $399 up to 20,000, the vendor's billing page says $599 from 10,000 and $1,499 from 20,000."
@@ -288,16 +256,15 @@
     "rows": [
      {
       "units": 0,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 99.0,
       "billed": {
-       "amount": 0.0,
+       "amount": 99.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "free": 0.0,
        "starter": 99.0,
        "growth": 199.0,
        "scale": 399.0
@@ -305,16 +272,15 @@
      },
      {
       "units": 50,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 99.0,
       "billed": {
-       "amount": 0.0,
+       "amount": 99.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "free": 0.0,
        "starter": 99.0,
        "growth": 199.0,
        "scale": 399.0
@@ -331,7 +297,6 @@
       },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": 99.0,
        "growth": 199.0,
        "scale": 399.0
@@ -348,7 +313,6 @@
       },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": 199.0,
        "scale": 399.0
@@ -365,7 +329,6 @@
       },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": 199.0,
        "scale": 399.0
@@ -382,7 +345,6 @@
       },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": 199.0,
        "scale": 399.0
@@ -399,7 +361,6 @@
       },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": 199.0,
        "scale": 399.0
@@ -407,30 +368,34 @@
      },
      {
       "units": 10000,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 399.0,
+      "billed": {
+       "amount": 399.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "not_eligible",
-       "scale": "not_eligible"
+       "scale": 399.0
       }
      },
      {
       "units": 20000,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 399.0,
+      "billed": {
+       "amount": 399.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "not_eligible",
-       "scale": "not_eligible"
+       "scale": 399.0
       }
      },
      {
@@ -441,7 +406,6 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
        "starter": "not_eligible",
        "growth": "not_eligible",
        "scale": "not_eligible"
@@ -449,14 +413,6 @@
      }
     ],
     "switch_points": [
-     {
-      "from_units": 50,
-      "to_units": 300,
-      "from_plan": "free",
-      "to_plan": "starter",
-      "from_plan_name": "Free",
-      "to_plan_name": "Starter"
-     },
      {
       "from_units": 300,
       "to_units": 700,
@@ -469,8 +425,16 @@
       "from_units": 5000,
       "to_units": 10000,
       "from_plan": "growth",
-      "to_plan": null,
+      "to_plan": "scale",
       "from_plan_name": "Growth",
+      "to_plan_name": "Scale"
+     },
+     {
+      "from_units": 20000,
+      "to_units": 50000,
+      "from_plan": "scale",
+      "to_plan": null,
+      "from_plan_name": "Scale",
       "to_plan_name": null
      }
     ],

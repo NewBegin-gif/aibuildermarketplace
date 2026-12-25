@@ -35,13 +35,6 @@
     "quote": "Basic License $59 /per year",
     "source_url": "https://www.gravityforms.com/pricing/",
     "read_on": "2026-12-07"
-   },
-   {
-    "field": "price",
-    "plan": "Pro",
-    "quote": "Pro License $159 /per year",
-    "source_url": "https://www.gravityforms.com/pricing/",
-    "read_on": "2026-12-07"
    }
   ],
   "recent_change": null,
@@ -100,8 +93,8 @@
     {
      "id": "basic",
      "name": "Basic",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
+     "max_units": 2,
      "annual_year": 59,
      "monthly_status": "not_offered",
      "evidence": "Basic $59/yr (1 site, standard support)"
@@ -158,16 +151,16 @@
      },
      {
       "units": 2,
-      "cheapest_plan": "pro",
-      "cheapest_plan_name": "Pro",
-      "total_month": 13.25,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 9.83,
       "billed": {
-       "amount": 159.0,
+       "amount": 118.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "basic": "not_eligible",
+       "basic": 9.83,
        "pro": 13.25,
        "elite": 21.58
       }
@@ -223,8 +216,8 @@
     ],
     "switch_points": [
      {
-      "from_units": 1,
-      "to_units": 2,
+      "from_units": 2,
+      "to_units": 3,
       "from_plan": "basic",
       "to_plan": "pro",
       "from_plan_name": "Basic",
@@ -272,7 +265,7 @@
       "billed": null,
       "ranges": [],
       "per_plan": {
-       "basic": "not_eligible",
+       "basic": "not_offered_on_billing",
        "pro": "not_offered_on_billing",
        "elite": "not_offered_on_billing"
       }

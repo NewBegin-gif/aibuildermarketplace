@@ -8,13 +8,13 @@
  "task": "Documents, PDF & e-signing",
  "summary": "Online faxing from the browser or phone, with an API and an MCP server for AI assistants. Part of the Alohi suite.",
  "best_for": "small teams and solo operators who want to send and receive faxes online from a browser or phone, regulated teams that need HIPAA fax on the Enterprise tier, and AI builders who want an agent to reach fax-only offices",
- "skip_if": "you rarely fax (the free plan covers 10 pages in total, and receiving needs a paid plan) or you need receiving without a monthly subscription",
+ "skip_if": "you need to receive faxes without a monthly subscription, because a fax number needs a paid plan",
  "honest_knock": "We tested only the Free plan, and the main thing it showed is that you cannot receive faxes without paying: no free number is offered. Annual billing is paid up front, unused pages expire at the end of each billing cycle, and the refund policy refunds almost nothing. HIPAA with a BAA, the API and SSO sit on the top tier only. Faxes to some destinations count as several pages, so check the sending rates for the countries you fax. The API and MCP route for AI agents is the vendor's description; we have not run it.",
  "pricing": {
   "status": "public",
   "entry_price": "$6.99",
-  "entry_price_terms": "Basic, billed annually ($83.99 a year) · per month, Basic card on fax.plus/pricing, read 9 December 2026",
-  "from_price_usd_month": 6.99,
+  "entry_price_terms": "Basic, billed yearly; HIPAA fax needs Enterprise, from $79.99",
+  "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
   "notes": "(read 2026-12-09 on fax.plus/pricing, USD; earlier readings 2026-09-10, 2026-09-27 and 2026-11-19 gave the same card figures) Priced per plan in USD, with a currency switcher offering EUR, CHF and GBP. IMPORTANT: the '/month' figure on each card is the annual rate. Basic $6.99 a month billed as $83.99 annually (200 pages a month, one fax number, one member, $0.10 per extra page, 60 pages maximum per fax); Premium $13.99 / $167.99 (500 pages, one number, $0.07 per extra page, 90 pages per fax, adds toll-free numbers, number porting, CSV log export and the ability to switch off reception); Business $27.99 / $335.99 (1,000 pages, multiple numbers, five members, $0.05 per extra page, 200 pages per fax, team setup, admin console and Slack integration); Enterprise $79.99 a month on annual billing, $959.99 a year, and the only card that also shows a monthly rate, 'starts at $99.99' (4,000 pages, multiple numbers, unlimited members, $0.03 per extra page, 250 pages per fax, 1,000 AI credits a month, SSO, HIPAA-compliant with BAA, the Fax.Plus API, data residency, Zapier and HubSpot). The structured product data on the page also lists monthly-billing prices: Basic $8.99, Premium $17.99, Business $34.99, Enterprise $99.99. A free plan gives 10 pages in total, not per month. The banner offers 'up to 3 months free with an annual plan (save up to 22%)' and each paid card lists 30 days of free Sign.Plus. Extra fax numbers are $4.99 a month (Business and Enterprise include two); choosing your own number within a region is a one-time $19.99, or $29.99 from the handpicked set. Porting is free but country-dependent: porting a US or Canadian number requires Premium or higher. The footnotes warn that faxes to certain destinations may count as multiple pages, priced on a separate Sending Rates page, and that taxes are excluded. Fax.Plus MCP: paid plans starting with Basic (fax.plus/fax-ai/mcp, read 2026-12-09).",
@@ -49,8 +49,8 @@
   }
  ],
  "compare_with": {
-  "name": "A standalone eFax service",
-  "why": "other online fax services: compare per-page rates beyond the allowance, what a fax number costs and whether the API is on your plan"
+  "name": "a standalone eFax service",
+  "why": "compare per-page rates beyond the allowance, what a fax number costs and whether the API is on your plan"
  },
  "links": {
   "record": "https://aibuildermarketplace.com/api/v1/products/fax-plus.json",
@@ -99,7 +99,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-24T02:18:02.340693Z",
+   "observed_at": "2026-12-25T02:18:03.384133Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -312,10 +312,10 @@
     "evidence_url": "https://officesoftwaremarketplace.com/fax-plus-review.html#hands-on"
    },
    "marketing_emails_14d": {
-    "value": 0,
-    "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-24",
-    "evidence_url": "https://officesoftwaremarketplace.com/fax-plus-review.html#inbox-timeline"
+    "value": "not_tested",
+    "basis": "No complete unambiguous 14-day inbox observation available.",
+    "observed_on": "2026-12-25",
+    "evidence_url": null
    }
   }
  },

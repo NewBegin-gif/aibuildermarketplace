@@ -9,21 +9,21 @@
  "summary": "Local-first security tool for AI coding agents: checks shell commands, secret access, MCP changes and plugin installs before they run, with a free local tier and paid cloud plans.",
  "best_for": "developers and small teams who run coding agents such as Claude Code, Codex or Cursor on their own machines and want risky actions paused before they run",
  "skip_if": "you do not use coding agents, or you need a cloud MCP gateway or full prompt-injection defence",
- "honest_knock": "Coverage is specific to each supported tool and event, and the vendor says it does not stop prompt injection as a whole. The paid plans add cloud history rather than stronger local checks. The trial length differs between pages. We tested only the web dashboard, not the local install, so block quality and false alarms are unknown to us.",
+ "honest_knock": "Coverage is specific to each supported tool and event, and the vendor says it does not stop prompt injection as a whole. Most of what the paid plans add is devices, history and alerts; the package firewall starts at Gold, $20 a month (read 25 December 2026). We tested only the web dashboard, not the local install, so block quality and false alarms are unknown to us.",
  "pricing": {
   "status": "public",
-  "entry_price": "$4.99",
-  "entry_price_terms": "Solo · per month",
-  "from_price_usd_month": 4.99,
+  "entry_price": "$8",
+  "entry_price_terms": "Blue · per month for 2 devices",
+  "from_price_usd_month": 8.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-18 on hol.org/guard/pricing, US dollars, monthly view; annual billing is shown as 2 months free) Free: $0 forever, local protection, no account or card. Solo: $4.99 a month, 2 cloud devices, 30 days retention, 1 GB. Pro: $15 a month, 5 devices, 180 days, 5 GB, real-time alerts. Team: $30 per seat a month, up to 25 devices, 365 days. Enterprise: contact sales. We have not paid for a plan.",
+  "notes": "(read 2026-12-25 on hol.org/guard, US dollars a month) Free: $0 for Guard on your own computer. Blue: $8 a month, 2 devices, 30 days of history, sync, shared memory and critical alerts. Gold: $20 a month, 5 devices, 180 days of history, the package firewall and real-time alerts. Gold+: $50 a month, 15 devices, 365 days of history and team seats on top of everything in Gold. Blue and Gold start with 7 free days and ask for a card. Until our reading of 18 November 2026 the paid plans were Solo at $4.99, Pro at $15 and Team at $30 per seat. We have not paid for a plan.",
   "verified_at": "2026-11-18",
   "source_url": "https://hol.org/guard/pricing",
   "schema_offer": {
-   "price": 4.99,
+   "price": 8.0,
    "currency": "USD",
-   "description": "Solo, per month; Free $0; Pro $15 a month; Team $30 per seat a month. Read on the vendor's own pricing page on 2026-11-18.",
+   "description": "Blue, per month for 2 devices; Free $0; Gold $20 a month; Gold+ $50 a month; 7 free days, card needed. Read on the vendor's own pricing page on 2026-12-25.",
    "page": "https://aibuildermarketplace.com/b2b/hol-guard-review/"
   },
   "source_quotes": [
@@ -44,19 +44,19 @@
   "price_history": null
  },
  "free_plan": true,
- "free_plan_evidence": "(read 2026-11-18 on hol.org/guard/pricing, US dollars, monthly view; annual billing is shown as 2 months free) Free: $0 forever, local protection, no account or card.",
+ "free_plan_evidence": "(read 2026-12-25 on hol.org/guard, US dollars a month) Free: $0 for Guard on your own computer.",
  "cost_traps": [
   {
    "id": "per_seat",
    "label": "Per-seat pricing",
-   "evidence": "Team: $30 per seat a month, up to 25 devices, 365 days.",
+   "evidence": "Until our reading of 18 November 2026 the paid plans were Solo at $4.99, Pro at $15 and Team at $30 per seat.",
    "verified_at": "2026-11-18",
    "source_url": "https://hol.org/guard/pricing"
   },
   {
-   "id": "annual_lock",
-   "label": "Annual commitment",
-   "evidence": "(read 2026-11-18 on hol.org/guard/pricing, US dollars, monthly view; annual billing is shown as 2 months free) Free: $0 forever, local protection, no account or card.",
+   "id": "addons_extra",
+   "label": "Key features are paid add-ons",
+   "evidence": "Gold+: $50 a month, 15 devices, 365 days of history and team seats on top of everything in Gold.",
    "verified_at": "2026-11-18",
    "source_url": "https://hol.org/guard/pricing"
   }

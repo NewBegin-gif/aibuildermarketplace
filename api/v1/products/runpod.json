@@ -8,7 +8,7 @@
  "task": "AI development, agents & data",
  "summary": "Serverless GPU compute platform. Rent high-end NVIDIA GPUs by the hour to train and deploy your own machine learning models.",
  "best_for": "developers and ML teams that want cheap, per-second GPU compute for inference and experiments without committing to hyperscaler contracts",
- "skip_if": "you need enterprise SLAs, compliance guarantees and managed everything (hyperscalers exist for that), or your workload is steady enough that owned/reserved hardware wins",
+ "skip_if": "you cannot accept pods that sometimes fail to start, or slow cold starts after idle, or your workload is steady enough that owned/reserved hardware wins",
  "honest_knock": "The honest math is utilization. H100 serverless at $5.89/hr is 2.04 times the $2.89/hr Secure Cloud H100 PCIe pod rate. A100 serverless at $2.99/hr is 1.43 times the $2.09/hr Secure Cloud A100 PCIe pod rate. That is brilliant for spiky inference and wasteful for steady training, so pick the mode per workload, not per habit. And like all GPU clouds, the meter never sleeps: an idle pod you forgot is the cloud version of the subscription graveyard. Set spend alerts before the first experiment, not after the first invoice.",
  "pricing": {
   "status": "public",

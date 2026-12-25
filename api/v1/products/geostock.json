@@ -72,15 +72,15 @@
   "engine": "https://aibuildermarketplace.com/agents/#cost",
   "rules": {
    "currency": "USD",
-   "unit": "store",
-   "axis": "stores",
+   "unit": "location",
+   "axis": "locations",
    "plans": [
     {
      "id": "free",
      "name": "Free",
      "model": "free",
      "evidence": "Free costs $0 and shows stock for up to 2 locations",
-     "max_units": 1
+     "max_units": 2
     },
     {
      "id": "base",
@@ -88,8 +88,7 @@
      "model": "flat",
      "monthly": 9.99,
      "annual_status": "unknown",
-     "evidence": "Base Plan at $9.99 a month",
-     "max_units": 1
+     "evidence": "Base Plan at $9.99 a month"
     },
     {
      "id": "plus",
@@ -97,8 +96,7 @@
      "model": "flat",
      "monthly": 29.99,
      "annual_status": "unknown",
-     "evidence": "Plus Plan at $29.99 a month",
-     "max_units": 1
+     "evidence": "Plus Plan at $29.99 a month"
     }
    ],
    "notes": "Shopify app: a subscription covers the store it is installed on, billed every 30 days. Free shows stock for up to 2 locations; Base adds unlimited locations, and Plus adds onboarding and priority support rather than features.",
@@ -109,8 +107,8 @@
    "annual": {
     "product_id": "geostock",
     "currency": "USD",
-    "axis": "stores",
-    "unit": "store",
+    "axis": "locations",
+    "unit": "location",
     "billing": "annual",
     "rows": [
      {
@@ -131,15 +129,18 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "free": 0.0,
+       "base": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing"
       }
      },
      {
@@ -151,8 +152,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "base": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing"
       }
      },
      {
@@ -164,8 +165,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "base": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing"
       }
      },
      {
@@ -177,15 +178,41 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "base": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "base": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "base": "price_unknown_on_billing",
+       "plus": "price_unknown_on_billing"
       }
      }
     ],
     "switch_points": [
      {
-      "from_units": 1,
-      "to_units": 2,
+      "from_units": 2,
+      "to_units": 3,
       "from_plan": "free",
       "to_plan": null,
       "from_plan_name": "Free",
@@ -257,8 +284,8 @@
    "monthly": {
     "product_id": "geostock",
     "currency": "USD",
-    "axis": "stores",
-    "unit": "store",
+    "axis": "locations",
+    "unit": "location",
     "billing": "monthly",
     "rows": [
      {
@@ -279,65 +306,109 @@
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "free": 0.0,
+       "base": 9.99,
+       "plus": 29.99
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "base",
+      "cheapest_plan_name": "Base Plan",
+      "total_month": 9.99,
+      "billed": {
+       "amount": 9.99,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "base": 9.99,
+       "plus": 29.99
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "base",
+      "cheapest_plan_name": "Base Plan",
+      "total_month": 9.99,
+      "billed": {
+       "amount": 9.99,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "base": 9.99,
+       "plus": 29.99
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "base",
+      "cheapest_plan_name": "Base Plan",
+      "total_month": 9.99,
+      "billed": {
+       "amount": 9.99,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "base": "not_eligible",
-       "plus": "not_eligible"
+       "base": 9.99,
+       "plus": 29.99
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "base",
+      "cheapest_plan_name": "Base Plan",
+      "total_month": 9.99,
+      "billed": {
+       "amount": 9.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "base": 9.99,
+       "plus": 29.99
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "base",
+      "cheapest_plan_name": "Base Plan",
+      "total_month": 9.99,
+      "billed": {
+       "amount": 9.99,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "base": 9.99,
+       "plus": 29.99
       }
      }
     ],
     "switch_points": [
      {
-      "from_units": 1,
-      "to_units": 2,
+      "from_units": 2,
+      "to_units": 3,
       "from_plan": "free",
-      "to_plan": null,
+      "to_plan": "base",
       "from_plan_name": "Free",
-      "to_plan_name": null
+      "to_plan_name": "Base Plan"
      }
     ],
     "conflicts": [],
@@ -424,7 +495,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-24T02:18:02.340693Z",
+   "observed_at": "2026-12-25T02:18:03.384133Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -638,10 +709,10 @@
     "evidence_url": "https://marketingandsalessoftware.com/geostock-review.html#hands-on"
    },
    "marketing_emails_14d": {
-    "value": 0,
-    "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-24",
-    "evidence_url": "https://marketingandsalessoftware.com/geostock-review.html#inbox-timeline"
+    "value": "not_tested",
+    "basis": "No complete unambiguous 14-day inbox observation available.",
+    "observed_on": "2026-12-25",
+    "evidence_url": null
    }
   }
  },

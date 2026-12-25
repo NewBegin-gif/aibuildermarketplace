@@ -9,7 +9,7 @@
  "summary": "Image compression and WebP and AVIF conversion for WordPress, through a plugin that also bulk-optimises an existing media library; plans are metered by megabytes of images a month.",
  "best_for": "WordPress site owners with image-heavy pages, such as blogs, stores and portfolios, who want images compressed and converted to WebP or AVIF by a plugin instead of by hand",
  "skip_if": "your site is not on WordPress; your host, CDN or theme already compresses and converts images; or you add only a few images a month and the free quota or a manual tool covers it",
- "honest_knock": "A prepaid yearly plan is not refunded. The free tier's 20MB a month and 2MB per image are only enough for a test, Growth charges $5 for each extra GB, and Infinite's unlimited use falls under a fair-use clause. In our test on 21 October 2026 the free quota counted the original file size, not the compressed result (a 11.8KB and a 48.9KB image moved the counter to 61.44KB), a 3.4MB file was refused at the 2MB cap without using quota, and the 'You saved' total on the web app's optimizer page showed the size after compression instead of the saving; the History page had the right figures.",
+ "honest_knock": "Payments are not refunded, monthly or yearly. The free tier's 20MB a month and 2MB per image are only enough for a test, Growth charges $5 for each extra GB, and Infinite's unlimited use falls under a fair-use clause. In our test on 21 October 2026 the free quota counted the original file size, not the compressed result (an 11.8KB and a 48.9KB image moved the counter to 61.44KB), a 3.4MB file was refused at the 2MB cap without using quota, and the 'You saved' total on the web app's optimizer page showed the size after compression instead of the saving; the History page had the right figures.",
  "pricing": {
   "status": "public",
   "entry_price": "$4.99",
@@ -17,7 +17,7 @@
   "from_price_usd_month": 4.99,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-10-17 in a browser on imagify.io/pricing in the yearly view, with the monthly rates read on the same page on 15 October 2026; the terms name US dollars, excluding tax) Starter is $0 a month: 20MB a month, about 200 images, unlimited websites, 2MB maximum per image, no credit card. Growth is $4.99 a month billed yearly, or $5.99 billed monthly: 500MB a month, about 5,000 images, unlimited websites and upload size, and $5 for each additional GB. Infinite is $9.99 a month billed yearly, or $11.99 monthly: unlimited images, websites and upload size at no extra cost, subject to the fair-use clause in the terms. The page advertises two months free on yearly billing but does not show the yearly invoice total. The terms rule out a refund on a prepaid twelve-month subscription. You cancel from the Billing page, and images already optimised stay optimised.",
+  "notes": "(read 2026-10-17 in a browser on imagify.io/pricing in the yearly view, with the monthly rates read on the same page on 15 October 2026; the terms name US dollars, excluding tax) Starter is $0 a month: 20MB a month, about 200 images, unlimited websites, 2MB maximum per image, no credit card. Growth is $4.99 a month billed yearly, or $5.99 billed monthly: 500MB a month, about 5,000 images, unlimited websites, a 32MB technical limit per image in the web optimizer, and $5 for each additional GB. Infinite is $9.99 a month billed yearly, or $11.99 monthly: unlimited images and websites at no extra cost, subject to the fair-use clause in the terms. Imagify's web optimizer documents a technical limit of 32MB per image, paid plans included (read 24 December 2026). The page advertises two months free on yearly billing but does not show the yearly invoice total. The terms rule out a refund on a prepaid twelve-month subscription, and the FAQ says a monthly plan can be cancelled at any time but is not refunded either (read 24 December 2026). You cancel from the Billing page, and images already optimised stay optimised.",
   "verified_at": "2026-12-06",
   "source_url": "https://imagify.io/pricing/",
   "schema_offer": {
@@ -64,7 +64,7 @@
  "cost_traps": [],
  "compare_with": {
   "name": "WP Rocket",
-  "why": "WP Rocket is in our dossiers too and comes from the same group of WordPress companies, but it is a caching plugin, priced as annual licences from $59 a year for one site when we read it on 2 October 2026. Imagify does the image side: compression and next-gen formats. Many sites run both."
+  "why": "WP Rocket is in our dossiers too and comes from the same group of WordPress companies, but it is a caching plugin, priced as annual licences from $59 a year for one site when we read it on 13 November 2026. Imagify does the image side: compression and next-gen formats. Many sites run both."
  },
  "links": {
   "record": "https://aibuildermarketplace.com/api/v1/products/imagify.json",
@@ -87,323 +87,16 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "available",
+  "status": "not_yet",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": {
-   "currency": "USD",
-   "unit": "website",
-   "axis": "stores",
-   "plans": [
-    {
-     "id": "starter",
-     "name": "Starter",
-     "model": "free",
-     "evidence": "Starter is $0 a month: 20MB a month, about 200 images, unlimited websites, 2MB maximum per image, no credit card."
-    },
-    {
-     "id": "growth",
-     "name": "Growth",
-     "model": "flat",
-     "monthly": 5.99,
-     "annual_month": 4.99,
-     "evidence": "Growth is $4.99 a month billed yearly, or $5.99 billed monthly: 500MB a month, about 5,000 images, unlimited websites and upload size, and $5 for each additional GB."
-    },
-    {
-     "id": "infinite",
-     "name": "Infinite",
-     "model": "flat",
-     "monthly": 11.99,
-     "annual_month": 9.99,
-     "evidence": "Infinite is $9.99 a month billed yearly, or $11.99 monthly: unlimited images, websites and upload size at no extra cost, subject to the fair-use clause in the terms."
-    }
-   ],
-   "notes": [
-    "Flat account subscription for unlimited websites; axis counts websites, not human seats. Starter 20MB/month; Growth 500MB/month; Infinite subject to fair use.",
-    "Live pricing source: https://imagify.io/pricing/ (re-read 2026-12-06, amounts unchanged)."
-   ],
-   "not_computable": [
-    {
-     "text": "Growth excess image volume is not calculated: the motor does not have a GB input axis.",
-     "affects_cost": true
-    }
-   ],
-   "rules_verified_at": "2026-12-06"
-  },
-  "growth": {
-   "annual": {
-    "product_id": "imagify",
-    "currency": "USD",
-    "axis": "stores",
-    "unit": "website",
-    "billing": "annual",
-    "rows": [
-     {
-      "units": 1,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 4.99,
-       "infinite": 9.99
-      }
-     },
-     {
-      "units": 2,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 4.99,
-       "infinite": 9.99
-      }
-     },
-     {
-      "units": 3,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 4.99,
-       "infinite": 9.99
-      }
-     },
-     {
-      "units": 5,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 4.99,
-       "infinite": 9.99
-      }
-     },
-     {
-      "units": 10,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 4.99,
-       "infinite": 9.99
-      }
-     }
-    ],
-    "switch_points": [],
-    "conflicts": [],
-    "unknowns": [
-     "Growth excess image volume is not calculated: the motor does not have a GB input axis."
-    ],
-    "measured": [
-     {
-      "claim": "\"Max upload size: 2MB/image\" on Starter",
-      "claim_source": "https://imagify.io/pricing/",
-      "claim_read_on": "2026-10-17",
-      "observed": "A 3.4MB file was refused with 'File size must be under 2.0 MB. Current file size is 3.4 MB' and used no quota.",
-      "observed_on": "2026-10-21",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://officesoftwaremarketplace.com/imagify-review.html#claim-vs-measured"
-      },
-      "plan": "Starter (free) in the web app, account not yet confirmed",
-      "comparability": "Same quantity: the per-image upload limit.",
-      "status": "confirmed",
-      "buying_consequence": "Files over 2MB need resizing before upload on the free plan.",
-      "buyer_direction": null,
-      "claim_changed_on": null,
-      "status_label": "Confirmed",
-      "review_url": "https://officesoftwaremarketplace.com/imagify-review.html"
-     },
-     {
-      "claim": "\"20MB/month\" on Starter",
-      "claim_source": "https://imagify.io/pricing/",
-      "claim_read_on": "2026-10-17",
-      "observed": "The account showed '0.0KB / 20MB used'. After the first two images (11.8KB and 48.9KB) the counter read 61.44KB, much closer to their input sizes than to the compressed results; later increments varied, so we did not establish the exact accounting rule.",
-      "observed_on": "2026-10-21",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://officesoftwaremarketplace.com/imagify-review.html#claim-vs-measured"
-      },
-      "plan": "Starter (free) in the web app, account not yet confirmed",
-      "comparability": "Same quantity for the displayed allowance. We did not reach the 20MB limit or see a monthly reset.",
-      "status": "confirmed",
-      "buying_consequence": "Budget the free allowance on your original file sizes rather than on the compressed results, as a rough guide; the exact rule and what happens at 20MB were not tested.",
-      "buyer_direction": null,
-      "claim_changed_on": null,
-      "status_label": "Confirmed",
-      "review_url": "https://officesoftwaremarketplace.com/imagify-review.html"
-     }
-    ]
-   },
-   "monthly": {
-    "product_id": "imagify",
-    "currency": "USD",
-    "axis": "stores",
-    "unit": "website",
-    "billing": "monthly",
-    "rows": [
-     {
-      "units": 1,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 5.99,
-       "infinite": 11.99
-      }
-     },
-     {
-      "units": 2,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 5.99,
-       "infinite": 11.99
-      }
-     },
-     {
-      "units": 3,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 5.99,
-       "infinite": 11.99
-      }
-     },
-     {
-      "units": 5,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 5.99,
-       "infinite": 11.99
-      }
-     },
-     {
-      "units": 10,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 0.0,
-       "growth": 5.99,
-       "infinite": 11.99
-      }
-     }
-    ],
-    "switch_points": [],
-    "conflicts": [],
-    "unknowns": [
-     "Growth excess image volume is not calculated: the motor does not have a GB input axis."
-    ],
-    "measured": [
-     {
-      "claim": "\"Max upload size: 2MB/image\" on Starter",
-      "claim_source": "https://imagify.io/pricing/",
-      "claim_read_on": "2026-10-17",
-      "observed": "A 3.4MB file was refused with 'File size must be under 2.0 MB. Current file size is 3.4 MB' and used no quota.",
-      "observed_on": "2026-10-21",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://officesoftwaremarketplace.com/imagify-review.html#claim-vs-measured"
-      },
-      "plan": "Starter (free) in the web app, account not yet confirmed",
-      "comparability": "Same quantity: the per-image upload limit.",
-      "status": "confirmed",
-      "buying_consequence": "Files over 2MB need resizing before upload on the free plan.",
-      "buyer_direction": null,
-      "claim_changed_on": null,
-      "status_label": "Confirmed",
-      "review_url": "https://officesoftwaremarketplace.com/imagify-review.html"
-     },
-     {
-      "claim": "\"20MB/month\" on Starter",
-      "claim_source": "https://imagify.io/pricing/",
-      "claim_read_on": "2026-10-17",
-      "observed": "The account showed '0.0KB / 20MB used'. After the first two images (11.8KB and 48.9KB) the counter read 61.44KB, much closer to their input sizes than to the compressed results; later increments varied, so we did not establish the exact accounting rule.",
-      "observed_on": "2026-10-21",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://officesoftwaremarketplace.com/imagify-review.html#claim-vs-measured"
-      },
-      "plan": "Starter (free) in the web app, account not yet confirmed",
-      "comparability": "Same quantity for the displayed allowance. We did not reach the 20MB limit or see a monthly reset.",
-      "status": "confirmed",
-      "buying_consequence": "Budget the free allowance on your original file sizes rather than on the compressed results, as a rough guide; the exact rule and what happens at 20MB were not tested.",
-      "buyer_direction": null,
-      "claim_changed_on": null,
-      "status_label": "Confirmed",
-      "review_url": "https://officesoftwaremarketplace.com/imagify-review.html"
-     }
-    ]
-   }
-  }
+  "rules": null,
+  "growth": null
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
+  "Being verified: free trial terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
+  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
  ],
  "verification": {
   "price": "quoted",
@@ -449,7 +142,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-24T02:18:02.340693Z",
+   "observed_at": "2026-12-25T02:18:03.384133Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 2,
@@ -575,7 +268,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-24",
+    "observed_on": "2026-12-25",
     "evidence_url": null
    }
   }
@@ -673,9 +366,9 @@
    "status": "open"
   },
   {
-   "question_id": "imagify:pricing_gap_1",
-   "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Growth excess image volume is not calculated: the motor does not have a GB input axis. Can you publish the price or the rule?",
+   "question_id": "imagify:minimum_seats",
+   "key": "minimum_seats",
+   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

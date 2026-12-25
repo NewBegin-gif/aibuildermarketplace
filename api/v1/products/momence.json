@@ -11,10 +11,10 @@
  "skip_if": "you only need a simple calendar-booking link (a lightweight scheduler is cheaper) or you won't accept platform fees on top of card processing",
  "honest_knock": "Momence stopped publishing prices in September 2026: on the 25th its pricing page was a 'Let's talk pricing' form with no figure on it. The last public ladder (6 September) made the 'free' plan the most expensive one at real volume: 5% of every sale overtook Pro's $60 flat fee around $29k a year, and Pro lost to the $199 Custom plan above about $67k, while Pro added no features over Basic. Ask whether your quote is a flat fee or a percentage before you ask anything else.",
  "pricing": {
-  "status": "public",
-  "entry_price": "$60",
-  "entry_price_terms": "per month at 2.5%)",
-  "from_price_usd_month": 60.0,
+  "status": "quote_only",
+  "entry_price": null,
+  "entry_price_terms": null,
+  "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
   "notes": "Quote-only since September 2026. Re-read 25 September 2026, momence.com/pricing (now www.momence.com/pricing/, with the footer reading 'Xplor Momence') no longer shows plan cards: it carries three customer quotes and a 'Let's talk pricing' form asking first and last name, business name, business website and email, with no amount, commission rate or processing fee anywhere on the page. The last ladder Momence published itself, read 6 September 2026: Basic $0/mo with a 5% Momence fee on every transaction plus 4% passed to the client; Pro $60/mo with the fee halved to 2.5%; Custom $199/mo with no Momence fee, unlimited add-ons and dedicated support. Basic and Pro then carried an identical exclusion list — no add-ons, no phone number, no inbox, no retail products, no reporting or insights, no staff members, no locations. Card processing was published separately per country: US 3.9% + $0.30 online, 3.7% + $0.05 in person, 1.8% ACH; UK 2.5% + 20p, 2.4% + 10p, 2% + 20p BACS; Australia 2.75% + A$0.30, 2.75% + A$0.10, 2% + A$0.30 BECS; Canada 3.9% + C$0.30, 3.7% + C$0.05, 2% + C$0.40. Treat those figures as the yardstick to hold a quote against, not as a current offer. Re-read 27 November 2026: www.momence.com/pricing/ still carries only customer quotes and the 'Let's talk pricing' form, with no amount, commission rate or processing fee, and the footer still reads '© 2026 Xplor Momence'.",
@@ -38,9 +38,16 @@
    "method": "Stable = every amount on the vendor's pricing page identical across >= 3 of our reads over >= 30 days. A change is listed only after we confirmed the new price on the page, with a verbatim quote. Differences in raw readings are never published on their own."
   }
  },
- "free_plan": true,
- "free_plan_evidence": "The last ladder Momence published itself, read 6 September 2026: Basic $0/mo with a 5% Momence fee on every transaction plus 4% passed to the client; Pro $60/mo with the fee halved to 2.5%; Custom $199/mo with no Momence fee, unlimited add-ons and dedicated support.",
+ "free_plan": false,
+ "free_plan_evidence": null,
  "cost_traps": [
+  {
+   "id": "quote_only",
+   "label": "Quote-only pricing",
+   "evidence": "No published price: the pricing page shows a pricing form and no amounts",
+   "verified_at": "2026-11-27",
+   "source_url": null
+  },
   {
    "id": "addons_extra",
    "label": "Key features are paid add-ons",
@@ -80,6 +87,7 @@
   "growth": null
  },
  "unknowns": [
+  "Pricing status is 'quote_only': no single public entry price.",
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
@@ -129,7 +137,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "partial",
-   "observed_at": "2026-12-24T02:18:02.340693Z",
+   "observed_at": "2026-12-25T02:18:03.384133Z",
    "counts": {
     "transactional": 2,
     "onboarding_tips": 1,
@@ -216,7 +224,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-24",
+    "observed_on": "2026-12-25",
     "evidence_url": null
    }
   }
@@ -255,6 +263,12 @@
   ]
  },
  "open_questions": [
+  {
+   "question_id": "momence:public_price",
+   "key": "public_price",
+   "question": "Can you publish a price, or a starting price, for the plans that are quote-only?",
+   "status": "open"
+  },
   {
    "question_id": "momence:cancellation_terms",
    "key": "cancellation_terms",

@@ -8,16 +8,16 @@
  "task": "AI development, agents & data",
  "summary": "An enterprise layer in front of your AI providers: it attributes spend by department, reuses repeated work, routes each task to a cheaper model and applies policy before execution.",
  "best_for": "enterprises running AI across several departments, models and applications that cannot answer what the bill bought: organisations with a real AI invoice to explain, a CFO asking for return per team, and a security function that wants oversight without reading employees' conversations",
- "skip_if": "you are one person or a small team looking for an assistant: this is no longer that product. The $8 morning-brief tool this page used to describe has been withdrawn. The cheapest way in is now a $175-a-month package (rising to $350 after a year) that reports and polices company AI spend across provider keys, which only makes sense if you have an AI bill worth explaining",
- "honest_knock": "The price is public now, but the bill is hard to predict past the launch package. Transparency moves between $150 and $500 a month with your AI spend, Governance is metered per million tokens, and Optimization is a percentage of routed spend in brackets. The $175 entry is a 12-month launch price that becomes $350 a month.\n\nThe savings are measured by the vendor, against a baseline the vendor computes. The Optimization fee is capped at measured savings, which protects you from paying more than you save on TheTop's own numbers, not on yours. Ask how the baseline is defined, which traffic counts, and whether you can audit the calculation: a reroute that swaps a frontier model for a cheaper one also changes the output, and only your own evaluation shows whether that trade was worth it.\n\nThis product sits in the request path. Memory, caching, routing and policy are applied before traffic reaches the model, which is where the savings come from and also where an outage or a bad routing rule lands on every AI feature you run. Starting read-only is the right shape, but the day you point production at it, a middle layer has become a dependency.",
+ "skip_if": "you are one person or a small team looking for an assistant: this is no longer that product. The $8 morning-brief tool this page used to describe has been withdrawn. The only way in is now an enterprise briefing with custom pricing for a product that reports and polices company AI spend across provider keys, which only makes sense if you have an AI bill worth explaining",
+ "honest_knock": "No price is public, so the bill is hard to predict. TheTop quotes a base platform fee plus variable costs tied to your AI use (read 25 December 2026). Ask for the fee formula in writing before you commit.\n\nThe savings are measured by the vendor, against a baseline the vendor computes. Ask whether the Optimization fee is capped at measured savings, because no cap is published. Ask how the baseline is defined, which traffic counts, and whether you can audit the calculation: a reroute that swaps a frontier model for a cheaper one also changes the output, and only your own evaluation shows whether that trade was worth it.\n\nThis product sits in the request path. Memory, caching, routing and policy are applied before traffic reaches the model, which is where the savings come from and also where an outage or a bad routing rule lands on every AI feature you run. Starting read-only is the right shape, but the day you point production at it, a middle layer has become a dependency.",
  "pricing": {
-  "status": "public",
-  "entry_price": "$175",
-  "entry_price_terms": "Transparency + Governance (launch offer) · per month, billed monthly, for the first 12 months, then $350 a month",
-  "from_price_usd_month": 175.0,
+  "status": "quote_only",
+  "entry_price": null,
+  "entry_price_terms": null,
+  "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 23 November 2026 on thetop.com/pricing) TheTop publishes prices again. On 19 September 2026 that URL returned a 404 and every button said Book a demo; it now carries a full rate card, priced on your AI spend and on the tokens that pass through TheTop.\n\nThe one self-serve product is a launch offer: Transparency plus Governance in one package for $175 a month for your first 12 months, then $350 a month. Billed monthly, cancel anytime, prices in USD excluding taxes. There is no free trial; the page says you connect a read-only key and see your last 30 days of AI spend before you pay.\n\nThe full card, as published: Transparency costs $150 to $500 a month depending on your AI spend (measured on the keys you connect over the trailing 30 days), with up to 5 logins per organization at every band. Governance is $0.50 per million tokens checked on the first billion a month, falling to $0.15 above 200 billion, and never more than 10% of your AI spend; Transparency is included once the Governance fee reaches $150 a month. Optimization takes a share of the AI spend routed through TheEngine, in marginal brackets: 7% on the first $50K a month, 5% from $50K to $100K, 2.5% from $100K to $500K, 2.25% from $500K to $2M and 1.5% above $2M. That fee is capped at the savings TheEngine measures that month. The Complete Package (Governance plus Optimization) takes 15% off and includes Transparency; annual agreements are available only there. Optimization and the Complete Package are set up with their team.\n\nThe page's own worked examples: at $200K a month of Sonnet-led spend, about 32B tokens, Governance comes to $9,150 and Optimization to $8,500. The savings percentage in their estimator is your own assumption; the page says so itself.\n\nThe $8 a month and $80 a year an older version of this review quoted belonged to the previous product, a personal assistant, and cannot be bought today. The large dollar figures on the home page ($34,800.25 spent, $30,667.06 saved) sit inside a dashboard mock-up and are not prices.",
+  "notes": "(read 23 November 2026 on thetop.com/pricing) TheTop does not publish a price list. On 19 September 2026 that URL returned a 404 and every button said Book a demo; it now shows only custom enterprise pricing, a base platform fee plus variable costs tied to your AI use, with no public rate card (read 25 December 2026).\n\nThere is no self-serve product and no published price. The page only offers a briefing request, and pricing is scoped to each organization.\n\nNo rate card is published. The page names a base platform fee plus variable costs tied to your AI use, and nothing more specific.\n\nThe pricing page shows no worked examples or price estimator.\n\nThe $8 a month and $80 a year an older version of this review quoted belonged to the previous product, a personal assistant, and cannot be bought today. The large dollar figures on the home page ($34,800.25 spent, $30,667.06 saved) sit inside a dashboard mock-up and are not prices.",
   "verified_at": "2026-11-23",
   "source_url": "https://thetop.com/pricing",
   "schema_offer": {
@@ -26,15 +26,7 @@
    "description": "Transparency + Governance (launch offer), per month, billed monthly, for the first 12 months, then $350 a month; Optimization is priced as a share of routed AI spend (7% falling to 1.5%) and Governance beyond the package per million tokens checked. Read on the vendor's own pricing page on 2026-11-23.",
    "page": "https://officesoftwaremarketplace.com/thetop-review.html"
   },
-  "source_quotes": [
-   {
-    "field": "price",
-    "plan": "Launch offer",
-    "quote": "/mo $350 Launch price for your first 12 months, then $350 a month. Billed monthly, cancel anytime. Start for $175 Prefer a walkthrough? Talk to sales",
-    "source_url": "https://thetop.com/pricing",
-    "read_on": "2026-11-20"
-   }
-  ],
+  "source_quotes": null,
   "recent_change": null,
   "price_history": null
  },
@@ -42,16 +34,16 @@
  "free_plan_evidence": null,
  "cost_traps": [
   {
-   "id": "usage_metered",
-   "label": "Usage-metered",
-   "evidence": "Transparency moves between $150 and $500 a month with your AI spend, Governance is metered per million tokens, and Optimization is a percentage of routed spend in brackets.",
+   "id": "quote_only",
+   "label": "Quote-only pricing",
+   "evidence": "No published price: the pricing page names a base platform fee plus variable costs tied to your AI use and offers a briefing request",
    "verified_at": "2026-11-23",
    "source_url": "https://thetop.com/pricing"
   }
  ],
  "compare_with": {
   "name": "LangSmith",
-  "why": "Both sit between your teams and the models, but they are sold to different buyers. LangSmith is developer tooling for tracing, evaluating and debugging LLM applications, with published per-seat and usage pricing you can start on your own. TheTop is an enterprise layer pitched at the CFO, the Head of AI and the CISO together: spend attribution by department, policy before execution, sensitive-data detection in stream, and reuse and routing meant to lower the bill: with a $175-a-month self-serve entry and usage-based pricing beyond it (read 23 November 2026). If you want to debug your own agents, LangSmith is the cheaper and faster answer; if you need to explain a six-figure AI invoice to finance, that is the question TheTop is built for."
+  "why": "Both sit between your teams and the models, but they are sold to different buyers. LangSmith is developer tooling for tracing, evaluating and debugging LLM applications, with published per-seat and usage pricing you can start on your own. TheTop is an enterprise layer pitched at the CFO, the Head of AI and the CISO together: spend attribution by department, policy before execution, sensitive-data detection in stream, and reuse and routing meant to lower the bill: with custom enterprise pricing and no public price list (read 25 December 2026). If you want to debug your own agents, LangSmith is the cheaper and faster answer; if you need to explain a six-figure AI invoice to finance, that is the question TheTop is built for."
  },
  "links": {
   "record": "https://aibuildermarketplace.com/api/v1/products/thetop.json",
@@ -80,6 +72,7 @@
   "growth": null
  },
  "unknowns": [
+  "Pricing status is 'quote_only': no single public entry price.",
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
@@ -87,13 +80,19 @@
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
-  "price": "quoted",
+  "price": "read",
   "free_trial": "being_verified",
   "refund": "being_verified"
  },
  "status_page": null,
  "task_evidence": null,
  "open_questions": [
+  {
+   "question_id": "thetop:public_price",
+   "key": "public_price",
+   "question": "Can you publish a price, or a starting price, for the plans that are quote-only?",
+   "status": "open"
+  },
   {
    "question_id": "thetop:cancellation_terms",
    "key": "cancellation_terms",

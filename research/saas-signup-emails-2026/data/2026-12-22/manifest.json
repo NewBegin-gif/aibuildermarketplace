@@ -1,20 +1,21 @@
 {
  "study_id": "aibm-r07-signup-emails",
  "slug": "saas-signup-emails-2026",
- "title": "Report 07: how much email a SaaS sign-up brings in 14 days",
+ "title": "How Much Email Does a SaaS Sign-up Bring? A Median of 5 in 14 Days (2026)",
+ "citation_summary": "Among the 269 tools that emailed us in the 14-day windows (2026-10-19 to 2026-12-22), the median was 5 emails per tool. 43% of the 1609 emails arrived in the first two days, and 45 of 269 tools sent an explicit discount.",
  "type": "hands_on_test",
  "edition": "2026-12-22",
  "first_published": "2026-11-08",
- "population": "Business software tools we signed up for in our own test accounts: 403 completed 14-day windows, 2026-10-19 to 2026-12-22.",
- "population_short": "403 tools, 14 days each",
- "selection": "Not a sample of the market: tools from our review corpus that we tested hands-on with a free plan or trial. A tool counts once its 14-day window has ended; a refused sign-up does not count.",
+ "population": "269 business software tools with a linked vendor email in completed 14-day windows from 2026-10-19 to 2026-12-22.",
+ "population_short": "269 tools that emailed us, 14 days each",
+ "selection": "Tools from our hands-on review corpus with at least one linked vendor email in a completed 14-day window. Other completed windows are marked not measured. Refused sign-ups are excluded.",
  "measurement_period": {
   "start": "2026-10-19",
   "end": "2026-12-22"
  },
  "headline": {
-  "text": "median emails per tool in the first 14 days after sign-up",
-  "numerator": 2,
+  "text": "median emails in 14 days among tools that emailed us",
+  "numerator": 5,
   "denominator": null,
   "metric": "median_emails_14d"
  },
@@ -35,24 +36,83 @@
    "id": "tools_with_offer",
    "label": "tools that emailed an explicit discount",
    "numerator": 45,
-   "denominator": 403
+   "denominator": 269
   },
   {
-   "id": "tools_no_email",
-   "label": "tools that sent no email at all",
+   "id": "tools_not_measured",
+   "label": "tools with a completed window and no linked vendor email",
    "numerator": 134,
-   "denominator": 403
+   "denominator": null
   },
   {
    "id": "tools",
-   "label": "tools in this edition",
-   "numerator": 403,
+   "label": "tools with measured email counts",
+   "numerator": 269,
+   "denominator": null
+  },
+  {
+   "id": "emails_14d_q1",
+   "label": "lower quartile of measured email counts",
+   "numerator": 2.0,
+   "denominator": null
+  },
+  {
+   "id": "emails_14d_q3",
+   "label": "upper quartile of measured email counts",
+   "numerator": 9.0,
+   "denominator": null
+  },
+  {
+   "id": "tools_not_measured_app_or_plugin_install",
+   "label": "App or plugin installed without an email sign-up",
+   "numerator": 72,
+   "denominator": null
+  },
+  {
+   "id": "tools_not_measured_existing_or_precreated_account",
+   "label": "Existing account or account set up before the test",
+   "numerator": 15,
+   "denominator": null
+  },
+  {
+   "id": "tools_not_measured_email_signup",
+   "label": "Email sign-up, no vendor email found in the measurement",
+   "numerator": 6,
+   "denominator": null
+  },
+  {
+   "id": "tools_not_measured_unknown",
+   "label": "Unknown",
+   "numerator": 41,
    "denominator": null
   }
  ],
+ "email_count_distribution": [
+  {
+   "range": "1 to 3",
+   "tools": 106,
+   "denominator": 269
+  },
+  {
+   "range": "4 to 7",
+   "tools": 76,
+   "denominator": 269
+  },
+  {
+   "range": "8 to 14",
+   "tools": 71,
+   "denominator": 269
+  },
+  {
+   "range": "15 or more",
+   "tools": 16,
+   "denominator": 269
+  }
+ ],
  "limitations": [
-  "Not a random sample: tools we review and could sign up for ourselves.",
-  "One mailbox per sign-up; we count mail we can attribute to the vendor without doubt.",
+  "The results describe a subset of our hands-on review corpus: tools with observed vendor email.",
+  "No linked message may reflect the sign-up route or mail we missed.",
+  "We count mail we can attribute to the vendor without doubt.",
   "Emails include confirmations and onboarding as well as sales mail; we do not classify them here.",
   "Mail removed or archived outside our observation is not counted."
  ],
@@ -67,8 +127,8 @@
   {
    "name": "signup_emails.csv",
    "url": "/research/saas-signup-emails-2026/data/2026-12-22/signup_emails.csv",
-   "bytes": 39851,
-   "sha256": "3e5c22a58aceb18f78842826e9f4351ccf53c95b240e1cd1b3d82f7f5b81f8b0"
+   "bytes": 46513,
+   "sha256": "7caec546ec0ad9bdd14815be8aba431a3ea47c62dab2656b32fd5af636b05406"
   }
  ],
  "author": {
@@ -84,7 +144,15 @@
   "scope": "Our own data, analysis, tables and charts. Quoted vendor text and screenshots of vendor pages remain the vendor's; we reproduce them as evidence."
  },
  "contact": "daniel@aibuildermarketplace.com",
- "corrections": [],
- "fingerprint": "090afee1c352c061",
- "edition_published": "2026-12-23"
+ "corrections": [
+  {
+   "date": "2026-12-26",
+   "what": "The previous version and other recent editions reported a median of 2 emails in 14 days because they counted tools with no linked vendor email as zero. The corrected statistics include only tools that emailed us.",
+   "previous_fingerprint": "090afee1c352c061",
+   "previous_version": "/research/saas-signup-emails-2026/data/2026-12-22/previous-2026-12-26/manifest.json"
+  }
+ ],
+ "fingerprint": "b38ad34b4de14251",
+ "edition_published": "2026-12-23",
+ "status_note": "Corrected 2026-12-26"
 }

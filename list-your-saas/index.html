@@ -394,10 +394,11 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     <li>Name, category and a link to your site</li>
     <li>A short description, at least 80 characters</li>
     <li>Published in a weekly batch, about 1 to 2 weeks out</li>
-    <li>Upgrade whenever you like</li>
+    <li>Free for 30 days after your page goes live. After that you choose: Basic ($25 for 12 months), or we take the page down.</li>
    </ul>
    <a class="btn o" href="#order" data-plan="free">Choose Free</a></article>
  </div>
+ <p class="onder">Free for 30 days after your page goes live. After that you choose: Basic ($25 for 12 months), or we take the page down.</p>
  <p class="onder">We check every listing before it goes live. <a href="/sponsorship/terms/">Read the full terms</a></p>
 </div></section>
 <!--form-onder-plannen-1224-->
@@ -480,7 +481,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
    <div class="s-">Choose a plan above to see your order.</div>
    <div class="s100"><strong>Your order: Founding partner, $100</strong>Sponsored video, full product page, price check, paid review, Sponsored spot and reports. One payment for 12 months, no automatic renewal.</div>
    <div class="s25"><strong>Your order: Basic, $25</strong>Logo, up to five screenshots, short description and link. Live within 5 business days after we have your payment and these details. One payment for 12 months, no automatic renewal.</div>
-   <div class="s0"><strong>Your order: Free, $0</strong>Name, category, short description and link. Published in about 1 to 2 weeks. No payment details needed.</div>
+   <div class="s0"><strong>Your order: Free, $0</strong>Name, category, short description and link. Published in about 1 to 2 weeks. No payment details needed. Free for 30 days after your page goes live. After that you choose: Basic ($25 for 12 months), or we take the page down.</div>
   </div>
   <button type="submit" class="btn" id="lsubmit">Choose a plan first</button>
   <p id="lmsg" role="status"></p>
@@ -695,6 +696,9 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         titel.textContent = 'Upgrade ' + naam + ' to Basic';
         rc.textContent = 'Your free listing is in our queue. Basic puts it live sooner, with your logo and screenshots: $25 once, for 12 months, no automatic renewal.';
         up.hidden = false; zet('[data-plan-card=basic]', false); zet('[data-plan-card=partner]', false);
+      } else if(d.staat === 'gratis30_basic'){
+        titel.textContent = 'Upgrade ' + naam + ' to Basic';
+        up.hidden = false; zet('[data-plan-card=basic]', false); zet('[data-plan-card=partner]', true);
       } else if(d.staat === 'open_order'){
         titel.textContent = naam + ': your order is waiting for payment';
         rc.textContent = 'Order ' + lastOrder + ' is waiting for your payment, so no new order is needed: pay with the button above.';
@@ -808,7 +812,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       body: JSON.stringify({website:f.website.value, name:f.name.value, tagline:'', category:f.category.value,
         desc:(fr ? f.desc.value : ''), price_from:'', url:f.url.value, logo_url:'', shot_urls:[], demo_url:'', email:f.email.value,
         coupon_code:'', coupon_deal:'',
-        plan:p, addons:[], paid_review:(p === 'partner' ? 'later' : ''), video_150:(p === 'partner' && !!(f.video_150 && f.video_150.checked)),
+        plan:p, terms_version:(fr ? 'gratis30-r2270' : 'betaalde-voorwaarden-bestaand'), addons:[], paid_review:(p === 'partner' ? 'later' : ''), video_150:(p === 'partner' && !!(f.video_150 && f.video_150.checked)),
         bron:window.__vfBron||'', claim_slug:window.__vfClaim||''})})
     .then(function(r){return r.json();})
     .then(function(d){
@@ -839,7 +843,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     var um = document.getElementById('upmsg');
     um.textContent = 'Sending…';
     fetch('https://api.aibuildermarketplace.com/listing/plan', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({id:lastId, plan:up, addons:[]})})
+      body: JSON.stringify({id:lastId, plan:up, addons:[], k:window.__lysKey||''})})
     .then(function(r){return r.json();})
     .then(function(d){
       um.textContent = d.ok ? (d.msg || 'Done.') : (d.error || 'Something went wrong.');

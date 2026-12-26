@@ -5,7 +5,7 @@
  "research_status": "researched",
  "vendor_domain": "unionworks.co.uk",
  "category": "E-commerce",
- "task": null,
+ "task": "E-commerce growth",
  "summary": "Shopify app that collects customer birthdays and sends an automated birthday email with a discount code, with revenue tracking and age groups.",
  "best_for": "small Shopify stores that want an automated birthday email with a discount code and are happy to start a 28 day trial to see it",
  "skip_if": "you want a hands-on checked setup before paying, you do not want to hand over wide customer data permissions, or you need more than a birthday campaign for loyalty",
@@ -58,16 +58,354 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "Birthday Club member",
+   "axis": "contacts",
+   "plans": [
+    {
+     "id": "base",
+     "name": "Base",
+     "model": "flat",
+     "max_units": 1000,
+     "monthly": 10,
+     "annual_status": "unknown",
+     "evidence": "Base: $10 a month, up to 1,000 members"
+    },
+    {
+     "id": "growth",
+     "name": "Growth",
+     "model": "flat",
+     "max_units": 5000,
+     "monthly": 20,
+     "annual_status": "unknown",
+     "evidence": "Growth: $20 a month, up to 5,000 members"
+    },
+    {
+     "id": "unlimited",
+     "name": "Unlimited",
+     "model": "flat",
+     "monthly": 40,
+     "annual_status": "unknown",
+     "evidence": "Unlimited: $40 a month, unlimited members, connects to Klaviyo and other email platforms"
+    }
+   ],
+   "notes": [
+    "Billed through Shopify every 30 days; all three plans have the same features and a 28 day free trial. The contact count here is the number of Birthday Club members, not store customers."
+   ],
+   "rules_verified_at": "2026-12-26"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "happy-birthday-discounts",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "Birthday Club member",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "price_unknown_on_billing",
+       "growth": "price_unknown_on_billing",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "price_unknown_on_billing",
+       "growth": "price_unknown_on_billing",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "price_unknown_on_billing",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   },
+   "monthly": {
+    "product_id": "happy-birthday-discounts",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "Birthday Club member",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": "base",
+      "cheapest_plan_name": "Base",
+      "total_month": 10.0,
+      "billed": {
+       "amount": 10.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": 10.0,
+       "growth": 20.0,
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "base",
+      "cheapest_plan_name": "Base",
+      "total_month": 10.0,
+      "billed": {
+       "amount": 10.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": 10.0,
+       "growth": 20.0,
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 20.0,
+      "billed": {
+       "amount": 20.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": 20.0,
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "growth",
+      "cheapest_plan_name": "Growth",
+      "total_month": 20.0,
+      "billed": {
+       "amount": 20.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": 20.0,
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": 40.0
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 40.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "base": "not_eligible",
+       "growth": "not_eligible",
+       "unlimited": 40.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1000,
+      "to_units": 2500,
+      "from_plan": "base",
+      "to_plan": "growth",
+      "from_plan_name": "Base",
+      "to_plan_name": "Growth"
+     },
+     {
+      "from_units": 5000,
+      "to_units": 10000,
+      "from_plan": "growth",
+      "to_plan": "unlimited",
+      "from_plan_name": "Growth",
+      "to_plan_name": "Unlimited"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": []
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
   "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product.",
   "Not tested hands-on by us: what the product does comes from the vendor's pages and our reading of them."
  ],
  "verification": {
@@ -94,12 +432,6 @@
    "question_id": "happy-birthday-discounts:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "happy-birthday-discounts:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

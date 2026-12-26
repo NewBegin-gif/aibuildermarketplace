@@ -3263,6 +3263,37 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Calcurates",
+   "product_id": "calcurates",
+   "run_date": "22 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant ran the test on 22 December 2026 on a Shopify development store. We installed Calcurates from the regular App Store listing, built a table rate with two weight tiers and ran five carts through the in-app calculator. We paid nothing.",
+   "findings": [
+    "Install: no card and no charge screen. After 4 setup questions the app said carrier-calculated shipping (CCS) is missing on our store. The App Store listing does state the requirement.",
+    "Rates: we built one option with two weight tiers, 0 to 5 lb at $6.90 and 5 to 20 lb at $6.90 plus $1.25 per lb. Our first rate was ready about 6 minutes after the install.",
+    "Calculator: five test carts all matched our table, for example 12.5 lb came back at $22.53. A 21 lb cart, above our highest tier, got no shipping method, and the log said \"Conditions were not met\".",
+    "Overlap: exactly 5 lb fits both tiers. The app returned $6.90, not the $13.15 of the other tier, and neither the result nor the log mentioned the second match.",
+    "Usage: the app counted 4 successful responses and 0 credits, because development stores are free. The app states the cost as 1 credit per shipping option shown, not 1 per checkout.",
+    "Small flaw: the methods table showed the word \"undefined\" as Min Rate and Max Rate."
+   ],
+   "not_tested": [
+    "rates in a real Shopify checkout, because our plan has no carrier-calculated shipping",
+    "live rates from UPS, USPS, DHL or FedEx, because we connected no carrier account",
+    "shipping rules, delivery dates, duties and taxes, multi-origin shipping and smart packaging",
+    "CSV import and export of rates",
+    "the AI assistant and the MCP connection",
+    "support and the setup service",
+    "credits on a paid store"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "HelpRange",
    "product_id": "helprange",
    "run_date": "22 December 2026",
@@ -46620,7 +46651,7 @@
    "product_id": "flippa",
    "run_date": "2026-11-18",
    "session_type": "hands_on",
-   "what": "No account was needed; the tool ran without signing in. On 18 November 2026 the session searched Flippa without an account. The filter $10K - $100K with Monthly Profit: $1+ gave 1,235 results for websites, FBA, SaaS and ecommerce and 193 for apps and SaaS only. Cards and listing pages show the asking price, profit and multiples without a login, while detailed traffic, financials and seller notes ask for a free account and confidential listings ask for an NDA. The seller prices are the same as in the dossier: Entry $29, Boosted $49 and Premium $199 on a sub-$10K asset, a 10% success fee, and the broker route at $399 for $100K - $249.9K and $899 for $500K - $999.9K. The 60-day term of Entry could not be read in full because a cookie banner covered it. Nothing was clicked on a Sell button and nothing was bought.",
+   "what": "No account was needed; the tool ran without signing in. On 18 November 2026 we searched Flippa without an account. The filter $10K - $100K with Monthly Profit: $1+ gave 1,235 results for websites, FBA, SaaS and ecommerce and 193 for apps and SaaS only. Cards and listing pages show the asking price, profit and multiples without a login, while detailed traffic, financials and seller notes ask for a free account and confidential listings ask for an NDA. The seller prices are the same as in the dossier: Entry $29, Boosted $49 and Premium $199 on a sub-$10K asset, a 10% success fee, and the broker route at $399 for $100K - $249.9K and $899 for $500K - $999.9K. The 60-day term of Entry could not be read in full because a cookie banner covered it. Nothing was clicked on a Sell button and nothing was bought.",
    "findings": [
     "Text we checked: \"Entry $29\". What we saw: The pricing page shows Entry at $29 for a sub-$10K asset with a 10% success fee. The term line was partly covered by the cookie banner and only the end of the line, 0-day term, could be read, so the 60 days of the dossier were not confirmed.",
     "Text we checked: \"Boosted $49\". What we saw: The pricing page shows Boosted at $49, a Flat Fee three-month term, marked Most Picked, as in the dossier.",

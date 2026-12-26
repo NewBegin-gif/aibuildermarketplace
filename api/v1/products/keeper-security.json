@@ -139,7 +139,8 @@
      "model": "per_unit",
      "annual_month": 4,
      "monthly_status": "not_offered",
-     "evidence": "Three business tiers, all billed annually: Business Starter at $2.00 per user per month ($24 a year), described as protection for 5-10 users; Business at $4.00 per user per month ($48 a year)"
+     "evidence": "Three business tiers, all billed annually: Business Starter at $2.00 per user per month ($24 a year), described as protection for 5-10 users; Business at $4.00 per user per month ($48 a year)",
+     "eligible_from": 5
     },
     {
      "id": "enterprise",
@@ -159,7 +160,7 @@
     "add-ons priced per user per year (BreachWatch, KeeperChat, Advanced Reporting & Alerts, Compliance Reports), per endpoint or per storage tier",
     "euro price list, which differs from the dollar one"
    ],
-   "rules_verified_at": "2026-10-11"
+   "rules_verified_at": "2026-12-26"
   },
   "growth": {
    "annual": {
@@ -171,40 +172,24 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 4.0,
+      "cheapest_plan": "enterprise",
+      "cheapest_plan_name": "Enterprise",
+      "total_month": 6.0,
       "billed": {
-       "amount": 48.0,
+       "amount": 72.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
        "business-starter": "not_eligible",
-       "business": 4.0,
+       "business": "not_eligible",
        "enterprise": 6.0
       }
      },
      {
       "units": 2,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 8.0,
-      "billed": {
-       "amount": 96.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "business-starter": "not_eligible",
-       "business": 8.0,
-       "enterprise": 12.0
-      }
-     },
-     {
-      "units": 3,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
+      "cheapest_plan": "enterprise",
+      "cheapest_plan_name": "Enterprise",
       "total_month": 12.0,
       "billed": {
        "amount": 144.0,
@@ -213,7 +198,23 @@
       "ranges": [],
       "per_plan": {
        "business-starter": "not_eligible",
-       "business": 12.0,
+       "business": "not_eligible",
+       "enterprise": 12.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "enterprise",
+      "cheapest_plan_name": "Enterprise",
+      "total_month": 18.0,
+      "billed": {
+       "amount": 216.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business-starter": "not_eligible",
+       "business": "not_eligible",
        "enterprise": 18.0
       }
      },
@@ -334,9 +335,9 @@
      {
       "from_units": 3,
       "to_units": 5,
-      "from_plan": "business",
+      "from_plan": "enterprise",
       "to_plan": "business-starter",
-      "from_plan_name": "Business",
+      "from_plan_name": "Enterprise",
       "to_plan_name": "Business Starter"
      },
      {
@@ -429,7 +430,7 @@
       "ranges": [],
       "per_plan": {
        "business-starter": "not_eligible",
-       "business": "not_offered_on_billing",
+       "business": "not_eligible",
        "enterprise": "not_offered_on_billing"
       }
      },
@@ -442,7 +443,7 @@
       "ranges": [],
       "per_plan": {
        "business-starter": "not_eligible",
-       "business": "not_offered_on_billing",
+       "business": "not_eligible",
        "enterprise": "not_offered_on_billing"
       }
      },
@@ -455,7 +456,7 @@
       "ranges": [],
       "per_plan": {
        "business-starter": "not_eligible",
-       "business": "not_offered_on_billing",
+       "business": "not_eligible",
        "enterprise": "not_offered_on_billing"
       }
      },
@@ -691,7 +692,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-26T02:18:04.147298Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 2,
@@ -886,7 +887,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-26",
     "evidence_url": null
    }
   }

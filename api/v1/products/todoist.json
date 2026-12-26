@@ -17,7 +17,7 @@
   "from_price_usd_month": 5.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 27 November 2026 on todoist.com/pricing, prices in USD, both billing cycles; every amount the same as on 25 September 2026) Free Beginner plan: 5 personal projects, 3 filter views, 5 MB uploads, one week of activity history and one automatic reminder per task. Pro $5 a month billed annually ($60 a year) or $7 billed monthly, with 300 personal projects, custom reminders, calendar layout, task duration, deadlines and full history. Business $8 per user a month billed annually ($96 a year) or $10 monthly, plus local tax, adding a shared team workspace with 500 team projects and up to 1,000 members and guests. The plan comparison read on 27 November 2026 also lists Todoist Automations (beta) and its MCP server on Pro and Business but not on Beginner, AI task capture including Ramble at 10 sessions a month on Beginner and unlimited on Pro and Business, and 1 connected calendar on Beginner against 3 on the paid plans.",
+  "notes": "(re-verified 27 November 2026 on todoist.com/pricing, prices in USD, both billing cycles; every amount the same as on 25 September 2026) Free Beginner plan: 5 personal projects, 3 filter views, 5 MB uploads, one week of activity history and one automatic reminder per task. Pro $5 a month billed annually ($60 a year) or $7 billed monthly, with 300 personal projects, custom reminders, calendar layout, task duration, deadlines and full history. Business $8 per user a month billed annually ($96 a year) or $10 monthly, plus local tax, raising the team workspace from the 5 team projects that Beginner and Pro include at no cost to 500, with up to 1,000 members and guests; each paid team is billed separately (read 26 December 2026). The plan comparison read on 27 November 2026 also lists Todoist Automations (beta) with its own MCP server on Pro and Business but not on Beginner, while the main Todoist MCP server is on every plan (read 25 December 2026), AI task capture including Ramble at 10 sessions a month on Beginner and unlimited on Pro and Business, and 1 connected calendar on Beginner against 3 on the paid plans. Beginner and Pro each include one team with up to 5 team projects at no extra cost, and a free Beginner team can invite up to 1,000 people (read 26 December 2026).",
   "verified_at": "2026-11-27",
   "source_url": "https://todoist.com/pricing",
   "schema_offer": {
@@ -41,7 +41,7 @@
   {
    "id": "per_seat",
    "label": "Per-seat pricing",
-   "evidence": "Business $8 per user a month billed annually ($96 a year) or $10 monthly, plus local tax, adding a shared team workspace with 500 team projects and up to 1,000 members and guests.",
+   "evidence": "Business $8 per user a month billed annually ($96 a year) or $10 monthly, plus local tax, raising the team workspace from the 5 team projects that Beginner and Pro include at no cost to 500, with up to 1,000 members and guests; each paid team is billed separately (read 26 December 2026).",
    "verified_at": "2026-11-27",
    "source_url": "https://todoist.com/pricing"
   }
@@ -81,17 +81,15 @@
     {
      "id": "beginner",
      "name": "Beginner",
-     "audience": "personal",
      "model": "free",
-     "max_units": 1,
-     "evidence": "Free Beginner plan: 5 personal projects"
+     "max_units": 1000,
+     "evidence": "Beginner and Pro each include one team with up to 5 team projects at no extra cost, and a free Beginner team can invite up to 1,000 people (read 26 December 2026)."
     },
     {
      "id": "pro",
      "name": "Pro",
-     "audience": "personal",
-     "model": "flat",
-     "max_units": 1,
+     "model": "per_unit",
+     "max_units": 1000,
      "monthly": 7,
      "annual_month": 5,
      "annual_year": 60,
@@ -105,18 +103,18 @@
      "monthly": 10,
      "annual_month": 8,
      "annual_year": 96,
-     "evidence": "Business $8 per user a month billed annually ($96 a year) or $10 monthly, plus local tax, adding a shared team workspace with 500 team projects and up to 1,000 members and guests"
+     "evidence": "Business $8 per user a month billed annually ($96 a year) or $10 monthly, plus local tax, raising the team workspace from the 5 team projects that Beginner and Pro include at no cost to 500"
     }
    ],
    "notes": [
-    "Beginner and Pro are personal plans, so we price them for one person. They do include a team with up to five team projects (read 25 December 2026); Business raises that to 500.",
+    "Beginner is free for a team that stays within 5 personal and 5 team projects; Pro is bought per person. Business raises the team limit to 500 projects and adds admin controls (read 26 December 2026).",
     "Business prices exclude local tax, which the motor does not add.",
     "The 1,000 cap on Business counts members and guests together."
    ],
    "not_computable": [
     "Local tax on Business."
    ],
-   "rules_verified_at": "2026-12-17"
+   "rules_verified_at": "2026-12-26"
   },
   "growth": {
    "annual": {
@@ -128,161 +126,161 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 8.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 96.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 5.0,
        "business": 8.0
       }
      },
      {
       "units": 2,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 16.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 192.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 10.0,
        "business": 16.0
       }
      },
      {
       "units": 3,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 24.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 288.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 15.0,
        "business": 24.0
       }
      },
      {
       "units": 5,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 40.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 480.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 25.0,
        "business": 40.0
       }
      },
      {
       "units": 10,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 80.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 960.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 50.0,
        "business": 80.0
       }
      },
      {
       "units": 15,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 120.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 1440.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 75.0,
        "business": 120.0
       }
      },
      {
       "units": 20,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 160.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 1920.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 100.0,
        "business": 160.0
       }
      },
      {
       "units": 25,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 200.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 2400.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 125.0,
        "business": 200.0
       }
      },
      {
       "units": 50,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 400.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 4800.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 250.0,
        "business": 400.0
       }
      },
      {
       "units": 100,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 800.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 9600.0,
-       "every": "year"
+       "amount": 0.0,
+       "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 500.0,
        "business": 800.0
       }
      }
@@ -302,161 +300,161 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 10.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 10.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 7.0,
        "business": 10.0
       }
      },
      {
       "units": 2,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 20.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 20.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 14.0,
        "business": 20.0
       }
      },
      {
       "units": 3,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 30.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 30.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 21.0,
        "business": 30.0
       }
      },
      {
       "units": 5,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 50.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 50.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 35.0,
        "business": 50.0
       }
      },
      {
       "units": 10,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 100.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 100.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 70.0,
        "business": 100.0
       }
      },
      {
       "units": 15,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 150.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 150.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 105.0,
        "business": 150.0
       }
      },
      {
       "units": 20,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 200.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 200.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 140.0,
        "business": 200.0
       }
      },
      {
       "units": 25,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 250.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 250.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 175.0,
        "business": 250.0
       }
      },
      {
       "units": 50,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 500.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 500.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 350.0,
        "business": 500.0
       }
      },
      {
       "units": 100,
-      "cheapest_plan": "business",
-      "cheapest_plan_name": "Business",
-      "total_month": 1000.0,
+      "cheapest_plan": "beginner",
+      "cheapest_plan_name": "Beginner",
+      "total_month": 0.0,
       "billed": {
-       "amount": 1000.0,
+       "amount": 0.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "beginner": "not_eligible",
-       "pro": "not_eligible",
+       "beginner": 0.0,
+       "pro": 700.0,
        "business": 1000.0
       }
      }
@@ -483,11 +481,11 @@
   "source_url": "https://status.todoist.net",
   "platform": "instatus",
   "period": {
-   "from": "2026-09-26T05:40:05.807785Z",
-   "to": "2026-12-25T05:40:05.807785Z",
+   "from": "2026-09-27T05:40:13.686324Z",
+   "to": "2026-12-26T05:40:13.686324Z",
    "days": 90
   },
-  "read_at": "2026-12-25T05:40:05.807785Z",
+  "read_at": "2026-12-26T05:40:13.686324Z",
   "source_urls": [
    "https://status.todoist.net/history.rss"
   ],
@@ -775,7 +773,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-26T02:18:04.147298Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -866,7 +864,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-26",
     "evidence_url": null
    }
   }

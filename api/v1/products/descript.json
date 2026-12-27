@@ -45,7 +45,7 @@
     "days": 152
    },
    "changes": [],
-   "method": "Stable = every amount on the vendor's pricing page identical across >= 3 of our reads over >= 30 days. A change is listed only after we confirmed the new price on the page, with a verbatim quote. Differences in raw readings are never published on their own."
+   "method": "Stable = the plan prices our reader picks up on the vendor's pricing page were identical across >= 3 of our reads over >= 30 days. Prices behind a slider, tab or region switch are not part of this check. A change is listed only after we confirmed the new price on the page, with a verbatim quote. Differences in raw readings are never published on their own."
   }
  },
  "free_plan": true,
@@ -91,16 +91,434 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "failed_evidence_check",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "evidence": "Free plan with 60 minutes a month and watermarked 720p exports"
+    },
+    {
+     "id": "hobbyist",
+     "name": "Hobbyist",
+     "model": "per_unit",
+     "max_units": 1,
+     "annual_month": 16,
+     "monthly": 24,
+     "evidence": "Paid, per person per month, annual against monthly: Hobbyist $16 / $24"
+    },
+    {
+     "id": "creator",
+     "name": "Creator",
+     "model": "per_unit",
+     "max_units": 3,
+     "annual_month": 24,
+     "monthly": 35,
+     "evidence": "Creator $24 / $35"
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "per_unit",
+     "max_units": 5,
+     "annual_month": 50,
+     "monthly": 65,
+     "evidence": "Business $50 / $65"
+    }
+   ],
+   "not_computable": [
+    "Media hours and AI credits are capped per tier (roughly 10, 30 and 40 hours a month, 400 to 1,500 credits), so footage volume can force a higher tier regardless of team size.",
+    "Top ups for extra media hours and AI credits are sold only on Creator and Business and are not in these amounts. Teams of more than 5 need Enterprise, which is priced on request."
+   ],
+   "notes": [
+    "Annual billing is advertised as saving up to 35%; on the listed prices it is 33% on Hobbyist, 31% on Creator and 23% on Business."
+   ],
+   "rules_verified_at": "2026-11-16",
+   "limits_evidence": "Seats are capped per plan: Hobbyist includes 1 person, Creator goes up to a team of 3 and Business up to a team of 5"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "descript",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": 16.0,
+       "creator": 24.0,
+       "business": 50.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": 48.0,
+       "business": 100.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": 72.0,
+       "business": 150.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": 250.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Media hours and AI credits are capped per tier (roughly 10, 30 and 40 hours a month, 400 to 1,500 credits), so footage volume can force a higher tier regardless of team size.",
+     "Top ups for extra media hours and AI credits are sold only on Creator and Business and are not in these amounts. Teams of more than 5 need Enterprise, which is priced on request."
+    ]
+   },
+   "monthly": {
+    "product_id": "descript",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": 24.0,
+       "creator": 35.0,
+       "business": 65.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": 70.0,
+       "business": 130.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": 105.0,
+       "business": 195.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": 325.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "hobbyist": "not_eligible",
+       "creator": "not_eligible",
+       "business": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Media hours and AI credits are capped per tier (roughly 10, 30 and 40 hours a month, 400 to 1,500 credits), so footage volume can force a higher tier regardless of team size.",
+     "Top ups for extra media hours and AI credits are sold only on Creator and Business and are not in these amounts. Teams of more than 5 need Enterprise, which is priced on request."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -164,9 +582,15 @@
    "status": "open"
   },
   {
-   "question_id": "descript:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "descript:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Media hours and AI credits are capped per tier (roughly 10, 30 and 40 hours a month, 400 to 1,500 credits), so footage volume can force a higher tier regardless of team size. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "descript:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Top ups for extra media hours and AI credits are sold only on Creator and Business and are not in these amounts. Teams of more than 5 need Enterprise, which is priced on request. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

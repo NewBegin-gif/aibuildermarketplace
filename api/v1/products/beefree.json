@@ -17,7 +17,7 @@
   "from_price_usd_month": 25.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(re-verified 2026-12-04 on reallygoodemails.com/pricing, both billing toggles; earlier reading: price re-verified 2026-10-13) Sold as RGE Studio since the 14 May 2026 rebrand. Starter free — up to 10 designs, 6 exports/mo, landing-page builder, custom subdomain, 5GB/mo image traffic (read 25 December 2026), unlimited users but no roles or permissions. Professional $25/mo billed yearly ($30/mo monthly) — unlimited designs and folders, unlimited reusable blocks, 2 editing users plus 4 view-only, AI writing assistant. Business $134/mo billed yearly ($160/mo monthly) — 2 editing users plus 10 view-only, 2 workspaces, approval workflows, advanced brand controls, QA assistant. Enterprise: custom, quoted by sales. The free trial is 15 days on the Business plan. The embeddable Beefree SDK is a separate product on its own price list (developers.beefree.io) and is not covered by these numbers. Every tier and both billing rates stood unchanged on reallygoodemails.com/pricing between our readings on 21 July, 2 August, 10 September and 13 October 2026. Re-read on 4 December 2026: Starter $0 (up to 10 designs, 6 exports a month), Professional $30 monthly or $25 a month billed yearly, Business $160 or $134, Enterprise on request and the 15-day trial are unchanged, and the yearly toggle still says 2 months free. The Professional card now says \"make it a duo with 1 other seat\". Seat prices and view-only counts sit outside the cards and were not re-read.",
+  "notes": "(re-verified 2026-12-04 on reallygoodemails.com/pricing, both billing toggles; earlier reading: price re-verified 2026-10-13) Sold as RGE Studio since the 14 May 2026 rebrand. Starter free — up to 10 designs, 6 exports/mo, landing-page builder, custom subdomain, 5GB/mo image traffic (read 25 December 2026), unlimited users but no roles or permissions. Professional $25/mo billed yearly ($30/mo monthly) — unlimited designs and folders, unlimited reusable blocks, 2 editing users plus 4 view-only, AI writing assistant. Business $134/mo billed yearly ($160/mo monthly) — 2 editing users plus 10 view-only, 2 workspaces, approval workflows, advanced brand controls, QA assistant. Enterprise: custom, quoted by sales. The free trial is 15 days on the Business plan. The embeddable Beefree SDK is a separate product on its own price list (developers.beefree.io) and is not covered by these numbers. Every tier and both billing rates stood unchanged on reallygoodemails.com/pricing between our readings on 21 July, 2 August, 10 September and 13 October 2026. Re-read on 4 December 2026: Starter $0 (up to 10 designs, 6 exports a month), Professional $30 monthly or $25 a month billed yearly, Business $160 or $134, Enterprise on request and the 15-day trial are unchanged, and the yearly toggle still says 2 months free. The Professional card now says \"make it a duo with 1 other seat\". The plan table lists extra editing users at $15 a month or $150 a year each on Professional and $35 a month or $350 a year each on Business (read 26 December 2026).",
   "verified_at": "2026-12-04",
   "source_url": null,
   "schema_offer": {
@@ -58,16 +58,428 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "failed_evidence_check",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "editing user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "free",
+     "evidence": "Starter free — up to 10 designs, 6 exports/mo, landing-page builder, custom subdomain, 5GB/mo image traffic (read 25 December 2026), unlimited users but no roles or permissions"
+    },
+    {
+     "id": "professional",
+     "name": "Professional",
+     "model": "flat",
+     "annual_month": 25,
+     "monthly": 30,
+     "included_units": 2,
+     "extra_unit": {
+      "monthly": 15,
+      "annual_year": 150
+     },
+     "evidence": "Professional $25/mo billed yearly ($30/mo monthly) — unlimited designs and folders, unlimited reusable blocks, 2 editing users plus 4 view-only"
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "flat",
+     "annual_month": 134,
+     "monthly": 160,
+     "included_units": 2,
+     "extra_unit": {
+      "monthly": 35,
+      "annual_year": 350
+     },
+     "evidence": "Business $134/mo billed yearly ($160/mo monthly) — 2 editing users plus 10 view-only"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise",
+     "model": "quote",
+     "evidence": "Enterprise: custom, quoted by sales"
+    }
+   ],
+   "notes": "Users here are editing users; Professional adds 4 and Business 10 view-only users on top. Starter caps designs (10) and exports (6 a month), not users. The Beefree SDK is a separate product on its own price list.",
+   "not_computable": [],
+   "rules_verified_at": "2026-12-26",
+   "extra_evidence": "The plan table lists extra editing users at $15 a month or $150 a year each on Professional and $35 a month or $350 a year each on Business"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "beefree",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "editing user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 25.0,
+       "business": 134.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 25.0,
+       "business": 134.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 37.5,
+       "business": 163.17,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 62.5,
+       "business": 221.5,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 125.0,
+       "business": 367.33,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 187.5,
+       "business": 513.17,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 250.0,
+       "business": 659.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 312.5,
+       "business": 804.83,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 625.0,
+       "business": 1534.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 1250.0,
+       "business": 2992.33,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   },
+   "monthly": {
+    "product_id": "beefree",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "editing user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 30.0,
+       "business": 160.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 30.0,
+       "business": 160.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 45.0,
+       "business": 195.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 75.0,
+       "business": 265.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 150.0,
+       "business": 440.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 225.0,
+       "business": 615.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 300.0,
+       "business": 790.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 375.0,
+       "business": 965.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 750.0,
+       "business": 1840.0,
+       "enterprise": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "professional": 1500.0,
+       "business": 3590.0,
+       "enterprise": "quote"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -78,11 +490,11 @@
   "source_url": "https://status.beefree.io",
   "platform": "statuspage",
   "period": {
-   "from": "2026-09-26T05:40:05.807785Z",
-   "to": "2026-12-25T05:40:05.807785Z",
+   "from": "2026-09-28T05:40:09.288503Z",
+   "to": "2026-12-27T05:40:09.288503Z",
    "days": 90
   },
-  "read_at": "2026-12-25T05:40:05.807785Z",
+  "read_at": "2026-12-27T05:40:09.288503Z",
   "source_urls": [
    "https://status.beefree.io/history.rss"
   ],
@@ -275,7 +687,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-27T02:18:04.128011Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 0,
@@ -366,7 +778,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-27",
     "evidence_url": "https://marketingandsalessoftware.com/beefree-review.html#inbox-timeline"
    }
   }
@@ -422,12 +834,6 @@
    "question_id": "beefree:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "beefree:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

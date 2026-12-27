@@ -17,7 +17,7 @@
   "from_price_usd_month": 9.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-18 on emailoctopus.com/pricing and its Markdown version, US dollars; earlier: read 2026-11-17) Starter: free, 2,500 subscribers, 10,000 emails a month, branded emails, reports for 30 days, 1 landing page, 1 form, 1 user. Pro: $10 a month, or $9 a month billed yearly ($108 a year, saves $12), for up to 500 subscribers and 10,000 emails a month; $20 a month, or $18 a month billed yearly ($216 a year), for 1,001 to 2,500 subscribers and 25,000 emails. The price rises with subscriber count. In euros the entry tier is 10 EUR a month or 9 EUR billed yearly. In our session (18 Nov 2026) the app called the free plan Starter and said it is limited to one form, but did not show the subscriber, email or report limits; without a verified domain it sent from an EmailOctopus send address because of DMARC, and a campaign could only be saved once the list had at least one contact. Nonprofits get 20% off for life. No free trial. We have not paid for a plan.",
+  "notes": "(read 2026-11-18 on emailoctopus.com/pricing and its Markdown version, US dollars; earlier: read 2026-11-17) Starter: free, 2,500 subscribers, 10,000 emails a month, branded emails, reports for 30 days, 1 landing page, 1 form, 1 user. Pro: $10 a month, or $9 a month billed yearly ($108 a year, saves $12), for up to 500 subscribers and 10,000 emails a month; $20 a month, or $18 a month billed yearly ($216 a year), for 1,001 to 2,500 subscribers and 25,000 emails. The price rises with subscriber count. Pro costs, a month or a year: $10 or $108 for up to 500 subscribers, $13.50 or $144 for up to 1,000, $20 or $216 for up to 2,500, $31.50 or $336 for up to 5,000, $38 or $408 for up to 7,500, $44.50 or $480 for up to 10,000, $60 or $648 for up to 15,000, $78 or $840 for up to 20,000, $94.50 or $1,020 for up to 25,000, $112 or $1,200 for up to 30,000, $145 or $1,560 for up to 40,000, $178 or $1,920 for up to 50,000, $262 or $2,820 for up to 75,000, $345 or $3,720 for up to 100,000 (read 26 December 2026). In euros the entry tier is 10 EUR a month or 9 EUR billed yearly. In our session (18 Nov 2026) the app called the free plan Starter and said it is limited to one form, but did not show the subscriber, email or report limits; without a verified domain it sent from an EmailOctopus send address because of DMARC, and a campaign could only be saved once the list had at least one contact. Nonprofits get 20% off for life. No free trial. We have not paid for a plan.",
   "verified_at": "2026-11-18",
   "source_url": "https://emailoctopus.com/pricing",
   "schema_offer": {
@@ -58,16 +58,565 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "failed_evidence_check",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "subscriber",
+   "axis": "contacts",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "free",
+     "max_units": 2500,
+     "evidence": "Starter: free, 2,500 subscribers, 10,000 emails a month"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "ladder",
+     "beyond": "unknown",
+     "rungs": [
+      {
+       "units": 500,
+       "monthly": 10,
+       "annual_month": 9,
+       "annual_year": 108
+      },
+      {
+       "units": 1000,
+       "monthly": 13.5,
+       "annual_month": 12,
+       "annual_year": 144
+      },
+      {
+       "units": 2500,
+       "monthly": 20,
+       "annual_month": 18,
+       "annual_year": 216
+      },
+      {
+       "units": 5000,
+       "monthly": 31.5,
+       "annual_month": 28,
+       "annual_year": 336
+      },
+      {
+       "units": 7500,
+       "monthly": 38,
+       "annual_month": 34,
+       "annual_year": 408
+      },
+      {
+       "units": 10000,
+       "monthly": 44.5,
+       "annual_month": 40,
+       "annual_year": 480
+      },
+      {
+       "units": 15000,
+       "monthly": 60,
+       "annual_month": 54,
+       "annual_year": 648
+      },
+      {
+       "units": 20000,
+       "monthly": 78,
+       "annual_month": 70,
+       "annual_year": 840
+      },
+      {
+       "units": 25000,
+       "monthly": 94.5,
+       "annual_month": 85,
+       "annual_year": 1020
+      },
+      {
+       "units": 30000,
+       "monthly": 112,
+       "annual_month": 100,
+       "annual_year": 1200
+      },
+      {
+       "units": 40000,
+       "monthly": 145,
+       "annual_month": 130,
+       "annual_year": 1560
+      },
+      {
+       "units": 50000,
+       "monthly": 178,
+       "annual_month": 160,
+       "annual_year": 1920
+      },
+      {
+       "units": 75000,
+       "monthly": 262,
+       "annual_month": 235,
+       "annual_year": 2820
+      },
+      {
+       "units": 100000,
+       "monthly": 345,
+       "annual_month": 310,
+       "annual_year": 3720
+      }
+     ],
+     "evidence": "Pro costs, a month or a year: $10 or $108 for up to 500 subscribers, $13.50 or $144 for up to 1,000, $20 or $216 for up to 2,500, $31.50 or $336 for up to 5,000, $38 or $408 for up to 7,500, $44.50 or $480 for up to 10,000, $60 or $648 for up to 15,000, $78 or $840 for up to 20,000, $94.50 or $1,020 for up to 25,000, $112 or $1,200 for up to 30,000, $145 or $1,560 for up to 40,000, $178 or $1,920 for up to 50,000, $262 or $2,820 for up to 75,000, $345 or $3,720 for up to 100,000"
+    }
+   ],
+   "notes": [
+    "Starter is free up to 2,500 subscribers but is limited to 10,000 emails a month, branded emails, 30 days of reports, 1 landing page, 1 form and 1 user.",
+    "Each Pro size also has an email allowance: 10,000 a month up to 1,000 subscribers, 25,000 up to 2,500 and 100,000 up to 10,000. If you send more, you need a larger size.",
+    "Nonprofits get 20% off for life; there is no free trial."
+   ],
+   "not_computable": [
+    "Pro above 100,000 subscribers in this table (the vendor lists sizes up to 500,000)"
+   ],
+   "rules_verified_at": "2026-12-26"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "emailoctopus",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "subscriber",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "pro": 9.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "pro": 12.0
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "pro": 18.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 28.0,
+      "billed": {
+       "amount": 336.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 28.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 480.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 40.0
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 54.0,
+      "billed": {
+       "amount": 648.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 54.0
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 85.0,
+      "billed": {
+       "amount": 1020.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 85.0
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 160.0,
+      "billed": {
+       "amount": 1920.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 160.0
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 310.0,
+      "billed": {
+       "amount": 3720.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 310.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 2500,
+      "to_units": 5000,
+      "from_plan": "starter",
+      "to_plan": "pro",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Pro"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Pro above 100,000 subscribers in this table (the vendor lists sizes up to 500,000)"
+    ],
+    "measured": [
+     {
+      "claim": "Starter: free, 2,500 subscribers, 10,000 emails a month, branded emails, reports for 30 days",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The app calls the free plan Starter, says it is limited to one form and keeps the EmailOctopus badge on the form and in the email footer, but it shows no limit for subscribers or emails per month and no report history; those figures were not visible in the app.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/emailoctopus-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the Upgrade to Pro pop-up was read without clicking its button",
+      "comparability": "The dossier Starter limits against the screens of one new account; the app shows no figure for these three limits, and no limit was reached.",
+      "status": "not_testable",
+      "buying_consequence": "A reader cannot check from the app that Starter really allows 2,500 subscribers and 10,000 emails.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/emailoctopus-review.html"
+     },
+     {
+      "claim": "from $9 a month billed yearly (saves $12)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The Upgrade to Pro pop-up showed $9 per month billed yearly with Save $12 at 500 subscribers and 10,000 emails per month, and in euros 10 euro per month or 9 euro billed yearly with Save 12 euro.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/emailoctopus-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the Upgrade to Pro pop-up was read without clicking its button",
+      "comparability": "The dossier entry price against the pop-up in dollars and euros at 500 subscribers; the pop-up was only read.",
+      "status": "confirmed",
+      "buying_consequence": "The entry price in the dossier is right.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/emailoctopus-review.html"
+     },
+     {
+      "claim": "the price rises with subscriber count",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "Typing 2500 in the subscribers field changed the price to $18 per month billed yearly (Save $24) and the emails to 25,000 per month.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/emailoctopus-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the Upgrade to Pro pop-up was read without clicking its button",
+      "comparability": "The dossier statement against one extra point on the price calculator; other sizes were not tried.",
+      "status": "confirmed",
+      "buying_consequence": "The bill grows with the list, so a growing list needs a new price check.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/emailoctopus-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "emailoctopus",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "subscriber",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "pro": 10.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "pro": 13.5
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 0.0,
+       "pro": 20.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 31.5,
+      "billed": {
+       "amount": 31.5,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 31.5
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 44.5,
+      "billed": {
+       "amount": 44.5,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 44.5
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 60.0,
+      "billed": {
+       "amount": 60.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 60.0
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 94.5,
+      "billed": {
+       "amount": 94.5,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 94.5
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 178.0,
+      "billed": {
+       "amount": 178.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 178.0
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 345.0,
+      "billed": {
+       "amount": 345.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": "not_eligible",
+       "pro": 345.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 2500,
+      "to_units": 5000,
+      "from_plan": "starter",
+      "to_plan": "pro",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Pro"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Pro above 100,000 subscribers in this table (the vendor lists sizes up to 500,000)"
+    ],
+    "measured": [
+     {
+      "claim": "Starter: free, 2,500 subscribers, 10,000 emails a month, branded emails, reports for 30 days",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The app calls the free plan Starter, says it is limited to one form and keeps the EmailOctopus badge on the form and in the email footer, but it shows no limit for subscribers or emails per month and no report history; those figures were not visible in the app.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/emailoctopus-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the Upgrade to Pro pop-up was read without clicking its button",
+      "comparability": "The dossier Starter limits against the screens of one new account; the app shows no figure for these three limits, and no limit was reached.",
+      "status": "not_testable",
+      "buying_consequence": "A reader cannot check from the app that Starter really allows 2,500 subscribers and 10,000 emails.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/emailoctopus-review.html"
+     },
+     {
+      "claim": "from $9 a month billed yearly (saves $12)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The Upgrade to Pro pop-up showed $9 per month billed yearly with Save $12 at 500 subscribers and 10,000 emails per month, and in euros 10 euro per month or 9 euro billed yearly with Save 12 euro.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/emailoctopus-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the Upgrade to Pro pop-up was read without clicking its button",
+      "comparability": "The dossier entry price against the pop-up in dollars and euros at 500 subscribers; the pop-up was only read.",
+      "status": "confirmed",
+      "buying_consequence": "The entry price in the dossier is right.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/emailoctopus-review.html"
+     },
+     {
+      "claim": "the price rises with subscriber count",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "Typing 2500 in the subscribers field changed the price to $18 per month billed yearly (Save $24) and the emails to 25,000 per month.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/emailoctopus-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the Upgrade to Pro pop-up was read without clicking its button",
+      "comparability": "The dossier statement against one extra point on the price calculator; other sizes were not tried.",
+      "status": "confirmed",
+      "buying_consequence": "The bill grows with the list, so a growing list needs a new price check.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/emailoctopus-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-18; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -199,7 +748,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-26T02:18:04.147298Z",
+   "observed_at": "2026-12-27T02:18:04.128011Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 5,
@@ -484,7 +1033,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-26",
+    "observed_on": "2026-12-27",
     "evidence_url": null
    }
   }
@@ -744,9 +1293,9 @@
    "status": "open"
   },
   {
-   "question_id": "emailoctopus:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "emailoctopus:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Pro above 100,000 subscribers in this table (the vendor lists sizes up to 500,000). Can you publish the price or the rule?",
    "status": "open"
   }
  ],

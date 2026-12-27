@@ -9,7 +9,7 @@
  "summary": "Field service software for quotes, invoices, online booking and payments, with a 14-day free trial.",
  "best_for": "Solo and small home-service businesses, such as lawn care, cleaning and repairs, that want quotes, invoices and booking in one tool, with a card-free trial to try first",
  "skip_if": "you expect a quote to become an invoice in one click, or you need proof that payments, scheduling and cancelling work before you commit",
- "honest_knock": "We tested only a quote, a job attempt and an invoice on day 1 of the trial, so sending, payments, scheduling, the app, extra users and export are untested. A quote needs a full property address before it saves. The quote menu had no Convert to invoice, and saving a job from a quote failed in 3 tries. The entry prices cover 1 user; for up to 5 users Connect is $149 a month billed yearly instead of $99 (read 24 December 2026).",
+ "honest_knock": "We tested only a quote, a job attempt and an invoice on day 1 of the trial, so sending, payments, scheduling, the app, extra users and export are untested. A quote needs a full property address before it saves. The quote menu had no Convert to invoice, and saving a job from a quote failed in 3 tries. The entry prices cover 1 user; for up to 5 users Connect is $149 a month billed yearly instead of $99 (read 26 December 2026).",
  "pricing": {
   "status": "public",
   "entry_price": "$29",
@@ -17,7 +17,7 @@
   "from_price_usd_month": 29.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-02 on getjobber.com/pricing in a real browser, USD per month, each plan for 1 user; the site blocked a later automated re-read) Core: $29 billed yearly, $49 billed monthly; online booking, quotes, invoices, website. Connect: $99 billed yearly, $139 billed monthly; adds automatic reminders, online payments, checklists. Grow: $149 billed yearly, $199 billed monthly; adds rich quotes, time tracking, job costing, text messages, workflows. Larger teams (read 24 December 2026 in a browser): Connect costs $99, $149, $229 and $299 a month billed yearly for 1, 5, 10 and 15 users ($139, $199, $299 and $399 billed monthly). Grow costs $149, $229, $299 and $399 a month billed yearly for 1, 5, 10 and 15 users ($199, $299, $399 and $499 billed monthly). Core is shown for 1 user only. Each user beyond the plan costs $29 a month. New customers who subscribe before 31 December 2026 pay less at first. Add-ons: Marketing Tools $99 a month, Receptionist $99 a month. A 14-day free trial is offered and the page says no credit card is required.",
+  "notes": "(read 2026-12-02 on getjobber.com/pricing in a real browser, USD per month, each plan for 1 user; the site blocked a later automated re-read) Core: $29 billed yearly, $49 billed monthly; online booking, quotes, invoices, website. Connect: $99 billed yearly, $139 billed monthly; adds automatic reminders, online payments, checklists. Grow: $149 billed yearly, $199 billed monthly; adds rich quotes, time tracking, job costing, text messages, workflows. Larger teams (read 26 December 2026 in a browser): Connect costs $99, $149, $229 and $299 a month billed yearly for 1, 5, 10 and 15 users ($139, $199, $299 and $399 billed monthly). Grow costs $149, $229, $299 and $399 a month billed yearly for 1, 5, 10 and 15 users ($199, $299, $399 and $499 billed monthly). Core is shown for 1 user only. Each user beyond the plan costs $29 a month. New customers who prepay a year before the end of 31 December 2026 pay $22, $75 and $112 a month for Core, Connect and Grow for 1 user during the first 12 months (read 26 December 2026). Add-ons: Marketing Tools $99 a month, Receptionist $99 a month. A 14-day free trial is offered and the page says no credit card is required.",
   "verified_at": "2026-12-02",
   "source_url": "https://getjobber.com/pricing/",
   "schema_offer": {
@@ -66,16 +66,488 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "failed_evidence_check",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "core",
+     "name": "Core",
+     "model": "flat",
+     "annual_month": 29,
+     "monthly": 49,
+     "max_units": 1,
+     "evidence": "Core: $29 billed yearly, $49 billed monthly"
+    },
+    {
+     "id": "connect",
+     "name": "Connect",
+     "model": "ladder",
+     "beyond": "unknown",
+     "rungs": [
+      {
+       "units": 1,
+       "annual_month": 99,
+       "monthly": 139
+      },
+      {
+       "units": 5,
+       "annual_month": 149,
+       "monthly": 199
+      },
+      {
+       "units": 10,
+       "annual_month": 229,
+       "monthly": 299
+      },
+      {
+       "units": 15,
+       "annual_month": 299,
+       "monthly": 399
+      }
+     ],
+     "evidence": "Connect costs $99, $149, $229 and $299 a month billed yearly for 1, 5, 10 and 15 users ($139, $199, $299 and $399 billed monthly)"
+    },
+    {
+     "id": "grow",
+     "name": "Grow",
+     "model": "ladder",
+     "beyond": "unknown",
+     "rungs": [
+      {
+       "units": 1,
+       "annual_month": 149,
+       "monthly": 199
+      },
+      {
+       "units": 5,
+       "annual_month": 229,
+       "monthly": 299
+      },
+      {
+       "units": 10,
+       "annual_month": 299,
+       "monthly": 399
+      },
+      {
+       "units": 15,
+       "annual_month": 399,
+       "monthly": 499
+      }
+     ],
+     "evidence": "Grow costs $149, $229, $299 and $399 a month billed yearly for 1, 5, 10 and 15 users ($199, $299, $399 and $499 billed monthly)"
+    }
+   ],
+   "overage": {
+    "monthly_per_unit": 29,
+    "evidence": "Each user beyond the plan costs $29 a month"
+   },
+   "notes": [
+    "Connect and Grow are sold in versions for 1, 5, 10 and 15 users; Core is shown for 1 user only. Jobber charges $29 a month for each user beyond the plan, which can beat the next version for a team of 2."
+   ],
+   "not_computable": [
+    "Teams above 15 users: the 15-user version plus $29 a month for each extra user",
+    "Add-ons: Marketing Tools $99 a month, Receptionist $99 a month"
+   ],
+   "rules_verified_at": "2026-12-26"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "jobber",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 348.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": 29.0,
+       "connect": 99.0,
+       "grow": 149.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 149.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 149.0,
+       "grow": 229.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 149.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 149.0,
+       "grow": 229.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 149.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 149.0,
+       "grow": 229.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 229.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 229.0,
+       "grow": 299.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 299.0,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 299.0,
+       "grow": 399.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "core",
+      "to_plan": "connect",
+      "from_plan_name": "Core",
+      "to_plan_name": "Connect"
+     },
+     {
+      "from_units": 15,
+      "to_units": 20,
+      "from_plan": "connect",
+      "to_plan": null,
+      "from_plan_name": "Connect",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Teams above 15 users: the 15-user version plus $29 a month for each extra user",
+     "Add-ons: Marketing Tools $99 a month, Receptionist $99 a month"
+    ],
+    "measured": [
+     {
+      "claim": "No credit card required",
+      "claim_source": "https://getjobber.com/pricing/",
+      "claim_read_on": "2026-12-02",
+      "observed": "Day 1 of the trial: no card, payment, sales call or phone check was asked at any point in our test.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/jobber-review.html#claim-vs-measured"
+      },
+      "plan": "Trial",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "You can build and save a quote during the trial without paying; we did not test what happens when it ends.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/jobber-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "jobber",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "core",
+      "cheapest_plan_name": "Core",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": 49.0,
+       "connect": 139.0,
+       "grow": 199.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 168.0,
+      "billed": {
+       "amount": 168.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 168.0,
+       "grow": 228.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 197.0,
+      "billed": {
+       "amount": 197.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 197.0,
+       "grow": 257.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 199.0,
+      "billed": {
+       "amount": 199.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 199.0,
+       "grow": 299.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 299.0,
+      "billed": {
+       "amount": 299.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 299.0,
+       "grow": 399.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "connect",
+      "cheapest_plan_name": "Connect",
+      "total_month": 399.0,
+      "billed": {
+       "amount": 399.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": 399.0,
+       "grow": 499.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "core": "not_eligible",
+       "connect": "price_unknown_on_billing",
+       "grow": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "core",
+      "to_plan": "connect",
+      "from_plan_name": "Core",
+      "to_plan_name": "Connect"
+     },
+     {
+      "from_units": 15,
+      "to_units": 20,
+      "from_plan": "connect",
+      "to_plan": null,
+      "from_plan_name": "Connect",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Teams above 15 users: the 15-user version plus $29 a month for each extra user",
+     "Add-ons: Marketing Tools $99 a month, Receptionist $99 a month"
+    ],
+    "measured": [
+     {
+      "claim": "No credit card required",
+      "claim_source": "https://getjobber.com/pricing/",
+      "claim_read_on": "2026-12-02",
+      "observed": "Day 1 of the trial: no card, payment, sales call or phone check was asked at any point in our test.",
+      "observed_on": "2026-12-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/jobber-review.html#claim-vs-measured"
+      },
+      "plan": "Trial",
+      "comparability": "Same session.",
+      "status": "confirmed",
+      "buying_consequence": "You can build and save a quote during the trial without paying; we did not test what happens when it ends.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://officesoftwaremarketplace.com/jobber-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-12-02; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -105,7 +577,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-27T02:18:04.128011Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -233,7 +705,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-27",
     "evidence_url": null
    }
   }
@@ -338,9 +810,15 @@
    "status": "open"
   },
   {
-   "question_id": "jobber:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "jobber:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Teams above 15 users: the 15-user version plus $29 a month for each extra user. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "jobber:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Add-ons: Marketing Tools $99 a month, Receptionist $99 a month. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

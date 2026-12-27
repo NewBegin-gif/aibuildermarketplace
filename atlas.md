@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 754 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-27.
+All 755 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-27.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -398,7 +398,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/babylovegrowth-review.html
 
 ## Backlog (backlog.com)
-- **Verified pricing:** (read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent) Free: $0, up to 10 users, 1 project, 100 MB storage, Git and Subversion,…
+- **Verified pricing:** (read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent: Starter $30, Standard $84 and Premium $146 a month, read 27 December 202…
 - **Honest take:** Project management tool with tasks, a board, Git and Subversion hosting and a Gantt chart on paid plans; free for up to 10 users and 1 project, paid plans priced per plan from $35 a month.
 - **Best for:** Small teams and developer-heavy teams that want tasks, a board and Git or Subversion in one tool, with a free plan to try first
 - **Flags:** Usage-metered, Free tier
@@ -416,6 +416,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Some large retailers and brand registries, notably certain Amazon Brand Registry and big-box requirements, ask for a GS1-issued prefix, and a third-party barcode may not satisfy that.
 - **Best for:** sellers and small brands listing on marketplaces or in independent retail who want authentic, one-time-cost UPC/EAN barcodes without an annual GS1 membership
 - **Full review:** https://officesoftwaremarketplace.com/barcodes-talk-review.html
+
+## Bavn (bavnscan.com)
+- **Verified pricing:** (read 2026-12-27 on bavnscan.com/pricing, euros, excluding VAT) Free: EUR 0, 2 websites, quick scans every 7 days, deep scans every 30 days.
+- **Honest take:** Self-serve security scanner for websites, code and networks on ten open-source engines; free for 2 websites, then from EUR 19 a month.
+- **Best for:** small businesses and small teams that want a first outside look at their own websites, with plain advice on each point, without a sales call
+- **Flags:** Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/bavn-review/
 
 ## Beautiful.ai (beautiful.ai)
 - **Verified pricing:** (re-verified 2026-09-02 on the vendor's own pricing page, amounts unchanged on 2026-09-29) Pro is $14.50/mo billed annually, up from $12 in our July and August 2026 captures ($45 for a one-…
@@ -1089,10 +1096,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-12-27 on apps.shopify.com/asset-export, US dollars, billed through Shopify every 30 days on paid plans) Four plans priced by number of images.
 - **Honest take:** Shopify app that exports all product images as one zip with filters and file naming; free for up to 100 images, then from $29 a month.
 - **Best for:** Shopify stores that need all their product photos in one download, for a platform move, a backup of the images or a set for a marketplace or an agency
-- **Full review:** https://aibuildermarketplace.com/b2b/cs-export-product-images-review/
+- **Full review:** https://marketingandsalessoftware.com/cs-export-product-images-review.html
 
 ## Dashform (getaiform.com)
-- **Verified pricing:** (read 2026-12-23 on getaiform.com/pricing, US dollars a month, annual billing saves up to 25%) Hobby: free forever, 30 AI credits, 50 replies and 5 voice minutes a month, 3 Logic Funnels, 1…
+- **Verified pricing:** (read 2026-12-23 on getaiform.com/pricing, US dollars a month, annual billing saves up to 25%: Pro $29 and Business $79 a month, billed $348 and $948 a year, read 27 December 2026) Hobby: f…
 - **Honest take:** AI form builder: describe a form in a paragraph and get it in about 20 seconds; free plan with 30 AI credits, paid from $39 a month.
 - **Best for:** coaches, consultants and small firms who want a first draft of an intake or qualification form from a short description, and are happy to adjust the logic by hand
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -1926,7 +1933,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Shopify app that adds a Make an Offer button with counter offers above a hidden minimum price; no monthly fee, 1% of each sale.
 - **Best for:** Shopify stores with higher prices or one off items, where shoppers already ask for a deal and you would rather counter than send one coupon to everyone
 - **Flags:** Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/hagl-review/
+- **Full review:** https://marketingandsalessoftware.com/hagl-review.html
 
 ## Happy Birthday Discounts (unionworks.co.uk)
 - **Verified pricing:** (read 2026-12-26 on apps.shopify.com/happy-birthday-email, US dollars, billed through Shopify every 30 days) Three plans with the same features, priced by number of Birthday Club members.

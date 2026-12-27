@@ -3263,6 +3263,63 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "CS Export Product Images",
+   "product_id": "cs-export-product-images",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed CS Export Product Images in a Shopify development store on 14 December 2026, exported all product images on the free Demo plan, downloaded the zip, and uninstalled the app. We used test data only and installed from the normal Shopify App Store listing, not through a partner link.",
+   "findings": [
+    "Install: a Shopify consent screen, no card and no plan screen. The app started on the free Demo plan, which covers 100 images.",
+    "Preview: with the default filters and images only, the preview counted 29 products with 45 image files before we started the export.",
+    "Export: all 45 of 45 files were done in about 25 seconds, and the export log listed each file as it finished.",
+    "Download: one zip of about 21 MB (21,375,265 bytes). The download link is valid for 7 days. We did not open the zip, so we did not check the files or their names.",
+    "Plans on the listing: Demo is free for 100 images, Starter is $29 a month for 1,000 images, Advanced is $69 for 10,000 and Premium is $99 without a limit.",
+    "Leaving: we uninstalled the app the same day."
+   ],
+   "not_tested": [
+    "content files, video and 3D models",
+    "file name and folder options",
+    "filters by vendor, collection or date",
+    "the paid plans",
+    "the contents of the zip, which we did not open"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Hagl",
+   "product_id": "hagl",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Hagl in a Shopify development store on 14 December 2026, set a minimum price on a $19 shirt, made an offer as a shopper, accepted the counter offer, and uninstalled the app. We used test data only and installed from the normal Shopify App Store listing, not through a partner link. We stopped at the cart and placed no order.",
+   "findings": [
+    "Install and plan: the plan screen said Free to test and showed $0 per 30 days, approved as a test charge that is not billed. No card was asked. The listing says $0 a month plus 1% of each sale made through Hagl.",
+    "Minimum price: we set a $15.00 minimum on a $19 shirt in a variant metafield. We had to add the Hagl block to the product template by hand before the button showed.",
+    "Offer: a Make an Offer button appeared on the product page. The slider ran from $13 to $19. Our minimum was $15, so the slider started below it, and we did not find out why.",
+    "Counter offer: an offer of about $16 to $17 got a counter offer of $18, valid for 15 minutes.",
+    "Accepting: the shirt went into the cart at $18.00 through a discount code that Hagl made for this deal. We stopped at the cart.",
+    "Leaving: after uninstalling, the button was gone. We deleted the discount code Hagl had created by hand before uninstalling."
+   ],
+   "not_tested": [
+    "checkout and payment of a negotiated order",
+    "the 1% fee on real sales",
+    "setting minimum prices in bulk",
+    "the analytics"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Calcurates",
    "product_id": "calcurates",
    "run_date": "22 December 2026",
@@ -18265,7 +18322,7 @@
    "product_id": "videoscribe",
    "run_date": "2026-11-02",
    "session_type": "hands_on",
-   "what": "Tested by our team on 2 November 2026 on the free trial: we created the account and our AI assistant ran the test in our browser. We built a two-scene storyboard with our own test text and downloaded it as one MP4. We did not open Purchase now.",
+   "what": "Our AI assistant ran this test on 2 November 2026 on the free trial, in an account we created, in our browser. We built a two-scene storyboard with our own test text and downloaded it as one MP4. We did not open Purchase now.",
    "findings": [
     "The trial banner read 'Free Trial - 6 days 23h 58m 54s remaining', which matches the 7-day trial on the pricing page, and said to purchase to remove VideoScribe watermarks.",
     "Before downloading, the dialog said 'You have 3 of your 3 downloads remaining': the trial counts downloads. One MP4 in HD 1080p downloaded without problems.",
@@ -36570,7 +36627,7 @@
    "product_id": "oneflow",
    "run_date": "2026-10-24",
    "session_type": "hands_on",
-   "what": "Tested by our team on 24 October 2026 during the trial, without a card, without inviting a counterparty and without sending anything for signature: we created the account and our AI assistant ran the test in our browser. We imported a clearly fictional one-page test PDF with a known document ID, amount and dates, checked the data settings, and requested a full account export.",
+   "what": "Our AI assistant ran this test on 24 October 2026 during the trial, without a card, without inviting a counterparty and without sending anything for signature, in an account we created, in our browser. We imported a clearly fictional one-page test PDF with a known document ID, amount and dates, checked the data settings, and requested a full account export.",
    "findings": [
     "Manual import is labelled 'Imported documents are for archiving only.' (up to 50 MB). Our PDF became an 'Imported draft' with its text converted into editable content, line for line. Term and parties have to be filled in by hand.",
     "'Mark as signed' answered 'Missing signatory: To mark this contract as signed, at least one participant must be a signatory.' We added no signatory, so the document stayed a draft.",

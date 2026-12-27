@@ -91,7 +91,8 @@
      "id": "visitors-basic",
      "name": "Visitors Basic",
      "model": "free",
-     "evidence": "Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only."
+     "evidence": "Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only.",
+     "max_units": 1
     },
     {
      "id": "visitors-premium",
@@ -108,11 +109,11 @@
      "evidence": "Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only."
     }
    ],
-   "notes": "Visitors module only; the published rates are for annual billing; Visitors can also be billed monthly, at a rate the page does not show. A fourth Visitors tier, Critical, is custom-priced above Enterprise (read 28 November 2026). Other modules meter differently: Emergency Notifications (now Envoy Response) $2 per user, Reservations $5 per bookable resource, Screens $12 per device, Deliveries $250 per delivery location, each per month.",
+   "notes": "Visitors module only. Basic covers 1 location with up to 100 entries a month and 50 employees, so it does not fit more locations (read 26 December 2026). The published rates are for annual billing; Visitors can also be billed monthly, at a rate the page does not show. A fourth Visitors tier, Critical, is custom-priced above Enterprise (read 28 November 2026). Other modules meter differently: Emergency Notifications (now Envoy Response) $2 per user, Reservations $5 per bookable resource, Screens $12 per device, Deliveries $250 per delivery location, each per month.",
    "not_computable": [
     "The Envoy platform fee: the pricing page prints no amount; envoy.com/llms.txt gives Core Platform at $4,000 and Premium Platform at $8,000 a year, which any total here excludes."
    ],
-   "rules_verified_at": "2026-11-29"
+   "rules_verified_at": "2026-12-26"
   },
   "growth": {
    "annual": {
@@ -140,102 +141,111 @@
      },
      {
       "units": 2,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
+      "cheapest_plan": "visitors-premium",
+      "cheapest_plan_name": "Visitors Premium",
+      "total_month": 724.0,
       "billed": {
-       "amount": 0.0,
-       "every": "month"
+       "amount": 8688.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": 724.0,
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 3,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
+      "cheapest_plan": "visitors-premium",
+      "cheapest_plan_name": "Visitors Premium",
+      "total_month": 1086.0,
       "billed": {
-       "amount": 0.0,
-       "every": "month"
+       "amount": 13032.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": 1086.0,
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
+      "cheapest_plan": "visitors-premium",
+      "cheapest_plan_name": "Visitors Premium",
+      "total_month": 1810.0,
       "billed": {
-       "amount": 0.0,
-       "every": "month"
+       "amount": 21720.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": 1810.0,
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
+      "cheapest_plan": "visitors-premium",
+      "cheapest_plan_name": "Visitors Premium",
+      "total_month": 3620.0,
       "billed": {
-       "amount": 0.0,
-       "every": "month"
+       "amount": 43440.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": 3620.0,
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 20,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
+      "cheapest_plan": "visitors-premium",
+      "cheapest_plan_name": "Visitors Premium",
+      "total_month": 7240.0,
       "billed": {
-       "amount": 0.0,
-       "every": "month"
+       "amount": 86880.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": 7240.0,
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 50,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
+      "cheapest_plan": "visitors-premium",
+      "cheapest_plan_name": "Visitors Premium",
+      "total_month": 18100.0,
       "billed": {
-       "amount": 0.0,
-       "every": "month"
+       "amount": 217200.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": 18100.0,
        "visitors-enterprise": "quote"
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "visitors-basic",
+      "to_plan": "visitors-premium",
+      "from_plan_name": "Visitors Basic",
+      "to_plan_name": "Visitors Premium"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "The Envoy platform fee: the pricing page prints no amount; envoy.com/llms.txt gives Core Platform at $4,000 and Premium Platform at $8,000 a year, which any total here excludes."
@@ -266,102 +276,93 @@
      },
      {
       "units": 2,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": "not_offered_on_billing",
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 3,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": "not_offered_on_billing",
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 5,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": "not_offered_on_billing",
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 10,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": "not_offered_on_billing",
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 20,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": "not_offered_on_billing",
        "visitors-enterprise": "quote"
       }
      },
      {
       "units": 50,
-      "cheapest_plan": "visitors-basic",
-      "cheapest_plan_name": "Visitors Basic",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "visitors-basic": 0.0,
+       "visitors-basic": "not_eligible",
        "visitors-premium": "not_offered_on_billing",
        "visitors-enterprise": "quote"
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "visitors-basic",
+      "to_plan": null,
+      "from_plan_name": "Visitors Basic",
+      "to_plan_name": null
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "The Envoy platform fee: the pricing page prints no amount; envoy.com/llms.txt gives Core Platform at $4,000 and Premium Platform at $8,000 a year, which any total here excludes."
@@ -384,11 +385,11 @@
   "source_url": "https://status.envoy.com",
   "platform": "statuspage",
   "period": {
-   "from": "2026-09-26T05:40:05.807785Z",
-   "to": "2026-12-25T05:40:05.807785Z",
+   "from": "2026-09-28T05:40:09.288503Z",
+   "to": "2026-12-27T05:40:09.288503Z",
    "days": 90
   },
-  "read_at": "2026-12-25T05:40:05.807785Z",
+  "read_at": "2026-12-27T05:40:09.288503Z",
   "source_urls": [
    "https://status.envoy.com/history.rss"
   ],

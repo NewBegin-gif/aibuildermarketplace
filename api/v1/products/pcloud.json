@@ -80,16 +80,459 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "failed_evidence_check",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "EUR",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "per_unit",
+     "monthly": 9.99,
+     "annual_month": 7.99,
+     "min_units": 3,
+     "evidence": "Business is €9.99 per user a month with 1 TB per user (€7.99 on annual billing, read 24 December 2026)"
+    },
+    {
+     "id": "business-pro",
+     "name": "Business Pro",
+     "model": "per_unit",
+     "monthly": 14.98,
+     "annual_status": "unknown",
+     "min_units": 3,
+     "evidence": "Business Pro €14.98 per user a month with 2 TB per user (€44.94 a month for 3 users, marked down from €59.94, for new accounts only), both with a minimum of 3 users"
+    }
+   ],
+   "not_computable": [
+    "Personal Premium plans are sold per account by storage size, not per user: €4.99, €9.99 or €29.99 a month, €49.99, €99.99 or €299.99 a year, or a one-time lifetime payment from €219, which the motor does not spread over months.",
+    "Family lifetime plans (up to 5 users) were in a Christmas sale on 20 December 2026 with no end date shown.",
+    "The Business Pro figure is a markdown for new accounts only; the regular price after it is not stated."
+   ],
+   "notes": "Business figures as read on 26 October 2026 in euros; on 20 December 2026 the business page showed the same per-user figures labelled in USD. Minimum of 3 users on both business plans; Business has a 30-day free trial.",
+   "rules_verified_at": "2026-12-20"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "pcloud",
+    "currency": "EUR",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 23.97,
+      "billed": {
+       "amount": 287.64,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 23.97,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 23.97,
+      "billed": {
+       "amount": 287.64,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 23.97,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 23.97,
+      "billed": {
+       "amount": 287.64,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 23.97,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 39.95,
+      "billed": {
+       "amount": 479.4,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 39.95,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 79.9,
+      "billed": {
+       "amount": 958.8,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 79.9,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 119.85,
+      "billed": {
+       "amount": 1438.2,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 119.85,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 159.8,
+      "billed": {
+       "amount": 1917.6,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 159.8,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 199.75,
+      "billed": {
+       "amount": 2397.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 199.75,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 399.5,
+      "billed": {
+       "amount": 4794.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 399.5,
+       "business-pro": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 799.0,
+      "billed": {
+       "amount": 9588.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 799.0,
+       "business-pro": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Personal Premium plans are sold per account by storage size, not per user: €4.99, €9.99 or €29.99 a month, €49.99, €99.99 or €299.99 a year, or a one-time lifetime payment from €219, which the motor does not spread over months.",
+     "Family lifetime plans (up to 5 users) were in a Christmas sale on 20 December 2026 with no end date shown.",
+     "The Business Pro figure is a markdown for new accounts only; the regular price after it is not stated."
+    ],
+    "measured": [
+     {
+      "claim": "unlock up to 10GB of free space",
+      "claim_source": "https://my.pcloud.com/",
+      "claim_read_on": "2026-11-02",
+      "observed": "Observed start quota was 2 GB; first upload unlocked one additional GB and quota became 3 GB.",
+      "observed_on": "2026-11-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/pcloud-review.html#claim-vs-measured"
+      },
+      "plan": "pCloud Basic (Free)",
+      "comparability": "The ceiling claim is compared only with the observed 2-to-3 GB progression; the full 10 GB unlock sequence remains untested.",
+      "status": "not_testable",
+      "buying_consequence": "The 10 GB wording is an unlock ceiling, not the starting allowance; remaining tasks were not performed.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/pcloud-review.html"
+     },
+     {
+      "claim": "Sign up free",
+      "claim_source": "https://www.pcloud.com/",
+      "claim_read_on": "2026-10-29",
+      "observed": "Checkout not opened; no checkout price, tax, final total or cost-rule comparison observed.",
+      "observed_on": "2026-11-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/pcloud-review.html#claim-vs-measured"
+      },
+      "plan": "pCloud Basic (Free)",
+      "comparability": "pCloud: checkout and a matching cost-rule basis are absent; prepared trial wording provides no price comparison.",
+      "status": "not_testable",
+      "buying_consequence": "A purchase price cannot be confirmed from this session.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/pcloud-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "pcloud",
+    "currency": "EUR",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 29.97,
+      "billed": {
+       "amount": 29.97,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 29.97,
+       "business-pro": 44.94
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 29.97,
+      "billed": {
+       "amount": 29.97,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 29.97,
+       "business-pro": 44.94
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 29.97,
+      "billed": {
+       "amount": 29.97,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 29.97,
+       "business-pro": 44.94
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 49.95,
+      "billed": {
+       "amount": 49.95,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 49.95,
+       "business-pro": 74.9
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 99.9,
+      "billed": {
+       "amount": 99.9,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 99.9,
+       "business-pro": 149.8
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 149.85,
+      "billed": {
+       "amount": 149.85,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 149.85,
+       "business-pro": 224.7
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 199.8,
+      "billed": {
+       "amount": 199.8,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 199.8,
+       "business-pro": 299.6
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 249.75,
+      "billed": {
+       "amount": 249.75,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 249.75,
+       "business-pro": 374.5
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 499.5,
+      "billed": {
+       "amount": 499.5,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 499.5,
+       "business-pro": 749.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "business",
+      "cheapest_plan_name": "Business",
+      "total_month": 999.0,
+      "billed": {
+       "amount": 999.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "business": 999.0,
+       "business-pro": 1498.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Personal Premium plans are sold per account by storage size, not per user: €4.99, €9.99 or €29.99 a month, €49.99, €99.99 or €299.99 a year, or a one-time lifetime payment from €219, which the motor does not spread over months.",
+     "Family lifetime plans (up to 5 users) were in a Christmas sale on 20 December 2026 with no end date shown.",
+     "The Business Pro figure is a markdown for new accounts only; the regular price after it is not stated."
+    ],
+    "measured": [
+     {
+      "claim": "unlock up to 10GB of free space",
+      "claim_source": "https://my.pcloud.com/",
+      "claim_read_on": "2026-11-02",
+      "observed": "Observed start quota was 2 GB; first upload unlocked one additional GB and quota became 3 GB.",
+      "observed_on": "2026-11-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/pcloud-review.html#claim-vs-measured"
+      },
+      "plan": "pCloud Basic (Free)",
+      "comparability": "The ceiling claim is compared only with the observed 2-to-3 GB progression; the full 10 GB unlock sequence remains untested.",
+      "status": "not_testable",
+      "buying_consequence": "The 10 GB wording is an unlock ceiling, not the starting allowance; remaining tasks were not performed.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/pcloud-review.html"
+     },
+     {
+      "claim": "Sign up free",
+      "claim_source": "https://www.pcloud.com/",
+      "claim_read_on": "2026-10-29",
+      "observed": "Checkout not opened; no checkout price, tax, final total or cost-rule comparison observed.",
+      "observed_on": "2026-11-02",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/pcloud-review.html#claim-vs-measured"
+      },
+      "plan": "pCloud Basic (Free)",
+      "comparability": "pCloud: checkout and a matching cost-rule basis are absent; prepared trial wording provides no price comparison.",
+      "status": "not_testable",
+      "buying_consequence": "A purchase price cannot be confirmed from this session.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://officesoftwaremarketplace.com/pcloud-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-11-02; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -143,7 +586,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-27T02:18:04.128011Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 1,
@@ -296,7 +739,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-27",
     "evidence_url": null
    }
   }
@@ -421,9 +864,21 @@
    "status": "open"
   },
   {
-   "question_id": "pcloud:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "pcloud:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Personal Premium plans are sold per account by storage size, not per user: €4.99, €9.99 or €29.99 a month, €49.99, €99.99 or €299.99 a year, or a one-time lifetime payment from €219, which the motor does not spread over months. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "pcloud:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Family lifetime plans (up to 5 users) were in a Christmas sale on 20 December 2026 with no end date shown. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "pcloud:pricing_gap_3",
+   "key": "pricing_gap_3",
+   "question": "Our price check could not put a number on this part of the cost: The Business Pro figure is a markdown for new accounts only; the regular price after it is not stated. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

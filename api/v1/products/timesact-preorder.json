@@ -17,7 +17,7 @@
   "from_price_usd_month": 7.49,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-18 on timesact.com/pages/pricing and on the Shopify App Store listing apps.shopify.com/timesact-discount-pre-order, which shows the same figures; the page says these prices are for new stores that install Timesact from 1 December 2026) Four plans, billed in USD through Shopify, with no transaction fees. Free is $0 and covers 20 Timesact orders a month, with Timesact branding. The three paid plans carry the same features and differ only in volume: Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees. Annual billing is $74.90, $270 and $570 a year, which the page calls 2 months free and 'save 17%' ($7.49 x 12 = $89.88, so the Pro saving is $14.98, about 16.7%). Orders past a Pro or Scale plan's monthly volume are charged on annual billing too. SMS costs from $0.02 per US message and is available on monthly billing; for an annual plan the page says to contact them. Only the first paid plan on a store starts with a 14-day free trial (read 24 December 2026). On 18 December 2026 each paid plan also showed '-90% OFF 1st month for XMAS', with no end date. A Timesact order is an order that includes a pre-order item, a Wishlist item, or a product the shopper bought within 30 days of a back-in-stock email; each order counts once, and orders with only in-stock items are not counted. Older plans: stores that installed before 1 December 2026 keep their CORE or PRO plan, Flexible or Fixed, at the price they have today. Those plans, read on 25 September and 21 October 2026, ran from CORE Flexible at $5 a month for 10 orders to CORE Fixed at $23 a month on Basic Shopify; they are historical prices and not open to new installs.",
+  "notes": "(read 2026-12-18 on timesact.com/pages/pricing and on the Shopify App Store listing apps.shopify.com/timesact-discount-pre-order, which shows the same figures; the page says these prices are for new stores that install Timesact from 1 December 2026) Four plans, billed in USD through Shopify, with no transaction fees. Free is $0 and covers 20 Timesact orders a month, with Timesact branding. The three paid plans carry the same features and differ only in volume: Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees. Annual billing is $74.90, $270 and $570 a year, which the page calls 2 months free and 'save 17%' ($7.49 x 12 = $89.88, so the Pro saving is $14.98, about 16.7%). Orders past a Pro or Scale plan's monthly volume are charged on annual billing too. SMS is on paid plans only, from $0.02 per US message on monthly billing; for an annual plan the page says to contact them (read 26 December 2026). Only the first paid plan on a store starts with a 14-day free trial (read 24 December 2026). On 18 December 2026 each paid plan also showed '-90% OFF 1st month for XMAS', with no end date. A Timesact order is an order that includes a pre-order item, a Wishlist item, or a product the shopper bought within 30 days of a back-in-stock email; each order counts once, and orders with only in-stock items are not counted. Older plans: stores that installed before 1 December 2026 keep their CORE or PRO plan, Flexible or Fixed, at the price they have today. Those plans, read on 25 September and 21 October 2026, ran from CORE Flexible at $5 a month for 10 orders to CORE Fixed at $23 a month on Basic Shopify; they are historical prices and not open to new installs.",
   "verified_at": "2026-12-18",
   "source_url": "https://timesact.com/pages/pricing",
   "schema_offer": {
@@ -113,19 +113,27 @@
      "id": "pro",
      "name": "Pro",
      "model": "flat",
-     "max_units": 125,
      "monthly": 7.49,
      "annual_year": 74.9,
-     "evidence": "Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees. Annual billing is $74.90, $270 and $570 a year"
+     "evidence": "Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees. Annual billing is $74.90, $270 and $570 a year",
+     "included_units": 125,
+     "extra_unit": {
+      "price_month": 0.2,
+      "billing": "unspecified"
+     }
     },
     {
      "id": "scale",
      "name": "Scale",
      "model": "flat",
-     "max_units": 550,
      "monthly": 27,
      "annual_year": 270,
-     "evidence": "Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees. Annual billing is $74.90, $270 and $570 a year"
+     "evidence": "Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees. Annual billing is $74.90, $270 and $570 a year",
+     "included_units": 550,
+     "extra_unit": {
+      "price_month": 0.1,
+      "billing": "unspecified"
+     }
     },
     {
      "id": "unlimited",
@@ -141,15 +149,11 @@
    ],
    "not_computable": [
     {
-     "text": "Orders past the plan's volume cost $0.20 each on Pro and $0.10 on Scale, on monthly and annual billing; the motor puts a volume on the plan that covers it without overage.",
-     "affects_cost": true
-    },
-    {
      "text": "SMS from $0.02 per US message is an optional extra.",
      "affects_cost": false
     }
    ],
-   "rules_verified_at": "2026-12-18"
+   "rules_verified_at": "2026-12-26"
   },
   "growth": {
    "annual": {
@@ -205,25 +209,25 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
+       "pro": 41.24,
        "scale": 22.5,
        "unlimited": 47.5
       }
      },
      {
       "units": 700,
-      "cheapest_plan": "unlimited",
-      "cheapest_plan_name": "Unlimited",
-      "total_month": 47.5,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 37.5,
       "billed": {
-       "amount": 570.0,
+       "amount": 450.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 121.24,
+       "scale": 37.5,
        "unlimited": 47.5
       }
      },
@@ -239,8 +243,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 181.24,
+       "scale": 67.5,
        "unlimited": 47.5
       }
      },
@@ -256,8 +260,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 381.24,
+       "scale": 167.5,
        "unlimited": 47.5
       }
      },
@@ -273,8 +277,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 981.24,
+       "scale": 467.5,
        "unlimited": 47.5
       }
      },
@@ -290,8 +294,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 1981.24,
+       "scale": 967.5,
        "unlimited": 47.5
       }
      },
@@ -307,8 +311,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 3981.24,
+       "scale": 1967.5,
        "unlimited": 47.5
       }
      },
@@ -324,8 +328,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 9981.24,
+       "scale": 4967.5,
        "unlimited": 47.5
       }
      }
@@ -348,8 +352,8 @@
       "to_plan_name": "Scale"
      },
      {
-      "from_units": 300,
-      "to_units": 700,
+      "from_units": 700,
+      "to_units": 1000,
       "from_plan": "scale",
       "to_plan": "unlimited",
       "from_plan_name": "Scale",
@@ -358,7 +362,6 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Orders past the plan's volume cost $0.20 each on Pro and $0.10 on Scale, on monthly and annual billing; the motor puts a volume on the plan that covers it without overage.",
      "SMS from $0.02 per US message is an optional extra."
     ],
     "measured": [
@@ -474,25 +477,25 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
+       "pro": 42.49,
        "scale": 27.0,
        "unlimited": 57.0
       }
      },
      {
       "units": 700,
-      "cheapest_plan": "unlimited",
-      "cheapest_plan_name": "Unlimited",
-      "total_month": 57.0,
+      "cheapest_plan": "scale",
+      "cheapest_plan_name": "Scale",
+      "total_month": 42.0,
       "billed": {
-       "amount": 57.0,
+       "amount": 42.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 122.49,
+       "scale": 42.0,
        "unlimited": 57.0
       }
      },
@@ -508,8 +511,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 182.49,
+       "scale": 72.0,
        "unlimited": 57.0
       }
      },
@@ -525,8 +528,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 382.49,
+       "scale": 172.0,
        "unlimited": 57.0
       }
      },
@@ -542,8 +545,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 982.49,
+       "scale": 472.0,
        "unlimited": 57.0
       }
      },
@@ -559,8 +562,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 1982.49,
+       "scale": 972.0,
        "unlimited": 57.0
       }
      },
@@ -576,8 +579,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 3982.49,
+       "scale": 1972.0,
        "unlimited": 57.0
       }
      },
@@ -593,8 +596,8 @@
       "ranges": [],
       "per_plan": {
        "free": "not_eligible",
-       "pro": "not_eligible",
-       "scale": "not_eligible",
+       "pro": 9982.49,
+       "scale": 4972.0,
        "unlimited": 57.0
       }
      }
@@ -617,8 +620,8 @@
       "to_plan_name": "Scale"
      },
      {
-      "from_units": 300,
-      "to_units": 700,
+      "from_units": 700,
+      "to_units": 1000,
       "from_plan": "scale",
       "to_plan": "unlimited",
       "from_plan_name": "Scale",
@@ -627,7 +630,6 @@
     ],
     "conflicts": [],
     "unknowns": [
-     "Orders past the plan's volume cost $0.20 each on Pro and $0.10 on Scale, on monthly and annual billing; the motor puts a volume on the plan that covers it without overage.",
      "SMS from $0.02 per US message is an optional extra."
     ],
     "measured": [
@@ -733,7 +735,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-27T02:18:04.128011Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -1018,7 +1020,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-27",
     "evidence_url": null
    }
   }
@@ -1275,12 +1277,6 @@
    "question_id": "timesact-preorder:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "timesact-preorder:pricing_gap_1",
-   "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Orders past the plan's volume cost $0.20 each on Pro and $0.10 on Scale, on monthly and annual billing; the motor puts a volume on the plan that covers it without overage. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

@@ -17,7 +17,7 @@
   "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-17 on apps.shopify.com/nexis-cro-ai-seo-aeo-audit and in our own test that day; earlier: read 14 September 2026 and re-read unchanged on 3 October 2026 on apps.shopify.com/nexis-cro-ai-seo-aeo-audit) Free, then Pro $9 a month or $99 a year, Growth $21 or $121, and Agency $44 or $344. All charges are in USD and recur every 30 days, and the paid tiers carry a 2-day free trial — short for judging a tool whose whole promise is a change in how AI engines see you. The meter is AI credits: Free gives 5 a month and a single audit, Pro 100 with unlimited audits and history, Growth 300, Agency 500. Read Agency's “500 AI credits (unlimited usage)” against that number rather than past it: the credits are the ceiling. The yearly discounts the vendor advertises do hold up when you check them — 8% on Pro, 52% on Growth, 35% on Agency. Re-read on 28 October 2026 with a plain fetch: the Shopify listing is unchanged (Free; Pro $9 or $99 a year; Growth $21 or $121; Agency $44 or $344; 2-day trial on paid plans; charges in USD every 30 days) and still shows no reviews. nexiscro.com repeats those prices and states Agency as $29 a month billed yearly. Its llms.txt file, which AI assistants read, still lists Pro $29, Growth $59 and Agency $149; billing runs through Shopify, so the plan card on the approval screen is the number to check. The site's comparison table fills in the meters: AI Rank Tracker checks per 30 days are 5 on Free (1 prompt), 150 on Pro (5 prompts), 1,200 on Growth (20 prompts) and 5,000 on Agency (50 prompts); the AI FAQ Generator covers 3 products on Free, 50 on Pro and unlimited above; a Deep Scan audit costs up to 2 credits and a Full Report 3. Read again on 17 November 2026: the listing is unchanged (Free; Pro $9 or $99 a year; Growth $21 or $121; Agency $44 or $344; a 2 day trial on the paid plans) and still shows no reviews. In our own test the same day on a Shopify development store, Shopify's plan screen offered only the Free plan, marked free to test on this store, with 5 AI credits and 1 audit a month, and showed Pro, Growth and Agency as not available while the store is in development, at the same amounts as the listing. We saw no approval screen for a paid plan. The free audit finished in about ten seconds and gave a store score plus a product readiness score of 32 out of 100 across 20 products; the AI description optimiser asked for Pro. We saw no separate JSON-LD or llms.txt check in the free audit, only a schema completeness sub score on each product, and we did not test the AI Rank Tracker or the deployment of schema or llms.txt.",
+  "notes": "(read 2026-11-17 on apps.shopify.com/nexis-cro-ai-seo-aeo-audit and in our own test that day; earlier: read 14 September 2026 and re-read unchanged on 3 October 2026 on apps.shopify.com/nexis-cro-ai-seo-aeo-audit) Free, then Pro $9 a month or $99 a year, Growth $21 or $121, and Agency $44 or $344. All charges are in USD and recur every 30 days, and the paid tiers carry a 2-day free trial — short for judging a tool whose whole promise is a change in how AI engines see you. The meter is AI credits: Free gives 5 a month and a single audit, Pro 100 with unlimited audits and history, Growth 300, Agency 500. Agency's “500 AI credits (unlimited usage)” does not say what happens after 500, so ask before you count on more (read 26 December 2026). The yearly discounts the vendor advertises do hold up when you check them — 8% on Pro, 52% on Growth, 35% on Agency. Re-read on 28 October 2026 with a plain fetch: the Shopify listing is unchanged (Free; Pro $9 or $99 a year; Growth $21 or $121; Agency $44 or $344; 2-day trial on paid plans; charges in USD every 30 days) and still shows no reviews. nexiscro.com repeats those prices and states Agency as $29 a month billed yearly. Its llms.txt file, which AI assistants read, still lists Pro $29, Growth $59 and Agency $149; billing runs through Shopify, so the plan card on the approval screen is the number to check. The site's comparison table fills in the meters: AI Rank Tracker checks per 30 days are 5 on Free (1 prompt), 150 on Pro (5 prompts), 1,200 on Growth (20 prompts) and 5,000 on Agency (50 prompts); the AI FAQ Generator covers 3 products on Free, 50 on Pro and unlimited above; a Deep Scan audit costs up to 2 credits and a Full Report 3. Read again on 17 November 2026: the listing is unchanged (Free; Pro $9 or $99 a year; Growth $21 or $121; Agency $44 or $344; a 2 day trial on the paid plans) and still shows no reviews. In our own test the same day on a Shopify development store, Shopify's plan screen offered only the Free plan, marked free to test on this store, with 5 AI credits and 1 audit a month, and showed Pro, Growth and Agency as not available while the store is in development, at the same amounts as the listing. We saw no approval screen for a paid plan. The free audit finished in about ten seconds and gave a store score plus a product readiness score of 32 out of 100 across 20 products; the AI description optimiser asked for Pro. We saw no separate JSON-LD or llms.txt check in the free audit, only a schema completeness sub score on each product, and we did not test the AI Rank Tracker or the deployment of schema or llms.txt.",
   "verified_at": "2026-11-17",
   "source_url": "https://apps.shopify.com/nexis-cro-ai-seo-aeo-audit",
   "schema_offer": {
@@ -95,14 +95,15 @@
     {
      "id": "agency",
      "name": "Agency",
-     "model": "per_unit",
+     "model": "flat",
      "monthly": 44,
      "annual_year": 344,
-     "evidence": "Free, then Pro $9 a month or $99 a year, Growth $21 or $121, and Agency $44 or $344"
+     "evidence": "Free, then Pro $9 a month or $99 a year, Growth $21 or $121, and Agency $44 or $344",
+     "max_units": 5
     }
    ],
    "notes": [
-    "The meter is AI credits a month: 5 on Free, 100 on Pro, 300 on Growth and 500 on Agency; Agency's 'unlimited usage' is capped by those 500 credits.",
+    "The meter is AI credits a month: 5 on Free, 100 on Pro, 300 on Growth and 500 on Agency; Agency's card also says unlimited usage and does not explain what happens after 500.",
     "Billed in USD every 30 days; 2-day free trial on the paid tiers. One Agency subscription covers up to five child stores, so $44 a month or $344 a year is the total price and is not multiplied per store (read 24 December 2026).",
     "nexiscro.com/llms.txt (read 28 October 2026) lists different prices (Pro $29, Growth $59, Agency $149); the rule follows the Shopify listing, which bills the charge."
    ],
@@ -147,7 +148,7 @@
        "free": 0.0,
        "pro": 16.5,
        "growth": 20.17,
-       "agency": 57.33
+       "agency": 28.67
       }
      },
      {
@@ -164,7 +165,7 @@
        "free": 0.0,
        "pro": 24.75,
        "growth": 30.25,
-       "agency": 86.0
+       "agency": 28.67
       }
      },
      {
@@ -181,7 +182,7 @@
        "free": 0.0,
        "pro": 41.25,
        "growth": 50.42,
-       "agency": 143.33
+       "agency": 28.67
       }
      },
      {
@@ -198,7 +199,7 @@
        "free": 0.0,
        "pro": 82.5,
        "growth": 100.83,
-       "agency": 286.67
+       "agency": "not_eligible"
       }
      }
     ],
@@ -303,7 +304,7 @@
        "free": 0.0,
        "pro": 18.0,
        "growth": 42.0,
-       "agency": 88.0
+       "agency": 44.0
       }
      },
      {
@@ -320,7 +321,7 @@
        "free": 0.0,
        "pro": 27.0,
        "growth": 63.0,
-       "agency": 132.0
+       "agency": 44.0
       }
      },
      {
@@ -337,7 +338,7 @@
        "free": 0.0,
        "pro": 45.0,
        "growth": 105.0,
-       "agency": 220.0
+       "agency": 44.0
       }
      },
      {
@@ -354,7 +355,7 @@
        "free": 0.0,
        "pro": 90.0,
        "growth": 210.0,
-       "agency": 440.0
+       "agency": "not_eligible"
       }
      }
     ],
@@ -443,7 +444,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-27T02:18:04.128011Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -711,7 +712,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-27",
     "evidence_url": null
    }
   }

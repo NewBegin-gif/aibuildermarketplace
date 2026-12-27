@@ -17,7 +17,7 @@
   "from_price_usd_month": 49.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-24 on rankbolt.ai) RankBolt sells three monthly plans at the same figure in USD, EUR or CHF, each with a 3-day free trial that, per the page, needs no credit card. Prices are lower than on 6 November 2026, when we read 69, 149 and 299 CHF. Starter costs $49 a month for 1 connected site, 10 published SEO articles, 25 tracked keywords checked weekly and 20 AI prompts tracked daily across 4 engines. Pro costs 119 a month for 3 sites, 30 articles, 50 keywords checked daily and 50 AI prompts. Agency costs 249 a month for 10 sites, 60 articles, 100 keywords and 125 AI prompts. Add-ons, shown to us in euros: an extra site costs 19 EUR a month, 25 more daily AI prompts 45 EUR a month and 10 more articles 15 EUR a month. Billed yearly the plans are 490, 1,190 and 2,490 (read 24 December 2026). Every plan includes publishing to WordPress, Webflow, Shopify and Notion, with Wix listed as coming soon. During the trial, rank tracking, competitor analysis, AI visibility and AI prompt tracking stay locked until you pay. The page says there are no per-seat fees; we did not see whether VAT is included. Custom volume pricing is available for more than ten sites.",
+  "notes": "(read 2026-12-24 on rankbolt.ai) RankBolt sells three monthly plans at the same figure in USD, EUR or CHF, each with a 3-day free trial that, per the page, needs no credit card. Prices are lower than on 6 November 2026, when we read 69, 149 and 299 CHF. Starter costs $49 a month for 1 connected site, 10 published SEO articles, 25 tracked keywords checked weekly and 20 AI prompts tracked daily across 4 engines. Pro costs 119 a month for 3 sites, 30 articles, 50 keywords checked daily and 50 AI prompts. Agency costs 249 a month for 10 sites, 60 articles, 100 keywords and 125 AI prompts. Add-ons, shown to us in euros: an extra site costs 19 EUR a month, 25 more daily AI prompts 45 EUR a month and 10 more articles 15 EUR a month. Billed yearly the plans are 490, 1,190 and 2,490 (read 24 December 2026). Cancellation takes effect at the end of the billing period and refunds are decided case by case (terms, read 26 December 2026). Every plan includes publishing to WordPress, Webflow, Shopify and Notion, with Wix listed as coming soon. During the trial, rank tracking, competitor analysis, AI visibility and AI prompt tracking stay locked until you pay. The page says there are no per-seat fees; we did not see whether VAT is included. Custom volume pricing is available for more than ten sites.",
   "verified_at": "2026-12-24",
   "source_url": "https://rankbolt.ai/",
   "schema_offer": {
@@ -66,16 +66,524 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "monthly": 49,
+     "annual_year": 490,
+     "evidence": "Starter costs $49 a month for 1 connected site"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "monthly": 119,
+     "annual_year": 1190,
+     "evidence": "Pro costs 119 a month for 3 sites"
+    },
+    {
+     "id": "agency",
+     "name": "Agency",
+     "model": "flat",
+     "monthly": 249,
+     "annual_year": 2490,
+     "evidence": "Agency costs 249 a month for 10 sites"
+    }
+   ],
+   "extra_evidence": "Billed yearly the plans are 490, 1,190 and 2,490",
+   "notes": [
+    "The page says there are no per-seat fees, so team size does not change the price; the tiers are sized by connected sites, articles, keywords and AI prompts.",
+    "The plans show the same figure in USD, EUR or CHF; we did not see whether VAT is included. Each plan has a 3-day free trial."
+   ],
+   "not_computable": [
+    {
+     "text": "Add-ons (an extra site 19 EUR a month, 25 more daily AI prompts 45 EUR a month, 10 more articles 15 EUR a month) and custom volume pricing for more than ten sites are not included.",
+     "affects_cost": true
+    }
+   ],
+   "rules_verified_at": "2026-12-27"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "rankbolt",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.83,
+      "billed": {
+       "amount": 490.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 40.83,
+       "pro": 99.17,
+       "agency": 207.5
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Add-ons (an extra site 19 EUR a month, 25 more daily AI prompts 45 EUR a month, 10 more articles 15 EUR a month) and custom volume pricing for more than ten sites are not included."
+    ],
+    "measured": [
+     {
+      "claim": "AI Search Report for AIBuilder Marketplace — Created by analysing 40 answers across 4 AI platforms and 10 prompts",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-12",
+      "observed": "The report displayed 4 of 40 answers mentioning the site, 50% share of voice and 2 of 10 cited answers. These are the vendor report’s own metrics, not independently verified.",
+      "observed_on": "2026-11-12",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/rankbolt-review.html#claim-vs-measured"
+      },
+      "plan": "New account trial; tier not established",
+      "comparability": "RankBolt: One report for one owned site; no repeated runs or multi-client reporting tested.",
+      "status": "confirmed",
+      "buying_consequence": "One free report was available without linking GSC or a CMS.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/rankbolt-review.html"
+     },
+     {
+      "claim": "Upgrade to unlock rankings",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-12",
+      "observed": "Keyword rankings were gated on the new-account dashboard. Currency and checkout were not inspected.",
+      "observed_on": "2026-11-12",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/rankbolt-review.html#claim-vs-measured"
+      },
+      "plan": "New account trial; tier not established",
+      "comparability": "RankBolt: We only saw the locked rank tracking page, so this test says nothing about keyword positions.",
+      "status": "confirmed",
+      "buying_consequence": "Rank-tracking-only fit and final purchase terms remain untested.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/rankbolt-review.html"
+     },
+     {
+      "claim": "Upgrade to unlock rankings",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-12",
+      "observed": "No pricing/checkout or currency check; final purchase amount, term and tax unknown.",
+      "observed_on": "2026-11-12",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/rankbolt-review.html#claim-vs-measured"
+      },
+      "plan": "New account trial; tier not established",
+      "comparability": "RankBolt: Pricing/checkout comparison: No pricing/checkout or currency check; final purchase amount, term and tax unknown. No verified matching cost rule.",
+      "status": "not_testable",
+      "buying_consequence": "Check the billing basis and any taxes before purchase.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/rankbolt-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "rankbolt",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "starter": 49.0,
+       "pro": 119.0,
+       "agency": 249.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Add-ons (an extra site 19 EUR a month, 25 more daily AI prompts 45 EUR a month, 10 more articles 15 EUR a month) and custom volume pricing for more than ten sites are not included."
+    ],
+    "measured": [
+     {
+      "claim": "AI Search Report for AIBuilder Marketplace — Created by analysing 40 answers across 4 AI platforms and 10 prompts",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-12",
+      "observed": "The report displayed 4 of 40 answers mentioning the site, 50% share of voice and 2 of 10 cited answers. These are the vendor report’s own metrics, not independently verified.",
+      "observed_on": "2026-11-12",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/rankbolt-review.html#claim-vs-measured"
+      },
+      "plan": "New account trial; tier not established",
+      "comparability": "RankBolt: One report for one owned site; no repeated runs or multi-client reporting tested.",
+      "status": "confirmed",
+      "buying_consequence": "One free report was available without linking GSC or a CMS.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/rankbolt-review.html"
+     },
+     {
+      "claim": "Upgrade to unlock rankings",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-12",
+      "observed": "Keyword rankings were gated on the new-account dashboard. Currency and checkout were not inspected.",
+      "observed_on": "2026-11-12",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/rankbolt-review.html#claim-vs-measured"
+      },
+      "plan": "New account trial; tier not established",
+      "comparability": "RankBolt: We only saw the locked rank tracking page, so this test says nothing about keyword positions.",
+      "status": "confirmed",
+      "buying_consequence": "Rank-tracking-only fit and final purchase terms remain untested.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/rankbolt-review.html"
+     },
+     {
+      "claim": "Upgrade to unlock rankings",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-12",
+      "observed": "No pricing/checkout or currency check; final purchase amount, term and tax unknown.",
+      "observed_on": "2026-11-12",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/rankbolt-review.html#claim-vs-measured"
+      },
+      "plan": "New account trial; tier not established",
+      "comparability": "RankBolt: Pricing/checkout comparison: No pricing/checkout or currency check; final purchase amount, term and tax unknown. No verified matching cost rule.",
+      "status": "not_testable",
+      "buying_consequence": "Check the billing basis and any taxes before purchase.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://marketingandsalessoftware.com/rankbolt-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-12; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -154,7 +662,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-27T02:18:04.128011Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 1,
@@ -318,7 +826,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-27",
     "evidence_url": null
    }
   }
@@ -457,9 +965,9 @@
    "status": "open"
   },
   {
-   "question_id": "rankbolt:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "rankbolt:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Add-ons (an extra site 19 EUR a month, 25 more daily AI prompts 45 EUR a month, 10 more articles 15 EUR a month) and custom volume pricing for more than ten sites are not included. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

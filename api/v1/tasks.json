@@ -3263,6 +3263,38 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Bavn",
+   "product_id": "bavn",
+   "run_date": "26 and 27 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant opened a Free Bavn account on 26 December 2026 and scanned two websites of our own on 26 and 27 December: four scan types on the first and one on the second after a fix. We proved ownership with a small text file on our site, paid nothing and entered no card. We stopped at the last screen before payment for Starter.",
+   "findings": [
+    "Setup: add the website, prove it is yours with a text file or a DNS record, then pick a scan. Bavn confirmed the file at the first check.",
+    "Email & DNS scan: done about one second after it started. The advice came filled in for our own domain and said in plain words why a point was rated Low or Info.",
+    "Ports & services scan: 91 minutes in the queue, then 17 seconds. It listed the same three ports we had measured ourselves. A waiting scan cannot be cancelled.",
+    "Web server scan: started at once and finished in 2 seconds with nothing reported. Our own server log counted 115 requests from it.",
+    "TLS / headers scan: started at once and took 5 minutes. It listed seven points on our first site and all seven were right. After we fixed them, the same scan on our second site reported nothing.",
+    "Free limits: a second Email & DNS scan a minute later was refused until 2 January 2027, and a second TLS / headers scan on the same site until after 24 January 2027. You only hear this after you press Start scan.",
+    "Checkout: Starter showed EUR 19 a month, VAT excluded, on a screen before the Stripe payment page. We did not pay."
+   ],
+   "not_tested": [
+    "the repository scan, which needs a GitHub access token",
+    "the Web app and Templates scans, the two that probe a site hardest",
+    "container images, cloud accounts and the network agent",
+    "scans behind a login",
+    "the WordPress scan, because our site does not run WordPress",
+    "scheduled scans",
+    "any paid plan"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "CS Export Product Images",
    "product_id": "cs-export-product-images",
    "run_date": "14 December 2026",
@@ -36149,7 +36181,7 @@
    "product_id": "thordata",
    "run_date": "2026-11-18",
    "session_type": "hands_on",
-   "what": "We created the account and our AI assistant ran the test in our browser. We claimed the free Webpage trial on 18 November 2026: 500 answers for 7 days at $0, three clicks, no KYC, card or phone number. Each answer cost 2 credits, so 8 requests took the balance from 500 to 484. The dashboard shows answers, not gigabytes. Our own calculation from 3,636 byte test pages puts the Webpage API near $361 per GB, or $722 counting the 2 credits, against $2 per GB for residential; real pages are larger, so treat it as an upper bound. The residential prices match our dossier, and the 350 GB order summary shows $595 before a 55% discount of $315. We stopped before any purchase.",
+   "what": "We created the account and our AI assistant ran the test in our browser. We claimed the free Webpage trial on 18 November 2026: 500 answers for 7 days at $0, three clicks, no KYC, card or phone number. Each answer cost 2 credits, so 8 requests took the balance from 500 to 484. The dashboard shows answers, not gigabytes. At the November price of $1.30 per 1,000 answers, our own calculation from 3,636 byte test pages came to about $361 per GB, or $722 counting the 2 credits, against $2 per GB for residential; real pages are larger, so treat it as an upper bound. That price list now belongs to Web Unlocker; Webpage is sold on its own credit plans (read 27 December 2026). The residential prices match our dossier, and the 350 GB order summary shows $595 before a 55% discount of $315. We stopped before any purchase.",
    "findings": [
     "Text we checked: \"Successfully claimed the trial!\". What we saw: Webpage, Pricing, Start with Trial: 3 clicks and about 1 minute, with an order summary of 500 for 7 Days at $0 and no KYC, card or phone number asked; the Overview showed Wallet $0.000. The dossier only says free API trials.",
     "Text we checked: \"\"credits\":2\". What we saw: Every one of the 8 answers carried \"credits\":2, and the balance went from 500 to 484, so 16 for 8 requests. The 500 of the trial are therefore about 250 requests.",
@@ -54549,7 +54581,7 @@
    "session_type": "hands_on",
    "what": "Tested by our team on 30 October 2026 on the free trial: we created the account and our AI assistant ran the test in our browser. We added two made-up clients without email or health data, exported the client list and looked at the import options and plans.",
    "findings": [
-    "The trial runs 14 days with no card. Plans start at $19.99 a month (Core, 10 active clients); roles and permissions only come with the Group plan at $149.99.",
+    "The trial runs 14 days with no card. On the day of our test, plans started at $19.99 a month (Core, 10 active clients) and roles and permissions only came with the Group plan at $149.99.",
     "Adding a client sends them an invite email by default. You have to pick 'Do not send the Client Invite email' each time; the form switches back to sending for the next client.",
     "New accounts come with a sample client and appointment already in place.",
     "The client list export is a report that Healthie builds in the background and files under Documents ('can take up to 30 minutes'); ours was ready in about a minute. It had 39 columns, and accented names came through intact.",

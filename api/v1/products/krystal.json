@@ -17,7 +17,7 @@
   "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-10-05 on krystal.io/hosting, /hosting/business, /hosting/wordpress/managed and /cloud-vps; shared plans and backup frequencies re-read 2026-10-20 on /hosting and /hosting/business) All prices below are in pounds and exclude VAT: the site's Include VAT switch is off by default, so UK buyers add 20%. Shared cPanel hosting comes in six plans: Amethyst £7 a month (1 site, 10GB NVMe storage, 2GB RAM, 1 CPU, daily backups), Ruby £11 (5 sites, 25GB, free domain), Emerald £19 (unlimited sites and NVMe storage, 3 CPU, 6GB RAM, 12-hourly backups, PCI DSS scan compliance), then Sapphire £37, Diamond £67 and Tanzanite £97, each adding CPU and RAM; backups run every four hours from Sapphire up. Annual billing is ten months' price (Amethyst £70 a year, Emerald £190) and two-year billing is eighteen months' price (Amethyst £126, Emerald £342); the page shows no introductory rate. Managed WordPress is £270 for two years on Personal (1 site, 20,000 visits, 5GB), £630 on Business and £900 on Agency, each with a 30-day free trial. A VPS starts at £10 a month (£12 including VAT) for 1 core, 1GB RAM and 25GB, plus £5 per extra core, £3 per extra GB of RAM and £0.20 per extra GB of disk; a cPanel licence is from £18 a month and management from £80 a month. Hosting and VPS carry a 60-day money-back guarantee, less any domain costs.",
+  "notes": "(read 2026-10-05 on krystal.io/hosting, /hosting/business, /hosting/wordpress/managed and /cloud-vps; shared plans and backup frequencies re-read 2026-10-20 on /hosting and /hosting/business) All prices below are in pounds and exclude VAT: the site's Include VAT switch is off by default, so UK buyers add 20%. Shared cPanel hosting comes in six plans: Amethyst £7 a month (1 site, 10GB NVMe storage, 2GB RAM, 1 CPU, daily backups), Ruby £11 (5 sites, 25GB, free domain), Emerald £19 (unlimited sites and NVMe storage, 3 CPU, 6GB RAM, 12-hourly backups, PCI DSS scan compliance), then Sapphire £37, Diamond £67 and Tanzanite £97, each adding CPU and RAM; backups run every four hours from Sapphire up. Annual billing is ten months' price (Amethyst £70 a year, Ruby £110, Emerald £190) and two-year billing is eighteen months' price (Amethyst £126, Emerald £342); the page shows no introductory rate. Managed WordPress is £270 for two years on Personal (1 site, 20,000 visits, 5GB), £630 on Business and £900 on Agency, each with a 30-day free trial. A VPS starts at £10 a month (£12 including VAT) for 1 core, 1GB RAM and 25GB, plus £5 per extra core, £3 per extra GB of RAM and £0.20 per extra GB of disk; a cPanel licence is from £18 a month and management from £80 a month. Hosting and VPS carry a 60-day money-back guarantee, less any domain costs.",
   "verified_at": "2026-12-06",
   "source_url": "https://krystal.io/hosting",
   "schema_offer": {
@@ -36,7 +36,7 @@
   {
    "id": "annual_lock",
    "label": "Annual commitment",
-   "evidence": "Annual billing is ten months' price (Amethyst £70 a year, Emerald £190) and two-year billing is eighteen months' price (Amethyst £126, Emerald £342); the page shows no introductory rate.",
+   "evidence": "Annual billing is ten months' price (Amethyst £70 a year, Ruby £110, Emerald £190) and two-year billing is eighteen months' price (Amethyst £126, Emerald £342); the page shows no introductory rate.",
    "verified_at": "2026-12-06",
    "source_url": "https://krystal.io/hosting"
   }
@@ -79,7 +79,8 @@
      "model": "flat",
      "max_units": 1,
      "monthly": 7,
-     "evidence": "Amethyst £7 a month (1 site, 10GB NVMe storage, 2GB RAM, 1 CPU, daily backups)"
+     "evidence": "Amethyst £7 a month (1 site, 10GB NVMe storage, 2GB RAM, 1 CPU, daily backups)",
+     "annual_year": 70
     },
     {
      "id": "ruby",
@@ -87,14 +88,16 @@
      "model": "flat",
      "max_units": 5,
      "monthly": 11,
-     "evidence": "Ruby £11 (5 sites, 25GB, free domain)"
+     "evidence": "Ruby £11 (5 sites, 25GB, free domain)",
+     "annual_year": 110
     },
     {
      "id": "emerald",
      "name": "Emerald",
      "model": "flat",
      "monthly": 19,
-     "evidence": "Emerald £19 (unlimited sites and NVMe storage, 3 CPU, 6GB RAM, 12-hourly backups, PCI DSS scan compliance)"
+     "evidence": "Emerald £19 (unlimited sites and NVMe storage, 3 CPU, 6GB RAM, 12-hourly backups, PCI DSS scan compliance)",
+     "annual_year": 190
     }
    ],
    "notes": [
@@ -106,7 +109,8 @@
     "Sapphire £37, Diamond £67 and Tanzanite £97 a month add CPU and RAM; our notes do not state their site limits",
     "Managed WordPress (£270, £630 and £900 for two years) and VPS (from £10 a month plus per-core, RAM and disk) are separate products"
    ],
-   "rules_verified_at": "2026-12-06"
+   "rules_verified_at": "2026-12-06",
+   "extra_evidence": "(Amethyst £70 a year, Ruby £110, Emerald £190)"
   },
   "growth": {
    "annual": {
@@ -118,71 +122,103 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "amethyst",
+      "cheapest_plan_name": "Amethyst",
+      "total_month": 5.83,
+      "billed": {
+       "amount": 70.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
-       "amethyst": "price_unknown_on_billing",
-       "ruby": "price_unknown_on_billing",
-       "emerald": "price_unknown_on_billing"
+       "amethyst": 5.83,
+       "ruby": 9.17,
+       "emerald": 15.83
       }
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "ruby",
+      "cheapest_plan_name": "Ruby",
+      "total_month": 9.17,
+      "billed": {
+       "amount": 110.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "amethyst": "not_eligible",
-       "ruby": "price_unknown_on_billing",
-       "emerald": "price_unknown_on_billing"
+       "ruby": 9.17,
+       "emerald": 15.83
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "ruby",
+      "cheapest_plan_name": "Ruby",
+      "total_month": 9.17,
+      "billed": {
+       "amount": 110.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "amethyst": "not_eligible",
-       "ruby": "price_unknown_on_billing",
-       "emerald": "price_unknown_on_billing"
+       "ruby": 9.17,
+       "emerald": 15.83
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "ruby",
+      "cheapest_plan_name": "Ruby",
+      "total_month": 9.17,
+      "billed": {
+       "amount": 110.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "amethyst": "not_eligible",
-       "ruby": "price_unknown_on_billing",
-       "emerald": "price_unknown_on_billing"
+       "ruby": 9.17,
+       "emerald": 15.83
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "emerald",
+      "cheapest_plan_name": "Emerald",
+      "total_month": 15.83,
+      "billed": {
+       "amount": 190.0,
+       "every": "year"
+      },
       "ranges": [],
       "per_plan": {
        "amethyst": "not_eligible",
        "ruby": "not_eligible",
-       "emerald": "price_unknown_on_billing"
+       "emerald": 15.83
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "amethyst",
+      "to_plan": "ruby",
+      "from_plan_name": "Amethyst",
+      "to_plan_name": "Ruby"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "ruby",
+      "to_plan": "emerald",
+      "from_plan_name": "Ruby",
+      "to_plan_name": "Emerald"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "Sapphire £37, Diamond £67 and Tanzanite £97 a month add CPU and RAM; our notes do not state their site limits",

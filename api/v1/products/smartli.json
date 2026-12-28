@@ -66,382 +66,16 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "available",
+  "status": "failed_evidence_check",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": {
-   "currency": "USD",
-   "unit": "store",
-   "axis": "stores",
-   "plans": [
-    {
-     "id": "starter",
-     "name": "Starter",
-     "model": "per_unit",
-     "monthly": 39,
-     "annual_status": "not_offered",
-     "evidence": "Monthly: Starter $39, Pro $59, Empire $99, Unicorn $299, each with a 7-day free trial. Switch to annual billing and Starter disappears from the table; the rest become Pro $24/mo (billed annually at $288), Empire $57/mo ($684) and Unicorn $79/mo ($948)"
-    },
-    {
-     "id": "pro",
-     "name": "Pro",
-     "model": "per_unit",
-     "monthly": 59,
-     "annual_month": 24,
-     "annual_year": 288,
-     "evidence": "Monthly: Starter $39, Pro $59, Empire $99, Unicorn $299, each with a 7-day free trial. Switch to annual billing and Starter disappears from the table; the rest become Pro $24/mo (billed annually at $288), Empire $57/mo ($684) and Unicorn $79/mo ($948)"
-    },
-    {
-     "id": "empire",
-     "name": "Empire",
-     "model": "per_unit",
-     "monthly": 99,
-     "annual_month": 57,
-     "annual_year": 684,
-     "evidence": "Monthly: Starter $39, Pro $59, Empire $99, Unicorn $299, each with a 7-day free trial. Switch to annual billing and Starter disappears from the table; the rest become Pro $24/mo (billed annually at $288), Empire $57/mo ($684) and Unicorn $79/mo ($948)"
-    },
-    {
-     "id": "unicorn",
-     "name": "Unicorn",
-     "model": "per_unit",
-     "monthly": 299,
-     "annual_month": 79,
-     "annual_year": 948,
-     "evidence": "Monthly: Starter $39, Pro $59, Empire $99, Unicorn $299, each with a 7-day free trial. Switch to annual billing and Starter disappears from the table; the rest become Pro $24/mo (billed annually at $288), Empire $57/mo ($684) and Unicorn $79/mo ($948)"
-    }
-   ],
-   "notes": [
-    "Plans differ by monthly quota of SEO descriptions, blog posts and ad copy, not by users; the rules count one store account.",
-    "Starter disappears from the table on yearly billing.",
-    "On 17 November 2026 the app sent a new install to its own checkout on smartli.ai, not to a Shopify charge screen, with a card form and a pre-ticked $19 keywords add-on, so the rules price the listing's plans only."
-   ],
-   "not_computable": [
-    "The Shopify listing shows a Free plan whose limits are not stated."
-   ],
-   "rules_verified_at": "2026-11-17"
-  },
-  "growth": {
-   "annual": {
-    "product_id": "smartli",
-    "currency": "USD",
-    "axis": "stores",
-    "unit": "store",
-    "billing": "annual",
-    "rows": [
-     {
-      "units": 1,
-      "cheapest_plan": "pro",
-      "cheapest_plan_name": "Pro",
-      "total_month": 24.0,
-      "billed": {
-       "amount": 288.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_offered_on_billing",
-       "pro": 24.0,
-       "empire": 57.0,
-       "unicorn": 79.0
-      }
-     },
-     {
-      "units": 2,
-      "cheapest_plan": "pro",
-      "cheapest_plan_name": "Pro",
-      "total_month": 48.0,
-      "billed": {
-       "amount": 576.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_offered_on_billing",
-       "pro": 48.0,
-       "empire": 114.0,
-       "unicorn": 158.0
-      }
-     },
-     {
-      "units": 3,
-      "cheapest_plan": "pro",
-      "cheapest_plan_name": "Pro",
-      "total_month": 72.0,
-      "billed": {
-       "amount": 864.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_offered_on_billing",
-       "pro": 72.0,
-       "empire": 171.0,
-       "unicorn": 237.0
-      }
-     },
-     {
-      "units": 5,
-      "cheapest_plan": "pro",
-      "cheapest_plan_name": "Pro",
-      "total_month": 120.0,
-      "billed": {
-       "amount": 1440.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_offered_on_billing",
-       "pro": 120.0,
-       "empire": 285.0,
-       "unicorn": 395.0
-      }
-     },
-     {
-      "units": 10,
-      "cheapest_plan": "pro",
-      "cheapest_plan_name": "Pro",
-      "total_month": 240.0,
-      "billed": {
-       "amount": 2880.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": "not_offered_on_billing",
-       "pro": 240.0,
-       "empire": 570.0,
-       "unicorn": 790.0
-      }
-     }
-    ],
-    "switch_points": [],
-    "conflicts": [],
-    "unknowns": [
-     "The Shopify listing shows a Free plan whose limits are not stated."
-    ],
-    "measured": [
-     {
-      "claim": "Free plan available. Free trial available.",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-17",
-      "observed": "The listing shows a Free plan. In our test (17 Nov 2026) Skip setup led to the Smartli checkout, the side menu sent us back to the plan page, and the checkout showed only Starter, Pro, Empire and Unicorn with a card form; no free plan was offered.",
-      "observed_on": "2026-11-17",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/smartli-review.html#claim-vs-measured"
-      },
-      "plan": "Smartli checkout, Empire preselected, nothing entered, development store",
-      "comparability": "The free plan on the listing against every route in the app after the install.",
-      "status": "contradicted",
-      "buying_consequence": "A store that installs for the free plan on the listing gets a checkout with a card form instead.",
-      "buyer_direction": "unfavourable",
-      "claim_changed_on": null,
-      "status_label": "Contradicted",
-      "review_url": "https://marketingandsalessoftware.com/smartli-review.html"
-     },
-     {
-      "claim": "Get access to AI-generated keywords for $19 after a 7-day trial",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-17",
-      "observed": "This box was ticked by default on the checkout, next to the plan choice; it was not changed and nothing was entered.",
-      "observed_on": "2026-11-17",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/smartli-review.html#claim-vs-measured"
-      },
-      "plan": "Smartli checkout, Empire preselected, nothing entered, development store",
-      "comparability": "The default state of the add-on box on the checkout; the charge itself was never seen.",
-      "status": "confirmed",
-      "buying_consequence": "An add-on of $19 after the trial is ticked by default; untick it if you do not want it.",
-      "buyer_direction": "unfavourable",
-      "claim_changed_on": null,
-      "status_label": "Confirmed",
-      "review_url": "https://marketingandsalessoftware.com/smartli-review.html"
-     },
-     {
-      "claim": "Limited Spots Available: Only 26 trial spots left this month due to high demand",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-17",
-      "observed": "The checkout showed this banner with a countdown clock; we had no way to check the number of spots.",
-      "observed_on": "2026-11-17",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/smartli-review.html#claim-vs-measured"
-      },
-      "plan": "Smartli checkout, Empire preselected, nothing entered, development store",
-      "comparability": "A scarcity banner with a countdown against nothing we could check.",
-      "status": "not_testable",
-      "buying_consequence": "Treat the countdown as sales pressure; nothing in the test showed a real limit.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not testable",
-      "review_url": "https://marketingandsalessoftware.com/smartli-review.html"
-     }
-    ]
-   },
-   "monthly": {
-    "product_id": "smartli",
-    "currency": "USD",
-    "axis": "stores",
-    "unit": "store",
-    "billing": "monthly",
-    "rows": [
-     {
-      "units": 1,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 39.0,
-      "billed": {
-       "amount": 39.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 39.0,
-       "pro": 59.0,
-       "empire": 99.0,
-       "unicorn": 299.0
-      }
-     },
-     {
-      "units": 2,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 78.0,
-      "billed": {
-       "amount": 78.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 78.0,
-       "pro": 118.0,
-       "empire": 198.0,
-       "unicorn": 598.0
-      }
-     },
-     {
-      "units": 3,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 117.0,
-      "billed": {
-       "amount": 117.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 117.0,
-       "pro": 177.0,
-       "empire": 297.0,
-       "unicorn": 897.0
-      }
-     },
-     {
-      "units": 5,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 195.0,
-      "billed": {
-       "amount": 195.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 195.0,
-       "pro": 295.0,
-       "empire": 495.0,
-       "unicorn": 1495.0
-      }
-     },
-     {
-      "units": 10,
-      "cheapest_plan": "starter",
-      "cheapest_plan_name": "Starter",
-      "total_month": 390.0,
-      "billed": {
-       "amount": 390.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "starter": 390.0,
-       "pro": 590.0,
-       "empire": 990.0,
-       "unicorn": 2990.0
-      }
-     }
-    ],
-    "switch_points": [],
-    "conflicts": [],
-    "unknowns": [
-     "The Shopify listing shows a Free plan whose limits are not stated."
-    ],
-    "measured": [
-     {
-      "claim": "Free plan available. Free trial available.",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-17",
-      "observed": "The listing shows a Free plan. In our test (17 Nov 2026) Skip setup led to the Smartli checkout, the side menu sent us back to the plan page, and the checkout showed only Starter, Pro, Empire and Unicorn with a card form; no free plan was offered.",
-      "observed_on": "2026-11-17",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/smartli-review.html#claim-vs-measured"
-      },
-      "plan": "Smartli checkout, Empire preselected, nothing entered, development store",
-      "comparability": "The free plan on the listing against every route in the app after the install.",
-      "status": "contradicted",
-      "buying_consequence": "A store that installs for the free plan on the listing gets a checkout with a card form instead.",
-      "buyer_direction": "unfavourable",
-      "claim_changed_on": null,
-      "status_label": "Contradicted",
-      "review_url": "https://marketingandsalessoftware.com/smartli-review.html"
-     },
-     {
-      "claim": "Get access to AI-generated keywords for $19 after a 7-day trial",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-17",
-      "observed": "This box was ticked by default on the checkout, next to the plan choice; it was not changed and nothing was entered.",
-      "observed_on": "2026-11-17",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/smartli-review.html#claim-vs-measured"
-      },
-      "plan": "Smartli checkout, Empire preselected, nothing entered, development store",
-      "comparability": "The default state of the add-on box on the checkout; the charge itself was never seen.",
-      "status": "confirmed",
-      "buying_consequence": "An add-on of $19 after the trial is ticked by default; untick it if you do not want it.",
-      "buyer_direction": "unfavourable",
-      "claim_changed_on": null,
-      "status_label": "Confirmed",
-      "review_url": "https://marketingandsalessoftware.com/smartli-review.html"
-     },
-     {
-      "claim": "Limited Spots Available: Only 26 trial spots left this month due to high demand",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-17",
-      "observed": "The checkout showed this banner with a countdown clock; we had no way to check the number of spots.",
-      "observed_on": "2026-11-17",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/smartli-review.html#claim-vs-measured"
-      },
-      "plan": "Smartli checkout, Empire preselected, nothing entered, development store",
-      "comparability": "A scarcity banner with a countdown against nothing we could check.",
-      "status": "not_testable",
-      "buying_consequence": "Treat the countdown as sales pressure; nothing in the test showed a real limit.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not testable",
-      "review_url": "https://marketingandsalessoftware.com/smartli-review.html"
-     }
-    ]
-   }
-  }
+  "rules": null,
+  "growth": null
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
+  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
  ],
  "verification": {
   "price": "read",
@@ -539,7 +173,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-27T02:18:04.128011Z",
+   "observed_at": "2026-12-28T02:18:05.427968Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 0,
@@ -720,7 +354,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-27",
+    "observed_on": "2026-12-28",
     "evidence_url": null
    }
   }
@@ -880,9 +514,9 @@
    "status": "open"
   },
   {
-   "question_id": "smartli:pricing_gap_1",
-   "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: The Shopify listing shows a Free plan whose limits are not stated. Can you publish the price or the rule?",
+   "question_id": "smartli:minimum_seats",
+   "key": "minimum_seats",
+   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

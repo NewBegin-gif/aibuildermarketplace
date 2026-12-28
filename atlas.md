@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 755 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-27.
+All 756 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-28.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -388,7 +388,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-11-07 on b12.io/pricing) B12 sells an AI website, store and web-app builder in three do-it-yourself plans, plus a separate "experts do it for you" tab with Professional and Advan…
 - **Honest take:** AI credits are capped; domain free for year one only.
 - **Best for:** freelancers, consultants and small businesses that want an AI-generated site they can edit by chat, with optional intake forms, email marketing and contracts on the higher plan
-- **Flags:** Usage-metered, Add-ons extra, Free tier
+- **Flags:** Usage-metered, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/b12-review/
 
 ## BabyLoveGrowth (babylovegrowth.ai)
@@ -701,7 +701,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** That flat $19 base fee makes it pricey for very small teams: at three or four users the base fee dominates the bill, so it's better value once you're past a handful of employees.
 - **Best for:** small-to-mid teams that need straightforward employee time tracking with GPS and payroll-ready exports
 - **Flags:** Per-seat pricing, Add-ons extra, Annual commit
-- **Full review:** https://aibuildermarketplace.com/b2b/buddypunch-review/
+- **Full review:** https://officesoftwaremarketplace.com/buddypunch-review.html
 
 ## BugHerd (bugherd.com)
 - **Verified pricing:** Standard $42/mo billed yearly or $50 month-to-month (5 members, 10 GB), Studio $67 or $80 (10 members, 25 GB), Premium $125 or $150 (25 members, 50 GB), plus a custom tier quoted as "Let's …
@@ -854,7 +854,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/cherry-servers-review/
 
 ## ChristianSteven (christiansteven.com)
-- **Verified pricing:** (read 2026-11-12 on go.christiansteven.com/pbrs-pricing-purchase, US dollars) ChristianSteven sells four report-automation products: PBRS for Power BI and SSRS, ATRS for Tableau, CRD for Cr…
+- **Verified pricing:** (read 2026-12-27 on go.christiansteven.com/pbrs-pricing-purchase, US dollars) ChristianSteven sells four report-automation products: PBRS for Power BI and SSRS, ATRS for Tableau, CRD for Cr…
 - **Honest take:** Report scheduling for Power BI, Tableau and Crystal Reports; 30-day trial.
 - **Best for:** IT and reporting teams that already run Power BI, SSRS, Tableau or Crystal Reports and need scheduled, personalised report delivery by email, folders or other destinations
 - **Full review:** https://officesoftwaremarketplace.com/christiansteven-review.html
@@ -882,7 +882,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Claude (claude.ai)
 - **Verified pricing:** (price re-verified 2026-12-18 on claude.com/pricing; the Pro, Team and API feature amounts are unchanged since 2026-08-27, but the Max line-up changed after our 11 October 2026 reading) The…
-- **Honest take:** The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max or Ultra is a real $100 or $200 a month: you're buying headroom, not extra features.
+- **Honest take:** The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max or Ultra is a real $100 or $200 a month.
 - **Best for:** developers, writers, analysts and researchers who want strong reasoning, coding and long-document work, and a model that's careful and direct rather than eager to please
 - **Flags:** Per-seat pricing, Usage-metered, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/claude-review.html
@@ -997,7 +997,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/compass-review.html
 
 ## Compliancely (compliancely.com)
-- **Verified pricing:** (2026-07-29, re-verified 2026-08-05, read in a live browser session on their own pricing page, both billing toggles) The published price list covers two products: TIN-match volume and Death…
+- **Verified pricing:** (2026-07-29, re-verified 2026-08-05, read in a live browser session on their own pricing page, both billing toggles) The published price list covers five products: TIN Match, Death Master F…
 - **Honest take:** The pricing page prices two products, TIN matching and Death Master File checks, and the marketing sells about a dozen.
 - **Best for:** finance, tax and HR teams with a steady monthly volume of US identity and business checks, who would rather buy TIN matching, KYB
 - **Flags:** Annual commit
@@ -1300,7 +1300,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/dryground-ai-review.html
 
 ## Dynasort (dynasort.io)
-- **Verified pricing:** (read 2026-11-17 on apps.shopify.com/dynasort and in our own test the same day; earlier reads 14 and 15 September and 3 October 2026) Four tiers, all billed in USD and recurring every 30 da…
+- **Verified pricing:** (read 2026-12-28 on apps.shopify.com/dynasort, unchanged from 2026-11-17, when we also ran our own test; earlier reads 14 and 15 September and 3 October 2026) Four tiers, all billed in USD …
 - **Honest take:** The jump from free to paid is steep at $99 a month and buys mostly capacity: search, recommendations and post-purchase are already in the free tier, while Customers Also Bought recipes start on Basic.
 - **Best for:** Shopify stores with large or fast-changing catalogues where product order is a merchandising decision (seasonal ranges, frequent stock-outs, wide margin spreads) and nobody who wants to re-order collections by hand every week
 - **Flags:** Add-ons extra, Free tier
@@ -1411,7 +1411,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Elite Site Optimizer (elitesiteoptimizer.com)
 - **Verified pricing:** (monthly prices read 2026-11-05 on elitesiteoptimizer.com/pricing; annual totals read 15 October 2026) Elite Site Optimizer sells monthly or annual plans with limits on domains, users, camp…
-- **Honest take:** Refunds only within 24 hours of a new subscription; after that payments are non-refundable.
+- **Honest take:** No refunds under any circumstances (read 28 December 2026).
 - **Best for:** small businesses, freelancers and agencies that want rank tracking, site crawling and competitor reports in one SEO tool with a no-card trial
 - **Flags:** Usage-metered, Add-ons extra
 - **Full review:** https://marketingandsalessoftware.com/elite-site-optimizer-review.html
@@ -1629,7 +1629,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/feedvisor-review.html
 
 ## Feedyio (feedyio.com)
-- **Verified pricing:** (read 2026-09-10 on apps.shopify.com/product-feed-10 and feedyio.com/pricing) Nine published tiers, billed in USD every 30 days through Shopify.
+- **Verified pricing:** (read 2026-09-10 on apps.shopify.com/product-feed-10 and feedyio.com/pricing) Nine published tiers, billed in USD through Shopify; the help centre says you can pick a monthly or annual plan…
 - **Honest take:** The ladder counts products and variants, and the free tier updates products only once a day: hourly updates and multi-market feeds both start at $9.99 (read 24 December 2026).
 - **Best for:** Shopify merchants who need several feeds at once, in formats they control (custom XML, CSV
 - **Flags:** Usage-metered, Free tier
@@ -2255,7 +2255,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/keap-review.html
 
 ## Kedra AI Index (kedra.io)
-- **Verified pricing:** (read 2026-11-11 on the Shopify App Store listing, US dollars) Kedra has a Free plan and three paid plans.
+- **Verified pricing:** (read 2026-11-11 on the Shopify App Store listing and re-verified there on 2026-12-27 with every amount unchanged, US dollars) Kedra has a Free plan and three paid plans.
 - **Honest take:** AI visibility checks for Shopify; free plan, then $10 to $79 a month.
 - **Best for:** Shopify store owners who want to see whether AI assistants recommend their products and want llms.txt and agents.md files kept up to date from the catalog
 - **Flags:** Free tier
@@ -2428,7 +2428,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/later-review.html
 
 ## Leadfeeder (leadfeeder.com)
-- **Verified pricing:** (read 2026-08-26 on leadfeeder.com/pricing over a US connection) Lite is free forever with a 14-day full trial, seven days of visitor history and the last 100 companies a month.
+- **Verified pricing:** (read 2026-08-26 on leadfeeder.com/pricing over a US connection) Lite is free forever with a 14-day full trial and seven days of visitor history; the pricing page gives the last 100 compani…
 - **Honest take:** The price is set by how many companies Leadfeeder identifies a month: €79 covers up to 50 on Discover billed annually, and 501-1,000 companies cost €309 (€441 month to month).
 - **Best for:** B2B teams with real website traffic and a sales team that will actually work the list: the free tier is enough to find out whether your traffic contains anyone worth calling
 - **Flags:** Usage-metered, Free tier
@@ -2940,7 +2940,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/oneflow-review.html
 
 ## Optery (optery.com)
-- **Verified pricing:** (read 2026-10-10 on optery.com/pricing, US view, USD, monthly and yearly figures; re-read 2026-10-24 with a plain fetch: prices, the 17% yearly saving and the FALL2026 banner unchanged, sit…
+- **Verified pricing:** (read 2026-10-10 on optery.com/pricing, US view, USD, monthly and yearly figures; re-read 2026-10-24 with a plain fetch: prices, the 17% yearly saving unchanged; re-read 2026-12-27 in a bro…
 - **Honest take:** Core removes one name and one address only; variations and past cities need Extended.
 - **Best for:** people in the US who want their home address and phone number off people-search sites, from a free self-service scan up to a managed service with a human agent
 - **Flags:** Per-seat pricing
@@ -3002,8 +3002,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/oyster-review.html
 
 ## P2COS (p2cos.com)
-- **Verified pricing:** On 25 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy.
-- **Honest take:** Site showed only Coming Soon on 25 Dec 2026; no plan to buy that day.
+- **Verified pricing:** On 25 and 27 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy.
+- **Honest take:** Site showed only Coming Soon on 25 and 27 Dec 2026; no plan to buy that day.
 - **Best for:** owner-operators and small teams who want a local-first desktop tool for finding prospects, tracking outreach and moving them through a pipeline, and who accept an early product
 - **Full review:** https://marketingandsalessoftware.com/p2cos-review.html
 
@@ -3145,7 +3145,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Petty Cash Manager (pettycash.getdailytools.com)
 - **Verified pricing:** (read 2026-11-02 on pettycash.getdailytools.com, pricing section and FAQ; the page says prices are in US dollars, with VAT or GST added at checkout where your country requires it) Petty Cas…
-- **Honest take:** Data stays per device unless you pay extra for Cloud sync: +$3/mo on Monthly, +$28/yr on Yearly.
+- **Honest take:** Data stays per device unless you pay extra for Cloud sync: +$3/mo on Monthly, +$28/yr on Yearly (checkout, 18 November 2026; the pricing page says +$3 a month on any plan, read 28 December 2026).
 - **Best for:** small businesses that run an imprest petty cash float (shops, restaurants, site offices, clinics, schools) and want receipts, approvals and the VAT split in one simple app
 - **Flags:** Add-ons extra
 - **Full review:** https://officesoftwaremarketplace.com/petty-cash-manager-review.html
@@ -3476,7 +3476,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/rankbolt-review.html
 
 ## RankSlide (rankslide.com)
-- **Verified pricing:** (read 2026-11-11 on rankslide.com/pricing, US dollars) RankSlide sells four plans and says every plan includes every feature; the plans differ by the number of sites.
+- **Verified pricing:** (read 2026-11-11 on rankslide.com/pricing and re-verified there on 2026-12-27 with every amount unchanged, US dollars) RankSlide sells four plans and says every plan includes every feature;…
 - **Honest take:** Search Console drop alerts; 14-day trial, from $48 a year.
 - **Best for:** bloggers, in-house SEOs and agencies who want a daily alert when a page or keyword loses Google traffic, with a likely cause attached
 - **Full review:** https://marketingandsalessoftware.com/rankslide-review.html
@@ -3601,7 +3601,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Reviewers.com (reviewers.com)
 - **Verified pricing:** (read 2026-12-25 on reviewers.com/pricing, USD) You pay once per campaign or bundle: there is no contract and no subscription, and campaigns never expire.
-- **Honest take:** Shopify app that gets video reviews from real buyers; the first campaign of up to 10 videos is free, then $200 once per campaign.
+- **Honest take:** Shopify app that gets video reviews from real buyers; the first campaign of up to 10 videos is free, then $200 once per campaign on reviewers.com, or $150 a month for 1 campaign on the Shopify listing (read 28 December 2026).
 - **Best for:** Shopify brands that want video reviews from US shoppers and are ready to give the product away
 - **Full review:** https://marketingandsalessoftware.com/reviewers-com-review.html
 
@@ -3656,7 +3656,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 ## RoverLead (roverlead.com)
 - **Verified pricing:** (read 2026-10-23 and re-verified 2026-12-18, amounts unchanged, in the pricing section of roverlead.com; there is no separate pricing page, roverlead.com/pricing returns a 404; dollar amoun…
 - **Honest take:** Per user from $149 a month; credits not explained; fees non-refundable.
-- **Best for:** B2B sales teams first, and founders who do their own selling second, who want leads chosen by a recent signal (a funding round, a new role, engagement with their niche) with the first message already written
+- **Best for:** B2B sales teams first, and founders who do their own selling second, who want leads chosen by a recent signal (a job change, engagement with their niche
 - **Flags:** Per-seat pricing, Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/roverlead-review.html
 
@@ -4700,6 +4700,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Usage-metered, Renewal jump, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/updf-review.html
 
+## Upfluence (upfluence.com)
+- **Verified pricing:** (read 2026-12-28 on upfluence.com/pricing) No published price.
+- **Honest take:** Influencer marketing platform to find creators, run outreach and track sales; custom quote, 12 month minimum contract.
+- **Best for:** brands and agencies that run creator programs all year and are ready to commit to a 12 month contract, with a sales call to get a quote and a trial
+- **Flags:** Hidden pricing
+- **Full review:** https://aibuildermarketplace.com/b2b/upfluence-review/
+
 ## Upload-Lift (cloudlift.app)
 - **Verified pricing:** (read 2026-12-21 on apps.shopify.com/upload-lift and cloudlift.app, US dollars, billed every 30 days) Four plans.
 - **Honest take:** Shopify app for customer file uploads on product pages; the free plan covers 50 uploads linked to orders, and the paid plans start at $9 a month.
@@ -4872,7 +4879,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/vynaris-review/
 
 ## VyReel (vy-reel.com)
-- **Verified pricing:** (read 2026-09-24 on apps.shopify.com/vyreel and on the vendor's own pricing section at vy-reel.com; re-read unchanged on 2026-11-11) The Shopify listing shows four tiers, the vendor site si…
+- **Verified pricing:** (read 2026-09-24 on apps.shopify.com/vyreel and on the vendor's own pricing section at vy-reel.com; re-read unchanged on 2026-11-11 and again on 2026-12-27) The Shopify listing shows four t…
 - **Honest take:** The meter is clicks, and nobody says what happens when you run out.
 - **Best for:** Shopify stores that already publish short-form video on Instagram or TikTok and want it on the storefront as shoppable reels, stories and grids, with AI product tagging included from the free tier up
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -4981,7 +4988,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Wistia (wistia.com)
 - **Verified pricing:** (re-verified 2026-10-19 and 2026-12-13 on wistia.com/pricing, Video Platform tab; the monthly-toggle rates below are from the 19 September 2026 reading and the Monthly toggle showed $99 and…
-- **Honest take:** Bandwidth is the meter that decides your bill, and it is the one number you cannot predict before you publish.
+- **Honest take:** Bandwidth is the meter you cannot predict before you publish, and on Business storage past 250 GB is billed as well (read 28 December 2026).
 - **Best for:** marketing teams who want video on their own site with real analytics and lead capture, and who care that the player does not recommend a competitor's video afterwards
 - **Flags:** Usage-metered, Add-ons extra, Free tier
 - **Full review:** https://aibuildermarketplace.com/b2b/wistia-review/

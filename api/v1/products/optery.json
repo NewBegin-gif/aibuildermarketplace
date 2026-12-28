@@ -55,7 +55,20 @@
    "source_url": "https://www.optery.com/pricing/",
    "read_at": "2026-12-22"
   },
-  "price_history": null
+  "price_history": {
+   "status": "stable",
+   "tracked_since": "2026-10-19",
+   "last_read": "2026-12-28",
+   "read_days": 36,
+   "stable": {
+    "since": "2026-10-19",
+    "until": "2026-12-28",
+    "reads": 36,
+    "days": 70
+   },
+   "changes": [],
+   "method": "Stable = the plan prices our reader picks up on the vendor's pricing page were identical across >= 3 of our reads over >= 30 days. Prices behind a slider, tab or region switch are not part of this check. A change is listed only after we confirmed the new price on the page, with a verbatim quote. Differences in raw readings are never published on their own."
+  }
  },
  "free_plan": false,
  "free_plan_evidence": null,
@@ -93,16 +106,500 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "person",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free-basic",
+     "name": "Free Basic",
+     "model": "free",
+     "audience": "personal",
+     "max_units": 1,
+     "evidence": "Free Basic costs nothing and needs no card"
+    },
+    {
+     "id": "core",
+     "name": "Core",
+     "model": "flat",
+     "audience": "personal",
+     "max_units": 1,
+     "monthly": 3.99,
+     "annual_month": 3.25,
+     "annual_year": 39,
+     "evidence": "Core is $3.99 a month, or $3.25 a month billed yearly ($39 a year)"
+    },
+    {
+     "id": "extended",
+     "name": "Extended",
+     "model": "flat",
+     "audience": "personal",
+     "max_units": 1,
+     "monthly": 14.99,
+     "annual_month": 12.42,
+     "annual_year": 149,
+     "evidence": "Extended is $14.99 a month, or $12.42 billed yearly ($149)"
+    },
+    {
+     "id": "ultimate",
+     "name": "Ultimate",
+     "model": "flat",
+     "audience": "personal",
+     "max_units": 1,
+     "monthly": 24.99,
+     "annual_month": 20.7,
+     "annual_year": 249,
+     "evidence": "Ultimate, marked most popular, is $24.99 a month, or $20.70 billed yearly ($249)"
+    }
+   ],
+   "notes": [
+    "Optery's individual plans are consumer plans for one person each (at most one name and one city and state per user on Core).",
+    "The pricing page offers promo code WINTER2627 for 20% off at checkout with no end date shown (read 27 December 2026); the rules use the regular prices."
+   ],
+   "not_computable": [
+    "Family plans: not priced on the pricing page; the help desk describes a discount that grows with the number of people, up to 30% off paid plans.",
+    "Business plans: priced on a separate page that we did not read."
+   ],
+   "rules_verified_at": "2026-12-28"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "optery",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "person",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Family plans: not priced on the pricing page; the help desk describes a discount that grows with the number of people, up to 30% off paid plans.",
+     "Business plans: priced on a separate page that we did not read."
+    ],
+    "measured": [
+     {
+      "claim": "Automated removals from 377+ Sites (or 152+ Sites without enabling Expanded Reach)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Core card says automated removals from 377+ sites (152+ without Expanded Reach), with a maximum of 1 name and city and state per user and a Bot Only approach; the dossier has 380+ and 150+ sites, so the counts moved a little and the one name, one city limit is the same.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/optery-review/#claim-vs-measured"
+      },
+      "plan": "Free Basic; plan page seen, payment screen not reached",
+      "comparability": "Dossier site counts for Core versus the Core card of 17 November; no removal was run, so the counts were not checked against real removals.",
+      "status": "contradicted",
+      "buying_consequence": "Core covers about the same number of sites as the dossier says, and only for one name and one city and state.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/optery-review/"
+     },
+     {
+      "claim": "Unlimited Custom Removal Requests for 1,360+ Sites total (eligible after 30 days)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Ultimate card says unlimited custom removal requests for 1,360+ sites in total after 30 days; the dossier has 940+ sites.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/optery-review/#claim-vs-measured"
+      },
+      "plan": "Free Basic; plan page seen, payment screen not reached",
+      "comparability": "Dossier custom removal count versus the Ultimate card; no custom request was made.",
+      "status": "contradicted",
+      "buying_consequence": "Ultimate now names a much larger number of sites for custom removals than the dossier says.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/optery-review/"
+     },
+     {
+      "claim": "Ultimate $20.75",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The yearly Ultimate price is $20.75 a month ($249.00 billed yearly), which is 249 divided by 12; the dossier has $20.70 for the same $249 a year.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/optery-review/#claim-vs-measured"
+      },
+      "plan": "Free Basic; plan page seen, payment screen not reached",
+      "comparability": "Dossier monthly equivalent of the Ultimate yearly price versus the plan card; the yearly total itself matches.",
+      "status": "contradicted",
+      "buying_consequence": "The monthly equivalent is five cents higher than the dossier says; the yearly amount of $249 is the same.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/optery-review/"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "optery",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "person",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "free-basic": "not_eligible",
+       "core": "not_eligible",
+       "extended": "not_eligible",
+       "ultimate": "not_eligible"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Family plans: not priced on the pricing page; the help desk describes a discount that grows with the number of people, up to 30% off paid plans.",
+     "Business plans: priced on a separate page that we did not read."
+    ],
+    "measured": [
+     {
+      "claim": "Automated removals from 377+ Sites (or 152+ Sites without enabling Expanded Reach)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Core card says automated removals from 377+ sites (152+ without Expanded Reach), with a maximum of 1 name and city and state per user and a Bot Only approach; the dossier has 380+ and 150+ sites, so the counts moved a little and the one name, one city limit is the same.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/optery-review/#claim-vs-measured"
+      },
+      "plan": "Free Basic; plan page seen, payment screen not reached",
+      "comparability": "Dossier site counts for Core versus the Core card of 17 November; no removal was run, so the counts were not checked against real removals.",
+      "status": "contradicted",
+      "buying_consequence": "Core covers about the same number of sites as the dossier says, and only for one name and one city and state.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/optery-review/"
+     },
+     {
+      "claim": "Unlimited Custom Removal Requests for 1,360+ Sites total (eligible after 30 days)",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Ultimate card says unlimited custom removal requests for 1,360+ sites in total after 30 days; the dossier has 940+ sites.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/optery-review/#claim-vs-measured"
+      },
+      "plan": "Free Basic; plan page seen, payment screen not reached",
+      "comparability": "Dossier custom removal count versus the Ultimate card; no custom request was made.",
+      "status": "contradicted",
+      "buying_consequence": "Ultimate now names a much larger number of sites for custom removals than the dossier says.",
+      "buyer_direction": "favourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/optery-review/"
+     },
+     {
+      "claim": "Ultimate $20.75",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The yearly Ultimate price is $20.75 a month ($249.00 billed yearly), which is 249 divided by 12; the dossier has $20.70 for the same $249 a year.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/optery-review/#claim-vs-measured"
+      },
+      "plan": "Free Basic; plan page seen, payment screen not reached",
+      "comparability": "Dossier monthly equivalent of the Ultimate yearly price versus the plan card; the yearly total itself matches.",
+      "status": "contradicted",
+      "buying_consequence": "The monthly equivalent is five cents higher than the dossier says; the yearly amount of $249 is the same.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/optery-review/"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -730,9 +1227,15 @@
    "status": "open"
   },
   {
-   "question_id": "optery:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "optery:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Family plans: not priced on the pricing page; the help desk describes a discount that grows with the number of people, up to 30% off paid plans. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "optery:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Business plans: priced on a separate page that we did not read. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 756 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-28.
+All 757 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-28.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -1231,7 +1231,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/disputifier-review.html
 
 ## Doba (doba.com)
-- **Verified pricing:** (read 2026-10-22 on doba.com/pricing with the Monthly, Quarterly and Annually toggles; prices in USD) Doba sells four subscription tiers.
+- **Verified pricing:** (read 2026-10-22 on doba.com/pricing with the Monthly, Quarterly and Annually toggles; re-read 28 December 2026 with a plain fetch, all monthly, quarterly and annual amounts and both $0.99 …
 - **Honest take:** Product, shipping and transaction costs on top; refund terms contradict each other.
 - **Best for:** online sellers on Shopify, eBay, Amazon, TikTok Shop and similar channels who want to dropship from one wholesale catalogue and push listings into several stores, starting from the Basic tier
 - **Flags:** Add-ons extra, Annual commit
@@ -2161,7 +2161,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 a…
 - **Honest take:** Helpdesk with the Fin AI agent; seats from $29, Fin $0.99 per outcome.
 - **Best for:** support teams that want a messenger, shared inbox and an AI agent in one platform, and are fine paying per seat plus per Fin outcome
-- **Flags:** Per-seat pricing
+- **Flags:** Per-seat pricing, Annual commit
 - **Full review:** https://zerotouchsupport.com/intercom-review.html
 
 ## InVideo (invideo.io)
@@ -2601,7 +2601,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/manychat-review.html
 
 ## MarketerHire (marketerhire.com)
-- **Verified pricing:** (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) The homepage FAQ gives…
+- **Verified pricing:** (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23 and 2026-12-28, same wording and still no rates) The hom…
 - **Honest take:** This is vetted senior freelance talent on a monthly retainer with a published range but no fixed rates.
 - **Best for:** companies that need a vetted senior marketer (growth, paid ads, email, more) matched quickly, without the time and risk of a full-time hire
 - **Flags:** Hidden pricing
@@ -4296,7 +4296,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/supportbee-review.html
 
 ## SupportYourApp (supportyourapp.com)
-- **Verified pricing:** (vendor answer, 23 October 2026; pricing page re-read 6 November 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing.
+- **Verified pricing:** (vendor answer, 23 October 2026; pricing page re-read 28 December 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing.
 - **Honest take:** No public prices; quote-based, no lock-in term (vendor, 24 Nov 2026).
 - **Best for:** startups and scale-ups in SaaS, fintech and eCommerce that want an outsourced, human-led support team, with or without AI, and can start with a seat-based or per-resolution engagement (the vendor says there is no lock-in term)
 - **Flags:** Hidden pricing, Per-seat pricing, Usage-metered
@@ -5079,6 +5079,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** writers, students and professionals who dictate or transcribe every day and want the speech processing on their own computer, across Windows, macOS and Linux
 - **Flags:** Annual commit
 - **Full review:** https://aibuildermarketplace.com/b2b/yaps-review/
+
+## Ymq Product Options (ymq.cool)
+- **Verified pricing:** (read 2026-12-28 on apps.shopify.com/ymq-options, US dollars, billed through Shopify every month) Free: $0, unlimited option sets, products and orders, 16 option types.
+- **Honest take:** Shopify app that adds custom fields such as a text box to product pages and carries the input into the cart; free plan, paid from $9.99 a month.
+- **Best for:** small Shopify stores that sell personalised or made to order products and need a text field or choice on the product page, carried into the order, without paying first
+- **Flags:** Add-ons extra, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/ymq-product-options-review/
 
 ## Your Company Formations (yourcompanyformations.co.uk)
 - **Verified pricing:** (read 2026-10-18 in a browser on yourcompanyformations.co.uk/packages/compare-packages/, prices in pounds) One-off packages for forming a UK limited company, each plus the £100 Companies Ho…

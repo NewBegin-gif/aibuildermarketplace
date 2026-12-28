@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2026-12-28T14:22:12Z",
+ "built_at": "2026-12-28T22:58:22Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -866,19 +866,22 @@
    "product": "Healthie",
    "offer_type": "price_discount",
    "type_label": "Price discount",
-   "benefit": "40% off the first six months for new solo providers and new group practices, plus free insurance payer enrollments and 3 months of free AI Scribe and charting",
-   "duration": "First six months",
+   "benefit": "40% off the Plus plan for the first 6 months, plus free credentialing enrollments, 3 months of unlimited AI Charting and free data migration",
+   "duration": "First 6 months",
    "code": "READYTOGROW",
    "claim_mechanism": "code",
-   "claim_steps": "Enter the code READYTOGROW when you sign up.",
+   "claim_steps": "Sign up for the Plus plan by 31 December 2026 and enter the code READYTOGROW.",
    "limits": [
-    "New customers only",
-    "Healthie asked partners to promote the offer until 31 December 2026; the mail gives no end date for the code itself",
-    "We have not run the code through the checkout ourselves"
+    "New customers on the Plus plan only",
+    "Free credentialing covers 2 enrollments for solo providers and 4 for group practices",
+    "AI Charting is free for 3 months and a paid add-on after that",
+    "We have not tried the code at checkout"
    ],
    "eligibility": {
     "customer": "new",
-    "plans": null,
+    "plans": [
+     "Plus"
+    ],
     "billing": null,
     "regions": null
    },
@@ -889,27 +892,27 @@
     "ongoing": false
    },
    "starts_at": null,
-   "expires_at": null,
-   "expires_as_stated": null,
+   "expires_at": "2027-01-01T11:59:59Z",
+   "expires_as_stated": "31 Dec 2026 (the vendor gave no time or time zone)",
    "evidence": {
-    "kind": "vendor_via_network",
+    "kind": "vendor_in_writing",
     "by": "Healthie",
-    "via": "PartnerStack",
-    "summary": "Supplied by Healthie via PartnerStack, 18 Nov 2026"
+    "via": "email",
+    "summary": "Confirmed in writing by Healthie via email, 1 Dec 2026"
    },
-   "confirmed_at": "2026-11-18",
-   "checked_at": "2026-11-18",
+   "confirmed_at": "2026-12-01",
+   "checked_at": "2026-12-28",
    "verification_status": "vendor_confirmed",
    "checkout_tested_at": null,
    "stacking": "unknown",
    "exclusive_to_our_readers": false,
    "published_by_vendor": false,
-   "post_offer_price": "Standard price after six months",
-   "terms": "40% off your first six months for new solo providers and new group practices with the code READYTOGROW, plus free insurance payer enrollments (2 for solo providers, 4 for group practices) and 3 months of free AI Scribe and charting. Healthie sent this end-of-year offer to its partners through PartnerStack on 18 November 2026 and asked partners to promote it until 31 December; the mail gives no end date for the code itself and says it is for new customers only. We have not run the code through the checkout ourselves. Separately, our own trial account was offered 10% off the first six months on 10 and 11 November 2026.",
+   "post_offer_price": "$129.99 a month for Plus after 6 months",
+   "terms": "40% off the Plus plan for your first 6 months with the code READYTOGROW, for new customers who sign up for the Plus plan by 31 December 2026. That is $77.99 instead of $129.99 a month on monthly billing; after 6 months you pay the regular price. It comes with free insurance credentialing (2 enrollments for solo providers, 4 for group practices), free data migration and 3 months of unlimited AI Charting, which is a paid add-on after that. Getting enrolled with insurers takes about 2 to 4 months. Healthie last sent us these terms by email on 1 December 2026; its public pricing page does not show them, and we have not tried the code at checkout. On 10 and 11 November 2026 our own trial account was offered 10% off instead, so check that 40% shows before you pay.",
    "handoff_url": "https://gethealthie.com",
    "affiliate": false,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
-   "test_before_you_pay": "Check that the 40% shows on the first six months before you pay; our own trial account was separately offered 10% on 10 and 11 November 2026.",
+   "test_before_you_pay": "Check that the Plus plan shows 40% off for 6 months before you pay; on 10 and 11 November 2026 our own trial account was offered 10% instead.",
    "trial_kit": null,
    "site_membership": [
     "aibm",
@@ -919,8 +922,8 @@
     "https://aibuildermarketplace.com/deals/#q=healthie",
     "https://officesoftwaremarketplace.com/deals.html#q=healthie"
    ],
-   "version": "e1453aeccb",
-   "time_status_at_build": "no_deadline_known"
+   "version": "7bae2e92bb",
+   "time_status_at_build": "active"
   },
   {
    "offer_id": "helprange-reader-offer",
@@ -1059,10 +1062,10 @@
    "product": "Housecall Pro",
    "offer_type": "price_discount",
    "type_label": "Price discount",
-   "benefit": "50% off the base plan price for the first 3 months, plus 30 days of free onboarding coaching",
+   "benefit": "50% off the base plan price for the first 3 months; 30 days of free onboarding coaching if you sign up before it ends on 31 December 2026",
    "duration": "First 3 months",
    "code": null,
-   "claim_mechanism": "link",
+   "claim_mechanism": "vendor_promotion",
    "claim_steps": "Sign up for a monthly plan by 8 January 2027; there is no code to type.",
    "limits": [
     "New customers on monthly plans only",
@@ -1093,17 +1096,17 @@
     "by": "Housecall Pro",
     "via": "housecallpro.com/pricing",
     "pagina": "pricing page",
-    "summary": "Read on Housecall Pro's own pricing page and confirmed in writing, 27 Dec 2026"
+    "summary": "Read on Housecall Pro's own pricing page and confirmed in writing, 28 Dec 2026"
    },
-   "confirmed_at": "2026-12-27",
-   "checked_at": "2026-12-27",
+   "confirmed_at": "2026-12-28",
+   "checked_at": "2026-12-28",
    "verification_status": "vendor_confirmed",
    "checkout_tested_at": null,
    "stacking": "unknown",
    "exclusive_to_our_readers": false,
    "published_by_vendor": true,
    "post_offer_price": "Regular monthly plan price",
-   "terms": "50% off the base plan price for your first 3 months, plus 30 days of free onboarding coaching, for new customers who start a monthly plan by 8 January 2027. The free coaching ends on 31 December 2026. Add-ons and premium features are excluded, and the regular price applies from month four. Housecall Pro shows the offer on its pricing page, read on 27 December 2026, and gave both end dates in its email of 21 December 2026. There is no code to type. We have not tried it at checkout.",
+   "terms": "50% off the base plan price for your first 3 months, for new customers who start a monthly plan by 8 January 2027. Add-ons and premium features are excluded, and the regular price applies from month four. The offer also includes 30 days of free onboarding coaching, but Housecall Pro ends the free coaching on 31 December 2026, so ask what you still get if you sign up close to or after that date. Housecall Pro shows the offer on its pricing page, read on 28 December 2026, and gave both end dates in its email of 21 December 2026. There is no code to type. We have not tried it at checkout.",
    "handoff_url": "https://housecallpro.com",
    "affiliate": false,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
@@ -1117,7 +1120,7 @@
     "https://aibuildermarketplace.com/deals/#q=housecall%20pro",
     "https://officesoftwaremarketplace.com/deals.html#q=housecall%20pro"
    ],
-   "version": "76f6dcba64",
+   "version": "10ad020874",
    "time_status_at_build": "active"
   },
   {
@@ -1425,6 +1428,74 @@
    ],
    "version": "7da7787c0f",
    "time_status_at_build": "no_deadline_known"
+  },
+  {
+   "offer_id": "learnworlds-reader-offer",
+   "product_id": "learnworlds",
+   "product": "LearnWorlds",
+   "offer_type": "price_discount",
+   "type_label": "Price discount",
+   "benefit": "15% off a new monthly Pro Trainer or Learning Center plan for 12 months, plus 10x AI credits for 2 months",
+   "duration": "First 12 months; the extra AI credits run for 2 months",
+   "code": null,
+   "claim_mechanism": "vendor_promotion",
+   "claim_steps": "Choose a monthly plan by 9 January 2027, 11:59 PM PST; there is no code to type.",
+   "limits": [
+    "New monthly subscriptions only",
+    "Pro Trainer and Learning Center plans only",
+    "We have not tried it at checkout"
+   ],
+   "eligibility": {
+    "customer": "new",
+    "plans": [
+     "Pro Trainer",
+     "Learning Center"
+    ],
+    "billing": [
+     "monthly"
+    ],
+    "regions": null
+   },
+   "structure": {
+    "kind": "percent",
+    "percent": 15,
+    "months": 12,
+    "ongoing": false
+   },
+   "starts_at": null,
+   "expires_at": "2027-01-10T07:59:00Z",
+   "expires_as_stated": "9 Jan 2027, 23:59 PST (07:59 UTC, 08:59 Amsterdam)",
+   "evidence": {
+    "kind": "vendor_public_page",
+    "by": "LearnWorlds",
+    "via": "learnworlds.com/pricing",
+    "pagina": "pricing page",
+    "summary": "Read on LearnWorlds's own pricing page, 28 Dec 2026"
+   },
+   "confirmed_at": "2026-12-28",
+   "checked_at": "2026-12-28",
+   "verification_status": "vendor_confirmed",
+   "checkout_tested_at": null,
+   "stacking": "unknown",
+   "exclusive_to_our_readers": false,
+   "published_by_vendor": true,
+   "post_offer_price": "$99 or $299 a month after 12 months",
+   "terms": "15% off a new monthly plan for 12 months, plus 10x AI credits for your first 2 months, if you choose a plan by 9 January 2027, 11:59 PM PST. It covers the Pro Trainer plan ($84.15 instead of $99 a month) and the Learning Center plan ($254.15 instead of $299 a month), on new monthly subscriptions only. There is no code to type. After 12 months you pay the regular price. Read on LearnWorlds' pricing page on 28 December 2026 and in its emails of 23 December 2026; we have not tried it at checkout.",
+   "handoff_url": "https://learnworlds.com",
+   "affiliate": false,
+   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
+   "test_before_you_pay": "Check that the monthly price shows 15% off before you pay; we have not tried it.",
+   "trial_kit": null,
+   "site_membership": [
+    "aibm",
+    "mss"
+   ],
+   "shown_on": [
+    "https://aibuildermarketplace.com/deals/#q=learnworlds",
+    "https://marketingandsalessoftware.com/deals.html#q=learnworlds"
+   ],
+   "version": "6c2ff355b6",
+   "time_status_at_build": "active"
   },
   {
    "offer_id": "lucrovox-reader-offer",
@@ -2184,8 +2255,8 @@
    "expires_as_stated": null,
    "evidence": {
     "kind": "vendor_email",
-    "by": "Maya Vargas, Channel Partnerships, PixaSocial",
-    "summary": "Received from Maya Vargas, Channel Partnerships, PixaSocial by email, 10 Nov 2026"
+    "by": "Pixasocial's channel partnerships team",
+    "summary": "Received from Pixasocial's channel partnerships team by email, 10 Nov 2026"
    },
    "confirmed_at": "2026-11-10",
    "checked_at": "2026-11-10",
@@ -2195,7 +2266,7 @@
    "exclusive_to_our_readers": true,
    "published_by_vendor": false,
    "post_offer_price": "Normal plan price",
-   "terms": "25% off any Pixasocial plan with the code 4D7JPCY6YR52. Maya Vargas of Pixasocial's channel partnerships team sent the code for our readers by email on 10 November 2026: it is good for the first 100 customers, so it may already be used up, and she gave no end date. It is redeemed at checkout through Dodo Payments, so it applies only when you buy there. We have not run it through the checkout ourselves.",
+   "terms": "25% off any Pixasocial plan with the code 4D7JPCY6YR52. Pixasocial's channel partnerships team sent the code for our readers by email on 10 November 2026: it is good for the first 100 customers, so it may already be used up, and the email gave no end date. It is redeemed at checkout through Dodo Payments, so it applies only when you buy there. We have not run it through the checkout ourselves.",
    "handoff_url": "https://pixasocial.com",
    "affiliate": false,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
@@ -2209,7 +2280,7 @@
     "https://aibuildermarketplace.com/deals/#q=pixasocial",
     "https://marketingandsalessoftware.com/deals.html#q=pixasocial"
    ],
-   "version": "e9696e5796",
+   "version": "078e2f0168",
    "time_status_at_build": "no_deadline_known"
   },
   {
@@ -3418,7 +3489,7 @@
    "exclusive_to_our_readers": true,
    "published_by_vendor": false,
    "post_offer_price": null,
-   "terms": "15% off xTiles with the code a1_builder_15_marketplace. Serhii Borbotko of xTiles created the code for our readers and sent it by email on 4 November 2026, leaving the end date to us; we list it until 31 January 2027. He did not say which plans or billing terms it covers, or whether it applies to the first payment only, and we have not run it through the checkout ourselves, so check that the discount shows before you pay.",
+   "terms": "15% off xTiles with the code a1_builder_15_marketplace. Serhii Borbotko of xTiles created the code for our readers and sent it by email on 4 November 2026, leaving the end date to us; we list it until 31 January 2027. He did not say which plans or billing terms it covers, or whether it applies to the first payment only, and we have not run it through the checkout ourselves, so check that the discount shows before you pay. On annual plans xTiles runs a bigger public sale: 65% off, with Plus at $6.58 and Pro at $12.42 per user a month (read on xtiles.app on 28 December 2026). We do not know whether the code adds to it.",
    "handoff_url": "https://xtiles.app",
    "affiliate": false,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
@@ -3432,7 +3503,7 @@
     "https://aibuildermarketplace.com/deals/#q=xtiles",
     "https://officesoftwaremarketplace.com/deals.html#q=xtiles"
    ],
-   "version": "30a7159f66",
+   "version": "de7c4f5612",
    "time_status_at_build": "active"
   },
   {

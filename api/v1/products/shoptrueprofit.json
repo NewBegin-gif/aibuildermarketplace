@@ -8,7 +8,7 @@
  "task": "E-commerce & inventory ops",
  "summary": "Profit reports for Etsy, eBay and Amazon sellers: upload your sales reports and see profit per order, product and month after fees and ads, processed in the browser.",
  "best_for": "Etsy sellers, and smaller eBay or Amazon sellers, who want to see profit per order and product after fees and ads, and prefer to keep their report files in the browser instead of connecting a store login",
- "skip_if": "your main store runs on Shopify or WooCommerce, you want a live connection to your marketplace account, or you want a product we have tested ourselves instead of one read from its public pages",
+ "skip_if": "your main store runs on Shopify or WooCommerce, or you want a live connection to your marketplace account",
  "honest_knock": "eBay and Amazon support is labelled beta and cloud sync covers Etsy data only. Free shows only your latest month, so a real history needs a paid plan. The page shows dollar signs without a currency code, and the lifetime offer has no stated end date. It is not the Shopify product TrueProfit.",
  "pricing": {
   "status": "public",
@@ -81,343 +81,16 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "available",
+  "status": "failed_evidence_check",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": {
-   "currency": "USD",
-   "unit": "store",
-   "axis": "stores",
-   "plans": [
-    {
-     "id": "free",
-     "name": "Free",
-     "model": "free",
-     "evidence": "Free costs $0 and gives a full sample-data demo, your latest month"
-    },
-    {
-     "id": "monthly",
-     "name": "Monthly",
-     "model": "per_unit",
-     "monthly": 7,
-     "annual_status": "not_offered",
-     "evidence": "Monthly costs $7 a month and adds your full profit history"
-    }
-   ],
-   "notes": [
-    "The plans are sold per shop account, not per user; the rules count one account.",
-    "The page shows dollar signs without naming the currency; USD is assumed from the $ sign only."
-   ],
-   "not_computable": [
-    "Lifetime founding member offer: $59 one time, shown next to a struck-through $99; a one-time price is not a monthly rule.",
-    "Sales tax is added by Lemon Squeezy at checkout and is not in these amounts."
-   ],
-   "rules_verified_at": "2026-11-16"
-  },
-  "growth": {
-   "annual": {
-    "product_id": "shoptrueprofit",
-    "currency": "USD",
-    "axis": "stores",
-    "unit": "store",
-    "billing": "annual",
-    "rows": [
-     {
-      "units": 1,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": "not_offered_on_billing"
-      }
-     },
-     {
-      "units": 2,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": "not_offered_on_billing"
-      }
-     },
-     {
-      "units": 3,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": "not_offered_on_billing"
-      }
-     },
-     {
-      "units": 5,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": "not_offered_on_billing"
-      }
-     },
-     {
-      "units": 10,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": "not_offered_on_billing"
-      }
-     }
-    ],
-    "switch_points": [],
-    "conflicts": [],
-    "unknowns": [
-     "Lifetime founding member offer: $59 one time, shown next to a struck-through $99; a one-time price is not a monthly rule.",
-     "Sales tax is added by Lemon Squeezy at checkout and is not in these amounts."
-    ],
-    "measured": [
-     {
-      "claim": "Files never uploaded · No store login",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-18",
-      "observed": "The home page says Files never uploaded and No store login, and the sample data was labelled never saved to the browser or the account. The network traffic was not measured and no own file was dropped in, so it is not known whether files stay in the browser.",
-      "observed_on": "2026-11-18",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html#claim-vs-measured"
-      },
-      "plan": "Nothing was bought; the Pricing page was read without clicking Get Monthly or Get Lifetime",
-      "comparability": "The home page claim against a test with built-in sample data only; the network requests were not read.",
-      "status": "not_testable",
-      "buying_consequence": "The privacy promise for your own sales files is not confirmed by this test.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not testable",
-      "review_url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html"
-     },
-     {
-      "claim": "Etsy, eBay & Amazon profit in 60 seconds",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-18",
-      "observed": "One click on Try with sample data gave the dashboard within a few seconds and about 1 minute to the first result; this was the built-in data of a fictional shop and not the CSV files of a real shop.",
-      "observed_on": "2026-11-18",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html#claim-vs-measured"
-      },
-      "plan": "Nothing was bought; the Pricing page was read without clicking Get Monthly or Get Lifetime",
-      "comparability": "The 60 second claim against one click on sample data; no own file, download of reports or upload was timed.",
-      "status": "not_comparable",
-      "buying_consequence": "A demo is ready fast; the time from your own exports to a profit figure was not measured.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not comparable",
-      "review_url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html"
-     },
-     {
-      "claim": "Cloud sync and backup for Etsy data",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-18",
-      "observed": "Cloud Sync was not switched on or tried; the Product costs tab only mentions it, and the Activate Pro window said No synced Pro history yet for this email.",
-      "observed_on": "2026-11-18",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html#claim-vs-measured"
-      },
-      "plan": "Nothing was bought; the Pricing page was read without clicking Get Monthly or Get Lifetime",
-      "comparability": "The Monthly plan line against an account with no synced data and no Pro plan.",
-      "status": "not_testable",
-      "buying_consequence": "Whether your history is kept safe in the cloud is not shown by this test.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not testable",
-      "review_url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html"
-     }
-    ]
-   },
-   "monthly": {
-    "product_id": "shoptrueprofit",
-    "currency": "USD",
-    "axis": "stores",
-    "unit": "store",
-    "billing": "monthly",
-    "rows": [
-     {
-      "units": 1,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": 7.0
-      }
-     },
-     {
-      "units": 2,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": 14.0
-      }
-     },
-     {
-      "units": 3,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": 21.0
-      }
-     },
-     {
-      "units": 5,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": 35.0
-      }
-     },
-     {
-      "units": 10,
-      "cheapest_plan": "free",
-      "cheapest_plan_name": "Free",
-      "total_month": 0.0,
-      "billed": {
-       "amount": 0.0,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "free": 0.0,
-       "monthly": 70.0
-      }
-     }
-    ],
-    "switch_points": [],
-    "conflicts": [],
-    "unknowns": [
-     "Lifetime founding member offer: $59 one time, shown next to a struck-through $99; a one-time price is not a monthly rule.",
-     "Sales tax is added by Lemon Squeezy at checkout and is not in these amounts."
-    ],
-    "measured": [
-     {
-      "claim": "Files never uploaded · No store login",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-18",
-      "observed": "The home page says Files never uploaded and No store login, and the sample data was labelled never saved to the browser or the account. The network traffic was not measured and no own file was dropped in, so it is not known whether files stay in the browser.",
-      "observed_on": "2026-11-18",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html#claim-vs-measured"
-      },
-      "plan": "Nothing was bought; the Pricing page was read without clicking Get Monthly or Get Lifetime",
-      "comparability": "The home page claim against a test with built-in sample data only; the network requests were not read.",
-      "status": "not_testable",
-      "buying_consequence": "The privacy promise for your own sales files is not confirmed by this test.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not testable",
-      "review_url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html"
-     },
-     {
-      "claim": "Etsy, eBay & Amazon profit in 60 seconds",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-18",
-      "observed": "One click on Try with sample data gave the dashboard within a few seconds and about 1 minute to the first result; this was the built-in data of a fictional shop and not the CSV files of a real shop.",
-      "observed_on": "2026-11-18",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html#claim-vs-measured"
-      },
-      "plan": "Nothing was bought; the Pricing page was read without clicking Get Monthly or Get Lifetime",
-      "comparability": "The 60 second claim against one click on sample data; no own file, download of reports or upload was timed.",
-      "status": "not_comparable",
-      "buying_consequence": "A demo is ready fast; the time from your own exports to a profit figure was not measured.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not comparable",
-      "review_url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html"
-     },
-     {
-      "claim": "Cloud sync and backup for Etsy data",
-      "claim_source": "our test notes",
-      "claim_read_on": "2026-11-18",
-      "observed": "Cloud Sync was not switched on or tried; the Product costs tab only mentions it, and the Activate Pro window said No synced Pro history yet for this email.",
-      "observed_on": "2026-11-18",
-      "evidence": {
-       "label": "Our test observations",
-       "url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html#claim-vs-measured"
-      },
-      "plan": "Nothing was bought; the Pricing page was read without clicking Get Monthly or Get Lifetime",
-      "comparability": "The Monthly plan line against an account with no synced data and no Pro plan.",
-      "status": "not_testable",
-      "buying_consequence": "Whether your history is kept safe in the cloud is not shown by this test.",
-      "buyer_direction": "neutral",
-      "claim_changed_on": null,
-      "status_label": "Not testable",
-      "review_url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html"
-     }
-    ]
-   }
-  }
+  "rules": null,
+  "growth": null
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-18; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
+  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
  ],
  "verification": {
   "price": "quoted",
@@ -447,7 +120,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-28T02:18:05.427968Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 0,
@@ -662,7 +335,7 @@
    "marketing_emails_14d": {
     "value": 0,
     "basis": "Header rules; marketing = onboarding/tips + sales/upsell + personal-looking sales. Retained INBOX/junk only; time_basis states whether the signup hour is known.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-28",
     "evidence_url": "https://marketingandsalessoftware.com/shoptrueprofit-review.html#inbox-timeline"
    }
   }
@@ -848,15 +521,9 @@
    "status": "open"
   },
   {
-   "question_id": "shoptrueprofit:pricing_gap_1",
-   "key": "pricing_gap_1",
-   "question": "Our price check could not put a number on this part of the cost: Lifetime founding member offer: $59 one time, shown next to a struck-through $99; a one-time price is not a monthly rule. Can you publish the price or the rule?",
-   "status": "open"
-  },
-  {
-   "question_id": "shoptrueprofit:pricing_gap_2",
-   "key": "pricing_gap_2",
-   "question": "Our price check could not put a number on this part of the cost: Sales tax is added by Lemon Squeezy at checkout and is not in these amounts. Can you publish the price or the rule?",
+   "question_id": "shoptrueprofit:minimum_seats",
+   "key": "minimum_seats",
+   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

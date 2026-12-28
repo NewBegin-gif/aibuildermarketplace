@@ -91,45 +91,45 @@
      "name": "Starter",
      "model": "flat",
      "annual_year": 451,
-     "monthly_status": "unknown",
      "evidence": "Starter $37/month ($451 a year), Essential $77 ($931), Plus $157 ($1,891), Pro $237 ($2,851)",
-     "max_units": 1
+     "max_units": 1,
+     "monthly": 47
     },
     {
      "id": "essential",
      "name": "Essential",
      "model": "flat",
      "annual_year": 931,
-     "monthly_status": "unknown",
      "evidence": "Starter $37/month ($451 a year), Essential $77 ($931), Plus $157 ($1,891), Pro $237 ($2,851)",
-     "max_units": 2
+     "max_units": 2,
+     "monthly": 97
     },
     {
      "id": "plus",
      "name": "Plus",
      "model": "flat",
      "annual_year": 1891,
-     "monthly_status": "unknown",
      "evidence": "Starter $37/month ($451 a year), Essential $77 ($931), Plus $157 ($1,891), Pro $237 ($2,851)",
-     "max_units": 5
+     "max_units": 5,
+     "monthly": 197
     },
     {
      "id": "pro",
      "name": "Pro",
      "model": "flat",
      "annual_year": 2851,
-     "monthly_status": "unknown",
-     "evidence": "Starter $37/month ($451 a year), Essential $77 ($931), Plus $157 ($1,891), Pro $237 ($2,851)"
+     "evidence": "Starter $37/month ($451 a year), Essential $77 ($931), Plus $157 ($1,891), Pro $237 ($2,851)",
+     "monthly": 297
     }
    ],
    "notes": [
-    "Flat per account; the user-seat caps are 1, 2, 5 and unlimited ('user seats 1, 2, 5 and unlimited').",
-    "The page prints the monthly figures as $37, $77, $157 and $237 next to the annual totals; the monthly-billing rates are not in our notes, and the page says both 'save 20%' and 'up to 17%' for annual billing."
+    "Flat per account; the user-seat caps are 1, 2, 5 and unlimited ('user seats 1, 2, 5 and unlimited')."
    ],
    "not_computable": [
     "The tier is set by monthly sales volume (up to $15K, $50K, $250K and $1M, on a trailing two months), not by users; a seller above a band must move up whatever the seat count. Sellers above $1M a month get custom Scale pricing."
    ],
-   "rules_verified_at": "2026-11-20"
+   "rules_verified_at": "2026-11-20",
+   "extra_evidence": "the monthly rates are $47, $97, $197 and $297 (read 25 December 2026)"
   },
   "growth": {
    "annual": {
@@ -350,146 +350,201 @@
     "rows": [
      {
       "units": 1,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 47.0,
+      "billed": {
+       "amount": 47.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
-       "starter": "price_unknown_on_billing",
-       "essential": "price_unknown_on_billing",
-       "plus": "price_unknown_on_billing",
-       "pro": "price_unknown_on_billing"
+       "starter": 47.0,
+       "essential": 97.0,
+       "plus": 197.0,
+       "pro": 297.0
       }
      },
      {
       "units": 2,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "essential",
+      "cheapest_plan_name": "Essential",
+      "total_month": 97.0,
+      "billed": {
+       "amount": 97.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
-       "essential": "price_unknown_on_billing",
-       "plus": "price_unknown_on_billing",
-       "pro": "price_unknown_on_billing"
+       "essential": 97.0,
+       "plus": 197.0,
+       "pro": 297.0
       }
      },
      {
       "units": 3,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 197.0,
+      "billed": {
+       "amount": 197.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
-       "plus": "price_unknown_on_billing",
-       "pro": "price_unknown_on_billing"
+       "plus": 197.0,
+       "pro": 297.0
       }
      },
      {
       "units": 5,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "plus",
+      "cheapest_plan_name": "Plus",
+      "total_month": 197.0,
+      "billed": {
+       "amount": 197.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
-       "plus": "price_unknown_on_billing",
-       "pro": "price_unknown_on_billing"
+       "plus": 197.0,
+       "pro": 297.0
       }
      },
      {
       "units": 10,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 297.0,
+      "billed": {
+       "amount": 297.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
        "plus": "not_eligible",
-       "pro": "price_unknown_on_billing"
+       "pro": 297.0
       }
      },
      {
       "units": 15,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 297.0,
+      "billed": {
+       "amount": 297.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
        "plus": "not_eligible",
-       "pro": "price_unknown_on_billing"
+       "pro": 297.0
       }
      },
      {
       "units": 20,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 297.0,
+      "billed": {
+       "amount": 297.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
        "plus": "not_eligible",
-       "pro": "price_unknown_on_billing"
+       "pro": 297.0
       }
      },
      {
       "units": 25,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 297.0,
+      "billed": {
+       "amount": 297.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
        "plus": "not_eligible",
-       "pro": "price_unknown_on_billing"
+       "pro": 297.0
       }
      },
      {
       "units": 50,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 297.0,
+      "billed": {
+       "amount": 297.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
        "plus": "not_eligible",
-       "pro": "price_unknown_on_billing"
+       "pro": 297.0
       }
      },
      {
       "units": 100,
-      "cheapest_plan": null,
-      "cheapest_plan_name": null,
-      "total_month": null,
-      "billed": null,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 297.0,
+      "billed": {
+       "amount": 297.0,
+       "every": "month"
+      },
       "ranges": [],
       "per_plan": {
        "starter": "not_eligible",
        "essential": "not_eligible",
        "plus": "not_eligible",
-       "pro": "price_unknown_on_billing"
+       "pro": 297.0
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "starter",
+      "to_plan": "essential",
+      "from_plan_name": "Starter",
+      "to_plan_name": "Essential"
+     },
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "essential",
+      "to_plan": "plus",
+      "from_plan_name": "Essential",
+      "to_plan_name": "Plus"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "plus",
+      "to_plan": "pro",
+      "from_plan_name": "Plus",
+      "to_plan_name": "Pro"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "The tier is set by monthly sales volume (up to $15K, $50K, $250K and $1M, on a trailing two months), not by users; a seller above a band must move up whatever the seat count. Sellers above $1M a month get custom Scale pricing."
@@ -533,12 +588,6 @@
    "question_id": "aura:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "aura:monthly_billing",
-   "key": "monthly_billing",
-   "question": "Which plans can be bought month to month, and at what price?",
    "status": "open"
   },
   {

@@ -9,7 +9,7 @@
  "summary": "No-code automation platform that connects apps so a trigger in one starts actions in others, with a free plan and paid tiers by task volume.",
  "best_for": "Small teams and founders who want to connect the apps they already use so data moves on its own, and are happy to pay per task as volume grows",
  "skip_if": "you only need a single two-step handoff, you want fixed costs that do not grow with usage, or you need to self-host your data",
- "honest_knock": "Pricing is based on tasks, so a busy month can cost more than the starting price suggests. Free allows only two-step Zaps. Since 15 June 2026 AI steps are priced by model tier and can use more tasks per run.",
+ "honest_knock": "Pricing is based on tasks, so a busy month can cost more than the starting price suggests. Extra tasks are billed by default on accounts opened after January 2024, at 1.25 times your plan's normal task cost on a yearly plan and 2.5 times on a monthly plan (Zapier's blog of 1 December 2026, read 28 December 2026). Free allows only two-step Zaps. Since 15 June 2026 AI steps are priced by model tier and can use more tasks per run.",
  "pricing": {
   "status": "public",
   "entry_price": "$19.99",
@@ -17,8 +17,8 @@
   "from_price_usd_month": 19.99,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month. Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. The page has a Pay yearly toggle that saves 33%, and the starting prices are the yearly rate: the page now labels $19.99 as billed annually (read 25 December 2026), and $29.99 is the monthly rate. A new account gets a 14-day trial of Professional with no card. You can cancel at any time and keep the plan until the billing cycle ends. A task is any successful action. We have not paid for a plan.",
-  "verified_at": "2026-11-16",
+  "notes": "(read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month. Paid yearly, Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. Paid monthly, they start from $29.99 and $103.50 (read 28 December 2026). Tasks above the plan limit are billed as overages by default, up to three times the limit. A new account gets a 14-day trial of Professional with no card. You can cancel at any time and keep the plan until the billing cycle ends. A task is any successful action. We have not paid for a plan.",
+  "verified_at": "2026-12-28",
   "source_url": "https://zapier.com/pricing",
   "schema_offer": {
    "price": 19.99,
@@ -66,7 +66,15 @@
  },
  "free_plan": true,
  "free_plan_evidence": "Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month.",
- "cost_traps": [],
+ "cost_traps": [
+  {
+   "id": "usage_metered",
+   "label": "Usage-metered",
+   "evidence": "Tasks above the plan limit are billed as overages by default, up to three times the limit.",
+   "verified_at": "2026-12-28",
+   "source_url": "https://zapier.com/pricing"
+  }
+ ],
  "compare_with": {
   "name": "Make",
   "why": "Make is another no-code automation tool. Compare cost at your monthly volume and check that every app you use is supported."
@@ -104,29 +112,29 @@
      "name": "Professional",
      "model": "flat",
      "max_units": 1,
-     "price_month": 19.99,
-     "billing": "unspecified",
-     "evidence": "Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team"
+     "annual_month": 19.99,
+     "monthly": 29.99,
+     "evidence": "Paid yearly, Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. Paid monthly, they start from $29.99 and $103.50"
     },
     {
      "id": "team",
      "name": "Team",
      "model": "flat",
      "max_units": 25,
-     "price_month": 69,
-     "billing": "unspecified",
-     "evidence": "Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team"
+     "annual_month": 69,
+     "monthly": 103.5,
+     "evidence": "Paid yearly, Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. Paid monthly, they start from $29.99 and $103.50"
     }
    ],
    "notes": [
-    "Both paid prices are 'from' prices: the floor at the lowest task volume. Zapier prices by tasks a month, and a task is any successful action.",
-    "The page has a Pay yearly toggle that saves 33% but does not say which billing period the starting prices assume, so the term is not confirmed.",
+    "All prices are 'from' prices: the floor at the lowest task volume (750 tasks a month on Professional, 2,000 on Team). A task is any successful action.",
+    "Extra tasks are billed by default: 1.25 times the plan's normal task cost on a yearly plan, 2.5 times on a monthly plan, up to 3 times the plan's task limit.",
     "A Free plan at $0 with 100 tasks a month exists, but its seat count is not in our notes, so it is left out of the calculation."
    ],
    "not_computable": [
     "Higher task volumes on Professional and Team (price rises with tasks a month)"
    ],
-   "rules_verified_at": "2026-11-18"
+   "rules_verified_at": "2026-12-28"
   },
   "growth": {
    "annual": {
@@ -142,8 +150,8 @@
       "cheapest_plan_name": "Professional",
       "total_month": 19.99,
       "billed": {
-       "amount": 19.99,
-       "every": "month"
+       "amount": 239.88,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -157,8 +165,8 @@
       "cheapest_plan_name": "Team",
       "total_month": 69.0,
       "billed": {
-       "amount": 69.0,
-       "every": "month"
+       "amount": 828.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -172,8 +180,8 @@
       "cheapest_plan_name": "Team",
       "total_month": 69.0,
       "billed": {
-       "amount": 69.0,
-       "every": "month"
+       "amount": 828.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -187,8 +195,8 @@
       "cheapest_plan_name": "Team",
       "total_month": 69.0,
       "billed": {
-       "amount": 69.0,
-       "every": "month"
+       "amount": 828.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -202,8 +210,8 @@
       "cheapest_plan_name": "Team",
       "total_month": 69.0,
       "billed": {
-       "amount": 69.0,
-       "every": "month"
+       "amount": 828.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -217,8 +225,8 @@
       "cheapest_plan_name": "Team",
       "total_month": 69.0,
       "billed": {
-       "amount": 69.0,
-       "every": "month"
+       "amount": 828.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -232,8 +240,8 @@
       "cheapest_plan_name": "Team",
       "total_month": 69.0,
       "billed": {
-       "amount": 69.0,
-       "every": "month"
+       "amount": 828.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -247,8 +255,8 @@
       "cheapest_plan_name": "Team",
       "total_month": 69.0,
       "billed": {
-       "amount": 69.0,
-       "every": "month"
+       "amount": 828.0,
+       "every": "year"
       },
       "ranges": [],
       "per_plan": {
@@ -374,120 +382,120 @@
       "units": 1,
       "cheapest_plan": "professional",
       "cheapest_plan_name": "Professional",
-      "total_month": 19.99,
+      "total_month": 29.99,
       "billed": {
-       "amount": 19.99,
+       "amount": 29.99,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "professional": 19.99,
-       "team": 69.0
+       "professional": 29.99,
+       "team": 103.5
       }
      },
      {
       "units": 2,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 103.5,
       "billed": {
-       "amount": 69.0,
+       "amount": 103.5,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "professional": "not_eligible",
-       "team": 69.0
+       "team": 103.5
       }
      },
      {
       "units": 3,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 103.5,
       "billed": {
-       "amount": 69.0,
+       "amount": 103.5,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "professional": "not_eligible",
-       "team": 69.0
+       "team": 103.5
       }
      },
      {
       "units": 5,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 103.5,
       "billed": {
-       "amount": 69.0,
+       "amount": 103.5,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "professional": "not_eligible",
-       "team": 69.0
+       "team": 103.5
       }
      },
      {
       "units": 10,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 103.5,
       "billed": {
-       "amount": 69.0,
+       "amount": 103.5,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "professional": "not_eligible",
-       "team": 69.0
+       "team": 103.5
       }
      },
      {
       "units": 15,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 103.5,
       "billed": {
-       "amount": 69.0,
+       "amount": 103.5,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "professional": "not_eligible",
-       "team": 69.0
+       "team": 103.5
       }
      },
      {
       "units": 20,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 103.5,
       "billed": {
-       "amount": 69.0,
+       "amount": 103.5,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "professional": "not_eligible",
-       "team": 69.0
+       "team": 103.5
       }
      },
      {
       "units": 25,
       "cheapest_plan": "team",
       "cheapest_plan_name": "Team",
-      "total_month": 69.0,
+      "total_month": 103.5,
       "billed": {
-       "amount": 69.0,
+       "amount": 103.5,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
        "professional": "not_eligible",
-       "team": 69.0
+       "team": 103.5
       }
      },
      {

@@ -499,6 +499,7 @@ function paymentAdapter({ $, field, apply }) {
   }
 
   return {
+    grouping: true,
     calculate: calculatePayment,
     overflow: (_, model) => !Number.isFinite(model.feeShare) || !Number.isFinite(model.yearFee ?? 0) ? "fixed" : null,
     readHash(params) {

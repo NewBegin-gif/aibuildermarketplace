@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2026-12-28T08:21:14Z",
+ "built_at": "2026-12-28T14:22:12Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -507,13 +507,14 @@
    "product": "DocSend",
    "offer_type": "price_discount",
    "type_label": "Price discount",
-   "benefit": "First month free with code 1MONTHFREE",
+   "benefit": "First month free on an annual plan with code 1MONTHFREE",
    "duration": "First month",
    "code": "1MONTHFREE",
    "claim_mechanism": "code",
-   "claim_steps": "Sign up and enter 1MONTHFREE; check that the first month shows as free before you pay.",
+   "claim_steps": "Choose annual billing, enter 1MONTHFREE and check that the first month shows as free before you pay.",
    "limits": [
     "New DocSend customers only",
+    "Annual plans only",
     "Ends 31 December 2026"
    ],
    "eligibility": {
@@ -538,12 +539,12 @@
     "summary": "Confirmed in writing by DocSend Team via PartnerStack email, 17 Dec 2026"
    },
    "confirmed_at": "2026-12-17",
-   "checked_at": "2026-12-22",
+   "checked_at": "2026-12-28",
    "verification_status": "vendor_confirmed",
    "checkout_tested_at": null,
    "stacking": null,
    "exclusive_to_our_readers": false,
-   "published_by_vendor": false,
+   "published_by_vendor": true,
    "post_offer_price": null,
    "terms": "first month free for new DocSend customers until 31 December 2026; DocSend sent us this code in writing on 17 December 2026 and we have not tried it at checkout",
    "handoff_url": "https://docsend.com",
@@ -559,7 +560,7 @@
     "https://aibuildermarketplace.com/deals/#q=docsend",
     "https://officesoftwaremarketplace.com/deals.html#q=docsend"
    ],
-   "version": "9aa0f788d6",
+   "version": "de68710773",
    "time_status_at_build": "active"
   },
   {
@@ -930,7 +931,7 @@
    "benefit": "10% off the first year of a yearly plan, or off the Deal Room Pass",
    "duration": "First year of a yearly plan, or one Deal Room Pass",
    "code": "aibuilder",
-   "claim_mechanism": "link",
+   "claim_mechanism": "code",
    "claim_steps": "Sign up through our link or type the code aibuilder; check that the 10% shows before you pay.",
    "limits": [
     "Yearly plan (first year) or the Deal Room Pass only",
@@ -982,8 +983,75 @@
     "https://aibuildermarketplace.com/deals/#q=helprange",
     "https://officesoftwaremarketplace.com/deals.html#q=helprange"
    ],
-   "version": "f93489a753",
+   "version": "0991a2a41b",
    "time_status_at_build": "no_deadline_known"
+  },
+  {
+   "offer_id": "highlevel-reader-offer",
+   "product_id": "highlevel",
+   "product": "HighLevel",
+   "offer_type": "price_discount",
+   "type_label": "Price discount",
+   "benefit": "50% off your first 3 months on every plan",
+   "duration": "First 3 monthly payments, then the regular price",
+   "code": null,
+   "claim_mechanism": "vendor_promotion",
+   "claim_steps": "Open HighLevel's offer page through our button and choose a plan there; there is no code.",
+   "limits": [
+    "Starter $48.50, Unlimited $148.50 or Founder $248.50 a month for 3 months",
+    "Runs through 31 December 2026",
+    "Billed monthly; HighLevel says you can cancel anytime"
+   ],
+   "eligibility": {
+    "customer": "new",
+    "plans": [
+     "Starter",
+     "Unlimited",
+     "Founder"
+    ],
+    "billing": "monthly",
+    "regions": null
+   },
+   "structure": {
+    "kind": "percent",
+    "percent": 50,
+    "months": 3,
+    "ongoing": false
+   },
+   "starts_at": null,
+   "expires_at": "2027-01-01T11:59:59Z",
+   "expires_as_stated": "31 Dec 2026 (the vendor gave no time or time zone)",
+   "evidence": {
+    "kind": "vendor_public_page",
+    "by": "HighLevel",
+    "via": "gohighlevel.com/holiday-promo-ad",
+    "pagina": "offer page",
+    "summary": "Read on HighLevel's own offer page, 28 Dec 2026"
+   },
+   "confirmed_at": "2026-12-28",
+   "checked_at": "2026-12-28",
+   "verification_status": "vendor_confirmed",
+   "checkout_tested_at": null,
+   "stacking": null,
+   "exclusive_to_our_readers": false,
+   "published_by_vendor": true,
+   "post_offer_price": "$97, $297 or $497 a month",
+   "terms": "50% off your first 3 monthly payments on every plan: Starter $48.50 instead of $97, Unlimited $148.50 instead of $297, Founder $248.50 instead of $497. After that you pay the regular price. HighLevel shows this public offer on its own offer page, read on 28 December 2026, and says it runs through 31 December. It needs no code. We have not tried it at a checkout ourselves.",
+   "handoff_url": "https://gohighlevel.com",
+   "affiliate": false,
+   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
+   "test_before_you_pay": "Check that the offer page shows the half price for your plan before you pay; we have not tried it.",
+   "trial_kit": null,
+   "site_membership": [
+    "aibm",
+    "mss"
+   ],
+   "shown_on": [
+    "https://aibuildermarketplace.com/deals/#q=highlevel",
+    "https://marketingandsalessoftware.com/deals.html#q=highlevel"
+   ],
+   "version": "1178efb404",
+   "time_status_at_build": "active"
   },
   {
    "offer_id": "housecall-pro-reader-offer",

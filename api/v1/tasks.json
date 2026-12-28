@@ -3263,6 +3263,35 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Ymq Product Options",
+   "product_id": "ymq-product-options",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Ymq Product Options in a Shopify development store on 14 December 2026, added one text field called Print name to a $35 shirt, typed a test text as a shopper, followed it to the checkout and uninstalled the app. We used test data only and installed from the normal Shopify App Store listing, not through a partner link. We stopped before payment and placed no order.",
+   "findings": [
+    "Install: the Free plan was active at once, with no plan choice, no approval screen and no card. The setup guide had two steps.",
+    "Adding the field: we made one single line text option called Print name on one shirt, and the app preview showed it under the size picker.",
+    "Showing it in the store: the field did not appear on the product page until we switched on the app embed in the Shopify theme editor, a separate step outside the app. The setup guide points to it.",
+    "Test order: our test text YMQ TEST 1412 showed in the cart drawer, in the cart data and in the checkout line under the product, at $35.00. We stopped before payment.",
+    "Price add-on: five price types were offered, but we did not save an amount, because pressing Escape closed the whole editor and we did not try again.",
+    "Leaving: uninstalling took one dialog that asked for a reason, with no discount offer, and the field was gone from the product page."
+   ],
+   "not_tested": [
+    "price add-ons, which start on the Basic plan",
+    "conditional logic and file upload",
+    "option sets shared across products",
+    "how the option shows on the order confirmation and packing slip, because we placed no order",
+    "any paid plan"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": false
+  },
+  {
+   "source": "session",
    "product_name": "Bavn",
    "product_id": "bavn",
    "run_date": "26 and 27 December 2026",

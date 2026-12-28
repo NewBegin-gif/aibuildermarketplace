@@ -13,7 +13,7 @@
  "pricing": {
   "status": "public",
   "entry_price": "$49",
-  "entry_price_terms": "per seat/mo billed annually ($65 month to month, last read 1 October 2026)",
+  "entry_price_terms": "per seat/mo billed annually ($65 month to month, read 27 December 2026)",
   "from_price_usd_month": 49.0,
   "plans": [
    {
@@ -38,7 +38,7 @@
    }
   ],
   "plans_source": "hand-curated from the vendor's pricing page",
-  "notes": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing. Organization no longer has a list price: on 17 December 2026 its card read \"Custom Pricing billed annually\" with custom credits, where on 1 October it was $119 per seat ($149 monthly) with a three-seat minimum. Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119. Credit-based limits mean the effective cost often runs higher.",
+  "notes": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they are $65 and $99 (read 27 December 2026), and the page still advertises a 24% saving on annual billing. Organization no longer has a list price: on 17 December 2026 its card read \"Custom Pricing billed annually\" with custom credits, where on 1 October it was $119 per seat ($149 monthly) with a three-seat minimum. Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119. Credit-based limits mean the effective cost often runs higher.",
   "verified_at": "2026-12-17",
   "source_url": null,
   "schema_offer": null,
@@ -73,7 +73,7 @@
   {
    "id": "annual_lock",
    "label": "Annual commitment",
-   "evidence": "Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing.",
+   "evidence": "Month to month they are $65 and $99 (read 27 December 2026), and the page still advertises a 24% saving on annual billing.",
    "verified_at": "2026-12-17",
    "source_url": null
   }
@@ -121,16 +121,16 @@
      "name": "Basic",
      "model": "per_unit",
      "annual_month": 49,
-     "monthly_status": "unknown",
-     "evidence": "paid Basic $49 and Professional $79 per seat/mo billed annually"
+     "evidence": "paid Basic $49 and Professional $79 per seat/mo billed annually",
+     "monthly": 65
     },
     {
      "id": "professional",
      "name": "Professional",
      "model": "per_unit",
      "annual_month": 79,
-     "monthly_status": "unknown",
-     "evidence": "paid Basic $49 and Professional $79 per seat/mo billed annually"
+     "evidence": "paid Basic $49 and Professional $79 per seat/mo billed annually",
+     "monthly": 99
     },
     {
      "id": "organization",
@@ -140,14 +140,19 @@
     }
    ],
    "notes": [
-    "Per-seat pricing billed annually, read 17 December 2026. Month-to-month rates were last read on 1 October 2026 and are not used here as a current price.",
     "The page still advertises a 24% saving on annual billing."
    ],
    "not_computable": [
     "Credit-based limits mean the effective cost often runs higher; extra credits are not priced in our notes.",
     "Team add-ons (Inbound, Advanced Dialer) are priced per team, not per seat, and are not added here."
    ],
-   "rules_verified_at": "2026-12-17"
+   "rules_verified_at": "2026-12-17",
+   "extra_evidence": "Month to month they are $65 and $99",
+   "maat_bewijs": {
+    "url": "https://apollo.io/pricing",
+    "citaat": "specting, outreach & deal management to the next level. $49 Per seat per month, billed annually 30,000 credi",
+    "gelezen": "2026-12-27"
+   }
   },
   "growth": {
    "annual": {
@@ -413,8 +418,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 65.0,
+       "professional": 99.0,
        "organization": "quote"
       }
      },
@@ -430,8 +435,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 130.0,
+       "professional": 198.0,
        "organization": "quote"
       }
      },
@@ -447,8 +452,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 195.0,
+       "professional": 297.0,
        "organization": "quote"
       }
      },
@@ -464,8 +469,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 325.0,
+       "professional": 495.0,
        "organization": "quote"
       }
      },
@@ -481,8 +486,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 650.0,
+       "professional": 990.0,
        "organization": "quote"
       }
      },
@@ -498,8 +503,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 975.0,
+       "professional": 1485.0,
        "organization": "quote"
       }
      },
@@ -515,8 +520,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 1300.0,
+       "professional": 1980.0,
        "organization": "quote"
       }
      },
@@ -532,8 +537,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 1625.0,
+       "professional": 2475.0,
        "organization": "quote"
       }
      },
@@ -549,8 +554,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 3250.0,
+       "professional": 4950.0,
        "organization": "quote"
       }
      },
@@ -566,8 +571,8 @@
       "ranges": [],
       "per_plan": {
        "free": 0.0,
-       "basic": "price_unknown_on_billing",
-       "professional": "price_unknown_on_billing",
+       "basic": 6500.0,
+       "professional": 9900.0,
        "organization": "quote"
       }
      }
@@ -809,7 +814,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-25T02:18:03.384133Z",
+   "observed_at": "2026-12-28T02:18:05.427968Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 2,
@@ -971,7 +976,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-25",
+    "observed_on": "2026-12-28",
     "evidence_url": null
    }
   }
@@ -1111,12 +1116,6 @@
    "question_id": "apollo:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "apollo:monthly_billing",
-   "key": "monthly_billing",
-   "question": "Which plans can be bought month to month, and at what price?",
    "status": "open"
   },
   {

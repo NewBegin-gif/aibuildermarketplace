@@ -74,7 +74,8 @@
      "model": "per_unit",
      "annual_month": 143,
      "monthly": 159,
-     "evidence": "the headline figures are annual-billing rates: Essentials $143, Premier $234 and Prestige $328 per location"
+     "evidence": "the headline figures are annual-billing rates: Essentials $143, Premier $234 and Prestige $328 per location",
+     "max_units": 1
     },
     {
      "id": "premier",
@@ -128,14 +129,19 @@
    ],
    "notes": [
     "Premier and Prestige are shown as limited-time prices for new customers (normally $293 and $410 annual, $325 and $455 monthly); the rules use the price on the card.",
-    "Every tier's button is 'Get a demo': there is no self-serve checkout.",
+    "Every tier's button is 'Get a demo': there is no self-serve checkout. Essentials covers one location only, so for two or more sites start at Premier (read 26 December 2026).",
     "Annual amounts re-read on 21 October 2026; the monthly figures are from the 4 October 2026 reading (the monthly toggle loads by script and was not re-read)."
    ],
    "not_computable": [
     "ePrescribe is $45 per prescriber, not per location, so it is left out of the per-location total.",
     "The separate Medspa tab carries its own bundles."
    ],
-   "rules_verified_at": "2026-10-21"
+   "rules_verified_at": "2026-12-26",
+   "maat_bewijs": {
+    "url": "https://joinblvd.com/pricing",
+    "citaat": "ing self-care businesses with 1 or more locations $234* /mo per location (Normally $293) Advanced features for g",
+    "gelezen": "2026-12-27"
+   }
   },
   "growth": {
    "annual": {
@@ -164,16 +170,16 @@
      },
      {
       "units": 2,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 286.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 468.0,
       "billed": {
-       "amount": 3432.0,
+       "amount": 5616.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 286.0,
+       "essentials": "not_eligible",
        "premier": 468.0,
        "prestige": 656.0,
        "enterprise": "quote"
@@ -181,16 +187,16 @@
      },
      {
       "units": 3,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 429.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 702.0,
       "billed": {
-       "amount": 5148.0,
+       "amount": 8424.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 429.0,
+       "essentials": "not_eligible",
        "premier": 702.0,
        "prestige": 984.0,
        "enterprise": "quote"
@@ -198,16 +204,16 @@
      },
      {
       "units": 5,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 715.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 1170.0,
       "billed": {
-       "amount": 8580.0,
+       "amount": 14040.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 715.0,
+       "essentials": "not_eligible",
        "premier": 1170.0,
        "prestige": 1640.0,
        "enterprise": "quote"
@@ -215,16 +221,16 @@
      },
      {
       "units": 10,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 1430.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 2340.0,
       "billed": {
-       "amount": 17160.0,
+       "amount": 28080.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 1430.0,
+       "essentials": "not_eligible",
        "premier": 2340.0,
        "prestige": 3280.0,
        "enterprise": "quote"
@@ -232,16 +238,16 @@
      },
      {
       "units": 20,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 2860.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 4680.0,
       "billed": {
-       "amount": 34320.0,
+       "amount": 56160.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 2860.0,
+       "essentials": "not_eligible",
        "premier": 4680.0,
        "prestige": 6560.0,
        "enterprise": "quote"
@@ -249,23 +255,32 @@
      },
      {
       "units": 50,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 7150.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 11700.0,
       "billed": {
-       "amount": 85800.0,
+       "amount": 140400.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 7150.0,
+       "essentials": "not_eligible",
        "premier": 11700.0,
        "prestige": 16400.0,
        "enterprise": "quote"
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "essentials",
+      "to_plan": "premier",
+      "from_plan_name": "Essentials",
+      "to_plan_name": "Premier"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "ePrescribe is $45 per prescriber, not per location, so it is left out of the per-location total.",
@@ -298,16 +313,16 @@
      },
      {
       "units": 2,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 318.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 520.0,
       "billed": {
-       "amount": 318.0,
+       "amount": 520.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 318.0,
+       "essentials": "not_eligible",
        "premier": 520.0,
        "prestige": 728.0,
        "enterprise": "quote"
@@ -315,16 +330,16 @@
      },
      {
       "units": 3,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 477.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 780.0,
       "billed": {
-       "amount": 477.0,
+       "amount": 780.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 477.0,
+       "essentials": "not_eligible",
        "premier": 780.0,
        "prestige": 1092.0,
        "enterprise": "quote"
@@ -332,16 +347,16 @@
      },
      {
       "units": 5,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 795.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 1300.0,
       "billed": {
-       "amount": 795.0,
+       "amount": 1300.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 795.0,
+       "essentials": "not_eligible",
        "premier": 1300.0,
        "prestige": 1820.0,
        "enterprise": "quote"
@@ -349,16 +364,16 @@
      },
      {
       "units": 10,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 1590.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 2600.0,
       "billed": {
-       "amount": 1590.0,
+       "amount": 2600.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 1590.0,
+       "essentials": "not_eligible",
        "premier": 2600.0,
        "prestige": 3640.0,
        "enterprise": "quote"
@@ -366,16 +381,16 @@
      },
      {
       "units": 20,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 3180.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 5200.0,
       "billed": {
-       "amount": 3180.0,
+       "amount": 5200.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 3180.0,
+       "essentials": "not_eligible",
        "premier": 5200.0,
        "prestige": 7280.0,
        "enterprise": "quote"
@@ -383,23 +398,32 @@
      },
      {
       "units": 50,
-      "cheapest_plan": "essentials",
-      "cheapest_plan_name": "Essentials",
-      "total_month": 7950.0,
+      "cheapest_plan": "premier",
+      "cheapest_plan_name": "Premier",
+      "total_month": 13000.0,
       "billed": {
-       "amount": 7950.0,
+       "amount": 13000.0,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "essentials": 7950.0,
+       "essentials": "not_eligible",
        "premier": 13000.0,
        "prestige": 18200.0,
        "enterprise": "quote"
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "essentials",
+      "to_plan": "premier",
+      "from_plan_name": "Essentials",
+      "to_plan_name": "Premier"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "ePrescribe is $45 per prescriber, not per location, so it is left out of the per-location total.",

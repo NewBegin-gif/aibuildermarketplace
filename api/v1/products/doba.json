@@ -23,7 +23,7 @@
   "schema_offer": {
    "price": 29.99,
    "currency": "USD",
-   "description": "Limited, billed monthly; Limited is $28.67 a month billed quarterly and $25.50 a month billed annually; Basic $59.99, Standard $149.99 and Enterprise $299.99 a month billed monthly; Enterprise is offered monthly or annually only; product costs, shipping, handling and transaction charges are paid separately. Read on the vendor's own pricing page on 2026-10-22.",
+   "description": "Limited, billed monthly; Limited is $28.67 a month billed quarterly and $25.50 a month billed annually; Basic $59.99, Standard $149.99 and Enterprise $299.99 a month billed monthly; Enterprise is offered monthly or annually only; product costs, shipping, handling and transaction charges are paid separately. Read on the vendor's own pricing page on 2026-12-28.",
    "page": "https://marketingandsalessoftware.com/doba-review.html"
   },
   "source_quotes": [
@@ -92,8 +92,8 @@
   "engine": "https://aibuildermarketplace.com/agents/#cost",
   "rules": {
    "currency": "USD",
-   "unit": "account",
-   "axis": "orders_per_month",
+   "unit": "store",
+   "axis": "stores",
    "plans": [
     {
      "id": "limited",
@@ -101,7 +101,8 @@
      "model": "flat",
      "monthly": 29.99,
      "annual_month": 25.5,
-     "evidence": "Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month)"
+     "evidence": "Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month)",
+     "max_units": 1
     },
     {
      "id": "basic",
@@ -109,7 +110,8 @@
      "model": "flat",
      "monthly": 59.99,
      "annual_month": 51.0,
-     "evidence": "Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month)"
+     "evidence": "Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month)",
+     "max_units": 2
     },
     {
      "id": "standard",
@@ -117,7 +119,8 @@
      "model": "flat",
      "monthly": 149.99,
      "annual_month": 127.5,
-     "evidence": "Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month)"
+     "evidence": "Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month)",
+     "max_units": 5
     },
     {
      "id": "enterprise",
@@ -126,10 +129,11 @@
      "monthly": 299.99,
      "annual_status": "unknown",
      "evidence": "Standard $149.99 and Enterprise $299.99",
-     "annual_evidence": "Enterprise is sold monthly or annually only"
+     "annual_evidence": "Enterprise is sold monthly or annually only",
+     "max_units": 15
     }
    ],
-   "notes": "Flat subscription per account; the monthly prices are Basic $59.99 and Standard $149.99 and the annual per-month prices come from the 15% annual toggle. Enterprise is sold monthly or annually only and our notes carry no annual Enterprise price. Quarterly billing (5% off) is not modelled.",
+   "notes": "Plans differ by connected stores and inventory places, not by orders: Limited 1 store and 20 products, Basic 2 stores and 600, Standard 5 stores and 3,000, Enterprise 15 stores and 15,000. A store with more than 20 products needs Basic even though Limited connects one store. Flat subscription per account; the monthly prices are Basic $59.99 and Standard $149.99 and the annual per-month prices come from the 15% annual toggle. Enterprise is sold monthly or annually only and our notes carry no annual Enterprise price. Quarterly billing (5% off) is not modelled.",
    "not_computable": [
     "Product costs, shipping, drop or order handling fees and transaction charges are paid separately at the time of purchase, so the subscription is a floor, not the whole bill.",
     "Paid add-ons such as the AI Store Builder renew on their own cycle and have no price in our notes."
@@ -140,12 +144,12 @@
    "annual": {
     "product_id": "doba",
     "currency": "USD",
-    "axis": "orders_per_month",
-    "unit": "account",
+    "axis": "stores",
+    "unit": "store",
     "billing": "annual",
     "rows": [
      {
-      "units": 0,
+      "units": 1,
       "cheapest_plan": "limited",
       "cheapest_plan_name": "Limited",
       "total_month": 25.5,
@@ -162,160 +166,97 @@
       }
      },
      {
-      "units": 50,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
+      "units": 2,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 51.0,
       "billed": {
-       "amount": 306.0,
+       "amount": 612.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "limited": 25.5,
+       "limited": "not_eligible",
        "basic": 51.0,
        "standard": 127.5,
        "enterprise": "price_unknown_on_billing"
       }
      },
      {
-      "units": 300,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
+      "units": 3,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 127.5,
       "billed": {
-       "amount": 306.0,
+       "amount": 1530.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
+       "limited": "not_eligible",
+       "basic": "not_eligible",
        "standard": 127.5,
        "enterprise": "price_unknown_on_billing"
       }
      },
      {
-      "units": 700,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
+      "units": 5,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 127.5,
       "billed": {
-       "amount": 306.0,
+       "amount": 1530.0,
        "every": "year"
       },
       "ranges": [],
       "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
+       "limited": "not_eligible",
+       "basic": "not_eligible",
        "standard": 127.5,
        "enterprise": "price_unknown_on_billing"
       }
      },
      {
-      "units": 1000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
-      "billed": {
-       "amount": 306.0,
-       "every": "year"
-      },
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
       "ranges": [],
       "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
-       "standard": 127.5,
-       "enterprise": "price_unknown_on_billing"
-      }
-     },
-     {
-      "units": 2000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
-      "billed": {
-       "amount": 306.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
-       "standard": 127.5,
-       "enterprise": "price_unknown_on_billing"
-      }
-     },
-     {
-      "units": 5000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
-      "billed": {
-       "amount": 306.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
-       "standard": 127.5,
-       "enterprise": "price_unknown_on_billing"
-      }
-     },
-     {
-      "units": 10000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
-      "billed": {
-       "amount": 306.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
-       "standard": 127.5,
-       "enterprise": "price_unknown_on_billing"
-      }
-     },
-     {
-      "units": 20000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
-      "billed": {
-       "amount": 306.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
-       "standard": 127.5,
-       "enterprise": "price_unknown_on_billing"
-      }
-     },
-     {
-      "units": 50000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 25.5,
-      "billed": {
-       "amount": 306.0,
-       "every": "year"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 25.5,
-       "basic": 51.0,
-       "standard": 127.5,
+       "limited": "not_eligible",
+       "basic": "not_eligible",
+       "standard": "not_eligible",
        "enterprise": "price_unknown_on_billing"
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "limited",
+      "to_plan": "basic",
+      "from_plan_name": "Limited",
+      "to_plan_name": "Basic"
+     },
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "basic",
+      "to_plan": "standard",
+      "from_plan_name": "Basic",
+      "to_plan_name": "Standard"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "standard",
+      "to_plan": null,
+      "from_plan_name": "Standard",
+      "to_plan_name": null
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "Product costs, shipping, drop or order handling fees and transaction charges are paid separately at the time of purchase, so the subscription is a floor, not the whole bill.",
@@ -384,12 +325,12 @@
    "monthly": {
     "product_id": "doba",
     "currency": "USD",
-    "axis": "orders_per_month",
-    "unit": "account",
+    "axis": "stores",
+    "unit": "store",
     "billing": "monthly",
     "rows": [
      {
-      "units": 0,
+      "units": 1,
       "cheapest_plan": "limited",
       "cheapest_plan_name": "Limited",
       "total_month": 29.99,
@@ -406,160 +347,100 @@
       }
      },
      {
-      "units": 50,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
+      "units": 2,
+      "cheapest_plan": "basic",
+      "cheapest_plan_name": "Basic",
+      "total_month": 59.99,
       "billed": {
-       "amount": 29.99,
+       "amount": 59.99,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "limited": 29.99,
+       "limited": "not_eligible",
        "basic": 59.99,
        "standard": 149.99,
        "enterprise": 299.99
       }
      },
      {
-      "units": 300,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
+      "units": 3,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 149.99,
       "billed": {
-       "amount": 29.99,
+       "amount": 149.99,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
+       "limited": "not_eligible",
+       "basic": "not_eligible",
        "standard": 149.99,
        "enterprise": 299.99
       }
      },
      {
-      "units": 700,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
+      "units": 5,
+      "cheapest_plan": "standard",
+      "cheapest_plan_name": "Standard",
+      "total_month": 149.99,
       "billed": {
-       "amount": 29.99,
+       "amount": 149.99,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
+       "limited": "not_eligible",
+       "basic": "not_eligible",
        "standard": 149.99,
        "enterprise": 299.99
       }
      },
      {
-      "units": 1000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
+      "units": 10,
+      "cheapest_plan": "enterprise",
+      "cheapest_plan_name": "Enterprise",
+      "total_month": 299.99,
       "billed": {
-       "amount": 29.99,
+       "amount": 299.99,
        "every": "month"
       },
       "ranges": [],
       "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
-       "standard": 149.99,
-       "enterprise": 299.99
-      }
-     },
-     {
-      "units": 2000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
-      "billed": {
-       "amount": 29.99,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
-       "standard": 149.99,
-       "enterprise": 299.99
-      }
-     },
-     {
-      "units": 5000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
-      "billed": {
-       "amount": 29.99,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
-       "standard": 149.99,
-       "enterprise": 299.99
-      }
-     },
-     {
-      "units": 10000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
-      "billed": {
-       "amount": 29.99,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
-       "standard": 149.99,
-       "enterprise": 299.99
-      }
-     },
-     {
-      "units": 20000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
-      "billed": {
-       "amount": 29.99,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
-       "standard": 149.99,
-       "enterprise": 299.99
-      }
-     },
-     {
-      "units": 50000,
-      "cheapest_plan": "limited",
-      "cheapest_plan_name": "Limited",
-      "total_month": 29.99,
-      "billed": {
-       "amount": 29.99,
-       "every": "month"
-      },
-      "ranges": [],
-      "per_plan": {
-       "limited": 29.99,
-       "basic": 59.99,
-       "standard": 149.99,
+       "limited": "not_eligible",
+       "basic": "not_eligible",
+       "standard": "not_eligible",
        "enterprise": 299.99
       }
      }
     ],
-    "switch_points": [],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "limited",
+      "to_plan": "basic",
+      "from_plan_name": "Limited",
+      "to_plan_name": "Basic"
+     },
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "basic",
+      "to_plan": "standard",
+      "from_plan_name": "Basic",
+      "to_plan_name": "Standard"
+     },
+     {
+      "from_units": 5,
+      "to_units": 10,
+      "from_plan": "standard",
+      "to_plan": "enterprise",
+      "from_plan_name": "Standard",
+      "to_plan_name": "Enterprise"
+     }
+    ],
     "conflicts": [],
     "unknowns": [
      "Product costs, shipping, drop or order handling fees and transaction charges are paid separately at the time of purchase, so the subscription is a floor, not the whole bill.",
@@ -715,7 +596,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-28T02:18:05.427968Z",
+   "observed_at": "2026-12-29T02:18:04.359029Z",
    "counts": {
     "transactional": 1,
     "onboarding_tips": 2,
@@ -731,7 +612,7 @@
     "window_days": 30,
     "time_basis": "event_date_midnight_Europe_Amsterdam",
     "status": "complete",
-    "observed_at": "2026-12-28T02:18:05.427968Z",
+    "observed_at": "2026-12-29T02:18:04.359029Z",
     "counts": {
      "transactional": 1,
      "marketing": 2,
@@ -943,7 +824,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-28",
+    "observed_on": "2026-12-29",
     "evidence_url": null
    }
   }

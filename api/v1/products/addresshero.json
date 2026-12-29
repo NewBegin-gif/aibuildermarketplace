@@ -9,7 +9,7 @@
  "summary": "Address validation for Shopify stores: checks delivery addresses at checkout and, on the Pro plan, corrects them automatically.",
  "best_for": "Shopify store owners who lose money on mistyped or incomplete delivery addresses and want checks at checkout, with automatic correction as a paid step up",
  "skip_if": "you sell outside Shopify, or you want database correction on a fixed bill whatever your order volume",
- "honest_knock": "Minimal does not validate against address databases or correct automatically. Pay per Order bills every order it checks, including correct ones, and the docs say you cannot set a spending stop lower than the default. Pay per Address depends on the shipping country: $0.01 US and Canada, $0.02 Germany, Austria and Switzerland, $0.04 UK and $0.03 elsewhere (read 26 December 2026). Our size table uses the $0.01 rate. Prices exclude taxes.",
+ "honest_knock": "Minimal does not validate against address databases or correct automatically. Pay per Order bills every order it checks, including correct ones, and the pricing page and the docs disagree on whether you can set the usage cap below its $2,500 default (read 28 December 2026). Pay per Address depends on the shipping country: $0.01 US and Canada, $0.02 Germany, Austria and Switzerland, $0.04 UK and $0.03 elsewhere (read 26 December 2026). Our size table uses the $0.01 rate. Prices exclude taxes.",
  "pricing": {
   "status": "public",
   "entry_price": "$9.99",
@@ -17,7 +17,7 @@
   "from_price_usd_month": 9.99,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-25 on addresshero.com/pricing, US dollars) AddressHero sells three plans for Shopify stores, each with a 14-day free trial. Minimal costs $9.99 a month flat. Pay per Address costs from $0.01 per address, and the rate differs by region: on 17 November 2026 the Shopify listing gave $0.01 for the US and Canada, $0.02 for Germany, Austria and Switzerland, $0.04 for the UK and $0.03 elsewhere. Pay per Order costs $0.04 per order and is the plan the page recommends. Enterprise has no listed price and is for stores from 50,000 orders a month. The plans we read as Lite and Pro on 13 November are now called Minimal and Pay per Order. The terms say prices are net of applicable taxes, all charges are billed in USD, and recurring and usage-based charges are billed every 30 days. Minimal does not validate against address databases and does not correct automatically. Both usage-based plans do (feature table, read 25 December 2026). Per the vendor's docs, read 15 October 2026, the per-order plan adds post-checkout validation, automatic correction, customer prompts on the Thank You and Order Status pages, order tagging, on-hold workflows, customer emails and a Klaviyo integration. The per-order plan bills every validated order, whether the address was right or wrong; orders without a shipping address are not validated or billed. The docs say a self-configurable spending stop below the default limit does not exist today. We tested it on a development store, so we do not know the real cost for a store of your size.",
+  "notes": "(read 2026-12-25 on addresshero.com/pricing, US dollars) AddressHero sells three plans for Shopify stores, each with a 14-day free trial. Minimal costs $9.99 a month flat. Pay per Address costs from $0.01 per address, and the rate differs by region: on 17 November 2026 the Shopify listing gave $0.01 for the US and Canada, $0.02 for Germany, Austria and Switzerland, $0.04 for the UK and $0.03 elsewhere. Pay per Order costs $0.04 per order and is the plan the page recommends. Enterprise has no listed price and is for stores from 50,000 orders a month. The plans we read as Lite and Pro on 13 November are now called Minimal and Pay per Order. The terms say prices are net of applicable taxes, all charges are billed in USD, and recurring and usage-based charges are billed every 30 days. Minimal does not validate against address databases and does not correct automatically. Both usage-based plans do (feature table, read 25 December 2026). Per the vendor's docs, read 15 October 2026, the per-order plan adds post-checkout validation, automatic correction, customer prompts on the Thank You and Order Status pages, order tagging, on-hold workflows, customer emails and a Klaviyo integration. The per-order plan bills every validated order, whether the address was right or wrong; orders without a shipping address are not validated or billed. The pricing page puts the usage cap at $2,500 per billing period by default and says you can set it from $10 to $25,000; the docs still say a stop below the default does not exist (read 28 December 2026). Check the setting in the app before you rely on it. We tested it on a development store, so we do not know the real cost for a store of your size.",
   "verified_at": "2026-11-13",
   "source_url": "https://addresshero.com/pricing",
   "schema_offer": {
@@ -629,7 +629,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-28T02:18:05.427968Z",
+   "observed_at": "2026-12-29T02:18:04.359029Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -880,7 +880,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-28",
+    "observed_on": "2026-12-29",
     "evidence_url": null
    }
   }

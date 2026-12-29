@@ -595,7 +595,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-28T02:18:05.427968Z",
+   "observed_at": "2026-12-29T02:18:04.359029Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -740,7 +740,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-28",
+    "observed_on": "2026-12-29",
     "evidence_url": null
    }
   }
@@ -754,7 +754,7 @@
     "product_id": "salesmessage",
     "run_date": "2026-11-18",
     "session_type": "signup_attempt",
-    "what": "We opened the registration page of Salesmsg on 18 November 2026 and our AI assistant noted what it showed. Before an account opened, the page required a credit card and a US mobile number, although the button read Start my free trial with the line Try 14 days free, then just $61 per month above it. Nothing was filled in, so no account or trial started and we could not use the product. We never enter a card in a test.",
+    "what": "We opened the registration page of Salesmsg on 18 November 2026 and our AI assistant noted what it showed. Before an account opened, the page required a credit card and a US mobile number, although the button read Start my free trial with the line Try 14 days free, then just $61 per month above it. Nothing was filled in, so no account or trial started and we could not use the product. We did not enter a card.",
     "findings": [
      "The button on the registration page read Start my free trial, but the page required a credit card and a US mobile number before an account opened. The 14-day trial is free and nothing is charged until it ends, but a card and a US mobile number come first. Salesmsg told us on 25 November 2026 that this is intentional: it sends on US carrier networks, and the checks keep spam and fraud signups out.",
      "The line above the button said Try 14 days free, then just $61 per month. We did not record which plan the $61 belongs to and no checkout screen was reached. On the pricing ladder we read on 23 November 2026, $61 a month is the 1,000-credit Pro tier; the entry tier is $33 a month for 500 credits. So $61 is not the cheapest way in, and we cannot say which tier the sign-up page had preselected.",
@@ -832,6 +832,33 @@
      "export_evidence": null,
      "note": "A check of this export route with synthetic records, on the account and date stated. Re-importing the export was not tested. The exported file was not opened, so what it contains is unverified. Friction is described, not scored; this is not a verdict on the product."
     },
+    "in_catalog": true
+   },
+   {
+    "source": "session",
+    "product_name": "Salesmessage",
+    "product_id": "salesmessage",
+    "run_date": "2026-12-09",
+    "session_type": "partial_session",
+    "what": "On 9 December 2026 we spent about 12 minutes in a Salesmsg account that the vendor's partner team had set up for us and moved to our business address. It is not a self-registered account.",
+    "findings": [
+     "No card was asked for in this partner test account; the payment method was empty.",
+     "Settings, Compliance showed a banner that a business Tax ID is required for sending text messages. Until the number is verified, our account blocked sending on every channel.",
+     "Workflows offered five templates to start from and four marked Coming soon.",
+     "The broadcast form could be filled in with sender inbox, contacts, a schedule with optional quiet hours and an AI replies switch. We did not send it.",
+     "Contact import accepts CSV files only."
+    ],
+    "not_tested": [
+     "Sending a message or a broadcast",
+     "Connecting an integration",
+     "Whether a business without a US EIN is accepted",
+     "A paid plan and the final checkout price"
+    ],
+    "report": null,
+    "disclosure": null,
+    "evidence_status": null,
+    "result": "reported",
+    "note": "Findings as written up after the session; no pass/fail per task was scored.",
     "in_catalog": true
    }
   ]

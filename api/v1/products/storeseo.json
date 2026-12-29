@@ -68,16 +68,385 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free Forever",
+     "model": "free",
+     "evidence": "Free Forever covers 25 products"
+    },
+    {
+     "id": "lite",
+     "name": "Lite",
+     "model": "per_unit",
+     "monthly": 19.99,
+     "evidence": "Paid tiers are Lite $19.99, Essential $39.99 and Advanced $249.99 a month",
+     "annual_status": "unknown"
+    },
+    {
+     "id": "essential",
+     "name": "Essential",
+     "model": "per_unit",
+     "monthly": 39.99,
+     "evidence": "Paid tiers are Lite $19.99, Essential $39.99 and Advanced $249.99 a month",
+     "annual_status": "unknown"
+    },
+    {
+     "id": "advanced",
+     "name": "Advanced",
+     "model": "per_unit",
+     "monthly": 249.99,
+     "evidence": "Paid tiers are Lite $19.99, Essential $39.99 and Advanced $249.99 a month",
+     "annual_status": "unknown"
+    }
+   ],
+   "notes": [
+    "Charges are in USD through Shopify, monthly or yearly; the yearly amounts come from storeseo.com (read 26 December 2026). The first month is cheaper ($9.99 for Lite, $19.99 for Essential); this rule uses the regular monthly price. Plans are capped by product count (25, 100, 250, 10,000), not by staff.",
+    "Yearly billing from storeseo.com is in the notes (Lite $159.99, Essential $319.99, Advanced $1,999.99 a year) but is not computed here: the rule only carries the monthly price."
+   ],
+   "not_computable": [
+    "Growth: the notes give only a yearly price of $799.99 and no monthly price, so it is left out of the calculation.",
+    "The discounted first month is not included."
+   ],
+   "maat_bewijs": {
+    "url": "https://shopify.dev/docs/apps/launch/billing/manual-pricing/subscription-billing",
+    "citaat": "one active subscription for each merchant",
+    "gelezen": "2026-12-27",
+    "soort": "shopify"
+   },
+   "rules_verified_at": "2026-12-29"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "storeseo",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "advanced": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "advanced": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "advanced": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "advanced": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": "price_unknown_on_billing",
+       "essential": "price_unknown_on_billing",
+       "advanced": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Growth: the notes give only a yearly price of $799.99 and no monthly price, so it is left out of the calculation.",
+     "The discounted first month is not included."
+    ],
+    "measured": [
+     {
+      "claim": "Every plan starts with a 7-day free trial.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The plan step says every plan starts with a 7-day free trial, but the Subscribe path for Lite showed a first charge of $3,99 due 17 Nov on the Shopify screen with no trial; the link Try free for 7 days was not used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/storeseo-review.html#claim-vs-measured"
+      },
+      "plan": "Lite approval screen, not approved, development store",
+      "comparability": "Plan step line on a 7-day trial versus the Lite approval screen with a charge due the same day.",
+      "status": "contradicted",
+      "buying_consequence": "The trial may exist only on another path; on the path used a payment method was needed at once.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/storeseo-review.html"
+     },
+     {
+      "claim": "Growth $19.99",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "Growth is a card in the app, $19.99 for the first month and then $99.99 a month, although the dossier says the $99.99 Growth plan is sold only on the vendor's own site.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/storeseo-review.html#claim-vs-measured"
+      },
+      "plan": "Lite approval screen, not approved, development store",
+      "comparability": "Dossier remark on a vendor-site-only Growth plan versus the Growth card in the app.",
+      "status": "contradicted",
+      "buying_consequence": "A buyer can pick Growth inside the app, so the dossier line that it is vendor-site only is out of date.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/storeseo-review.html"
+     },
+     {
+      "claim": "19 of 20 Meta titles need work",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The scan of 20 products took 13 seconds and gave a score of 44, with 19 of 20 meta titles, 20 of 20 meta descriptions and 20 of 20 product descriptions marked as needing work and 0 of 18 images missing alt text; no fix was run.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/storeseo-review.html#claim-vs-measured"
+      },
+      "plan": "Lite approval screen, not approved, development store",
+      "comparability": "Dossier pain of weak meta tags versus one scan of 20 products on a development store; no fix was applied.",
+      "status": "confirmed",
+      "buying_consequence": "The app finds the missing or weak meta titles and descriptions of a store quickly; what a fix produces was not tried.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/storeseo-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "storeseo",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": 19.99,
+       "essential": 39.99,
+       "advanced": 249.99
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": 39.98,
+       "essential": 79.98,
+       "advanced": 499.98
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": 59.97,
+       "essential": 119.97,
+       "advanced": 749.97
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": 99.95,
+       "essential": 199.95,
+       "advanced": 1249.95
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free Forever",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "lite": 199.9,
+       "essential": 399.9,
+       "advanced": 2499.9
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Growth: the notes give only a yearly price of $799.99 and no monthly price, so it is left out of the calculation.",
+     "The discounted first month is not included."
+    ],
+    "measured": [
+     {
+      "claim": "Every plan starts with a 7-day free trial.",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The plan step says every plan starts with a 7-day free trial, but the Subscribe path for Lite showed a first charge of $3,99 due 17 Nov on the Shopify screen with no trial; the link Try free for 7 days was not used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/storeseo-review.html#claim-vs-measured"
+      },
+      "plan": "Lite approval screen, not approved, development store",
+      "comparability": "Plan step line on a 7-day trial versus the Lite approval screen with a charge due the same day.",
+      "status": "contradicted",
+      "buying_consequence": "The trial may exist only on another path; on the path used a payment method was needed at once.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/storeseo-review.html"
+     },
+     {
+      "claim": "Growth $19.99",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "Growth is a card in the app, $19.99 for the first month and then $99.99 a month, although the dossier says the $99.99 Growth plan is sold only on the vendor's own site.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/storeseo-review.html#claim-vs-measured"
+      },
+      "plan": "Lite approval screen, not approved, development store",
+      "comparability": "Dossier remark on a vendor-site-only Growth plan versus the Growth card in the app.",
+      "status": "contradicted",
+      "buying_consequence": "A buyer can pick Growth inside the app, so the dossier line that it is vendor-site only is out of date.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/storeseo-review.html"
+     },
+     {
+      "claim": "19 of 20 Meta titles need work",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The scan of 20 products took 13 seconds and gave a score of 44, with 19 of 20 meta titles, 20 of 20 meta descriptions and 20 of 20 product descriptions marked as needing work and 0 of 18 images missing alt text; no fix was run.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/storeseo-review.html#claim-vs-measured"
+      },
+      "plan": "Lite approval screen, not approved, development store",
+      "comparability": "Dossier pain of weak meta tags versus one scan of 20 products on a development store; no fix was applied.",
+      "status": "confirmed",
+      "buying_consequence": "The app finds the missing or weak meta titles and descriptions of a store quickly; what a fix produces was not tried.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/storeseo-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -539,9 +908,15 @@
    "status": "open"
   },
   {
-   "question_id": "storeseo:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "storeseo:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Growth: the notes give only a yearly price of $799.99 and no monthly price, so it is left out of the calculation. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "storeseo:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: The discounted first month is not included. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

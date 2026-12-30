@@ -23,7 +23,7 @@
   "schema_offer": {
    "price": 19.0,
    "currency": "USD",
-   "description": "Basic, per month for 10,000 storefront clicks and 50 videos, billed through Shopify every 30 days with a 14-day free trial. Read on the vendor's own pricing page on 2026-11-11.",
+   "description": "Basic, per month for 10,000 storefront clicks and 50 videos, billed through Shopify every 30 days with a 14-day free trial. Read on the vendor's own pricing page on 2026-12-27.",
    "page": "https://marketingandsalessoftware.com/vyreel-review.html"
   },
   "source_quotes": null,
@@ -86,16 +86,418 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "evidence": "Free: 500 storefront clicks a month and up to 5 video uploads"
+    },
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "per_unit",
+     "monthly": 19,
+     "evidence": "Basic is $19 a month, or $182 a year",
+     "annual_year": 182
+    },
+    {
+     "id": "growth",
+     "name": "Growth",
+     "model": "per_unit",
+     "monthly": 49,
+     "evidence": "Growth is $49 a month, or $470 a year",
+     "annual_year": 470
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "per_unit",
+     "monthly": 79,
+     "evidence": "Pro is $79 a month, or $758 a year",
+     "annual_year": 758
+    },
+    {
+     "id": "scale",
+     "name": "Scale (vy-reel.com only)",
+     "model": "per_unit",
+     "monthly": 129,
+     "evidence": "Scale at $129 a month for 150,000 clicks, 500 videos",
+     "annual_status": "unknown"
+    },
+    {
+     "id": "enterprise",
+     "name": "Enterprise (vy-reel.com only)",
+     "model": "per_unit",
+     "monthly": 199,
+     "evidence": "Enterprise at $199 a month for unlimited clicks and videos with dedicated support",
+     "annual_status": "unknown"
+    }
+   ],
+   "notes": [
+    "Plans differ by storefront clicks and videos a month, not by staff. The Shopify listing shows Free, Basic, Growth and Pro; Scale and Enterprise appear only on vy-reel.com.",
+    "The listing quotes annual billing as a yearly figure; the vendor's billing note says it is charged monthly at the discounted rate."
+   ],
+   "not_computable": [
+    "The rule does not check your click or video volume. Pick the plan whose allowance covers it."
+   ],
+   "maat_bewijs": {
+    "url": "https://shopify.dev/docs/apps/launch/billing/manual-pricing/subscription-billing",
+    "citaat": "one active subscription for each merchant",
+    "gelezen": "2026-12-27",
+    "soort": "shopify"
+   },
+   "rules_verified_at": "2026-12-30"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "vyreel",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 15.17,
+       "growth": 39.17,
+       "pro": 63.17,
+       "scale": "price_unknown_on_billing",
+       "enterprise": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 30.33,
+       "growth": 78.33,
+       "pro": 126.33,
+       "scale": "price_unknown_on_billing",
+       "enterprise": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 45.5,
+       "growth": 117.5,
+       "pro": 189.5,
+       "scale": "price_unknown_on_billing",
+       "enterprise": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 75.83,
+       "growth": 195.83,
+       "pro": 315.83,
+       "scale": "price_unknown_on_billing",
+       "enterprise": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 151.67,
+       "growth": 391.67,
+       "pro": 631.67,
+       "scale": "price_unknown_on_billing",
+       "enterprise": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "The rule does not check your click or video volume. Pick the plan whose allowance covers it."
+    ],
+    "measured": [
+     {
+      "claim": "Scale $129 /mo: 150,000 clicks, 500 videos",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Billing page shows six plans: the four on the App Store listing plus Scale at $129 a month (150,000 clicks, 500 videos) and Enterprise at $199 a month (unlimited clicks and videos). The listing shows four plans.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vyreel-review.html#claim-vs-measured"
+      },
+      "plan": "Basic approval screen, not approved, development store",
+      "comparability": "The four plans of the listing and the dossier against the six plan cards in the app.",
+      "status": "contradicted",
+      "buying_consequence": "The top two plans, $129 and $199 a month, are not on the listing, so a large store should read the Billing page and not only the listing.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/vyreel-review.html"
+     },
+     {
+      "claim": "Free trial: Free, 500 storefront clicks / month, 5 videos total",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Billing page showed CURRENT PLAN Free trial with VIDEOS 0 / 5 and STOREFRONT CLICKS 0 / 500, and the Upload page said 0 of 5 videos on the Free trial plan; the Free trial card says 500 storefront clicks a month and 5 videos total. Nothing was uploaded, so the limits were not used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vyreel-review.html#claim-vs-measured"
+      },
+      "plan": "Basic approval screen, not approved, development store",
+      "comparability": "The Free trial limits of the dossier against the Billing page and the Upload page; the limits were not used up.",
+      "status": "confirmed",
+      "buying_consequence": "The Free trial is small, 5 videos in total and 500 clicks a month, and it is only enough to try the app.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vyreel-review.html"
+     },
+     {
+      "claim": "Basic $19 /mo: 10,000 storefront clicks / month, 50 videos total",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Basic card shows $19 a month with 10,000 storefront clicks a month and 50 videos total, and the Shopify approval screen said VyReel Basic (monthly), $19,00 USD every 30 days. The Annual switch says save 20%; the annual prices were not opened.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vyreel-review.html#claim-vs-measured"
+      },
+      "plan": "Basic approval screen, not approved, development store",
+      "comparability": "Dossier monthly price of Basic against the plan card; the annual price was not read.",
+      "status": "confirmed",
+      "buying_consequence": "Basic costs $19 a month with room for 50 videos and 10,000 clicks.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vyreel-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "vyreel",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 19.0,
+       "growth": 49.0,
+       "pro": 79.0,
+       "scale": 129.0,
+       "enterprise": 199.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 38.0,
+       "growth": 98.0,
+       "pro": 158.0,
+       "scale": 258.0,
+       "enterprise": 398.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 57.0,
+       "growth": 147.0,
+       "pro": 237.0,
+       "scale": 387.0,
+       "enterprise": 597.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 95.0,
+       "growth": 245.0,
+       "pro": 395.0,
+       "scale": 645.0,
+       "enterprise": 995.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "basic": 190.0,
+       "growth": 490.0,
+       "pro": 790.0,
+       "scale": 1290.0,
+       "enterprise": 1990.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "The rule does not check your click or video volume. Pick the plan whose allowance covers it."
+    ],
+    "measured": [
+     {
+      "claim": "Scale $129 /mo: 150,000 clicks, 500 videos",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Billing page shows six plans: the four on the App Store listing plus Scale at $129 a month (150,000 clicks, 500 videos) and Enterprise at $199 a month (unlimited clicks and videos). The listing shows four plans.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vyreel-review.html#claim-vs-measured"
+      },
+      "plan": "Basic approval screen, not approved, development store",
+      "comparability": "The four plans of the listing and the dossier against the six plan cards in the app.",
+      "status": "contradicted",
+      "buying_consequence": "The top two plans, $129 and $199 a month, are not on the listing, so a large store should read the Billing page and not only the listing.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/vyreel-review.html"
+     },
+     {
+      "claim": "Free trial: Free, 500 storefront clicks / month, 5 videos total",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Billing page showed CURRENT PLAN Free trial with VIDEOS 0 / 5 and STOREFRONT CLICKS 0 / 500, and the Upload page said 0 of 5 videos on the Free trial plan; the Free trial card says 500 storefront clicks a month and 5 videos total. Nothing was uploaded, so the limits were not used.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vyreel-review.html#claim-vs-measured"
+      },
+      "plan": "Basic approval screen, not approved, development store",
+      "comparability": "The Free trial limits of the dossier against the Billing page and the Upload page; the limits were not used up.",
+      "status": "confirmed",
+      "buying_consequence": "The Free trial is small, 5 videos in total and 500 clicks a month, and it is only enough to try the app.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vyreel-review.html"
+     },
+     {
+      "claim": "Basic $19 /mo: 10,000 storefront clicks / month, 50 videos total",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-17",
+      "observed": "The Basic card shows $19 a month with 10,000 storefront clicks a month and 50 videos total, and the Shopify approval screen said VyReel Basic (monthly), $19,00 USD every 30 days. The Annual switch says save 20%; the annual prices were not opened.",
+      "observed_on": "2026-11-17",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/vyreel-review.html#claim-vs-measured"
+      },
+      "plan": "Basic approval screen, not approved, development store",
+      "comparability": "Dossier monthly price of Basic against the plan card; the annual price was not read.",
+      "status": "confirmed",
+      "buying_consequence": "Basic costs $19 a month with room for 50 videos and 10,000 clicks.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://marketingandsalessoftware.com/vyreel-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-17; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -112,7 +514,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-29T02:18:04.359029Z",
+   "observed_at": "2026-12-30T02:18:04.283560Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -311,7 +713,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-29",
+    "observed_on": "2026-12-30",
     "evidence_url": null
    }
   }
@@ -484,9 +886,9 @@
    "status": "open"
   },
   {
-   "question_id": "vyreel:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "vyreel:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: The rule does not check your click or video volume. Pick the plan whose allowance covers it. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

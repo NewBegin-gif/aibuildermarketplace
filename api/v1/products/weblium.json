@@ -23,7 +23,7 @@
   "schema_offer": {
    "price": 11.0,
    "currency": "USD",
-   "description": "Starter, per month billed yearly ($132 a year), one website; $16 billed monthly; Business $17.50 yearly or $25 monthly; Free plan with 3 pages. Read on the vendor's own pricing page on 2026-10-25.",
+   "description": "Starter, per month billed yearly ($132 a year), one website; $16 billed monthly; Business $17.50 yearly or $25 monthly; Free plan with 3 pages. Read on the vendor's own pricing page on 2026-12-28.",
    "page": "https://aibuildermarketplace.com/b2b/weblium-review/"
   },
   "source_quotes": [
@@ -87,16 +87,348 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "website",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "a Free website now stays live for up to 60 days"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "per_unit",
+     "monthly": 16,
+     "evidence": "Starter is $11 a month billed annually ($132 a year) or $16 billed monthly",
+     "annual_year": 132,
+     "annual_month": 11
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "per_unit",
+     "monthly": 25,
+     "evidence": "is $17.50 a month annually ($210 a year) or $25 monthly",
+     "annual_year": 210,
+     "annual_month": 17.5
+    }
+   ],
+   "notes": [
+    "Each subscription covers one website. A Free site stays online for up to 60 days, so it is a trial site and not a lasting free plan."
+   ],
+   "not_computable": [
+    "Bundles for 5, 10 or 15 sites save 25-40%; the notes give no exact bundle prices, so several sites are priced at the list rate.",
+    "Weblium Studio (from $300) and white label (from $48 a month) are separate offers."
+   ],
+   "maat_bewijs": {
+    "url": "https://weblium.com/pricing",
+    "citaat": "Each subscription covers one website",
+    "gelezen": "2026-12-30"
+   },
+   "rules_verified_at": "2026-12-30"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "weblium",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "website",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 11.0,
+       "business": 17.5
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 22.0,
+      "billed": {
+       "amount": 264.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 22.0,
+       "business": 35.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 33.0,
+      "billed": {
+       "amount": 396.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 33.0,
+       "business": 52.5
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 55.0,
+      "billed": {
+       "amount": 660.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 55.0,
+       "business": 87.5
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 110.0,
+      "billed": {
+       "amount": 1320.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 110.0,
+       "business": 175.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Bundles for 5, 10 or 15 sites save 25-40%; the notes give no exact bundle prices, so several sites are priced at the list rate.",
+     "Weblium Studio (from $300) and white label (from $48 a month) are separate offers."
+    ],
+    "measured": [
+     {
+      "claim": "14-day free trial.",
+      "claim_source": "https://weblium.com/pricing",
+      "claim_read_on": "2026-10-29",
+      "observed": "The app labels the offer as a fourteen-day Business trial; an actual expiry date was not displayed. The separate Free offer lasts sixty days.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/weblium-review/#claim-vs-measured"
+      },
+      "plan": "Business trial",
+      "comparability": "Compared on the Business trial of one unpublished shop, as shown on the subscription page.",
+      "status": "confirmed",
+      "buying_consequence": "Free access shown in this plan list is time limited.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://aibuildermarketplace.com/b2b/weblium-review/"
+     },
+     {
+      "claim": "14-day free trial.",
+      "claim_source": "https://weblium.com/pricing",
+      "claim_read_on": "2026-10-29",
+      "observed": "No checkout opened. The plan overview or free editing route does not establish a tax-inclusive payable total.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/weblium-review/#claim-vs-measured"
+      },
+      "plan": "Business trial",
+      "comparability": "Same trial; Starter and Business prices were read in the plan switcher, monthly and yearly, without a checkout.",
+      "status": "not_testable",
+      "buying_consequence": "Final currency, tax, term, seats, fees and payment total remain unverified.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://aibuildermarketplace.com/b2b/weblium-review/"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "weblium",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "website",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 16.0,
+       "business": 25.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 32.0,
+      "billed": {
+       "amount": 32.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 32.0,
+       "business": 50.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 48.0,
+      "billed": {
+       "amount": 48.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 48.0,
+       "business": 75.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 80.0,
+      "billed": {
+       "amount": 80.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 80.0,
+       "business": 125.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 160.0,
+      "billed": {
+       "amount": 160.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 160.0,
+       "business": 250.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Bundles for 5, 10 or 15 sites save 25-40%; the notes give no exact bundle prices, so several sites are priced at the list rate.",
+     "Weblium Studio (from $300) and white label (from $48 a month) are separate offers."
+    ],
+    "measured": [
+     {
+      "claim": "14-day free trial.",
+      "claim_source": "https://weblium.com/pricing",
+      "claim_read_on": "2026-10-29",
+      "observed": "The app labels the offer as a fourteen-day Business trial; an actual expiry date was not displayed. The separate Free offer lasts sixty days.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/weblium-review/#claim-vs-measured"
+      },
+      "plan": "Business trial",
+      "comparability": "Compared on the Business trial of one unpublished shop, as shown on the subscription page.",
+      "status": "confirmed",
+      "buying_consequence": "Free access shown in this plan list is time limited.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Confirmed",
+      "review_url": "https://aibuildermarketplace.com/b2b/weblium-review/"
+     },
+     {
+      "claim": "14-day free trial.",
+      "claim_source": "https://weblium.com/pricing",
+      "claim_read_on": "2026-10-29",
+      "observed": "No checkout opened. The plan overview or free editing route does not establish a tax-inclusive payable total.",
+      "observed_on": "2026-10-30",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/weblium-review/#claim-vs-measured"
+      },
+      "plan": "Business trial",
+      "comparability": "Same trial; Starter and Business prices were read in the plan switcher, monthly and yearly, without a checkout.",
+      "status": "not_testable",
+      "buying_consequence": "Final currency, tax, term, seats, fees and payment total remain unverified.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not testable",
+      "review_url": "https://aibuildermarketplace.com/b2b/weblium-review/"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Data export tested on 2026-10-30; contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -126,7 +458,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2026-12-29T02:18:04.359029Z",
+   "observed_at": "2026-12-30T02:18:04.283560Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -279,7 +611,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2026-12-29",
+    "observed_on": "2026-12-30",
     "evidence_url": null
    }
   }
@@ -422,9 +754,15 @@
    "status": "open"
   },
   {
-   "question_id": "weblium:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "weblium:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Bundles for 5, 10 or 15 sites save 25-40%; the notes give no exact bundle prices, so several sites are priced at the list rate. Can you publish the price or the rule?",
+   "status": "open"
+  },
+  {
+   "question_id": "weblium:pricing_gap_2",
+   "key": "pricing_gap_2",
+   "question": "Our price check could not put a number on this part of the cost: Weblium Studio (from $300) and white label (from $48 a month) are separate offers. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

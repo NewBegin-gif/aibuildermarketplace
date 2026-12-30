@@ -400,7 +400,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## Backlog (backlog.com)
 - **Verified pricing:** (read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent: Starter $30, Standard $84 and Premium $146 a month, read 27 December 202…
-- **Honest take:** Project management tool with tasks, a board, Git and Subversion hosting and a Gantt chart on paid plans; free for up to 10 users and 1 project, paid plans priced per plan from $35 a month.
+- **Honest take:** Project management tool with tasks, a board, Git and Subversion hosting and a Gantt chart from the Standard plan up; free for up to 10 users and 1 project, paid plans priced per plan from $35 a month.
 - **Best for:** Small teams and developer-heavy teams that want tasks, a board and Git or Subversion in one tool, with a free plan to try first
 - **Flags:** Usage-metered, Free tier
 - **Full review:** https://officesoftwaremarketplace.com/backlog-review.html

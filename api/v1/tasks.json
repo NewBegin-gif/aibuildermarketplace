@@ -3263,6 +3263,64 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Platmart Color Swatches",
+   "product_id": "platmart-color-swatches",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Platmart Color Swatches in a Shopify development store on 14 December 2026, turned on buttons for product options, checked one product page and removed the app the same day. We used the free plan for development stores and paid nothing. We tested sizes, not colors.",
+   "findings": [
+    "Install: no plan choice and no card. The Developers plan, free for development stores only, was set automatically.",
+    "Setup: we switched the app on in the theme editor and set variant swatches to Enabled.",
+    "Result: our test shirt showed S, M and L as buttons about one minute after saving. Clicking M changed the label to Size: M and the variant in the page address.",
+    "Reach: the switch covered every product in the store at once. All six options in our store were set to the Pill / Button style. That included Color, which was also set to text buttons and not to color swatches.",
+    "Uninstall: the product page held no code from the app afterwards."
+   ],
+   "not_tested": [
+    "color swatches and their styling",
+    "product groups, which link separate products",
+    "swatches on collection pages",
+    "the paid plans"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
+   "product_name": "Live Product Options",
+   "product_id": "live-product-options",
+   "run_date": "22 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Live Product Options by Cloudlift in a Shopify development store on 22 December 2026. We had its AI agent build an engraving menu with two surcharges and a name field, and compared the prices with amounts we had worked out first. We removed the app the same day and paid nothing.",
+   "findings": [
+    "Setup by AI: from a three sentence prompt the agent built the menu, the condition and the text on the photo in just under four minutes.",
+    "Prices: $699.95 without engraving, $714.95 with standard and $727.45 with gold. All three were right on the page and in the cart. At checkout we checked gold, which was right too.",
+    "Surcharge shown twice: shoppers saw Gold engraving (+$27.50) (+ $27.50). The agent wrote the price in the label and the app added it again.",
+    "Required field: an empty name blocked Add to cart, and the field was hidden without engraving.",
+    "Language: with the app set to English, the panel of the AI agent still spoke Dutch.",
+    "Live preview: not visible with the default setting on our test theme. It worked after we told the app by hand where the product photo is.",
+    "Cart: it shows technical names such as name_to_engrave instead of the label.",
+    "Uninstall: a reason is required. The options were gone right after, and one invisible comment stayed in the page code."
+   ],
+   "not_tested": [
+    "a placed order and how the options appear on it",
+    "file upload",
+    "the paid extensions for formulas, export, bundles and AI images",
+    "paid plans and billing",
+    "a standard store theme and a phone"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Staff Time Tracker",
    "product_id": "staff-time-tracker",
    "run_date": "28 December 2026",

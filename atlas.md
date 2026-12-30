@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 759 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-30.
+All 761 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-30.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -1869,7 +1869,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/goflow-review.html
 
 ## Gorgias (gorgias.com)
-- **Verified pricing:** (read 2026-11-17 on gorgias.com/pricing and on the App Store listing apps.shopify.com/helpdesk, and in our session session on 17 November 2026; first read 2026-09-08; gorgias.com/pricing re…
+- **Verified pricing:** (read 2026-11-17 on gorgias.com/pricing and on the App Store listing apps.shopify.com/helpdesk, and in our own session on 17 November 2026; first read 2026-09-08; gorgias.com/pricing re-rea…
 - **Honest take:** Never priced per agent is a real advantage, but it starts one tier up: the comparison table caps Starter at 3 user seats, and only Basic and above open the inbox to 500.
 - **Best for:** ecommerce support teams with seasonal or spiky volume, where per-agent pricing punishes you for having enough people on a busy week
 - **Flags:** Usage-metered, Add-ons extra
@@ -2509,6 +2509,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/linkshortener-io-review.html
 
+## Live Product Options (cloudlift.app)
+- **Verified pricing:** (read 2026-12-28 on apps.shopify.com/live-product-options, US dollars, billed through Shopify every 30 days) Build: free while you build your store, all features.
+- **Honest take:** Shoppers saw our surcharge twice in the menu, and the live preview stayed hidden until we changed a technical setting.
+- **Best for:** Shopify stores that sell engraved or personalized products and want the text on the product photo
+- **Flags:** Free tier
+- **Full review:** https://marketingandsalessoftware.com/live-product-options-review.html
+
 ## LiveChat (livechat.com)
 - **Verified pricing:** (read 2026-11-29 on livechat.com/pricing, USD, per user) Essential: $19 a month billed yearly, or $25 billed monthly; 10 AI resolutions, 10,000 API calls.
 - **Honest take:** Live chat with an AI agent and human handover (now Text by LiveChat); 14 day trial with no card, from $19 per user a month billed yearly.
@@ -2631,7 +2638,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** We did not see the offer block on a product page, because we did not switch the app on in the theme.
 - **Best for:** Shopify stores with up to 250 orders a month that want quantity discounts which work in the cart and at checkout
 - **Flags:** Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/mbc-bundles-review/
+- **Full review:** https://marketingandsalessoftware.com/mbc-bundles-review.html
 
 ## Meeri (meeritech.com)
 - **Verified pricing:** (read 2026-08-23 on apps.shopify.com/meeripush-push-notifications, listed as “Meeri Abandoned Cart Recovery”, and on meeritech.com; both re-read 2026-09-19 with no amount changed; the listi…
@@ -3255,6 +3262,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** Shopify app for bulk price edits and sales with rollback; free plan, paid from $14.99 a month.
 - **Best for:** Shopify stores that change prices or run sales across many variants and want a quick rollback if a change goes wrong
 - **Full review:** https://marketingandsalessoftware.com/platmart-bulk-price-editor-review.html
+
+## Platmart Color Swatches (platmart.io)
+- **Verified pricing:** (read 2026-12-28 on apps.shopify.com/fast-product-colors, US dollars, billed through Shopify every 30 days) Developers: free, only for development stores.
+- **Honest take:** The app is called Color Swatches, and we only tested buttons for sizes.
+- **Best for:** Shopify stores that want the same buttons for sizes and colors on every product
+- **Full review:** https://marketingandsalessoftware.com/platmart-color-swatches-review.html
 
 ## Playout (playout.video)
 - **Verified pricing:** (read 2026-12-02 on playout.video/pricing, both billing views, USD per stream) Free: $0, one stream with the Playout watermark, 2 hours per session, no card.

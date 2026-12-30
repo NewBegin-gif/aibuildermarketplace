@@ -506,7 +506,11 @@
   "tested_on": "2026-12-29",
   "tested_by": "Our team; actor, account and scope are documented in the review.",
   "review_url": "https://marketingandsalessoftware.com/signitic-review.html",
-  "method": [],
+  "method": [
+   "Our AI assistant ran the test in our own account on 29 December 2026 and saved dated screenshots.",
+   "We copied the signature HTML by hand, without connecting Google or Microsoft.",
+   "We opened the banner link twice and read the campaign counter."
+  ],
   "claims": [],
   "exit_test": null,
   "facts": {
@@ -548,7 +552,39 @@
    }
   }
  },
- "task_evidence": null,
+ "task_evidence": {
+  "structured_checks": [],
+  "sessions": [
+   {
+    "source": "session",
+    "product_name": "Signitic",
+    "product_id": "signitic",
+    "run_date": "2026-12-29",
+    "session_type": "hands_on",
+    "what": "We built one signature with our logo and a clickable banner in the 14 day trial, copied its HTML and checked the click counter.",
+    "findings": [
+     "The 14 day trial asked for no card. The signature with banner was ready about 5 minutes after the first setup screen.",
+     "The logo was filled in from our website address, but it used our share image, so we uploaded the right one.",
+     "The HTML we copied first had no banner although the campaign was running. You have to select the campaign in the preview.",
+     "Two visits to the banner link counted as 2 campaign clicks within a minute.",
+     "With the phone fields empty a loose dash stayed in the signature, and a 600 pixel banner was cut off in the phone preview."
+    ],
+    "not_tested": [
+     "the automatic rollout through Google Workspace or Microsoft 365",
+     "how the signature looks in Outlook, Gmail or Apple Mail, because we sent no email",
+     "the free plan after the trial, with its Signitic badge",
+     "A/B tests, CRM targeting and vCards",
+     "paying and cancelling"
+    ],
+    "report": null,
+    "disclosure": null,
+    "evidence_status": null,
+    "result": "reported",
+    "note": "Findings as written up after the session; no pass/fail per task was scored.",
+    "in_catalog": true
+   }
+  ]
+ },
  "open_questions": [
   {
    "question_id": "signitic:signitic-q1",

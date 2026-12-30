@@ -1376,7 +1376,6 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (re-checked 22 December 2026: the Shopify App Store listing says the app is not currently available, so neither plan can be started there; the vendor's own site still showed $29 a month for…
 - **Honest take:** Start with what changed. On 22 December 2026 apps.shopify.com/ecomxray read “This app is not currently available on the Shopify App Store.
 - **Best for:** nobody for now: we do not recommend EcomXray while its Shopify App Store listing is unavailable (checked 22 December 2026)
-- **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/ecomxray-review.html
 
 ## Ecto - Persistent Cart Sync (ecto-cart.com)

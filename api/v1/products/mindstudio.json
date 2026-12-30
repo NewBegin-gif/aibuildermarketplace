@@ -73,16 +73,383 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "stale",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "individual",
+     "name": "Individual",
+     "model": "flat",
+     "monthly": 20,
+     "annual_month": 16,
+     "max_units": 1,
+     "evidence": "Individual at $20 a month plus usage, or $16 a month plus usage billed yearly (a stated 20% saving), with unlimited agents and unlimited runs"
+    },
+    {
+     "id": "business",
+     "name": "Business",
+     "model": "quote",
+     "evidence": "Business on a custom quote with team workspaces, SSO, audit logs, self-hosting and custom domains"
+    }
+   ],
+   "notes": [
+    "Single-user subscription floor for the agent builder ('legacy MindStudio'); team collaboration is on Business. The Free plan was no longer listed on 29 November 2026.",
+    "Remy, the app builder now shown first on the same page ($99 a month, or $79 a month billed once a year, for up to 5 builders), is a separate product and not modelled here.",
+    "Re-read 30 December 2026 on mindstudio.ai/pricing: the plan prices in this rule are unchanged."
+   ],
+   "not_computable": [
+    {
+     "text": "Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit.",
+     "affects_cost": true
+    }
+   ],
+   "rules_verified_at": "2026-12-30"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "mindstudio",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "individual",
+      "cheapest_plan_name": "Individual",
+      "total_month": 16.0,
+      "billed": {
+       "amount": 192.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": 16.0,
+       "business": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "individual",
+      "to_plan": null,
+      "from_plan_name": "Individual",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit."
+    ],
+    "measured": [
+     {
+      "claim": "\"1,000 runs / month\"",
+      "claim_source": "https://www.mindstudio.ai/pricing",
+      "claim_read_on": "2026-10-23",
+      "observed": "The Free plan page in the app shows '1,000 runs / month', but the workspace credit balance starts at $0.00 and our first run of our own agent failed with 'You are out of usage credits' (insufficient_credits/balance).",
+      "observed_on": "2026-10-23",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/mindstudio-review.html#claim-vs-measured"
+      },
+      "plan": "Free, Service Router, no top-up",
+      "comparability": "The claim counts runs; we measured whether a run can start without paying for model usage. Different quantity.",
+      "status": "not_comparable",
+      "buying_consequence": "On Free you still need to top up credit (or bring your own API keys, not tested) before an agent that calls a model can run.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://officesoftwaremarketplace.com/mindstudio-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "mindstudio",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "individual",
+      "cheapest_plan_name": "Individual",
+      "total_month": 20.0,
+      "billed": {
+       "amount": 20.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "individual": 20.0,
+       "business": "quote"
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "individual": "not_eligible",
+       "business": "quote"
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "individual",
+      "to_plan": null,
+      "from_plan_name": "Individual",
+      "to_plan_name": null
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit."
+    ],
+    "measured": [
+     {
+      "claim": "\"1,000 runs / month\"",
+      "claim_source": "https://www.mindstudio.ai/pricing",
+      "claim_read_on": "2026-10-23",
+      "observed": "The Free plan page in the app shows '1,000 runs / month', but the workspace credit balance starts at $0.00 and our first run of our own agent failed with 'You are out of usage credits' (insufficient_credits/balance).",
+      "observed_on": "2026-10-23",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://officesoftwaremarketplace.com/mindstudio-review.html#claim-vs-measured"
+      },
+      "plan": "Free, Service Router, no top-up",
+      "comparability": "The claim counts runs; we measured whether a run can start without paying for model usage. Different quantity.",
+      "status": "not_comparable",
+      "buying_consequence": "On Free you still need to top up credit (or bring your own API keys, not tested) before an agent that calls a model can run.",
+      "buyer_direction": null,
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://officesoftwaremarketplace.com/mindstudio-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -330,9 +697,9 @@
    "status": "open"
   },
   {
-   "question_id": "mindstudio:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "mindstudio:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Every subscription is plus usage; model calls are billed at cost on top and have no single price per unit. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

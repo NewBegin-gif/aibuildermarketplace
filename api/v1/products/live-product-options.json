@@ -58,16 +58,420 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "order a month",
+   "axis": "orders_per_month",
+   "plans": [
+    {
+     "id": "startup",
+     "name": "Startup",
+     "model": "flat",
+     "max_units": 100,
+     "monthly": 9,
+     "annual_status": "unknown",
+     "evidence": "Startup: $9 a month, 100 orders"
+    },
+    {
+     "id": "basic",
+     "name": "Basic",
+     "model": "flat",
+     "max_units": 200,
+     "monthly": 19,
+     "annual_status": "unknown",
+     "evidence": "Basic: $19, 200 orders"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "max_units": 300,
+     "monthly": 29,
+     "annual_status": "unknown",
+     "evidence": "Pro: $29, 300 orders"
+    },
+    {
+     "id": "unlimited",
+     "name": "Unlimited (shown inside the app)",
+     "model": "flat",
+     "monthly": 49,
+     "annual_status": "unknown",
+     "evidence": "On 22 December 2026 the app also showed Unlimited at $49"
+    }
+   ],
+   "notes": [
+    "Billed in US dollars through Shopify every 30 days. All paid plans have the same options, so the order count picks the plan.",
+    "The free Build plan is only for building your store, so it is not counted here."
+   ],
+   "not_computable": [
+    "Extensions for formulas, export, bundles and AI are $9 a month each and are not included."
+   ],
+   "rules_verified_at": "2026-12-31"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "live-product-options",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "order a month",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "price_unknown_on_billing",
+       "basic": "price_unknown_on_billing",
+       "pro": "price_unknown_on_billing",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "price_unknown_on_billing",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": null,
+      "cheapest_plan_name": null,
+      "total_month": null,
+      "billed": null,
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": "price_unknown_on_billing"
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": [
+     "Extensions for formulas, export, bundles and AI are $9 a month each and are not included."
+    ]
+   },
+   "monthly": {
+    "product_id": "live-product-options",
+    "currency": "USD",
+    "axis": "orders_per_month",
+    "unit": "order a month",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 0,
+      "cheapest_plan": "startup",
+      "cheapest_plan_name": "Startup",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": 9.0,
+       "basic": 19.0,
+       "pro": 29.0,
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "startup",
+      "cheapest_plan_name": "Startup",
+      "total_month": 9.0,
+      "billed": {
+       "amount": 9.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": 9.0,
+       "basic": 19.0,
+       "pro": 29.0,
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 300,
+      "cheapest_plan": "pro",
+      "cheapest_plan_name": "Pro",
+      "total_month": 29.0,
+      "billed": {
+       "amount": 29.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": 29.0,
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 700,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited (shown inside the app)",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited (shown inside the app)",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 2000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited (shown inside the app)",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited (shown inside the app)",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited (shown inside the app)",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 20000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited (shown inside the app)",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": 49.0
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited (shown inside the app)",
+      "total_month": 49.0,
+      "billed": {
+       "amount": 49.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "startup": "not_eligible",
+       "basic": "not_eligible",
+       "pro": "not_eligible",
+       "unlimited": 49.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 50,
+      "to_units": 300,
+      "from_plan": "startup",
+      "to_plan": "pro",
+      "from_plan_name": "Startup",
+      "to_plan_name": "Pro"
+     },
+     {
+      "from_units": 300,
+      "to_units": 700,
+      "from_plan": "pro",
+      "to_plan": "unlimited",
+      "from_plan_name": "Pro",
+      "to_plan_name": "Unlimited (shown inside the app)"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extensions for formulas, export, bundles and AI are $9 a month each and are not included."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -232,9 +636,9 @@
    "status": "open"
   },
   {
-   "question_id": "live-product-options:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "live-product-options:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Extensions for formulas, export, bundles and AI are $9 a month each and are not included. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

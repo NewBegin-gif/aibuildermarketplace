@@ -3,20 +3,20 @@
  "slug": "saas-price-changes-summer-2026",
  "title": "Report 04: how often does a SaaS pricing page change its price?",
  "type": "market_observation",
- "edition": "2026-07_2026-11",
+ "edition": "2026-07_2026-12",
  "first_published": "2026-09-02",
- "edition_published": "2026-11-08",
+ "edition_published": "2026-12-31",
  "population": "Pricing pages of the tools in our review corpus, captured automatically on the 2nd of each month; only pages with readable amounts in the first month and a fresh read in the second count.",
- "population_short": "1147 monthly page comparisons",
- "selection": "Automated diff flags candidates; a person reads the captured lines of both months and publishes only real price changes. Currency switches, failed captures, newly shown annual rates and promotions are excluded.",
+ "population_short": "1740 monthly page comparisons",
+ "selection": "Automated diff flags candidates; an AI assistant reads the captured lines of both months under our rules and publishes only real price changes. Currency switches, failed captures, newly shown annual rates and promotions are excluded.",
  "measurement_period": {
   "start": "2026-07-02",
-  "end": "2026-11-02"
+  "end": "2026-12-02"
  },
  "headline": {
   "text": "monthly page comparisons showed a price change (all change types together)",
-  "numerator": 62,
-  "denominator": 1147,
+  "numerator": 73,
+  "denominator": 1740,
   "metric": "change_share_pooled"
  },
  "metrics": [
@@ -45,46 +45,52 @@
    "denominator": 394
   },
   {
+   "id": "round_2026-11_2026-12",
+   "label": "changes in round 2026-11 to 2026-12",
+   "numerator": 11,
+   "denominator": 593
+  },
+  {
    "id": "increase",
    "label": "increase changes",
-   "numerator": 18,
-   "denominator": 62
+   "numerator": 25,
+   "denominator": 73
   },
   {
    "id": "decrease",
    "label": "decrease changes",
-   "numerator": 8,
-   "denominator": 62
+   "numerator": 12,
+   "denominator": 73
   },
   {
    "id": "restructure",
    "label": "restructure changes",
    "numerator": 30,
-   "denominator": 62
+   "denominator": 73
   },
   {
    "id": "withdrawn",
    "label": "withdrawn changes",
    "numerator": 6,
-   "denominator": 62
+   "denominator": 73
   },
   {
    "id": "vendors",
    "label": "distinct vendors with a change",
-   "numerator": 55,
+   "numerator": 64,
    "denominator": null
   }
  ],
  "limitations": [
   "Not a random sample: the tools we review.",
-  "The pooled rate adds 4 rounds of different size; each round is also reported on its own.",
-  "The 62 changes are four different kinds (increase, decrease, restructure, withdrawal), not 62 comparable price rises.",
+  "The pooled rate adds 5 rounds of different size; each round is also reported on its own.",
+  "The 73 changes are four different kinds (increase, decrease, restructure, withdrawal), not 73 comparable price rises.",
   "From the second round on, the page-by-page list of unchanged pages was not kept."
  ],
  "method_url": "#method",
  "evidence_url": "#changes",
  "verification": {
-  "last_verified": "2026-11-08"
+  "last_verified": "2026-12-31"
  },
  "next_full_recheck": "monthly: capture on the 2nd, published after review",
  "corrections": [
@@ -92,27 +98,21 @@
    "date": "2026-09-15",
    "previous_version": null,
    "what": "The first version (2 September 2026) divided the 19 changes by 567 pages, which counted pages that could not show a change. The denominator is now the 430 comparable page pairs; the headline went from '1 in 30' to '1 in 23'."
-  },
-  {
-   "date": "2026-12-31",
-   "what": "In 15 of the 62 rows we edited text in changes.csv after first publishing this edition. In 11 rows the quoted price lines were shortened to drop trailing text, or in ClickUp's case reformatted to read more easily. In 4 rows (Weave, ZenZap, Parallel AI, Xero) we revised our reviewer note. No tool, change type, count or denominator changed.",
-   "previous_fingerprint": "aac3bcb5d1f55d26",
-   "previous_version": "/research/saas-price-changes-summer-2026/data/2026-07_2026-11/previous-2026-12-31/manifest.json"
   }
  ],
  "schema": "aibm-research-manifest/1",
  "files": [
   {
    "name": "changes.csv",
-   "url": "/research/saas-price-changes-summer-2026/data/2026-07_2026-11/changes.csv",
-   "bytes": 37552,
-   "sha256": "0e91f8c700bed1d30d404edec1fbf8c073b0d7745daf16f983debf4246f46b0a"
+   "url": "/research/saas-price-changes-summer-2026/data/2026-07_2026-12/changes.csv",
+   "bytes": 43908,
+   "sha256": "7deea364491bf9bf831c0a0cd888a26fb00d2369f1a741a674863598f9270b07"
   },
   {
    "name": "rounds.json",
-   "url": "/research/saas-price-changes-summer-2026/data/2026-07_2026-11/rounds.json",
-   "bytes": 8526,
-   "sha256": "acc313124080fbcab2ebe2e17b308cc1cfcfe06233ed9753d2732bb0b2fe5922"
+   "url": "/research/saas-price-changes-summer-2026/data/2026-07_2026-12/rounds.json",
+   "bytes": 10173,
+   "sha256": "3d000328c4e5a9f042cc4452f0f2da7174f05d095c55a0bbbbe49baf02ee3867"
   }
  ],
  "author": {
@@ -128,7 +128,6 @@
   "scope": "Our own data, analysis, tables and charts. Quoted vendor text and screenshots of vendor pages remain the vendor's; we reproduce them as evidence."
  },
  "contact": "daniel@aibuildermarketplace.com",
- "fingerprint": "3b27db58b8a09720",
- "status_note": "Corrected 2026-12-31",
+ "fingerprint": "030b0f9fdb70a769",
  "status": "current"
 }

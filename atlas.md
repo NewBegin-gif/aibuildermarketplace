@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 761 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-30.
+All 764 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-31.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -1144,6 +1144,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Hidden pricing, Add-ons extra
 - **Full review:** https://officesoftwaremarketplace.com/datarails-review.html
 
+## Datify (datify-app.com)
+- **Verified pricing:** (read 2026-12-31 on apps.shopify.com/datify, US dollars, billed through Shopify) Free to install, no monthly fee, $1 of free credit.
+- **Honest take:** We saw the suggestions, not the result in Shopify, because we did not save them.
+- **Best for:** Shopify stores that want to fill in missing product categories once, without a subscription
+- **Full review:** https://aibuildermarketplace.com/b2b/datify-review/
+
 ## Deel (deel.com)
 - **Verified pricing:** (re-verified 2026-10-09 and again 2026-11-16; the figures are unchanged since 2026-08-17) Pricing is per worker and demo-led, and each product is priced separately.
 - **Honest take:** Every price is a ‘starting at’ and every button says ‘book a demo’ — the real bill depends on countries, benefits and add-ons, and only firms up in a sales conversation.
@@ -1276,7 +1282,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/drip-review.html
 
 ## Dripify (dripify.com)
-- **Verified pricing:** (re-verified 2026-08-26 on their own pricing page — note that dripify.io now redirects to dripify.com) Three tiers, priced per user: Pro $59 and Advanced $79 per user per month billed annua…
+- **Verified pricing:** (amounts read again on dripify.com/pricing on 30 December 2026; re-verified 2026-08-26 on their own pricing page — note that dripify.io now redirects to dripify.com) Three tiers, priced per…
 - **Honest take:** Understand what you are buying before the price matters: LinkedIn prohibits this entire product category.
 - **Best for:** sales teams that already run LinkedIn outreach, understand that automation breaches LinkedIn's terms
 - **Flags:** Per-seat pricing, Usage-metered
@@ -3310,10 +3316,9 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/post-purchase-upsell-hero-review.html
 
 ## PostOnce (postonce.app)
-- **Verified pricing:** (re-read 2026-11-25 on postonce.app/pricing.md, postonce.app/llms.txt, postonce.app/llms-full.txt and the terms: both plans, prices and limits unchanged; earlier, read 2026-10-12 in a live …
-- **Honest take:** No trial and no refunds: billing starts when you subscribe, and the EU withdrawal right lapses once you use the service.
-- **Best for:** creators, small businesses and small agencies in Europe that post the same content to Instagram, TikTok, YouTube, LinkedIn and other networks and want one flat price without per-channel fees
-- **Flags:** Annual commit
+- **Verified pricing:** (re-read 2026-12-30 on postonce.app/pricing, postonce.app/pricing.md, postonce.app/llms.txt and the terms last updated 28 December 2026) PostOnce Creator is a one-time purchase with no mont…
+- **Honest take:** Pay once, but lifetime means as long as PostOnce runs Creator; no X, 10 profiles.
+- **Best for:** creators, small businesses and small agencies that post the same content to Instagram, TikTok, YouTube, LinkedIn and other networks and would rather pay once than every month
 - **Full review:** https://marketingandsalessoftware.com/postonce-review.html
 
 ## Postplanify (postplanify.com)
@@ -3569,7 +3574,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 ## Remote People (remotepeople.com)
 - **Verified pricing:** (read 2026-11-12 and re-read unchanged 2026-11-22, 2026-11-25 and 2026-12-01 on their own pricing page.
 - **Honest take:** Every rate is a 'from' price with no country-level figure, and recruitment fees charged as a share of salary can dwarf the subscription.
-- **Best for:** small and mid-size teams hiring a handful of people abroad, above all in the countries and salary ranges that EOR Select covers. Read on 12 November 2026, EOR Select starts at $199 per employee a month
+- **Best for:** small and mid-size teams hiring a handful of people abroad, above all where a hire qualifies for EOR Select. Read on 30 December 2026, EOR Select starts at $199 per employee a month
 - **Flags:** Per-seat pricing, Annual commit
 - **Full review:** https://officesoftwaremarketplace.com/remote-people-review.html
 
@@ -4119,6 +4124,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** Shopify stores whose shoppers struggle to find products and that want search, filters and offers in one app
 - **Full review:** https://marketingandsalessoftware.com/sledge-review.html
 
+## Smart Bulk Image Upload (bulkimageupload.com)
+- **Verified pricing:** (read 2026-12-31 on apps.shopify.com/smart-image-upload, US dollars) Free plan: bulk upload of up to 25 images.
+- **Honest take:** We have not tested the upload.
+- **Best for:** Shopify stores with many product photos named by SKU or barcode that already keep them in Google Drive or Dropbox
+- **Flags:** Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/smart-bulk-image-upload-review/
+
 ## Smartli (smartli.ai)
 - **Verified pricing:** (read 2026-11-17 on apps.shopify.com/smartli-ai-product-description and in our own test that day; earlier: re-verified 2026-09-11 and re-read 2026-09-27 on smartli.ai/pricing; Monthly and Y…
 - **Honest take:** Smartli bundles nine AI tools (copy, SEO, images, logos) into one suite, and that breadth is also the honest catch: each individual tool is competent rather than the best at its job.
@@ -4219,6 +4231,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The two halves of the pitch are priced five times apart.
 - **Best for:** shopify stores running several promotions at once (an order discount, free shipping and a collection deal) that want shoppers to redeem them with one code instead of choosing
 - **Full review:** https://marketingandsalessoftware.com/stackable-review.html
+
+## Staff Time Tracker (stafftimetracker.org)
+- **Verified pricing:** (read 2026-12-28 in the app after sign-up and on stafftimetracker.org/pricing, US dollars, per user per month) Starter: free for up to 10 users, with 3 projects and 1 month of timesheet his…
+- **Honest take:** Clicking play in the browser does nothing.
+- **Best for:** small teams of up to 10 people that log their hours by hand and want a free timesheet per project
+- **Flags:** Per-seat pricing, Free tier
+- **Full review:** https://officesoftwaremarketplace.com/staff-time-tracker-review.html
 
 ## Stamped (stamped.io)
 - **Verified pricing:** (re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount fo…

@@ -3263,6 +3263,35 @@
  "sessions": [
   {
    "source": "session",
+   "product_name": "Datify",
+   "product_id": "datify",
+   "run_date": "14 December 2026",
+   "session_type": "hands_on",
+   "what": "Our AI assistant installed Datify in a Shopify development store on 14 December 2026, had it suggest categories for 19 products and removed the app the same day. We used the free credit and paid nothing. We did not save the suggestions, because that would change products other tests rely on.",
+   "findings": [
+    "Permissions: the install screen asks for staff data, products, store analytics, the online store and custom data, and for edit rights in the Shopify admin.",
+    "Install: no plan choice and no card. The app opened after about 15 seconds with $1.00 of free credit.",
+    "Categories: it found 19 products without a category and suggested one for each in about 35 to 40 seconds.",
+    "Confidence: 17 suggestions were marked High and 2 Medium. The Medium ones are left out of the save button.",
+    "Examples: the snowboards went to Skiing and Snowboarding, Snowboards. The mug went to Drinkware, Mugs.",
+    "Cost: the button says free, the screen above it says the step uses $0.19, and that came out of the free credit.",
+    "Score: our test store got 3.7 out of 10, against 6.1 for similar stores according to the app."
+   ],
+   "not_tested": [
+    "saving the categories to Shopify",
+    "alt text, titles, descriptions and category metafields",
+    "the structured data step and barcodes",
+    "paying after the free credit runs out"
+   ],
+   "report": null,
+   "disclosure": null,
+   "evidence_status": null,
+   "result": "reported",
+   "note": "Findings as written up after the session; no pass/fail per task was scored.",
+   "in_catalog": true
+  },
+  {
+   "source": "session",
    "product_name": "Platmart Color Swatches",
    "product_id": "platmart-color-swatches",
    "run_date": "14 December 2026",
@@ -16715,7 +16744,7 @@
      "plan": "Starter, external Stripe checkout reached, not paid",
      "comparability": "Dossier free output wording versus the watermark on the result and the plan card.",
      "status": "confirmed",
-     "buying_consequence": "The free photos cannot be used commercially as they are; a paid plan is needed.",
+     "buying_consequence": "The free result carried a rewarx.com watermark and the app offered commercial rights with an upgrade; the App Store listing names 4K Commercial Product Image Export under its Free plan (read 30 December 2026).",
      "buyer_direction": "unfavourable",
      "claim_changed_on": null
     },

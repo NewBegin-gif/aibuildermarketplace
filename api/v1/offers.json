@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "built_at": "2027-01-01T00:46:40Z",
+ "built_at": "2027-01-01T06:55:24Z",
  "about": "Reader offers and vendor offers on our deal pages, one record each. verification_status says whether the vendor confirmed it; checkout_tested_at stays null because we do not test offers at a checkout. expires_at is UTC; compare it with the current time yourself, time_status_at_build is only the state when this file was built. null means the vendor did not say, never 'no limit'. Opening handoff_url is not an activation or a purchase.",
  "offer_types": {
   "price_discount": "Price discount",
@@ -320,69 +320,6 @@
    "time_status_at_build": "no_deadline_known"
   },
   {
-   "offer_id": "close-reader-offer",
-   "product_id": "close",
-   "product": "Close",
-   "offer_type": "price_discount",
-   "type_label": "Price discount",
-   "benefit": "An extra 20% off the first year on annual billing",
-   "duration": "First year; renews at the standard rate",
-   "code": "STACK20",
-   "claim_mechanism": "code",
-   "claim_steps": "Choose annual billing and enter the code STACK20 at checkout.",
-   "limits": [
-    "Annual billing only; monthly billing gets nothing",
-    "New customers, first year only",
-    "One code per customer; cannot be combined with other discounts",
-    "Close publishes the code itself, so it is not exclusive to our readers"
-   ],
-   "eligibility": {
-    "customer": "new",
-    "plans": null,
-    "billing": [
-     "annual"
-    ],
-    "regions": null
-   },
-   "structure": {
-    "kind": "first_billing",
-    "percent": 20
-   },
-   "starts_at": null,
-   "expires_at": "2027-01-01T11:59:59Z",
-   "expires_as_stated": "31 Dec 2026 (the vendor gave no time or time zone)",
-   "evidence": {
-    "kind": "vendor_public_page",
-    "by": "Close",
-    "via": "close.com/stack-your-savings (read 20 Oct 2026) and Michael Taylor via PartnerStack, 19 Oct 2026",
-    "summary": "Read on Close's own offer page and confirmed in writing, 27 Dec 2026"
-   },
-   "confirmed_at": "2026-12-27",
-   "checked_at": "2026-10-20",
-   "verification_status": "vendor_confirmed",
-   "checkout_tested_at": null,
-   "stacking": "no",
-   "exclusive_to_our_readers": false,
-   "published_by_vendor": true,
-   "post_offer_price": null,
-   "terms": "An extra 20% off your first year on annual billing, for new customers, on top of what annual billing already saves. Close's partner team (Michael Taylor, via PartnerStack) sent us the code on 19 October 2026, and Close publishes the same code on its own page, close.com/stack-your-savings, which we read on 20 October 2026; that page says up to 60% off through December 31. Read the shape of it before you count on it: annual billing only, the first year only, so the normal rate applies at renewal, one code per customer, and it cannot be combined with other discounts; monthly billing gets nothing.",
-   "handoff_url": "https://marketingandsalessoftware.com/close-review.html",
-   "affiliate": true,
-   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
-   "test_before_you_pay": "Check that the checkout shows the extra 20% on top of the annual price before you pay for the year.",
-   "trial_kit": null,
-   "site_membership": [
-    "aibm",
-    "mss"
-   ],
-   "shown_on": [
-    "https://aibuildermarketplace.com/deals/#q=close",
-    "https://marketingandsalessoftware.com/deals.html#q=close"
-   ],
-   "version": "02d0eb6b10",
-   "time_status_at_build": "active"
-  },
-  {
    "offer_id": "cloudways-reader-offer",
    "product_id": "cloudways",
    "product": "Cloudways",
@@ -500,68 +437,6 @@
    ],
    "version": "3973f8c368",
    "time_status_at_build": "no_deadline_known"
-  },
-  {
-   "offer_id": "docsend-reader-offer",
-   "product_id": "docsend",
-   "product": "DocSend",
-   "offer_type": "price_discount",
-   "type_label": "Price discount",
-   "benefit": "First month free on an annual plan with code 1MONTHFREE",
-   "duration": "First month",
-   "code": "1MONTHFREE",
-   "claim_mechanism": "code",
-   "claim_steps": "Choose annual billing, enter 1MONTHFREE and check that the first month shows as free before you pay.",
-   "limits": [
-    "New DocSend customers only",
-    "Annual plans only",
-    "Ends 31 December 2026"
-   ],
-   "eligibility": {
-    "customer": "new",
-    "plans": [],
-    "billing": null,
-    "regions": null
-   },
-   "structure": {
-    "kind": "percent",
-    "percent": 100,
-    "months": 1,
-    "ongoing": false
-   },
-   "starts_at": null,
-   "expires_at": "2027-01-01T11:59:59Z",
-   "expires_as_stated": "31 Dec 2026 (the vendor gave no time or time zone)",
-   "evidence": {
-    "kind": "vendor_in_writing",
-    "by": "DocSend Team",
-    "via": "PartnerStack email",
-    "summary": "Confirmed in writing by DocSend Team via PartnerStack email, 17 Dec 2026"
-   },
-   "confirmed_at": "2026-12-17",
-   "checked_at": "2026-12-28",
-   "verification_status": "vendor_confirmed",
-   "checkout_tested_at": null,
-   "stacking": null,
-   "exclusive_to_our_readers": false,
-   "published_by_vendor": true,
-   "post_offer_price": null,
-   "terms": "first month free for new DocSend customers until 31 December 2026; DocSend sent us this code in writing on 17 December 2026 and we have not tried it at checkout",
-   "handoff_url": "https://officesoftwaremarketplace.com/docsend-review.html",
-   "affiliate": true,
-   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
-   "test_before_you_pay": "Check that the first month shows as free before paying; we have not tried the code.",
-   "trial_kit": null,
-   "site_membership": [
-    "aibm",
-    "osm"
-   ],
-   "shown_on": [
-    "https://aibuildermarketplace.com/deals/#q=docsend",
-    "https://officesoftwaremarketplace.com/deals.html#q=docsend"
-   ],
-   "version": "de68710773",
-   "time_status_at_build": "active"
   },
   {
    "offer_id": "doola-reader-offer",
@@ -861,71 +736,6 @@
    "time_status_at_build": "no_deadline_known"
   },
   {
-   "offer_id": "healthie-reader-offer",
-   "product_id": "healthie",
-   "product": "Healthie",
-   "offer_type": "price_discount",
-   "type_label": "Price discount",
-   "benefit": "40% off the Plus plan for the first 6 months, plus free credentialing enrollments, 3 months of unlimited AI Charting and free data migration",
-   "duration": "First 6 months",
-   "code": "READYTOGROW",
-   "claim_mechanism": "code",
-   "claim_steps": "Sign up for the Plus plan by 31 December 2026 and enter the code READYTOGROW.",
-   "limits": [
-    "New customers on the Plus plan only",
-    "Free credentialing covers 2 enrollments for solo providers and 4 for group practices",
-    "AI Charting is free for 3 months and a paid add-on after that",
-    "We have not tried the code at checkout"
-   ],
-   "eligibility": {
-    "customer": "new",
-    "plans": [
-     "Plus"
-    ],
-    "billing": null,
-    "regions": null
-   },
-   "structure": {
-    "kind": "percent",
-    "percent": 40,
-    "months": 6,
-    "ongoing": false
-   },
-   "starts_at": null,
-   "expires_at": "2027-01-01T11:59:59Z",
-   "expires_as_stated": "31 Dec 2026 (the vendor gave no time or time zone)",
-   "evidence": {
-    "kind": "vendor_in_writing",
-    "by": "Healthie",
-    "via": "email",
-    "summary": "Confirmed in writing by Healthie via email, 1 Dec 2026"
-   },
-   "confirmed_at": "2026-12-01",
-   "checked_at": "2026-12-28",
-   "verification_status": "vendor_confirmed",
-   "checkout_tested_at": null,
-   "stacking": "unknown",
-   "exclusive_to_our_readers": false,
-   "published_by_vendor": false,
-   "post_offer_price": "$129.99 a month for Plus after 6 months",
-   "terms": "40% off the Plus plan for your first 6 months with the code READYTOGROW, for new customers who sign up for the Plus plan by 31 December 2026. That is $77.99 instead of $129.99 a month on monthly billing; after 6 months you pay the regular price. It comes with free insurance credentialing (2 enrollments for solo providers, 4 for group practices), free data migration and 3 months of unlimited AI Charting, which is a paid add-on after that. Getting enrolled with insurers takes about 2 to 4 months. Healthie last sent us these terms by email on 1 December 2026; its public pricing page does not show them, and we have not tried the code at checkout. On 10 and 11 November 2026 our own trial account was offered 10% off instead, so check that 40% shows before you pay.",
-   "handoff_url": "https://aibuildermarketplace.com/b2b/healthie-review/",
-   "affiliate": true,
-   "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
-   "test_before_you_pay": "Check that the Plus plan shows 40% off for 6 months before you pay; on 10 and 11 November 2026 our own trial account was offered 10% instead.",
-   "trial_kit": null,
-   "site_membership": [
-    "aibm",
-    "osm"
-   ],
-   "shown_on": [
-    "https://aibuildermarketplace.com/deals/#q=healthie",
-    "https://officesoftwaremarketplace.com/deals.html#q=healthie"
-   ],
-   "version": "cd70ea3a25",
-   "time_status_at_build": "active"
-  },
-  {
    "offer_id": "helprange-reader-offer",
    "product_id": "helprange",
    "product": "HelpRange",
@@ -1002,7 +812,7 @@
    "claim_steps": "Open HighLevel's offer page through our button and choose a plan there; there is no code.",
    "limits": [
     "Starter $48.50, Unlimited $148.50 or Founder $248.50 a month for 3 months",
-    "Runs through 31 December 2026",
+    "Runs through 4 January 2027",
     "Billed monthly; HighLevel says you can cancel anytime"
    ],
    "eligibility": {
@@ -1022,24 +832,24 @@
     "ongoing": false
    },
    "starts_at": null,
-   "expires_at": "2027-01-01T04:59:59Z",
-   "expires_as_stated": "31 Dec 2026, 23:59 EST (04:59 UTC, 05:59 Amsterdam)",
+   "expires_at": "2027-01-05T07:59:59Z",
+   "expires_as_stated": "4 Jan 2027, 23:59 PST (07:59 UTC, 08:59 Amsterdam)",
    "evidence": {
     "kind": "vendor_public_page",
     "by": "HighLevel",
-    "via": "gohighlevel.com/holiday-promo-ad",
+    "via": "gohighlevel.com/hello-2027",
     "pagina": "offer page",
-    "summary": "Read on HighLevel's own offer page, 28 Dec 2026"
+    "summary": "Read on HighLevel's own offer page, 1 Jan 2027"
    },
-   "confirmed_at": "2026-12-28",
-   "checked_at": "2026-12-28",
+   "confirmed_at": "2027-01-01",
+   "checked_at": "2027-01-01",
    "verification_status": "vendor_confirmed",
    "checkout_tested_at": null,
    "stacking": null,
    "exclusive_to_our_readers": false,
    "published_by_vendor": true,
    "post_offer_price": "$97, $297 or $497 a month",
-   "terms": "50% off your first 3 monthly payments on every plan: Starter $48.50 instead of $97, Unlimited $148.50 instead of $297, Founder $248.50 instead of $497. After that you pay the regular price. HighLevel shows this public offer on its own offer page, read on 28 December 2026, and says it runs through 31 December. It needs no code. We have not tried it at a checkout ourselves.",
+   "terms": "50% off your first 3 monthly payments on every plan: Starter $48.50 instead of $97, Unlimited $148.50 instead of $297, Founder $248.50 instead of $497. After that you pay the regular price. HighLevel shows this public offer on its own offer page, read on 1 January 2027, and says it runs through 4 January 2027. It needs no code. We have not tried it at a checkout ourselves.",
    "handoff_url": "https://marketingandsalessoftware.com/highlevel-review.html",
    "affiliate": true,
    "affiliate_disclosure": "Where purchase.affiliate is true, purchase.handoff_url is our own review page for the product; the vendor button on that page is a marked affiliate link and AIBuilder Marketplace may earn a commission at no extra cost to the buyer. Commission never changes what a record says, and products are not ranked by commission. Where it is false the link is the vendor's plain site. Since schema 1.1 this API does not publish affiliate links.",
@@ -1053,7 +863,7 @@
     "https://aibuildermarketplace.com/deals/#q=highlevel",
     "https://marketingandsalessoftware.com/deals.html#q=highlevel"
    ],
-   "version": "43839203c5",
+   "version": "553870d2ee",
    "time_status_at_build": "active"
   },
   {

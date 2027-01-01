@@ -17,8 +17,8 @@
   "from_price_usd_month": 49.0,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-11-25 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker. Blocking Basic: $49 a month, or $432 a year, 30 day free trial, best for non Plus plans. Blocking Starter: $99 a month, up to 5,000 orders a month, 30 day free trial. Blocking Growth: $199 a month, up to 10,000 orders a month, 30 day free trial. Charges are billed every 30 days.",
-  "verified_at": "2026-11-25",
+  "notes": "(read 2026-11-25 and re-read 2026-12-31 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker. Blocking Basic: $49 a month, or $432 a year, 30 day free trial, best for non Plus plans. Blocking Starter: $99 a month, or $888 a year, up to 5,000 orders a month, 30 day free trial. Blocking Growth: $199 a month, or $1,800 a year, up to 10,000 orders a month, 30 day free trial. Charges are billed every 30 days.",
+  "verified_at": "2026-12-31",
   "source_url": "https://apps.shopify.com/keepcart",
   "schema_offer": {
    "price": 49.0,
@@ -60,7 +60,7 @@
   "price_history": null
  },
  "free_plan": true,
- "free_plan_evidence": "(read 2026-11-25 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker.",
+ "free_plan_evidence": "(read 2026-11-25 and re-read 2026-12-31 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker.",
  "cost_traps": [],
  "compare_with": {
   "name": "Manual code control",
@@ -87,16 +87,257 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "store",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "evidence": "Free plan: one coupon leak scan a month, no coupon blocker"
+    },
+    {
+     "id": "blocking-basic",
+     "name": "Blocking Basic",
+     "model": "per_unit",
+     "monthly": 49,
+     "annual_year": 432,
+     "evidence": "Blocking Basic: $49 a month, or $432 a year"
+    },
+    {
+     "id": "blocking-starter",
+     "name": "Blocking Starter",
+     "model": "per_unit",
+     "monthly": 99,
+     "annual_year": 888,
+     "evidence": "Blocking Starter: $99 a month, or $888 a year, up to 5,000 orders a month"
+    },
+    {
+     "id": "blocking-growth",
+     "name": "Blocking Growth",
+     "model": "per_unit",
+     "monthly": 199,
+     "annual_year": 1800,
+     "evidence": "Blocking Growth: $199 a month, or $1,800 a year, up to 10,000 orders a month"
+    }
+   ],
+   "notes": [
+    "Billed in US dollars through Shopify every 30 days, per store. Blocking Starter covers up to 5,000 orders a month and Blocking Growth up to 10,000.",
+    "The free plan only scans for leaks; it does not block coupons. Blocking Basic is listed as best for stores that are not on Shopify Plus."
+   ],
+   "maat_bewijs": {
+    "url": "https://shopify.dev/docs/apps/launch/billing/manual-pricing/subscription-billing",
+    "citaat": "one active subscription for each merchant",
+    "gelezen": "2026-12-27",
+    "soort": "shopify"
+   },
+   "rules_verified_at": "2027-01-01"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "keepcart",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 36.0,
+       "blocking-starter": 74.0,
+       "blocking-growth": 150.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 72.0,
+       "blocking-starter": 148.0,
+       "blocking-growth": 300.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 108.0,
+       "blocking-starter": 222.0,
+       "blocking-growth": 450.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 180.0,
+       "blocking-starter": 370.0,
+       "blocking-growth": 750.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 360.0,
+       "blocking-starter": 740.0,
+       "blocking-growth": 1500.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   },
+   "monthly": {
+    "product_id": "keepcart",
+    "currency": "USD",
+    "axis": "stores",
+    "unit": "store",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 49.0,
+       "blocking-starter": 99.0,
+       "blocking-growth": 199.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 98.0,
+       "blocking-starter": 198.0,
+       "blocking-growth": 398.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 147.0,
+       "blocking-starter": 297.0,
+       "blocking-growth": 597.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 245.0,
+       "blocking-starter": 495.0,
+       "blocking-growth": 995.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "blocking-basic": 490.0,
+       "blocking-starter": 990.0,
+       "blocking-growth": 1990.0
+      }
+     }
+    ],
+    "switch_points": [],
+    "conflicts": [],
+    "unknowns": []
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -253,12 +494,6 @@
    "question_id": "keepcart:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "keepcart:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

@@ -776,17 +776,57 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     var t = document.getElementById('paynote').textContent, b = this;
     if(navigator.clipboard){ navigator.clipboard.writeText(t).then(function(){ b.textContent = 'Copied'; }); }
   });
+  // F-1220-klik-begin (1 jan 2027): ook bij de klik eerst controleren; een tabblad dat open bleef staan gebruikt geen oude knop
+  var klikBezig = false;
+  function orderStatus(){
+    return fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({id:lastId})})
+    .then(function(r){ if(!r.ok) throw new Error('status'); return r.json(); })
+    .then(function(d){ if(d.ok !== true) throw new Error('status'); return !!d.open; });
+  }
+  function orderDicht(){
+    vergeet();
+    meld('This order is no longer open for payment', 'We checked just now and there is nothing to pay for this order, so no payment button is shown. Email daniel@aibuildermarketplace.com if you think this is wrong.', null);
+    document.getElementById('check-again').hidden = true;
+  }
+  function betaalKlik(a, e){
+    if(!lastId) return true;   // geen order om na te kijken: de link doet zijn gewone werk
+    e.preventDefault();
+    if(klikBezig) return false;
+    klikBezig = true;
+    var tab = window.open('', '_blank');   // nu openen, anders houdt de pop-upblokkade hem na de controle tegen
+    if(tab) tab.opener = null;
+    var rc = document.getElementById('listing-receipt'), up = document.getElementById('thanks-upgrade');
+    var tekst = rc.textContent, upWeg = up.hidden, doel = a.href;
+    function herstel(){ wisMelding(); rc.textContent = tekst; up.hidden = upWeg; document.getElementById('pay').hidden = false; }
+    function mislukt(){
+      if(tab) tab.close();
+      klikBezig = false;
+      meld('We could not check your order just now', 'We could not check whether your order is still open, so PayPal was not opened and nothing was charged. Press Check again in a few minutes, or email daniel@aibuildermarketplace.com.',
+        function(){ orderStatus().then(function(open){ if(open) herstel(); else orderDicht(); }).catch(function(){}); });
+    }
+    orderStatus().then(function(open){
+      klikBezig = false;
+      if(!open){ if(tab) tab.close(); orderDicht(); return; }
+      try{ if(navigator.sendBeacon) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/payklik', JSON.stringify({id:lastId, product:a.id})); }catch(x){}
+      if(tab) tab.location.replace(doel); else window.location.assign(doel);
+    }).catch(mislukt);
+    return false;
+  }
   Array.prototype.forEach.call(document.querySelectorAll('#pay a.vp-btn'), function(a){
-    a.addEventListener('click', function(){
+    function klik(e){
       if(window.gtag) gtag('event','pay_click',{product:a.id, transport_type:'beacon'});
-      // 9 dec 2026: de orderregel gaat mee op het klembord, en we tellen de klik zelf (meetpunt betaalpagina)
+      // 9 dec 2026: de orderregel gaat mee op het klembord
       var t = document.getElementById('paynote').textContent;
       if(navigator.clipboard && t){ navigator.clipboard.writeText(t).then(function(){
         document.getElementById('paycopy').textContent = 'Copied';
         document.getElementById('pay-copied').textContent = 'Your order line is copied. You can paste it into the optional box on the PayPal page.'; }).catch(function(){}); }
-      try{ if(navigator.sendBeacon && lastId) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/payklik', JSON.stringify({id:lastId, product:a.id})); }catch(e){}
-    });
+      betaalKlik(a, e);
+    }
+    a.addEventListener('click', klik);
+    a.addEventListener('auxclick', function(e){ if(e.button === 1) klik(e); });
   });
+  // F-1220-klik-eind
   function plan(){ var r = f.querySelector('input[name=plan]:checked'); return r ? r.value : ''; }
   function sync(){
     var p = plan(), btn = document.getElementById('lsubmit');

@@ -655,23 +655,32 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     if(window.__lysKey) return;   // de link uit de mail gaat voor
     var o = null; try{ o = JSON.parse(localStorage.getItem(OK) || 'null'); }catch(e){}
     if(!o || !o.id || !(Date.now() - (o.t || 0) < 30*864e5)){ if(o) vergeet(); return; }
-    fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({id:o.id})})
-    .then(function(r){ if(!r.ok) throw new Error('status'); return r.json(); })  // 429 en 5xx: id bewaren (F-1182)
-    .then(function(d){
-      if(d.ok !== true) return;
-      if(!d.open){ vergeet(); return; }
-      lastId = o.id; lastOrder = d.order || '';
-      f.name.value = o.name || d.name || ''; f.url.value = o.url || '';
-      document.getElementById('listing-receipt').textContent = 'You already sent ' + (o.name || d.name) + '. Order ' + lastOrder + ' is waiting for your payment, so no new order is needed: pay with the button above. Payment is once, for 12 months, with no automatic renewal.';
+    function toonOpen(naam, order, plan, audit, tekst){
+      lastId = o.id; lastOrder = order || '';
+      f.name.value = o.name || naam || ''; f.url.value = o.url || '';
+      document.getElementById('listing-receipt').textContent = tekst;
       document.getElementById('listing-application').hidden = true;
       document.getElementById('listing-thanks').hidden = false;
       document.getElementById('other-product').hidden = false;
       document.getElementById('thanks-upgrade').hidden = true;
-      toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic');
+      toonBetaling(plan === 'partner', !!audit, plan === 'basic');
       naarBetaling();
+    }
+    // 1 jan 2027 (F-1182): bij een storing blijft de betaalknop van de laatst bekende open bestelling staan
+    function bijStoring(){
+      if(!o.order || (o.plan !== 'partner' && o.plan !== 'basic')) return;
+      toonOpen(o.name, o.order, o.plan, o.audit, 'We could not check your order just now. Order ' + o.order + ' for ' + (o.name || 'your product') + ': if you have not paid yet, you can pay with the button above. If you have already paid, do not pay again. Payment is once, for 12 months, with no automatic renewal.');
+    }
+    fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({id:o.id})})
+    .then(function(r){ if(!r.ok) throw new Error('status'); return r.json(); })  // 429 en 5xx: id bewaren (F-1182)
+    .then(function(d){
+      if(d.ok !== true){ bijStoring(); return; }
+      if(!d.open){ vergeet(); return; }
+      o.plan = d.plan; o.audit = !!d.audit; o.order = d.order || ''; bewaar(o);
+      toonOpen(d.name, d.order, d.plan, d.audit, 'You already sent ' + (o.name || d.name) + '. Order ' + (d.order || '') + ' is waiting for your payment, so no new order is needed: pay with the button above. Payment is once, for 12 months, with no automatic renewal.');
     })
-    .catch(function(){});
+    .catch(bijStoring);
   })();
   // 24 dec 2026 (CEO, sjabloon-gratis-weiger-2612): Basic kiezen via de link in de gratis bevestiging (#basic=<sleutel>).
   // Zonder geldige, niet verlopen sleutel toont de pagina niets van de aanvraag.
@@ -826,7 +835,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         document.getElementById('thanks-upgrade').hidden = (p === 'partner' || !lastId || !!d.onbesliste);
         Array.prototype.forEach.call(document.querySelectorAll('[data-plan-card=basic]'), function(c){ c.hidden = (p === 'basic'); });
         if(!d.onbesliste && !fr && (p === 'partner' || p === 'basic')) toonBetaling(p === 'partner', false, p === 'basic');
-        if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now()});
+        if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now(), plan:(!d.onbesliste && !fr && (p === 'partner' || p === 'basic')) ? p : '', audit:false, order:lastOrder});
         document.getElementById('other-product').hidden = false;
         naarBetaling();
         if(window.gtag) gtag('event','listing_submit',{plan:p, audit:'no', src:window.__vfBron||'', transport_type:'beacon'});
@@ -852,7 +861,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         if(d.order) lastOrder = d.order;
         Array.prototype.forEach.call(document.querySelectorAll('[data-upgrade]'), function(x){ x.hidden = true; });
         toonBetaling(up === 'partner', !document.getElementById('pay-audit').hidden, up === 'basic');
-        if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now()});
+        if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now(), plan:up, audit:!document.getElementById('pay-audit').hidden, order:lastOrder});
         document.getElementById('pay').scrollIntoView({behavior:'smooth'});
         if(window.gtag) gtag('event','listing_upgrade',{bron:'bedankt', plan:up}); }
     })

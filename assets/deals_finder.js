@@ -123,7 +123,7 @@
       (r.test_before_you_pay || r.kit ? '<h3>Test before you pay</h3>' + (r.test_before_you_pay ? '<p class="df-small">' + esc(r.test_before_you_pay) + '</p>' : '') +
         (r.kit ? '<p class="df-small"><a href="' + esc(r.kit.url) + '">' + esc(r.kit.title) + '</a> &middot; ' + esc(r.kit.label) + '</p>' : '') : '') +
       '<div class="df-acts"><button type="button" class="df-b" data-a="pass">Copy Deal Passport</button><button type="button" class="df-b" data-a="link">Copy link</button>' +
-      '<button type="button" class="df-b" data-a="report">Report an issue</button><a class="df-b df-go" href="' + esc(r.handoff_url) + '" target="_blank" rel="sponsored noopener nofollow">' + esc(r.cta) + ' &rarr;</a></div>' +
+      '<button type="button" class="df-b" data-a="report">Report an issue</button><a class="df-b df-go" href="' + esc(r.handoff_url) + '" target="_blank" rel="' + (r.eigen_review ? 'noopener' : 'sponsored noopener nofollow') + '">' + esc(r.cta) + ' &rarr;</a></div>' +
       '<textarea class="df-out" hidden readonly aria-label="Deal Passport text"></textarea>' +
       '<form class="df-report" hidden><h3>Report an issue</h3><label class="df-l">What went wrong?<select name="kind"><option value="code_rejected">The code was rejected</option><option value="terms_differ">The terms are different</option><option value="link_broken">The link is broken</option><option value="expired">The offer has ended</option><option value="other">Something else</option></select></label>' +
       '<label class="df-l">Details (optional; please no personal data)<textarea name="note" maxlength="600" rows="3"></textarea></label>' +

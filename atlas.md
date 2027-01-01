@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 764 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2026-12-31.
+All 768 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2027-01-01.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -40,7 +40,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/accuweb-hosting-review.html
 
 ## Acronis (acronis.com)
-- **Verified pricing:** (read 2026-11-02 on the True Image purchasing page, shown in euros to a visitor in Europe; we did not see a US-dollar price list) This review covers Acronis True Image, the home and home-of…
+- **Verified pricing:** (read 2027-01-01 on the True Image purchasing page, shown in euros to a visitor in Europe; we did not see a US-dollar price list) This review covers Acronis True Image, the home and home-of…
 - **Honest take:** No cloud on Essentials; 250 GB pre-selected on Advanced; renewal price not shown.
 - **Best for:** home users and small home offices who want full-system image backup and disk cloning, with an optional cloud copy, on one to five computers
 - **Flags:** Add-ons extra
@@ -257,7 +257,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (2026-09-10, re-verified 13 October 2026 on their own pricing page, both billing toggles) Four plans, priced on included minutes.
 - **Honest take:** Starter buys the line and nothing else: at $40 plus $1.75 a minute it stays the cheapest option only up to roughly 79 minutes a month, and ASC charges a one-time $50 if its team sets up the account.
 - **Best for:** a small business that loses money when a call goes to voicemail (trades, clinics
-- **Flags:** Usage-metered
+- **Flags:** Usage-metered, Free tier
 - **Full review:** https://zerotouchsupport.com/answering-service-care-review.html
 
 ## Aplos (aplos.com)
@@ -278,7 +278,6 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** Free for households, and re-verified as such on 2026-08-17, on 2026-10-06 and again on 2026-10-09.
 - **Honest take:** The honest catches: it only exists in deregulated US states, and it only touches the supply rate, since delivery charges stay with your utility.
 - **Best for:** US households and renters in deregulated states who want set-and-forget savings on the electric bill without becoming rate-shopping hobbyists
-- **Flags:** Free tier
 - **Full review:** https://officesoftwaremarketplace.com/arbor-review.html
 
 ## AskNest (ecommercestorez.us)
@@ -567,7 +566,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## bOnline (bonline.com)
 - **Verified pricing:** (read 2026-10-06 and re-read 2026-11-13 on bonline.com/pricing, prices in GBP excluding VAT) Four plans, priced per user a month; the fourth, AI Hero, appeared between the two readings.
-- **Honest take:** The pricing page does not state a contract length, Starter includes only 100 outbound minutes a month, and every price is excluding VAT.
+- **Honest take:** Most products have a minimum contract of 12, 18 or 24 months, Starter includes only 100 outbound minutes a month, and every price is excluding VAT.
 - **Best for:** UK sole traders and small businesses of one to a few people who want a business number on their mobile, a desk phone if needed, and unlimited UK calls for under £14 a user a month
 - **Flags:** Per-seat pricing, Add-ons extra
 - **Full review:** https://zerotouchsupport.com/bonline-review.html
@@ -842,7 +841,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/checkr-review.html
 
 ## ChemiCloud (chemicloud.com)
-- **Verified pricing:** Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026.
+- **Verified pricing:** Shared hosting starts at $1.95/mo on the 36-month plan, verified 1 January 2027.
 - **Honest take:** The headline price covers the first term.
 - **Best for:** small businesses, freelancers and growing sites that want fast, well-supported managed shared or WordPress hosting at a low starting price
 - **Flags:** Renewal jump
@@ -1027,8 +1026,15 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/consentmo-review.html
 
+## Consio (consio.ai)
+- **Verified pricing:** (read 2027-01-01 on www.consio.ai/pricing, US dollars) The plan price is a monthly balance that you spend on calls, AI, SMS and MMS.
+- **Honest take:** We could not test calling.
+- **Best for:** Shopify brands that sell by phone or text and want calls, SMS and an AI agent on one monthly balance
+- **Flags:** Usage-metered
+- **Full review:** https://zerotouchsupport.com/consio-review.html
+
 ## Contabo (contabo.com)
-- **Verified pricing:** (read 2026-12-25 on contabo.com/en/vps in a browser render from a Netherlands connection, EUR, excluding VAT; the site has its own currency selector) The Core Cloud VPS line is priced for a…
+- **Verified pricing:** (read 2027-01-01 on contabo.com/en/vps in a browser render from a Netherlands connection, EUR, excluding VAT; the site has its own currency selector) The Core Cloud VPS line is priced for a…
 - **Honest take:** The headline price requires a 24-month term. Backups and panels cost extra.
 - **Best for:** developers and small teams who are comfortable running their own Linux server and want the most RAM and CPU for the money, and can commit to a longer term
 - **Flags:** Add-ons extra
@@ -1148,7 +1154,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (read 2026-12-31 on apps.shopify.com/datify, US dollars, billed through Shopify) Free to install, no monthly fee, $1 of free credit.
 - **Honest take:** We saw the suggestions, not the result in Shopify, because we did not save them.
 - **Best for:** Shopify stores that want to fill in missing product categories once, without a subscription
-- **Full review:** https://aibuildermarketplace.com/b2b/datify-review/
+- **Full review:** https://marketingandsalessoftware.com/datify-review.html
 
 ## Deel (deel.com)
 - **Verified pricing:** (re-verified 2026-10-09 and again 2026-11-16; the figures are unchanged since 2026-08-17) Pricing is per worker and demo-led, and each product is priced separately.
@@ -1537,10 +1543,9 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/essential-upsell-cross-sell-review.html
 
 ## Evey Events (evey.io)
-- **Verified pricing:** (re-verified 26 November 2026 on apps.shopify.com/event-tickets; every rate unchanged since 1 September 2026) Four tiers, and every one of them charges twice: a monthly fee and a fee per ti…
+- **Verified pricing:** (re-verified 26 November 2026 on apps.shopify.com/event-tickets; every rate unchanged since 1 September 2026) There are four tiers.
 - **Honest take:** Nobody gets caught by the monthly fee here; they get caught by the per-ticket one.
 - **Best for:** Shopify stores that sell tickets alongside products and want attendees, orders and customer data in one place instead of reconciling a separate ticketing platform against the shop
-- **Flags:** Free tier
 - **Full review:** https://marketingandsalessoftware.com/evey-events-review.html
 
 ## Evolve (evolveplatform.ai)
@@ -1852,6 +1857,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Free tier
 - **Full review:** https://officesoftwaremarketplace.com/getscreen-review.html
 
+## GhostShield VPN (ghostshield.ai)
+- **Verified pricing:** (read 2027-01-01 on www.ghostshield.ai/pricing, US dollars) Monthly: $6.99 billed every month.
+- **Honest take:** We did not test GhostShield, so we cannot say how fast or stable it is.
+- **Best for:** households that want one VPN on up to 10 devices at a low yearly price and do not mind a young service
+- **Full review:** https://officesoftwaremarketplace.com/ghostshield-vpn-review.html
+
 ## Gixo (gixo.ai)
 - **Verified pricing:** (re-read 2026-12-13 on gixo.ai/pricing in served HTML, both the Individual and the Business view, page marked 'Updated 13 December 2026'; since our 21 October reading Gixo cut most prices, …
 - **Honest take:** One product's plan does not include the others: decks, articles and proposals together mean Lumen plus Quill plus Arc, $34 a month for one person at the entry tiers.
@@ -2048,7 +2059,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/hostinger-review.html
 
 ## HostPapa (hostpapa.com)
-- **Verified pricing:** (re-read 2026-11-22 in a headless browser: the renewal rates below are unchanged.
+- **Verified pricing:** (plan prices re-read 1 January 2027 on hostpapa.com/web-hosting-plan: $2.95, $5.95, $6.95 and $9.95 a month on the 3-year first term.
 - **Honest take:** $2.95 is a 3-year first-term price for one site; it renews at $8.99 a month on 3 years or $12.99 month to month, and backups are free for the first year only.
 - **Best for:** small businesses and first-time site owners in North America who want cPanel shared or WordPress hosting with phone, chat and email support, free migration, and a host that publishes its renewal prices in a table
 - **Flags:** Renewal jump
@@ -2280,7 +2291,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/kedra-checkout-rules-upsells-review.html
 
 ## KeepCart (apps.shopify.com)
-- **Verified pricing:** (read 2026-11-25 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker.
+- **Verified pricing:** (read 2026-11-25 and re-read 2026-12-31 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker.
 - **Honest take:** Shopify app against coupon leaks: protected links and a monthly leak scan are free; blocking coupon extensions starts at $49 a month.
 - **Best for:** Shopify stores that run discount codes and want to see where they leak and lock a code to a protected link
 - **Flags:** Free tier
@@ -3094,7 +3105,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/parallel-ai-review.html
 
 ## Parallels (parallels.com)
-- **Verified pricing:** (read 2026-11-08 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac.
+- **Verified pricing:** (read 2027-01-01 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac.
 - **Honest take:** Windows licence not included; one licence covers one Mac.
 - **Best for:** Mac users who need to run Windows apps next to macOS apps, from home users on Standard to developers on Pro and small teams on Business
 - **Full review:** https://officesoftwaremarketplace.com/parallels-review.html
@@ -3172,6 +3183,12 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** researchers, journalists, podcasters and students who transcribe audio or video in bursts and want to pay per hour, with no monthly subscription
 - **Flags:** Usage-metered
 - **Full review:** https://aibuildermarketplace.com/b2b/pepys-review/
+
+## Personizely (personizely.net)
+- **Verified pricing:** (read 2027-01-01 on apps.shopify.com/personizely, US dollars, billed through Shopify every 30 days) Essential: $39 a month or $374.40 a year.
+- **Honest take:** We did not run an experiment.
+- **Best for:** Shopify stores with enough visitors to test themes, pages or prices that want popups in the same app
+- **Full review:** https://marketingandsalessoftware.com/personizely-review.html
 
 ## Petty Cash Manager (pettycash.getdailytools.com)
 - **Verified pricing:** (read 2026-11-02 on pettycash.getdailytools.com, pricing section and FAQ; the page says prices are in US dollars, with VAT or GST added at checkout where your country requires it) Petty Cas…
@@ -3282,8 +3299,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/playout-review/
 
 ## Plesk (plesk.com)
-- **Verified pricing:** (read 2026-08-30 on plesk.com/pricing from a US exit; re-verified 2026-09-20 and, for the euro figures, 2026-11-11 from the Netherlands against the page's own PleskPricing rate card, which …
-- **Honest take:** Plesk has been raising prices steadily (the January 2026 round was about 5 to 11% on most editions and 26% on Web Host on a VPS).
+- **Verified pricing:** (read 2027-01-01 on plesk.com/pricing; dollar figures from the rate card inside the page) Per-server licences, priced per edition by domain count: Web Admin $18.99/month (10 domains), Web P…
+- **Honest take:** Two honest notes. Plesk raised prices two Januaries in a row (about 5 to 26% in 2026, about 6 to 17% in 2027), so budget for the renewal trajectory, not today's invoice: it's a recurring theme since the acquisition era.
 - **Best for:** agencies and hosters managing multiple sites on their own servers who want a mature control panel with per-domain management, security and one-click stacks
 - **Full review:** https://officesoftwaremarketplace.com/plesk-review.html
 
@@ -3392,7 +3409,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/protectmyorder-review.html
 
 ## Proton (proton.me)
-- **Verified pricing:** (read 2026-08-26 on proton.me/pricing over a US connection, on the Mail tab with yearly billing) Free is $0.00 a month for 1 GB and one address.
+- **Verified pricing:** (read 2026-08-26 on proton.me/pricing over a US connection, on the Mail tab with yearly billing) Free is $0.00 a month for 500 MB of mail storage, up to 1 GB after a setup checklist (read 3…
 - **Honest take:** Storage is the axis, and the jump from Drive Plus to Unlimited is not really about storage at all.
 - **Best for:** teams and individuals for whom encryption is an actual requirement rather than a preference: handling client material, legal or medical files, or anything where a provider being able to read your data is itself the problem
 - **Flags:** Per-seat pricing, Renewal jump, Free tier
@@ -3413,7 +3430,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/proton-pass-review.html
 
 ## Proveway PayPal Tracking Sync (apps.shopify.com)
-- **Verified pricing:** (read 2026-11-24 on apps.shopify.com/add-paypal-tracking-by-uptrack, USD) Free: 50 PayPal and Stripe orders synced, 50 shipments tracked, labelled for development stores.
+- **Verified pricing:** (re-read 2026-12-30 on apps.shopify.com/add-paypal-tracking-by-uptrack: Unlimited $9.99 and High Growth $29.99 a month, free plan still listed, unchanged) (read 2026-11-24 on apps.shopify.c…
 - **Honest take:** Shopify app that sends tracking numbers to PayPal and Stripe and adds a tracking page; paid plans from $9.99 a month.
 - **Best for:** Shopify stores that take PayPal or Stripe payments and want tracking numbers pushed to the payment account without copy pasting
 - **Flags:** Usage-metered, Free tier
@@ -3427,7 +3444,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://aibuildermarketplace.com/b2b/pulsemonitor-review/
 
 ## Pumper Bundles (pumper.run)
-- **Verified pricing:** (Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are fixed-rate charges every 30 days, and changing an app plan prompts you to approve a new recurri…
+- **Verified pricing:** (re-read 2027-01-01 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts: the listing now names the paid plans Build, Scale and Dominate, earlier Starter, Growth and Unlimit…
 - **Honest take:** The Free plan is smaller than the listing suggests.
 - **Best for:** shopify stores that want bundles, quantity breaks and volume discounts without touching code, and that can start on a Free plan with a lifetime limit of $300 in bundle revenue before paying for more offer types
 - **Flags:** Usage-metered, Free tier
@@ -3694,6 +3711,13 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Best for:** B2B sales teams first, and founders who do their own selling second, who want leads chosen by a recent signal (a job change, engagement with their niche
 - **Flags:** Per-seat pricing, Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/roverlead-review.html
+
+## Rubik Combined Listings Swatch (rubikcombinedlistings.com)
+- **Verified pricing:** (read 2027-01-01 on apps.shopify.com/rubik-combined-listings, US dollars, billed through Shopify every 30 days) Free: 5 product groups and 100 AI credits a month.
+- **Honest take:** In our first test, on 14 December 2026, no choices showed on the product page and the app gave no warning.
+- **Best for:** Shopify stores that sell every color or design as a separate product and want to link them on the page
+- **Flags:** Usage-metered, Free tier
+- **Full review:** https://aibuildermarketplace.com/b2b/rubik-combined-listings-swatch-review/
 
 ## Ruby (ruby.com)
 - **Verified pricing:** Read on their own plans-and-pricing page, 28 December 2026.
@@ -4055,7 +4079,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** The $10 Personal plan is annual-billed and single-seat, and note that sign-unlimited is not send-unlimited.
 - **Best for:** small teams that want straightforward unlimited sending and signing per seat, with contract management one tier up
 - **Flags:** Per-seat pricing
-- **Full review:** https://aibuildermarketplace.com/b2b/signeasy-review/
+- **Full review:** https://officesoftwaremarketplace.com/signeasy-review.html
 
 ## Signitic (signitic.com)
 - **Verified pricing:** (price read 2026-09-14; re-verified 2026-10-19 and 2026-12-13 on signitic.com/en/pricing, unchanged) Signitic's own pricing page, read in euros from a European connection, carries three tie…
@@ -4129,7 +4153,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Honest take:** We have not tested the upload.
 - **Best for:** Shopify stores with many product photos named by SKU or barcode that already keep them in Google Drive or Dropbox
 - **Flags:** Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/smart-bulk-image-upload-review/
+- **Full review:** https://marketingandsalessoftware.com/smart-bulk-image-upload-review.html
 
 ## Smartli (smartli.ai)
 - **Verified pricing:** (read 2026-11-17 on apps.shopify.com/smartli-ai-product-description and in our own test that day; earlier: re-verified 2026-09-11 and re-read 2026-09-27 on smartli.ai/pricing; Monthly and Y…
@@ -4291,7 +4315,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged sinc…
 - **Honest take:** The pitch, CRM living inside Gmail, is also the ceiling: everything happens in the inbox, which power users love and growing teams outgrow (reporting, permissions, cross-team process).
 - **Best for:** solo founders and small Gmail-native teams whose pipeline lives in email threads and who want zero context-switching
-- **Flags:** Per-seat pricing, Usage-metered, Add-ons extra, Free tier
+- **Flags:** Per-seat pricing, Usage-metered, Add-ons extra, Annual commit, Free tier
 - **Full review:** https://marketingandsalessoftware.com/streak-review.html
 
 ## Success.co (success.co)
@@ -4374,7 +4398,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://officesoftwaremarketplace.com/surveymonkey-review.html
 
 ## SurveySparrow (surveysparrow.com)
-- **Verified pricing:** (re-read 26 November 2026 from a European server, so in euros; the dollar page was not re-read) On 24 and 26 December 2026 the yearly Starter and Business cards carry a SALE price: Starter …
+- **Verified pricing:** (re-read 2027-01-01 on surveysparrow.com/pricing from a European server: Basic €19, Starter €30 against €39 and Business €60 against €79 on yearly billing, unchanged) (re-read 26 November 2…
 - **Honest take:** The conversational-survey UX is the draw, but response limits on lower tiers and the 'contact sales' wall on advanced features (API, higher volume) make budgeting fiddly, and there's no true monthly billing.
 - **Best for:** teams that want engaging, conversational surveys and NPS with a polished respondent experience
 - **Flags:** Free tier
@@ -4629,7 +4653,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/tracking-bridge-review.html
 
 ## Trackr (parceltrackr.com)
-- **Verified pricing:** (read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four paid tiers, plus a Free plan with 50 shipments…
+- **Verified pricing:** (re-read 2027-01-01 on apps.shopify.com/pinpath-order-tracking: Free with 50 shipments a month, Basic $10 or $96 a year, Standard $45 or $432, Advanced $150 or $1,440, unchanged; the Enterp…
 - **Honest take:** The reviews are split rather than soft, 45 five-star and seven one-star of 56 on 12 September 2026, and the complaints name downtime on the page customers open when they are already worried about a parcel.
 - **Best for:** Shopify stores shipping a few hundred to a few thousand parcels a month that want where-is-my-order traffic off the support desk: one branded tracking page across every carrier, estimated delivery dates, and proactive email
 - **Flags:** Usage-metered, Annual commit, Free tier
@@ -4712,7 +4736,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 
 ## UltaHost (ultahost.com)
 - **Verified pricing:** (re-verified 2026-10-01 and 2026-11-28 on ultahost.com/shared-hosting; on 28 November the four term tabs were read from the page's own price endpoint) The term ladder is Monthly, Yearly, 2 …
-- **Honest take:** It's the classic budget-host trade-off, with a renewal question to settle.
+- **Honest take:** The sticker price is a term commitment: the page opens on the 2-year prices, and the 30/40/50% badges are measured from a crossed-out list price rather than from what monthly billing actually costs.
 - **Best for:** budget-conscious owners, developers and small businesses that want cheap, fast NVMe hosting (shared or VPS) with free migration and DDoS protection, and will prepay a multi-year term
 - **Flags:** Renewal jump
 - **Full review:** https://officesoftwaremarketplace.com/ultahost-review.html

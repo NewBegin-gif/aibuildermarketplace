@@ -1,6 +1,6 @@
 # The Honest Software Atlas — full dataset
 
-All 768 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2027-01-01.
+All 767 B2B tools with **verified pricing** (read from the vendor's own pricing page), an honest one-line verdict and a link to the full review. Snapshot: 2027-01-01.
 
 Machine-readable: [aibm-atlas.json](https://aibuildermarketplace.com/data/aibm-atlas.json) · [aibm-tools.csv](https://aibuildermarketplace.com/data/aibm-tools.csv) · [aibm-flags.csv](https://aibuildermarketplace.com/data/aibm-flags.csv) · [answers.json](https://aibuildermarketplace.com/data/answers.json)
 
@@ -2485,8 +2485,8 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://marketingandsalessoftware.com/lemlist-review.html
 
 ## Lensmor (lensmor.com)
-- **Verified pricing:** (read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual…
-- **Honest take:** From $4,990 a year; a full event unlock costs 5,000 credits.
+- **Verified pricing:** (read 2027-01-01 on lensmor.com/pricing; dollar amounts, the page does not name the currency) Lensmor's pricing page now sells two annual team plans, billed annually.
+- **Honest take:** From $9,600 a year; one unlocked contact costs 1 Lead Credit.
 - **Best for:** B2B sales and marketing teams that exhibit at or prospect around trade shows and want exhibitor and attendee lists per event, with verified contacts revealed only for the accounts that fit
 - **Flags:** Usage-metered, Add-ons extra
 - **Full review:** https://marketingandsalessoftware.com/lensmor-review.html
@@ -3712,13 +3712,6 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Flags:** Per-seat pricing, Usage-metered
 - **Full review:** https://marketingandsalessoftware.com/roverlead-review.html
 
-## Rubik Combined Listings Swatch (rubikcombinedlistings.com)
-- **Verified pricing:** (read 2027-01-01 on apps.shopify.com/rubik-combined-listings, US dollars, billed through Shopify every 30 days) Free: 5 product groups and 100 AI credits a month.
-- **Honest take:** In our first test, on 14 December 2026, no choices showed on the product page and the app gave no warning.
-- **Best for:** Shopify stores that sell every color or design as a separate product and want to link them on the page
-- **Flags:** Usage-metered, Free tier
-- **Full review:** https://aibuildermarketplace.com/b2b/rubik-combined-listings-swatch-review/
-
 ## Ruby (ruby.com)
 - **Verified pricing:** Read on their own plans-and-pricing page, 28 December 2026.
 - **Honest take:** You're paying premium rates for real human receptionists billed per minute.
@@ -4846,10 +4839,10 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Full review:** https://zerotouchsupport.com/vanity-number-review.html
 
 ## VEA (vea.ai)
-- **Verified pricing:** (re-verified 2026-11-15 by plain fetch of the pricing section on vea.ai; amounts unchanged since 2026-09-02) Four tiers, per user per month, monthly against annual: Business Class $30 / $25…
+- **Verified pricing:** (re-verified 2027-01-01 on vea.ai) On 1 January 2027 vea.ai/pricing redirected to the homepage, which showed no plan prices and no trial.
 - **Honest take:** The pitch is unusually bold: an AI that learns your business the way a great employee would, finds the constraint keeping you stuck, and helps you solve it.
 - **Best for:** hands-on entrepreneurs and small-business owners buried in operational detail who want AI that learns their specific business and helps surface what's actually holding it back: explicitly not enterprise software
-- **Flags:** Per-seat pricing, Annual commit
+- **Flags:** Per-seat pricing
 - **Full review:** https://officesoftwaremarketplace.com/vea-review.html
 
 ## Velora (joinvelora.com)

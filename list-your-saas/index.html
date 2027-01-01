@@ -550,9 +550,9 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     <p class="vp-lead" id="pay-total" style="margin:0 0 12px"></p>
     <p class="vp-paycard"><strong>Pay by card or Apple Pay, no PayPal account needed.</strong> On the PayPal page choose &ldquo;Credit card&rdquo;, Apple Pay or your PayPal account.</p>
     <div class="vp-pay-btns">
-      <a class="vp-btn" id="pay-founding" href="https://www.paypal.com/ncp/payment/VP69MWAKRST5A" target="_blank" rel="noopener" hidden>Pay $100 by card or PayPal</a>
+      <a class="vp-btn" id="pay-founding" href="" target="_blank" rel="noopener" hidden>Pay $100 by card or PayPal</a>
       <a class="vp-btn" id="pay-basic" href="" target="_blank" rel="noopener" hidden>Pay $25 by card or PayPal</a>
-      <a class="vp-btn" id="pay-audit" href="https://www.paypal.com/ncp/payment/VRYULNWVFX8CW" target="_blank" rel="noopener" hidden>Pay $50 for the audit report</a>
+      <a class="vp-btn" id="pay-audit" href="" target="_blank" rel="noopener" hidden>Pay $50 for the audit report</a>
     </div>
     <p class="vp-note" id="pay-copied" role="status"></p>
     <p class="vp-paystep"><strong>Optional:</strong> add your product name in the box <span id="pay-label">&ldquo;Product name + listing URL&rdquo;</span> on the PayPal page. The pay button copies this line for you, so you can paste it there:</p>
@@ -607,7 +607,9 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
 (function(){
   var f = document.getElementById('lform');
   var lastId = null, lastOrder = '';
-  var BASIC_PAY = 'https://www.paypal.com/ncp/payment/GBUQ8KQ6ETQTC'; // PayPal-link voor Basic ($25), open sinds 3 dec 2026 (CEO)
+  // F-1224: geen vaste PayPal-adressen in de pagina; de server geeft ze alleen mee bij een open bestelling (d.pay)
+  var SLEUTELS = {'pay-founding':'partner', 'pay-basic':'basic', 'pay-audit':'audit'};
+  function adres(pay, k){ var u = (pay || {})[k] || ''; return u.indexOf('https://www.paypal.com/') === 0 ? u : ''; }
   var PRIJS = {partner: 100, basic: 25, audit: 50};   // zelfde bedragen als review_api._order_bedrag
   function totaal(p, audit){ return (p === 'partner' ? PRIJS.partner : PRIJS.basic) + (audit ? PRIJS.audit : 0); }
   function samenvatting(p, audit){
@@ -617,16 +619,21 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     t += '. Total: $' + totaal(p, audit) + (audit ? ', paid with the two PayPal buttons below.' : ', paid with the PayPal button below.');
     return t + (audit ? ' One-off payments, no automatic renewal.' : ' One-off payment, no automatic renewal.');
   }
-  function toonBetaling(founding, audit, basic){
+  function toonBetaling(founding, audit, basic, pay){
+    if((founding && !adres(pay,'partner')) || (basic && !adres(pay,'basic')) || (audit && !adres(pay,'audit'))){
+      meld('We could not check your order just now', 'No payment button is shown because we could not confirm your order. Email daniel@aibuildermarketplace.com and we will help you.', null);
+      return;
+    }
     var naam = (f.name.value || '').trim();
     var slug = naam.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,50);
     document.getElementById('paynote').textContent = (founding
       ? naam + ' + https://aibuildermarketplace.com/marketplace/' + slug + '/'
       : naam + ' + ' + (f.url.value || '').trim()) + (lastOrder ? ' + order ' + lastOrder : '');
-    document.getElementById('pay-founding').hidden = !founding;
-    document.getElementById('pay-audit').hidden = !audit;
-    var pb = document.getElementById('pay-basic');
-    if(pb){ if(basic && BASIC_PAY){ pb.href = BASIC_PAY; pb.hidden = false; } else { pb.hidden = true; } }
+    [['pay-founding', founding], ['pay-basic', basic], ['pay-audit', audit]].forEach(function(x){
+      var b = document.getElementById(x[0]);
+      b.href = x[1] ? adres(pay, SLEUTELS[x[0]]) : '';
+      b.hidden = !x[1];
+    });
     var pt = document.getElementById('pay-total');
     if(pt){ pt.textContent = (founding || basic) ? samenvatting(founding ? 'partner' : 'basic', audit) : (audit ? 'Your order: product audit report. Total: $' + PRIJS.audit + '.' : ''); }
     // 9 dec 2026: het verplichte PayPal-veld heet per betaallink anders (gemeten op de drie ncp-pagina's)
@@ -713,7 +720,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         document.getElementById('listing-thanks').hidden = false;
         document.getElementById('other-product').hidden = false;
         document.getElementById('thanks-upgrade').hidden = true;
-        toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic');
+        toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic', d.pay);
         naarBetaling();
       })
       .catch(function(){ bezig = false; lukteNiet(); });
@@ -752,7 +759,11 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       } else if(d.staat === 'open_order'){
         titel.textContent = naam + ': your order is waiting for payment';
         rc.textContent = 'Order ' + lastOrder + ' is waiting for your payment, so no new order is needed: pay with the button above.';
-        up.hidden = true; toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic');
+        up.hidden = true; toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic', d.pay);
+      } else if(d.staat === 'dicht'){
+        titel.textContent = naam + ': this order is not open for payment';
+        rc.textContent = 'There is nothing to pay for this order, so no payment button is shown. Email daniel@aibuildermarketplace.com if you think this is wrong.';
+        up.hidden = true;
       } else if(d.staat === 'live'){
         titel.textContent = naam + ' is already live';
         rc.textContent = 'Basic can only be added while a free listing is in our queue, so it cannot be added here any more. Founding partner ($100 once, for 12 months) still can: a short video and your full page. Or email daniel@aibuildermarketplace.com and we will help you.';
@@ -782,7 +793,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     return fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({id:lastId})})
     .then(function(r){ if(!r.ok) throw new Error('status'); return r.json(); })
-    .then(function(d){ if(d.ok !== true) throw new Error('status'); return !!d.open; });
+    .then(function(d){ if(d.ok !== true) throw new Error('status'); return d; });
   }
   function orderDicht(){
     vergeet();
@@ -790,24 +801,25 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     document.getElementById('check-again').hidden = true;
   }
   function betaalKlik(a, e){
-    if(!lastId) return true;   // geen order om na te kijken: de link doet zijn gewone werk
     e.preventDefault();
+    if(!lastId) return false;   // geen bestelling om na te kijken: geen betaling
     if(klikBezig) return false;
     klikBezig = true;
     var tab = window.open('', '_blank');   // nu openen, anders houdt de pop-upblokkade hem na de controle tegen
     if(tab) tab.opener = null;
     var rc = document.getElementById('listing-receipt'), up = document.getElementById('thanks-upgrade');
-    var tekst = rc.textContent, upWeg = up.hidden, doel = a.href;
+    var tekst = rc.textContent, upWeg = up.hidden;
     function herstel(){ wisMelding(); rc.textContent = tekst; up.hidden = upWeg; document.getElementById('pay').hidden = false; }
     function mislukt(){
       if(tab) tab.close();
       klikBezig = false;
       meld('We could not check your order just now', 'We could not check whether your order is still open, so PayPal was not opened and nothing was charged. Press Check again in a few minutes, or email daniel@aibuildermarketplace.com.',
-        function(){ orderStatus().then(function(open){ if(open) herstel(); else orderDicht(); }).catch(function(){}); });
+        function(){ orderStatus().then(function(d){ var u = adres(d.pay, SLEUTELS[a.id]); if(d.open && u){ a.href = u; herstel(); } else orderDicht(); }).catch(function(){}); });
     }
-    orderStatus().then(function(open){
+    orderStatus().then(function(d){
       klikBezig = false;
-      if(!open){ if(tab) tab.close(); orderDicht(); return; }
+      var doel = adres(d.pay, SLEUTELS[a.id]);
+      if(!d.open || !doel){ if(tab) tab.close(); orderDicht(); return; }
       try{ if(navigator.sendBeacon) navigator.sendBeacon('https://api.aibuildermarketplace.com/listing/payklik', JSON.stringify({id:lastId, product:a.id})); }catch(x){}
       if(tab) tab.location.replace(doel); else window.location.assign(doel);
     }).catch(mislukt);
@@ -919,7 +931,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
         document.getElementById('listing-thanks').hidden = false;
         document.getElementById('thanks-upgrade').hidden = (p === 'partner' || !lastId || !!d.onbesliste);
         Array.prototype.forEach.call(document.querySelectorAll('[data-plan-card=basic]'), function(c){ c.hidden = (p === 'basic'); });
-        if(!d.onbesliste && !fr && (p === 'partner' || p === 'basic')) toonBetaling(p === 'partner', false, p === 'basic');
+        if(!d.onbesliste && !fr && (p === 'partner' || p === 'basic')) toonBetaling(p === 'partner', false, p === 'basic', d.pay);
         if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now(), plan:(!d.onbesliste && !fr && (p === 'partner' || p === 'basic')) ? p : '', audit:false, order:lastOrder});
         document.getElementById('other-product').hidden = false;
         naarBetaling();
@@ -945,7 +957,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       if(d.ok){
         if(d.order) lastOrder = d.order;
         Array.prototype.forEach.call(document.querySelectorAll('[data-upgrade]'), function(x){ x.hidden = true; });
-        toonBetaling(up === 'partner', !document.getElementById('pay-audit').hidden, up === 'basic');
+        toonBetaling(up === 'partner', !document.getElementById('pay-audit').hidden, up === 'basic', d.pay);
         if(lastId && lastOrder) bewaar({id:lastId, name:(f.name.value||'').trim(), url:(f.url.value||'').trim(), t:Date.now(), plan:up, audit:!document.getElementById('pay-audit').hidden, order:lastOrder});
         document.getElementById('pay').scrollIntoView({behavior:'smooth'});
         if(window.gtag) gtag('event','listing_upgrade',{bron:'bedankt', plan:up}); }

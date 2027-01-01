@@ -58,16 +58,262 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "EUR",
+   "unit": "website",
+   "axis": "stores",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 2,
+     "evidence": "Free: EUR 0, 2 websites, quick scans every 7 days"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "flat",
+     "monthly": 19,
+     "annual_year": 190,
+     "included_units": 10,
+     "max_units": 10,
+     "evidence": "Starter: EUR 19 a month or EUR 190 a year, 10 websites"
+    },
+    {
+     "id": "pro",
+     "name": "Pro",
+     "model": "flat",
+     "monthly": 49,
+     "annual_year": 490,
+     "included_units": 40,
+     "max_units": 40,
+     "evidence": "Pro: EUR 49 a month or EUR 490 a year, 40 websites"
+    }
+   ],
+   "notes": [
+    "Prices exclude VAT. Another host name, a subdomain included, counts as a separate website."
+   ],
+   "not_computable": [
+    "Extra websites cost EUR 2 a month or EUR 20 a year each on Starter and Pro; they are not added here."
+   ],
+   "rules_verified_at": "2027-01-01"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "bavn",
+    "currency": "EUR",
+    "axis": "stores",
+    "unit": "website",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 15.83,
+       "pro": 40.83
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 15.83,
+       "pro": 40.83
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 15.83,
+      "billed": {
+       "amount": 190.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 15.83,
+       "pro": 40.83
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 15.83,
+      "billed": {
+       "amount": 190.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 15.83,
+       "pro": 40.83
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 15.83,
+      "billed": {
+       "amount": 190.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 15.83,
+       "pro": 40.83
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extra websites cost EUR 2 a month or EUR 20 a year each on Starter and Pro; they are not added here."
+    ]
+   },
+   "monthly": {
+    "product_id": "bavn",
+    "currency": "EUR",
+    "axis": "stores",
+    "unit": "website",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 19.0,
+       "pro": 49.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 19.0,
+       "pro": 49.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 19.0,
+      "billed": {
+       "amount": 19.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 19.0,
+       "pro": 49.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 19.0,
+      "billed": {
+       "amount": 19.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 19.0,
+       "pro": 49.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 19.0,
+      "billed": {
+       "amount": 19.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 19.0,
+       "pro": 49.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 2,
+      "to_units": 3,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Extra websites cost EUR 2 a month or EUR 20 a year each on Starter and Pro; they are not added here."
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Contract terms (cancellation, data export, data location, minimum seats) are not researched as separate fields; pricing.notes mentions them only where the vendor's pricing page does.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -286,9 +532,9 @@
    "status": "open"
   },
   {
-   "question_id": "bavn:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "bavn:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Extra websites cost EUR 2 a month or EUR 20 a year each on Starter and Pro; they are not added here. Can you publish the price or the rule?",
    "status": "open"
   }
  ],

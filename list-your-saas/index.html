@@ -657,9 +657,10 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     if(!o || !o.id || !(Date.now() - (o.t || 0) < 30*864e5)){ if(o) vergeet(); return; }
     fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({id:o.id})})
-    .then(function(r){return r.json();})
+    .then(function(r){ if(!r.ok) throw new Error('status'); return r.json(); })  // 429 en 5xx: id bewaren (F-1182)
     .then(function(d){
-      if(!d.ok || !d.open){ vergeet(); return; }
+      if(d.ok !== true) return;
+      if(!d.open){ vergeet(); return; }
       lastId = o.id; lastOrder = d.order || '';
       f.name.value = o.name || d.name || ''; f.url.value = o.url || '';
       document.getElementById('listing-receipt').textContent = 'You already sent ' + (o.name || d.name) + '. Order ' + lastOrder + ' is waiting for your payment, so no new order is needed: pay with the button above. Payment is once, for 12 months, with no automatic renewal.';

@@ -8,22 +8,22 @@
  "task": "Security, backup & privacy",
  "summary": "Self-serve security scanner for websites, code, containers and networks, built on ten open-source engines, with a free plan for two websites.",
  "best_for": "small businesses and small teams that want a first outside look at their own websites, with plain advice on each point, without a sales call",
- "skip_if": "you need a pentest, an audit or a compliance report, you must rescan the same site the same day on a free plan, or you cannot wait in a queue that took 91 minutes for us",
- "honest_knock": "Bavn runs one scan at a time for all customers, so a scan can wait for a long time: ours waited 91 minutes for a check that took 17 seconds, and a waiting scan cannot be cancelled. On Free you cannot rescan the same site for 7 days (quick scans) or 30 days (deep scans such as TLS / headers), and the form only tells you after you press Start scan. Scan times are shown in UTC without saying so. We did not test the repository scan, scans behind a login or any paid plan.",
+ "skip_if": "you need a pentest, an audit or a compliance report, you need more than 10 manual scans a week on a free plan, or you cannot wait in a queue that took 91 minutes for us",
+ "honest_knock": "Bavn runs one scan at a time for all customers, so a scan can wait for a long time: ours waited 91 minutes for a check that took 17 seconds, and a waiting scan cannot be cancelled. In our test Free refused a second scan of the same site for 7 or 30 days. Bavn has since changed that to 10 scans a week started by hand (read 1 January 2027), which we have not tested, and a repeat scan waits until the scanner has nothing else to do. Scan times are shown in UTC without saying so. We did not test the repository scan, scans behind a login or any paid plan.",
  "pricing": {
   "status": "public",
   "entry_price": "€19",
-  "entry_price_terms": "Starter · per month excluding VAT on bavnscan.com/pricing, read 27 December 2026, for 10 websites",
+  "entry_price_terms": "Starter · per month excluding VAT on bavnscan.com/pricing, read 1 January 2027, for 10 websites",
   "from_price_usd_month": null,
   "plans": null,
   "plans_source": null,
-  "notes": "(read 2026-12-27 on bavnscan.com/pricing, euros, excluding VAT) Free: EUR 0, 2 websites, quick scans every 7 days, deep scans every 30 days. Starter: EUR 19 a month or EUR 190 a year, 10 websites, quick scans once a day, deep scans every 7 days, scans behind a login. Pro: EUR 49 a month or EUR 490 a year, 40 websites, 5 cloud accounts, privileged agent checks. Extra websites EUR 2 a month or EUR 20 a year on Starter and Pro. We used only the Free plan and stopped before payment.",
-  "verified_at": "2026-12-27",
+  "notes": "(read 2026-12-27 on bavnscan.com/pricing, euros, excluding VAT) Free: EUR 0, 2 websites, quick scans every 7 days, deep scans every 30 days. Starter: EUR 19 a month or EUR 190 a year, 10 websites, quick scans once a day, deep scans every 7 days, scans behind a login. Pro: EUR 49 a month or EUR 490 a year, 40 websites, 5 cloud accounts, privileged agent checks. Extra websites EUR 2 a month or EUR 20 a year on Starter and Pro. We used only the Free plan and stopped before payment. Re-read 1 January 2027: all prices unchanged, but Free now includes 10 scans a week that you start yourself, on any target. The 7 and 30 day intervals now apply to scheduled scans. Starter and Pro have no weekly limit on scans you start by hand.",
+  "verified_at": "2027-01-01",
   "source_url": "https://bavnscan.com/pricing",
   "schema_offer": {
    "price": 19.0,
    "currency": "EUR",
-   "description": "Starter, per month excluding VAT on bavnscan.com/pricing, read 27 December 2026, for 10 websites; Free is EUR 0 for 2 websites; Pro is EUR 49 a month for 40 websites. Read on the vendor's own pricing page on 2026-12-27.",
+   "description": "Starter, per month excluding VAT on bavnscan.com/pricing, read 1 January 2027, for 10 websites; Free is EUR 0 for 2 websites; Pro is EUR 49 a month for 40 websites. Read on the vendor's own pricing page on 2027-01-01.",
    "page": "https://aibuildermarketplace.com/b2b/bavn-review/"
   },
   "source_quotes": null,
@@ -245,7 +245,7 @@
      "Ports & services scan: 91 minutes in the queue, then 17 seconds. It listed the same three ports we had measured ourselves. A waiting scan cannot be cancelled.",
      "Web server scan: started at once and finished in 2 seconds with nothing reported. Our own server log counted 115 requests from it.",
      "TLS / headers scan: started at once and took 5 minutes. It listed seven points on our first site and all seven were right. After we fixed them, the same scan on our second site reported nothing.",
-     "Free limits: a second Email & DNS scan a minute later was refused until 2 January 2027, and a second TLS / headers scan on the same site until after 24 January 2027. You only hear this after you press Start scan.",
+     "Free limits: a second Email & DNS scan a minute later was refused until 2 January 2027, and a second TLS / headers scan on the same site until after 24 January 2027. We only heard this after pressing Start scan. Bavn has since changed the rule: Free now includes 10 scans a week started by hand (help pages, read 1 January 2027).",
      "Checkout: Starter showed EUR 19 a month, VAT excluded, on a screen before the Stripe payment page. We did not pay."
     ],
     "not_tested": [

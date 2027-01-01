@@ -194,7 +194,7 @@ No invented benchmarks, no fabricated hands-on claims: every figure traces to a 
 - **Verified pricing:** (re-verified 2026-11-17 on their own pricing page at alidrop.co/pricing; earlier 2026-10-02) Four monthly plans: Starter $39/mo (50 unique / 25 premium products), Professional $59/mo (500 u…
 - **Honest take:** You pay the subscription plus wholesale product cost, and the low Starter product cap nudges serious stores up to Pro quickly.
 - **Best for:** dropshippers who want automated product sourcing, fulfillment and inventory sync with access to faster-shipping suppliers and one-click store integration
-- **Flags:** Annual commit, Free tier
+- **Flags:** Annual commit
 - **Full review:** https://marketingandsalessoftware.com/alidrop-review.html
 
 ## All in One SEO (aioseo.com)

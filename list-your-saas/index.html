@@ -560,6 +560,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     <p class="vp-note">A Founding partner page goes live within one business day after we have both your payment and your details (tagline, category, short description, logo and screenshots), a Basic listing within 5 business days after we have both; we email you when it is up. <strong>Need an invoice for your accounts team?</strong> <a id="pay-invoice" href="mailto:daniel@aibuildermarketplace.com?subject=PayPal%20invoice%20request">Email us</a> and we send a PayPal invoice instead.</p>
   </div>
   <p id="listing-receipt" class="vp-lead"></p>
+  <p id="check-again" hidden><button type="button" class="vp-btn" id="check-again-btn" style="border:0;cursor:pointer;font-family:inherit">Check again</button></p>
   <p class="vp-note" id="other-product" hidden><button type="button" class="vp-textlink" id="other-product-btn" style="background:none;border:0;cursor:pointer;font-family:inherit;text-decoration:underline">Submit a different product</button></p>
   <div id="thanks-upgrade" hidden>
   <!-- offer:bedankt -->
@@ -646,41 +647,78 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     (pay.hidden ? t : pay).scrollIntoView({block:'start'});
   }
   document.getElementById('other-product-btn').addEventListener('click', function(){
-    vergeet(); lastId = null; lastOrder = '';
+    stopControle(); vergeet(); lastId = null; lastOrder = '';
     document.getElementById('listing-thanks').hidden = true;
     document.getElementById('listing-application').hidden = false;
     document.getElementById('form-section').scrollIntoView({block:'start'});
   });
+  // F-1218-begin (1 jan 2027): geld aannemen mag alleen na een geslaagde controle
+  var titelThanks = null, stopControle = function(){};
+  function meld(kop, tekst, opnieuw){
+    var h = document.getElementById('listing-thanks-title');
+    if(titelThanks === null) titelThanks = h.textContent;
+    h.textContent = kop;
+    document.getElementById('listing-receipt').textContent = tekst;
+    document.getElementById('pay').hidden = true;
+    document.getElementById('thanks-upgrade').hidden = true;
+    document.getElementById('listing-application').hidden = true;
+    document.getElementById('listing-thanks').hidden = false;
+    document.getElementById('check-again').hidden = false;
+    document.getElementById('check-again-btn').onclick = opnieuw;
+  }
+  function wisMelding(){
+    if(titelThanks !== null) document.getElementById('listing-thanks-title').textContent = titelThanks;
+    document.getElementById('check-again').hidden = true;
+  }
   (function(){
     if(window.__lysKey) return;   // de link uit de mail gaat voor
     var o = null; try{ o = JSON.parse(localStorage.getItem(OK) || 'null'); }catch(e){}
     if(!o || !o.id || !(Date.now() - (o.t || 0) < 30*864e5)){ if(o) vergeet(); return; }
-    function toonOpen(naam, order, plan, audit, tekst){
-      lastId = o.id; lastOrder = order || '';
-      f.name.value = o.name || naam || ''; f.url.value = o.url || '';
-      document.getElementById('listing-receipt').textContent = tekst;
-      document.getElementById('listing-application').hidden = true;
-      document.getElementById('listing-thanks').hidden = false;
+    // herkansingen na 5, 20 en 60 seconden; de server telt alleen doorgelaten verzoeken (daggrens 30)
+    var pauzes = [5000, 20000, 60000], n = 0, timer = null, klaar = false, bezig = false, gemeld = false;
+    stopControle = function(){ klaar = true; clearTimeout(timer); wisMelding(); };
+    function lukteNiet(){
+      if(klaar) return;
+      clearTimeout(timer);
+      var volgt = n < pauzes.length;
+      meld('We could not check your order just now',
+        'We have your request' + (o.order ? ' (order ' + o.order + ')' : '') + ', but we could not check whether it is open for payment, so no payment button is shown. ' + (volgt ? 'We will try again in a moment.' : 'Press Check again in a few minutes, or email daniel@aibuildermarketplace.com.'),
+        function(){ clearTimeout(timer); kijk(); });
       document.getElementById('other-product').hidden = false;
-      document.getElementById('thanks-upgrade').hidden = true;
-      toonBetaling(plan === 'partner', !!audit, plan === 'basic');
-      naarBetaling();
+      if(!gemeld){ gemeld = true; naarBetaling(); }
+      if(volgt) timer = setTimeout(kijk, pauzes[n++]);
     }
-    // 1 jan 2027 (F-1182): bij een storing blijft de betaalknop van de laatst bekende open bestelling staan
-    function bijStoring(){
-      if(!o.order || (o.plan !== 'partner' && o.plan !== 'basic')) return;
-      toonOpen(o.name, o.order, o.plan, o.audit, 'We could not check your order just now. Order ' + o.order + ' for ' + (o.name || 'your product') + ': if you have not paid yet, you can pay with the button above. If you have already paid, do not pay again. Payment is once, for 12 months, with no automatic renewal.');
+    function kijk(){
+      if(klaar || bezig) return;
+      bezig = true;
+      fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({id:o.id})})
+      .then(function(r){ if(!r.ok) throw new Error('status'); return r.json(); })  // 429 en 5xx: id bewaren (F-1182)
+      .then(function(d){
+        bezig = false;
+        if(klaar) return;
+        if(d.ok !== true){ lukteNiet(); return; }
+        klaar = true; clearTimeout(timer); wisMelding();
+        if(!d.open){
+          vergeet();
+          document.getElementById('listing-thanks').hidden = true;
+          document.getElementById('listing-application').hidden = false;
+          return;
+        }
+        o.plan = d.plan; o.audit = !!d.audit; o.order = d.order || ''; bewaar(o);
+        lastId = o.id; lastOrder = d.order || '';
+        f.name.value = o.name || d.name || ''; f.url.value = o.url || '';
+        document.getElementById('listing-receipt').textContent = 'You already sent ' + (o.name || d.name) + '. Order ' + lastOrder + ' is waiting for your payment, so no new order is needed: pay with the button above. Payment is once, for 12 months, with no automatic renewal.';
+        document.getElementById('listing-application').hidden = true;
+        document.getElementById('listing-thanks').hidden = false;
+        document.getElementById('other-product').hidden = false;
+        document.getElementById('thanks-upgrade').hidden = true;
+        toonBetaling(d.plan === 'partner', !!d.audit, d.plan === 'basic');
+        naarBetaling();
+      })
+      .catch(function(){ bezig = false; lukteNiet(); });
     }
-    fetch('https://api.aibuildermarketplace.com/listing/status', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({id:o.id})})
-    .then(function(r){ if(!r.ok) throw new Error('status'); return r.json(); })  // 429 en 5xx: id bewaren (F-1182)
-    .then(function(d){
-      if(d.ok !== true){ bijStoring(); return; }
-      if(!d.open){ vergeet(); return; }
-      o.plan = d.plan; o.audit = !!d.audit; o.order = d.order || ''; bewaar(o);
-      toonOpen(d.name, d.order, d.plan, d.audit, 'You already sent ' + (o.name || d.name) + '. Order ' + (d.order || '') + ' is waiting for your payment, so no new order is needed: pay with the button above. Payment is once, for 12 months, with no automatic renewal.');
-    })
-    .catch(bijStoring);
+    kijk();
   })();
   // 24 dec 2026 (CEO, sjabloon-gratis-weiger-2612): Basic kiezen via de link in de gratis bevestiging (#basic=<sleutel>).
   // Zonder geldige, niet verlopen sleutel toont de pagina niets van de aanvraag.
@@ -694,10 +732,12 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       rc.textContent = t || 'Email daniel@aibuildermarketplace.com and we will help you.';
       up.hidden = true; document.getElementById('pay').hidden = true; toon(); }
     if(k === 'ongeldig'){ ongeldig(); return; }
+    function haal(){
     fetch('https://api.aibuildermarketplace.com/listing/sleutel', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({k:k})})
-    .then(function(r){return r.json();})
+    .then(function(r){ if(r.status === 429 || r.status >= 500) throw new Error('status'); return r.json(); })
     .then(function(d){
+      wisMelding();
       if(!d.ok){ ongeldig(d.error); return; }
       lastId = d.id; lastOrder = d.order || '';
       f.name.value = d.name || ''; f.url.value = d.url || '';
@@ -725,7 +765,12 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
       toon();
       if(window.gtag) gtag('event','listing_sleutel',{staat:d.staat});
     })
-    .catch(function(){ ongeldig('Temporarily unavailable. Please try again later.'); });
+    .catch(function(){
+      meld('We could not check your link just now', 'We could not check your link, so no payment button is shown. Press Check again in a few minutes, or email daniel@aibuildermarketplace.com.', haal);
+      naarBetaling();
+    });
+    }
+    haal();
   })();
   document.getElementById('paycopy').addEventListener('click', function(){
     var t = document.getElementById('paynote').textContent, b = this;

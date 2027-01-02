@@ -108,16 +108,560 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "stale",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "contact",
+   "axis": "contacts",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 2000,
+     "evidence": "Free $0: 2,000 contacts, 3 sales funnels with 15 funnel steps"
+    },
+    {
+     "id": "startup",
+     "name": "Startup",
+     "model": "flat",
+     "max_units": 5000,
+     "monthly": 17,
+     "evidence": "Startup $17: 5,000 contacts, 10 funnels, 5 courses",
+     "annual_year": 170
+    },
+    {
+     "id": "webinar",
+     "name": "Webinar",
+     "model": "flat",
+     "max_units": 10000,
+     "monthly": 47,
+     "evidence": "Webinar $47: 10,000 contacts, 50 funnels, 20 courses, evergreen webinars",
+     "annual_year": 470
+    },
+    {
+     "id": "unlimited",
+     "name": "Unlimited",
+     "model": "flat",
+     "monthly": 97,
+     "evidence": "Unlimited $97: unlimited contacts, funnels, courses and automation rules",
+     "annual_year": 970
+    }
+   ],
+   "notes": [
+    "Plans also differ by funnels, courses and automation rules, not only by contacts.",
+    "A team tier is sold by call; not in the rule.",
+    "The free plan processes up to $10,000 in total sales (page structured data, read 18 November 2026), then payment pages stop taking new sales until you upgrade (read 24 December 2026)."
+   ],
+   "rules_verified_at": "2026-12-31",
+   "extra_evidence": "on the yearly setting Startup is $170, Webinar $470 and Unlimited $970 a year"
+  },
+  "growth": {
+   "annual": {
+    "product_id": "systeme-io",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "contact",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "startup": 14.17,
+       "webinar": 39.17,
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "startup": 14.17,
+       "webinar": 39.17,
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": "startup",
+      "cheapest_plan_name": "Startup",
+      "total_month": 14.17,
+      "billed": {
+       "amount": 170.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": 14.17,
+       "webinar": 39.17,
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "startup",
+      "cheapest_plan_name": "Startup",
+      "total_month": 14.17,
+      "billed": {
+       "amount": 170.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": 14.17,
+       "webinar": 39.17,
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "webinar",
+      "cheapest_plan_name": "Webinar",
+      "total_month": 39.17,
+      "billed": {
+       "amount": 470.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": 39.17,
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 80.83,
+      "billed": {
+       "amount": 970.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 80.83,
+      "billed": {
+       "amount": 970.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 80.83,
+      "billed": {
+       "amount": 970.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 80.83
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 80.83,
+      "billed": {
+       "amount": 970.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 80.83
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1000,
+      "to_units": 2500,
+      "from_plan": "free",
+      "to_plan": "startup",
+      "from_plan_name": "Free",
+      "to_plan_name": "Startup"
+     },
+     {
+      "from_units": 5000,
+      "to_units": 10000,
+      "from_plan": "startup",
+      "to_plan": "webinar",
+      "from_plan_name": "Startup",
+      "to_plan_name": "Webinar"
+     },
+     {
+      "from_units": 10000,
+      "to_units": 15000,
+      "from_plan": "webinar",
+      "to_plan": "unlimited",
+      "from_plan_name": "Webinar",
+      "to_plan_name": "Unlimited"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Sales revenue limit 10000 USD",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The Free plan also has 1 tag, 1 pipeline, 1 workflow, 1 A/B test, 1 website, 1 blog, 1 custom domain, 15 funnel steps, 0 evergreen webinars and a sales revenue limit of 10000 USD; the dossier lists none of these.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/systeme-io-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the My plan page was read without clicking an upgrade button",
+      "comparability": "The dossier Free limits against the My plan table of 18 November; no limit was tested beyond reading the counters.",
+      "status": "contradicted",
+      "buying_consequence": "The Free limits in the dossier are incomplete: a sales revenue cap and a single website, blog, tag and rule shape what a beginner can build.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/systeme-io-review.html"
+     },
+     {
+      "claim": "Funnel \"Test Co E-book Opt-in\" created",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "A funnel from the Build an audience card was created in one dialog with two steps (Opt-in page and Thank You / Download Page) and was Active at once, so it was public on the default subdomain with no publish step; the test funnel was deleted afterwards and its address then gave 404.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/systeme-io-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the My plan page was read without clicking an upgrade button",
+      "comparability": "A behaviour seen once on one funnel against no stored claim about publishing; the public address was opened in our own tab.",
+      "status": "not_comparable",
+      "buying_consequence": "A test funnel is live to anyone with the address from the moment it is made, so a half finished page can be seen.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/systeme-io-review.html"
+     },
+     {
+      "claim": "Volunteer in your Community",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The template step shows 9 templates a page on 2 pages, all generic website templates for a non-profit, a law firm, a museum or a pet clinic with lorem ipsum; none is made for an e-book, an opt-in magnet or a sales page, so the first one with an email field was rebuilt by hand.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/systeme-io-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the My plan page was read without clicking an upgrade button",
+      "comparability": "The template list seen on one day against no stored claim about templates; the headline change in the editor took one Save.",
+      "status": "not_comparable",
+      "buying_consequence": "A creator who wants a fast opt-in page has to rebuild a website template, which takes longer than the dialog suggests.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/systeme-io-review.html"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "systeme-io",
+    "currency": "USD",
+    "axis": "contacts",
+    "unit": "contact",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 500,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "startup": 17.0,
+       "webinar": 47.0,
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 1000,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "startup": 17.0,
+       "webinar": 47.0,
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 2500,
+      "cheapest_plan": "startup",
+      "cheapest_plan_name": "Startup",
+      "total_month": 17.0,
+      "billed": {
+       "amount": 17.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": 17.0,
+       "webinar": 47.0,
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 5000,
+      "cheapest_plan": "startup",
+      "cheapest_plan_name": "Startup",
+      "total_month": 17.0,
+      "billed": {
+       "amount": 17.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": 17.0,
+       "webinar": 47.0,
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 10000,
+      "cheapest_plan": "webinar",
+      "cheapest_plan_name": "Webinar",
+      "total_month": 47.0,
+      "billed": {
+       "amount": 47.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": 47.0,
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 15000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 97.0,
+      "billed": {
+       "amount": 97.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 25000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 97.0,
+      "billed": {
+       "amount": 97.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 50000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 97.0,
+      "billed": {
+       "amount": 97.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 97.0
+      }
+     },
+     {
+      "units": 100000,
+      "cheapest_plan": "unlimited",
+      "cheapest_plan_name": "Unlimited",
+      "total_month": 97.0,
+      "billed": {
+       "amount": 97.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "startup": "not_eligible",
+       "webinar": "not_eligible",
+       "unlimited": 97.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1000,
+      "to_units": 2500,
+      "from_plan": "free",
+      "to_plan": "startup",
+      "from_plan_name": "Free",
+      "to_plan_name": "Startup"
+     },
+     {
+      "from_units": 5000,
+      "to_units": 10000,
+      "from_plan": "startup",
+      "to_plan": "webinar",
+      "from_plan_name": "Startup",
+      "to_plan_name": "Webinar"
+     },
+     {
+      "from_units": 10000,
+      "to_units": 15000,
+      "from_plan": "webinar",
+      "to_plan": "unlimited",
+      "from_plan_name": "Webinar",
+      "to_plan_name": "Unlimited"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [],
+    "measured": [
+     {
+      "claim": "Sales revenue limit 10000 USD",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The Free plan also has 1 tag, 1 pipeline, 1 workflow, 1 A/B test, 1 website, 1 blog, 1 custom domain, 15 funnel steps, 0 evergreen webinars and a sales revenue limit of 10000 USD; the dossier lists none of these.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/systeme-io-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the My plan page was read without clicking an upgrade button",
+      "comparability": "The dossier Free limits against the My plan table of 18 November; no limit was tested beyond reading the counters.",
+      "status": "contradicted",
+      "buying_consequence": "The Free limits in the dossier are incomplete: a sales revenue cap and a single website, blog, tag and rule shape what a beginner can build.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://marketingandsalessoftware.com/systeme-io-review.html"
+     },
+     {
+      "claim": "Funnel \"Test Co E-book Opt-in\" created",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "A funnel from the Build an audience card was created in one dialog with two steps (Opt-in page and Thank You / Download Page) and was Active at once, so it was public on the default subdomain with no publish step; the test funnel was deleted afterwards and its address then gave 404.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/systeme-io-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the My plan page was read without clicking an upgrade button",
+      "comparability": "A behaviour seen once on one funnel against no stored claim about publishing; the public address was opened in our own tab.",
+      "status": "not_comparable",
+      "buying_consequence": "A test funnel is live to anyone with the address from the moment it is made, so a half finished page can be seen.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/systeme-io-review.html"
+     },
+     {
+      "claim": "Volunteer in your Community",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The template step shows 9 templates a page on 2 pages, all generic website templates for a non-profit, a law firm, a museum or a pet clinic with lorem ipsum; none is made for an e-book, an opt-in magnet or a sales page, so the first one with an email field was rebuilt by hand.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://marketingandsalessoftware.com/systeme-io-review.html#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the My plan page was read without clicking an upgrade button",
+      "comparability": "The template list seen on one day against no stored claim about templates; the headline change in the editor took one Save.",
+      "status": "not_comparable",
+      "buying_consequence": "A creator who wants a fast opt-in page has to rebuild a website template, which takes longer than the dialog suggests.",
+      "buyer_direction": "unfavourable",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://marketingandsalessoftware.com/systeme-io-review.html"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-18; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "quoted",
@@ -783,12 +1327,6 @@
    "question_id": "systeme-io:data_location",
    "key": "data_location",
    "question": "Where is customer data stored, and can a customer choose the region?",
-   "status": "open"
-  },
-  {
-   "question_id": "systeme-io:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
    "status": "open"
   }
  ],

@@ -79,16 +79,570 @@
   "note": "A rebuild is not a new measurement: pricing.verified_at is the date that matters."
  },
  "cost": {
-  "status": "not_yet",
+  "status": "available",
   "engine": "https://aibuildermarketplace.com/agents/#cost",
-  "rules": null,
-  "growth": null
+  "rules": {
+   "currency": "USD",
+   "unit": "user",
+   "axis": "users",
+   "plans": [
+    {
+     "id": "free",
+     "name": "Free",
+     "model": "free",
+     "max_units": 1,
+     "evidence": "Free: $0, 1,000 words, 1 image credit"
+    },
+    {
+     "id": "starter",
+     "name": "Starter",
+     "model": "per_unit",
+     "monthly": 16,
+     "annual_year": 96,
+     "evidence": "Starter: $8 a month billed yearly ($96 a year; $16 a month billed monthly)"
+    },
+    {
+     "id": "unlimited-50",
+     "name": "Unlimited 50",
+     "model": "flat",
+     "max_units": 1,
+     "monthly": 24,
+     "annual_year": 144,
+     "evidence": "Unlimited 50: $12 a month billed yearly ($144 a year; $24 monthly)"
+    },
+    {
+     "id": "unlimited",
+     "name": "Unlimited",
+     "model": "per_unit",
+     "monthly": 32,
+     "annual_year": 198,
+     "evidence": "Unlimited: $16.50 a month billed yearly ($198 a year; $32 monthly)"
+    }
+   ],
+   "notes": [
+    "Extra seats cost the same as the plan, and each seat gets the plan's full allowance. Free and Unlimited 50 cannot add seats."
+   ],
+   "not_computable": [
+    "Unlimited 200, which our test account showed in the app at $28 a month billed yearly, is not on the pricing page."
+   ],
+   "rules_verified_at": "2027-01-01",
+   "maat_bewijs": {
+    "url": "https://easy-peasy.ai/docs/account/team",
+    "citaat": "Each seat costs the same as your plan and renews with it",
+    "gelezen": "2027-01-01"
+   }
+  },
+  "growth": {
+   "annual": {
+    "product_id": "easy-peasy-ai",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "annual",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 8.0,
+       "unlimited-50": 12.0,
+       "unlimited": 16.5
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 16.0,
+      "billed": {
+       "amount": 192.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 16.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 33.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 24.0,
+      "billed": {
+       "amount": 288.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 24.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 49.5
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 40.0,
+      "billed": {
+       "amount": 480.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 40.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 82.5
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 80.0,
+      "billed": {
+       "amount": 960.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 80.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 165.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 120.0,
+      "billed": {
+       "amount": 1440.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 120.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 247.5
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 160.0,
+      "billed": {
+       "amount": 1920.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 160.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 330.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 200.0,
+      "billed": {
+       "amount": 2400.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 200.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 412.5
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 400.0,
+      "billed": {
+       "amount": 4800.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 400.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 825.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 800.0,
+      "billed": {
+       "amount": 9600.0,
+       "every": "year"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 800.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 1650.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Unlimited 200, which our test account showed in the app at $28 a month billed yearly, is not on the pricing page."
+    ],
+    "measured": [
+     {
+      "claim": "1 image credit",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The app showed 3 credits left on the free account and the button said Generate 3 credits; one image with the standard model took all 3, after which the counter said 0 credits. One image was possible, but the credit count is not the 1 that the page and dossier name.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the public pricing page and the in-app upgrade window were read without clicking Start",
+      "comparability": "The pricing page wording against the counter of one existing free account; the 3 credits may be what remained of that account, which was not checked.",
+      "status": "contradicted",
+      "buying_consequence": "A reader who counts on the 1 image credit of the page sees a different number in the app; one image was made.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/"
+     },
+     {
+      "claim": "\"billed yearly $576 $336\"",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The in-app upgrade window listed a fourth paid plan, Unlimited 200, at $28/month, billed yearly $576 $336, with 200,000 Opus or 400,000 Sonnet words and 750 image/video credits. The dossier names three paid plans and no Unlimited 200, and the logged-out pricing page did not show it in the part that was read.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the public pricing page and the in-app upgrade window were read without clicking Start",
+      "comparability": "The dossier plan list against the in-app upgrade window; the public page was read only for the first row of cards and the feature lists.",
+      "status": "contradicted",
+      "buying_consequence": "A buyer who needs the largest allowance finds a plan in the app that the dossier does not list.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/"
+     },
+     {
+      "claim": "1,000 words",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "A Medium blog post of 1,772 words was generated on the free plan, and only the next run was blocked with the word limit notice; so the 1,000 words are checked before a run and a single run can pass them.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the public pricing page and the in-app upgrade window were read without clicking Start",
+      "comparability": "The 1,000 word allowance against one generation of 1,772 words; the way the allowance is counted was not measured.",
+      "status": "not_comparable",
+      "buying_consequence": "You can get one long text on the free plan, but a second run is blocked until you upgrade.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/"
+     }
+    ]
+   },
+   "monthly": {
+    "product_id": "easy-peasy-ai",
+    "currency": "USD",
+    "axis": "users",
+    "unit": "user",
+    "billing": "monthly",
+    "rows": [
+     {
+      "units": 1,
+      "cheapest_plan": "free",
+      "cheapest_plan_name": "Free",
+      "total_month": 0.0,
+      "billed": {
+       "amount": 0.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": 0.0,
+       "starter": 16.0,
+       "unlimited-50": 24.0,
+       "unlimited": 32.0
+      }
+     },
+     {
+      "units": 2,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 32.0,
+      "billed": {
+       "amount": 32.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 32.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 64.0
+      }
+     },
+     {
+      "units": 3,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 48.0,
+      "billed": {
+       "amount": 48.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 48.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 96.0
+      }
+     },
+     {
+      "units": 5,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 80.0,
+      "billed": {
+       "amount": 80.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 80.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 160.0
+      }
+     },
+     {
+      "units": 10,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 160.0,
+      "billed": {
+       "amount": 160.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 160.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 320.0
+      }
+     },
+     {
+      "units": 15,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 240.0,
+      "billed": {
+       "amount": 240.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 240.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 480.0
+      }
+     },
+     {
+      "units": 20,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 320.0,
+      "billed": {
+       "amount": 320.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 320.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 640.0
+      }
+     },
+     {
+      "units": 25,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 400.0,
+      "billed": {
+       "amount": 400.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 400.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 800.0
+      }
+     },
+     {
+      "units": 50,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 800.0,
+      "billed": {
+       "amount": 800.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 800.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 1600.0
+      }
+     },
+     {
+      "units": 100,
+      "cheapest_plan": "starter",
+      "cheapest_plan_name": "Starter",
+      "total_month": 1600.0,
+      "billed": {
+       "amount": 1600.0,
+       "every": "month"
+      },
+      "ranges": [],
+      "per_plan": {
+       "free": "not_eligible",
+       "starter": 1600.0,
+       "unlimited-50": "not_eligible",
+       "unlimited": 3200.0
+      }
+     }
+    ],
+    "switch_points": [
+     {
+      "from_units": 1,
+      "to_units": 2,
+      "from_plan": "free",
+      "to_plan": "starter",
+      "from_plan_name": "Free",
+      "to_plan_name": "Starter"
+     }
+    ],
+    "conflicts": [],
+    "unknowns": [
+     "Unlimited 200, which our test account showed in the app at $28 a month billed yearly, is not on the pricing page."
+    ],
+    "measured": [
+     {
+      "claim": "1 image credit",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The app showed 3 credits left on the free account and the button said Generate 3 credits; one image with the standard model took all 3, after which the counter said 0 credits. One image was possible, but the credit count is not the 1 that the page and dossier name.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the public pricing page and the in-app upgrade window were read without clicking Start",
+      "comparability": "The pricing page wording against the counter of one existing free account; the 3 credits may be what remained of that account, which was not checked.",
+      "status": "contradicted",
+      "buying_consequence": "A reader who counts on the 1 image credit of the page sees a different number in the app; one image was made.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/"
+     },
+     {
+      "claim": "\"billed yearly $576 $336\"",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "The in-app upgrade window listed a fourth paid plan, Unlimited 200, at $28/month, billed yearly $576 $336, with 200,000 Opus or 400,000 Sonnet words and 750 image/video credits. The dossier names three paid plans and no Unlimited 200, and the logged-out pricing page did not show it in the part that was read.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the public pricing page and the in-app upgrade window were read without clicking Start",
+      "comparability": "The dossier plan list against the in-app upgrade window; the public page was read only for the first row of cards and the feature lists.",
+      "status": "contradicted",
+      "buying_consequence": "A buyer who needs the largest allowance finds a plan in the app that the dossier does not list.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Contradicted",
+      "review_url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/"
+     },
+     {
+      "claim": "1,000 words",
+      "claim_source": "our test notes",
+      "claim_read_on": "2026-11-18",
+      "observed": "A Medium blog post of 1,772 words was generated on the free plan, and only the next run was blocked with the word limit notice; so the 1,000 words are checked before a run and a single run can pass them.",
+      "observed_on": "2026-11-18",
+      "evidence": {
+       "label": "Our test observations",
+       "url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/#claim-vs-measured"
+      },
+      "plan": "No plan was bought; the public pricing page and the in-app upgrade window were read without clicking Start",
+      "comparability": "The 1,000 word allowance against one generation of 1,772 words; the way the allowance is counted was not measured.",
+      "status": "not_comparable",
+      "buying_consequence": "You can get one long text on the free plan, but a second run is blocked until you upgrade.",
+      "buyer_direction": "neutral",
+      "claim_changed_on": null,
+      "status_label": "Not comparable",
+      "review_url": "https://aibuildermarketplace.com/b2b/easy-peasy-ai-review/"
+     }
+    ]
+   }
+  }
  },
  "unknowns": [
   "Plan-by-plan prices are not structured in this record yet; pricing.notes has the full text.",
   "Tested on 2026-11-18; data export not tested. Contract terms not researched. Scope and untested export routes are listed in measured.exit_test.",
-  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none.",
-  "No computable price rules yet: cost at a given team size cannot be calculated for this product."
+  "Being verified: free trial and refund terms are not yet matched to a verbatim line on the vendor's own pages. Not matched does not mean there is none."
  ],
  "verification": {
   "price": "read",
@@ -129,7 +683,7 @@
    "window_days": 14,
    "time_basis": "signup_date_midnight_Europe_Amsterdam",
    "status": "complete",
-   "observed_at": "2027-01-01T02:18:03.688830Z",
+   "observed_at": "2027-01-02T02:18:04.275900Z",
    "counts": {
     "transactional": 0,
     "onboarding_tips": 0,
@@ -344,7 +898,7 @@
    "marketing_emails_14d": {
     "value": "not_tested",
     "basis": "No complete unambiguous 14-day inbox observation available.",
-    "observed_on": "2027-01-01",
+    "observed_on": "2027-01-02",
     "evidence_url": null
    }
   }
@@ -531,9 +1085,9 @@
    "status": "open"
   },
   {
-   "question_id": "easy-peasy-ai:minimum_seats",
-   "key": "minimum_seats",
-   "question": "Is there a minimum number of seats or users on any plan?",
+   "question_id": "easy-peasy-ai:pricing_gap_1",
+   "key": "pricing_gap_1",
+   "question": "Our price check could not put a number on this part of the cost: Unlimited 200, which our test account showed in the app at $28 a month billed yearly, is not on the pricing page. Can you publish the price or the rule?",
    "status": "open"
   }
  ],
